@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28T11:55:03+00:00",
+ "checked": "2026-11-29T11:55:06+00:00",
  "ok": true,
  "failed": [],
  "sources": [
@@ -8,24 +8,24 @@
    "used_by": "fight records, prospects, refresh",
    "ok": true,
    "detail": "18 bouts on a known fighter page",
-   "seconds": 0.5,
-   "last_ok": "2026-11-28"
+   "seconds": 0.7,
+   "last_ok": "2026-11-29"
   },
   {
    "source": "Sherdog event listings",
    "used_by": "prospect fights this week",
    "ok": true,
-   "detail": "346 upcoming events listed",
-   "seconds": 2.0,
-   "last_ok": "2026-11-28"
+   "detail": "242 upcoming events listed",
+   "seconds": 2.3,
+   "last_ok": "2026-11-29"
   },
   {
    "source": "Sherdog UFC events",
    "used_by": "weekly refresh",
    "ok": true,
    "detail": "6 UFC events in the last 45 days",
-   "seconds": 9.3,
-   "last_ok": "2026-11-28"
+   "seconds": 1.4,
+   "last_ok": "2026-11-29"
   },
   {
    "source": "Fight Matrix rankings",
@@ -33,7 +33,7 @@
    "ok": true,
    "detail": "25 ranked lightweights",
    "seconds": 1.2,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   {
    "source": "Fight Matrix profiles",
@@ -41,23 +41,23 @@
    "ok": true,
    "detail": "18 bouts with ratings",
    "seconds": 1.7,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   {
    "source": "BestFightOdds events",
    "used_by": "betting sheet (FanDuel)",
    "ok": true,
-   "detail": "7 events; UFC Saudi Arabia: 14 bouts, 14 with FanDuel moneylines",
-   "seconds": 2.3,
-   "last_ok": "2026-11-28"
+   "detail": "6 events; UFC Saudi Arabia: 14 bouts, 14 with FanDuel moneylines",
+   "seconds": 2.2,
+   "last_ok": "2026-11-29"
   },
   {
    "source": "BestFightOdds fighters",
    "used_by": "closing lines, signings",
    "ok": true,
    "detail": "17 bouts with lines",
-   "seconds": 2.9,
-   "last_ok": "2026-11-28"
+   "seconds": 2.8,
+   "last_ok": "2026-11-29"
   },
   {
    "source": "Wikipedia UFC events",
@@ -65,7 +65,7 @@
    "ok": true,
    "detail": "8 scheduled UFC events",
    "seconds": 0.7,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   {
    "source": "Wikipedia UFC roster",
@@ -73,7 +73,7 @@
    "ok": true,
    "detail": "647 fighters on the UFC roster",
    "seconds": 1.5,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   {
    "source": "Wikipedia UFC rankings",
@@ -81,15 +81,15 @@
    "ok": true,
    "detail": "325 ranked fighters",
    "seconds": 1.1,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   {
    "source": "Kaggle UFCStats dump",
    "used_by": "per-fight stats",
    "ok": true,
    "detail": "HTTP 206, zip archive",
-   "seconds": 0.3,
-   "last_ok": "2026-11-28"
+   "seconds": 0.4,
+   "last_ok": "2026-11-29"
   },
   {
    "source": "News: MMA Fighting",
@@ -97,55 +97,55 @@
    "ok": true,
    "detail": "10 items, 10 from the last 14 days",
    "seconds": 0.6,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   {
    "source": "News: Sherdog",
    "used_by": "scouting",
    "ok": true,
    "detail": "50 items, 50 from the last 14 days",
-   "seconds": 0.2,
-   "last_ok": "2026-11-28"
+   "seconds": 0.1,
+   "last_ok": "2026-11-29"
   },
   {
    "source": "News: Bloody Elbow",
    "used_by": "scouting",
    "ok": true,
    "detail": "20 items, 20 from the last 14 days",
-   "seconds": 0.4,
-   "last_ok": "2026-11-28"
+   "seconds": 0.5,
+   "last_ok": "2026-11-29"
   },
   {
    "source": "News: Cageside Press",
    "used_by": "scouting",
    "ok": true,
    "detail": "10 items, 10 from the last 14 days",
-   "seconds": 2.2,
-   "last_ok": "2026-11-28"
+   "seconds": 3.0,
+   "last_ok": "2026-11-29"
   },
   {
    "source": "News: MMA Mania",
    "used_by": "scouting",
    "ok": true,
    "detail": "10 items, 10 from the last 14 days",
-   "seconds": 0.6,
-   "last_ok": "2026-11-28"
+   "seconds": 0.5,
+   "last_ok": "2026-11-29"
   },
   {
    "source": "News: BJPenn.com",
    "used_by": "scouting",
    "ok": true,
    "detail": "25 items, 25 from the last 14 days",
-   "seconds": 1.2,
-   "last_ok": "2026-11-28"
+   "seconds": 1.3,
+   "last_ok": "2026-11-29"
   },
   {
    "source": "News: MMA Weekly",
    "used_by": "scouting",
    "ok": true,
-   "detail": "50 items, 29 from the last 14 days",
-   "seconds": 1.3,
-   "last_ok": "2026-11-28"
+   "detail": "50 items, 26 from the last 14 days",
+   "seconds": 1.5,
+   "last_ok": "2026-11-29"
   },
   {
    "source": "News: LowKick MMA",
@@ -153,31 +153,31 @@
    "ok": true,
    "detail": "10 items, 10 from the last 14 days",
    "seconds": 1.3,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   {
    "source": "News: ESPN",
    "used_by": "scouting",
    "ok": true,
-   "detail": "20 items, 15 from the last 14 days",
-   "seconds": 0.2,
-   "last_ok": "2026-11-28"
+   "detail": "21 items, 15 from the last 14 days",
+   "seconds": 0.3,
+   "last_ok": "2026-11-29"
   },
   {
    "source": "News: Yahoo Sports",
    "used_by": "scouting",
    "ok": true,
    "detail": "37 items, 37 from the last 14 days",
-   "seconds": 0.5,
-   "last_ok": "2026-11-28"
+   "seconds": 0.6,
+   "last_ok": "2026-11-29"
   },
   {
    "source": "Search: Cageside Press",
    "used_by": "scouting",
    "ok": true,
    "detail": "20 search results",
-   "seconds": 1.5,
-   "last_ok": "2026-11-28"
+   "seconds": 1.9,
+   "last_ok": "2026-11-29"
   },
   {
    "source": "Search: BJPenn.com",
@@ -185,15 +185,15 @@
    "ok": true,
    "detail": "20 search results",
    "seconds": 4.0,
-   "last_ok": "2026-11-28"
+   "last_ok": "2026-11-29"
   },
   {
    "source": "Search: LowKick MMA",
    "used_by": "scouting",
    "ok": true,
    "detail": "20 search results",
-   "seconds": 3.6,
-   "last_ok": "2026-11-28"
+   "seconds": 3.7,
+   "last_ok": "2026-11-29"
   }
  ]
 }
