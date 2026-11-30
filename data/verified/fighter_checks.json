@@ -208,6 +208,9 @@
 "reach": "UFCStats only (193 cm), not used until a second source confirms it",
 "stats_official": "4"
 },
+"Adam Schindler": {
+"stats_official": "1"
+},
 "Adam Wieczorek": {
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
@@ -10971,6 +10974,10 @@
 "reach": "UFCStats only (185 cm), not used until a second source confirms it",
 "stats_official": "2"
 },
+"Kierre Gooch": {
+"dob": "Sherdog + UFCStats agree",
+"stats_official": "1"
+},
 "Kiichi Kunimoto": {
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
@@ -12160,6 +12167,8 @@
 "stats_verified": "2"
 },
 "Malik Lewis": {
+"dob": "Sherdog + UFCStats agree",
+"height": "Sherdog + UFCStats agree",
 "reach": "UFCStats only (190 cm), not used until a second source confirms it",
 "stats_official": "2"
 },
