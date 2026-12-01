@@ -1,0 +1,787 @@
+{
+ "month": "2026-12",
+ "compared_with": "2026-11",
+ "from": "2026-10-31",
+ "to": "2026-11-30",
+ "counts": {
+  "then": 739,
+  "now": 727,
+  "new": 27,
+  "left": 39
+ },
+ "risers": [
+  {
+   "name": "Laura Vasconcelos",
+   "division": "Women's Strawweight",
+   "promotion": "LFA",
+   "rank": 276,
+   "from": 490,
+   "places": 214,
+   "score": 65.8,
+   "score_change": 11.3,
+   "record": "6-0",
+   "fights": [
+    {
+     "date": "2026-11-13",
+     "result": "win",
+     "opponent": "Taynara Silva",
+     "method": "KO/TKO",
+     "event": "LFA 246 - Alves vs. Vinuto"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Laura-Vasconcelos-413398"
+  },
+  {
+   "name": "Baissangour Chamsoudinov",
+   "division": "Welterweight",
+   "promotion": "ARES",
+   "rank": 141,
+   "from": 226,
+   "places": 85,
+   "score": 74.7,
+   "score_change": 5.6,
+   "record": "10-1",
+   "fights": [
+    {
+     "date": "2026-11-20",
+     "result": "win",
+     "opponent": "Jordan Zebo",
+     "method": "DEC",
+     "event": "ARES 45 - Zebo vs. Baki 2"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Baissangour-Chamsoudinov-340851"
+  },
+  {
+   "name": "Joe Fields",
+   "division": "Flyweight",
+   "promotion": "CW",
+   "rank": 72,
+   "from": 144,
+   "places": 72,
+   "score": 80.7,
+   "score_change": 5.9,
+   "record": "8-0",
+   "fights": [
+    {
+     "date": "2026-11-28",
+     "result": "win",
+     "opponent": "Samir Faiddine",
+     "method": "SUB",
+     "event": "CW 215 - Cage Warriors 215: Manchester"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Joe-Fields-307569"
+  },
+  {
+   "name": "Wiktoria Czyzewska",
+   "division": "Women's Bantamweight",
+   "promotion": "KSW",
+   "rank": 262,
+   "from": 326,
+   "places": 64,
+   "score": 66.3,
+   "score_change": 2.8,
+   "record": "7-2",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Wiktoria-Czyzewska-371465"
+  },
+  {
+   "name": "Thalyta Silva",
+   "division": "Women's Bantamweight",
+   "promotion": "LFA",
+   "rank": 226,
+   "from": 289,
+   "places": 63,
+   "score": 68.5,
+   "score_change": 2.8,
+   "record": "5-0",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Thalyta-Silva-264439"
+  },
+  {
+   "name": "Smilla Sundell",
+   "division": "Women's Bantamweight",
+   "promotion": "Dana Whites Contender Series",
+   "rank": 158,
+   "from": 202,
+   "places": 44,
+   "score": 73.2,
+   "score_change": 2.8,
+   "record": "3-0",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Smilla-Sundell-432096"
+  },
+  {
+   "name": "Natalia Alves",
+   "division": "Women's Strawweight",
+   "promotion": "LFA",
+   "rank": 50,
+   "from": 92,
+   "places": 42,
+   "score": 84.9,
+   "score_change": 6.2,
+   "record": "9-0",
+   "fights": [
+    {
+     "date": "2026-11-13",
+     "result": "win",
+     "opponent": "Raiane Vinuto",
+     "method": "SUB",
+     "event": "LFA 246 - Alves vs. Vinuto"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Natalia-Alves-346291"
+  },
+  {
+   "name": "Evelyn Martins",
+   "division": "Women's Bantamweight",
+   "promotion": "Tuff-N-Uff",
+   "rank": 140,
+   "from": 179,
+   "places": 39,
+   "score": 75.0,
+   "score_change": 2.9,
+   "record": "6-2",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Evelyn-Martins-375507"
+  },
+  {
+   "name": "Alexis Elizais",
+   "division": "Bantamweight",
+   "promotion": "MMA Mexico",
+   "rank": 190,
+   "from": 225,
+   "places": 35,
+   "score": 70.5,
+   "score_change": 1.4,
+   "record": "5-0",
+   "fights": [
+    {
+     "date": "2026-11-28",
+     "result": "win",
+     "opponent": "Braian Gonzalez",
+     "method": "DEC",
+     "event": "MMA Mexico 10 - Batalla de Campeones"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Alexis-Elizais-455784"
+  },
+  {
+   "name": "Ivan Podrugin",
+   "division": "Welterweight",
+   "promotion": "RCC",
+   "rank": 23,
+   "from": 57,
+   "places": 34,
+   "score": 89.7,
+   "score_change": 6.0,
+   "record": "9-0",
+   "fights": [
+    {
+     "date": "2026-11-07",
+     "result": "win",
+     "opponent": "Gadzhi Omargadzhiev",
+     "method": "SUB",
+     "event": "RCC - Intro 40"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Ivan-Podrugin-381842"
+  },
+  {
+   "name": "Assane Sall",
+   "division": "Bantamweight",
+   "promotion": "Eternal MMA",
+   "rank": 185,
+   "from": 216,
+   "places": 31,
+   "score": 70.9,
+   "score_change": 1.3,
+   "record": "4-0",
+   "fights": [
+    {
+     "date": "2026-11-28",
+     "result": "win",
+     "opponent": "Kuya Ito",
+     "method": "KO/TKO",
+     "event": "Eternal MMA 113 - Geelong"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Assane-Sall-422223"
+  },
+  {
+   "name": "Fraser Paterson",
+   "division": "Middleweight",
+   "promotion": "Cage Warriors",
+   "rank": 270,
+   "from": 301,
+   "places": 31,
+   "score": 66.1,
+   "score_change": 1.0,
+   "record": "2-0",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Fraser-Paterson-391576"
+  }
+ ],
+ "fallers": [
+  {
+   "name": "Mohamed Salem",
+   "division": "Welterweight",
+   "promotion": "Brave Combat Federation",
+   "rank": 291,
+   "from": 190,
+   "places": -101,
+   "score": 64.9,
+   "score_change": -6.0,
+   "record": "9-1",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Mohamed-Salem-326605"
+  },
+  {
+   "name": "Nutsalkhan Magomedov",
+   "division": "Light Heavyweight",
+   "promotion": "UAE Warriors",
+   "rank": 315,
+   "from": 233,
+   "places": -82,
+   "score": 63.4,
+   "score_change": -5.3,
+   "record": "3-0",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Nutsalkhan-Magomedov-482976"
+  },
+  {
+   "name": "Gadzhimurad Gairbekov",
+   "division": "Flyweight",
+   "promotion": "Dyakov Mikhail Vladimirovich",
+   "rank": 251,
+   "from": 175,
+   "places": -76,
+   "score": 67.0,
+   "score_change": -5.3,
+   "record": "8-1",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Gadzhimurad-Gairbekov-339677"
+  },
+  {
+   "name": "Damian Fernandez",
+   "division": "Bantamweight",
+   "promotion": "Lux Fight League",
+   "rank": 52,
+   "from": 20,
+   "places": -32,
+   "score": 84.3,
+   "score_change": -6.2,
+   "record": "6-0",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Damian-Fernandez-394393"
+  },
+  {
+   "name": "Erzhan Zhanyshbek uulu",
+   "division": "Lightweight",
+   "promotion": "Octagon Promotion",
+   "rank": 273,
+   "from": 246,
+   "places": -27,
+   "score": 65.9,
+   "score_change": -2.1,
+   "record": "7-1",
+   "fights": [
+    {
+     "date": "2026-11-10",
+     "result": "loss",
+     "opponent": "Fazliddin Madrahimov",
+     "method": "KO/TKO",
+     "event": "Octagon Promotion - Octagon 93: Zhanyshbek uulu vs. Madrakhimov"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Erzhan-Zhanyshbek-uulu-392842"
+  },
+  {
+   "name": "Gabriel Vinicius",
+   "division": "Welterweight",
+   "promotion": "LFA",
+   "rank": 104,
+   "from": 82,
+   "places": -22,
+   "score": 77.2,
+   "score_change": -2.6,
+   "record": "8-1",
+   "fights": [
+    {
+     "date": "2026-11-13",
+     "result": "loss",
+     "opponent": "Joao Paulo Silva Santos",
+     "method": "DEC",
+     "event": "LFA 246 - Alves vs. Vinuto"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Gabriel-Vinicius-454929"
+  },
+  {
+   "name": "Anderson Falcao",
+   "division": "Featherweight",
+   "promotion": "Kings Championship",
+   "rank": 246,
+   "from": 234,
+   "places": -12,
+   "score": 67.2,
+   "score_change": -1.4,
+   "record": "3-1",
+   "fights": [
+    {
+     "date": "2026-11-21",
+     "result": "loss",
+     "opponent": "Abraham Racho",
+     "method": "KO/TKO",
+     "event": "Kings Championship 3 - MMA, Muay Thai, Jiu Jitsu and NOGI"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Anderson-Falcao-412430"
+  },
+  {
+   "name": "Gabriel Rodrigues",
+   "division": "Flyweight",
+   "promotion": "Black Combat",
+   "rank": 127,
+   "from": 115,
+   "places": -12,
+   "score": 75.6,
+   "score_change": -0.8,
+   "record": "7-2",
+   "fights": [
+    {
+     "date": "2026-11-21",
+     "result": "loss",
+     "opponent": "Sung Hoon Woo",
+     "method": "DEC",
+     "event": "Black Combat 17 - Vantablack"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Gabriel-Rodrigues-433093"
+  },
+  {
+   "name": "Max Holzer",
+   "division": "Featherweight",
+   "promotion": "Oktagon MMA",
+   "rank": 16,
+   "from": 6,
+   "places": -10,
+   "score": 91.6,
+   "score_change": -2.1,
+   "record": "12-1",
+   "fights": [
+    {
+     "date": "2026-11-07",
+     "result": "loss",
+     "opponent": "Igor Severino",
+     "method": "KO/TKO",
+     "event": "Oktagon MMA - Oktagon 97: Severino vs. Holzer"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Max-Holzer-365883"
+  },
+  {
+   "name": "Adam Santos",
+   "division": "Bantamweight",
+   "promotion": "LFA",
+   "rank": 244,
+   "from": 236,
+   "places": -8,
+   "score": 67.2,
+   "score_change": -1.3,
+   "record": "6-2",
+   "fights": [
+    {
+     "date": "2026-11-13",
+     "result": "loss",
+     "opponent": "Claudio Meireles",
+     "method": "KO/TKO",
+     "event": "LFA 246 - Alves vs. Vinuto"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Adam-Santos-345937"
+  },
+  {
+   "name": "Ana Carolina Araujo",
+   "division": "Women's Flyweight",
+   "promotion": "LFA",
+   "rank": 156,
+   "from": 151,
+   "places": -5,
+   "score": 73.4,
+   "score_change": -0.8,
+   "record": "5-4",
+   "fights": [
+    {
+     "date": "2026-11-13",
+     "result": "loss",
+     "opponent": "Beatriz Consuli Diniz",
+     "method": "DEC",
+     "event": "LFA 246 - Alves vs. Vinuto"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Ana-Carolina-Araujo-426334"
+  },
+  {
+   "name": "Richard Silva",
+   "division": "Lightweight",
+   "promotion": "LFA",
+   "rank": 121,
+   "from": 117,
+   "places": -4,
+   "score": 76.2,
+   "score_change": -0.2,
+   "record": "7-1",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Richard-Silva-401030"
+  }
+ ],
+ "new_top100": [
+  {
+   "name": "Joe Fields",
+   "division": "Flyweight",
+   "promotion": "CW",
+   "rank": 72,
+   "from": 144,
+   "places": 72,
+   "score": 80.7,
+   "score_change": 5.9,
+   "record": "8-0",
+   "fights": [
+    {
+     "date": "2026-11-28",
+     "result": "win",
+     "opponent": "Samir Faiddine",
+     "method": "SUB",
+     "event": "CW 215 - Cage Warriors 215: Manchester"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Joe-Fields-307569"
+  },
+  {
+   "name": "Preston LaGrange",
+   "division": "Light Heavyweight",
+   "promotion": "Dana Whites Contender Series",
+   "rank": 88,
+   "from": 102,
+   "places": 14,
+   "score": 78.8,
+   "score_change": 0.9,
+   "record": "7-1",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Preston-LaGrange-418929"
+  },
+  {
+   "name": "Claudio Meireles",
+   "division": "Flyweight",
+   "promotion": "LFA",
+   "rank": 90,
+   "from": 109,
+   "places": 19,
+   "score": 78.5,
+   "score_change": 1.4,
+   "record": "6-0",
+   "fights": [
+    {
+     "date": "2026-11-13",
+     "result": "win",
+     "opponent": "Adam Santos",
+     "method": "KO/TKO",
+     "event": "LFA 246 - Alves vs. Vinuto"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Claudio-Meireles-450765"
+  },
+  {
+   "name": "Gheorghe Balaur",
+   "division": "Lightweight",
+   "promotion": "Fight Nation Championship",
+   "rank": 94,
+   "from": 103,
+   "places": 9,
+   "score": 78.3,
+   "score_change": 0.5,
+   "record": "6-0",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Gheorghe-Balaur-424853"
+  },
+  {
+   "name": "Alexander Chavez",
+   "division": "Flyweight",
+   "promotion": "Dana Whites Contender Series",
+   "rank": 97,
+   "from": 106,
+   "places": 9,
+   "score": 78.0,
+   "score_change": 0.5,
+   "record": "9-1",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Alexander-Chavez-427066"
+  },
+  {
+   "name": "Bruno Fernando da Fonseca",
+   "division": "Featherweight",
+   "promotion": "Shooto Brazil",
+   "rank": 98,
+   "from": 105,
+   "places": 7,
+   "score": 78.0,
+   "score_change": 0.4,
+   "record": "7-0",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Bruno-Fernando-da-Fonseca-453953"
+  },
+  {
+   "name": "Nikoloz Abramishvili",
+   "division": "Welterweight",
+   "promotion": "Rkena Fighting Championship",
+   "rank": 100,
+   "from": 101,
+   "places": 1,
+   "score": 77.7,
+   "score_change": -0.3,
+   "record": "8-3",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Nikoloz-Abramishvili-383082"
+  }
+ ],
+ "left": [
+  {
+   "name": "Noa Tokumoto",
+   "division": "Women's Atomweight",
+   "was": 17,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Kazuki Aimoto",
+   "division": "Featherweight",
+   "was": 26,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Connor Walsh",
+   "division": "Flyweight",
+   "was": 51,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Gabriel Lourenco",
+   "division": "Heavyweight",
+   "was": 69,
+   "why": "signed: UFC debut 2026-11-07"
+  },
+  {
+   "name": "Josh OConnor",
+   "division": "Featherweight",
+   "was": 73,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Luis Ivan Rodriguez",
+   "division": "Flyweight",
+   "was": 90,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Alik Lorenz",
+   "division": "Light Heavyweight",
+   "was": 112,
+   "why": "signed: UFC debut 2026-11-21"
+  },
+  {
+   "name": "Andrei Caraus",
+   "division": "Featherweight",
+   "was": 177,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Lincon Santos",
+   "division": "Flyweight",
+   "was": 184,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Adam Darby",
+   "division": "Welterweight",
+   "was": 188,
+   "why": "signed: UFC debut 2026-09-01"
+  },
+  {
+   "name": "Samuel Sanches",
+   "division": "Lightweight",
+   "was": 201,
+   "why": "signed: UFC debut 2026-11-14"
+  },
+  {
+   "name": "Ren Ozaki",
+   "division": "Bantamweight",
+   "was": 205,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Guilherme Silva",
+   "division": "Welterweight",
+   "was": 214,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Gabriel Urbino",
+   "division": "Flyweight",
+   "was": 239,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Qalandar Tabarov",
+   "division": "Featherweight",
+   "was": 251,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Hope Chase",
+   "division": "Women's Bantamweight",
+   "was": 265,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Michael Pagani",
+   "division": "Lightweight",
+   "was": 268,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Marcel de Souza",
+   "division": "Welterweight",
+   "was": 293,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Bilan Kortoev",
+   "division": "Bantamweight",
+   "was": 306,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Nicoly Pedroza",
+   "division": "Women's Bantamweight",
+   "was": 341,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Sei Min Kim",
+   "division": "Featherweight",
+   "was": 346,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Thiago Goularte",
+   "division": "Middleweight",
+   "was": 353,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Ryutaro Sato",
+   "division": "Middleweight",
+   "was": 359,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Edgar Sargsyan",
+   "division": "Featherweight",
+   "was": 373,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Anderson Cleiton Dos Santos Marques",
+   "division": "Bantamweight",
+   "was": 448,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Haruaki Motokawa",
+   "division": "Flyweight",
+   "was": 479,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Eru Takebayashi",
+   "division": "Women's Atomweight",
+   "was": 532,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Masachika Takahashi",
+   "division": "Featherweight",
+   "was": 559,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Rodrigo Trindade de Carvalho",
+   "division": "Featherweight",
+   "was": 576,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Daniel Morrison",
+   "division": "Welterweight",
+   "was": 588,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Stiven Shehu",
+   "division": "Lightweight",
+   "was": 626,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Trevor Boswell",
+   "division": "Lightweight",
+   "was": 668,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Billy Ray Valdez",
+   "division": "Heavyweight",
+   "was": 678,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Su Yeong Kim",
+   "division": "Unknown",
+   "was": 680,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Ainara del Rocio Vergara Riestra",
+   "division": "Unknown",
+   "was": 689,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Ana Clara Santos",
+   "division": "Unknown",
+   "was": 698,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Haruki Tezuka",
+   "division": "Middleweight",
+   "was": 715,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Sarah Ellen",
+   "division": "Women's Atomweight",
+   "was": 734,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Ki Hwan Kim",
+   "division": "Unknown",
+   "was": 739,
+   "why": "below its division's top 100"
+  }
+ ],
+ "summary": "November's biggest climbs were earned in the cage. Laura Vasconcelos jumped 214 places to #276 after a TKO of Taynara Silva at LFA, and Natalia Alves, fresh off The Ultimate Fighter, moved from #92 to #50 with a main-event submission at the same show. Joe Fields (8-0) climbed 72 places into the top 100 at #72 by choking out the 25-fight veteran Samir Faiddine at Cage Warriors. Baissangour Chamsoudinov took the Ares welterweight belt back from Jordan Zebo (#226 to #141), and Ivan Podrugin (9-0, RCC) rose 34 places to #23.\n\nLosses cost Max Holzer the most at the top: Igor Severino knocked him out at Oktagon and he slipped from #6 to #16. Gabriel Vinicius (#82 to #104) and Erzhan Zhanyshbek uulu (#246 to #273) also fell after losses. Alik Lorenz, Gabriel Lourenco and Adam Darby left the list after their UFC debuts.\n\nSeveral moves came from the field rather than a fight. Damian Fernandez fell from #20 to #52, and Mohamed Salem, Nutsalkhan Magomedov and Gadzhimurad Gairbekov each dropped 75 or more places without fighting, as new names from the promotion sweeps and MMA Intel's November calls were rechecked and re-scored. Fight Matrix was unreachable on the 1st, so this month's ranks use our cached copy of its last release.",
+ "made": "2026-12-01T17:09:52+00:00"
+}
