@@ -1,0 +1,46 @@
+{
+ "name": "Cody Haddon",
+ "updated": "2026-12-01T21:00:00+00:00",
+ "event": "UFC 335: Oliveira vs. Lopes",
+ "summary": "An Australian bantamweight from Luistro Combat Academy (9-1, age 28), 2-0 in the UFC after a Contender Series submission: a decision over Dan Argueta (2024) and a R2 TKO of Qileng Aori in May.",
+ "how_they_fight": {
+  "Striking": "Six knockouts across all three rounds.",
+  "Grappling": "Two submissions (R1, R2).",
+  "Defense": "One loss, a decision.",
+  "Pace & cardio": "Finishes late as well as early (a R3 knockout).",
+  "Fight IQ": "Well-rounded."
+ },
+ "patterns": [
+  "Finishes in any round"
+ ],
+ "concerns": [
+  "First veteran opponent"
+ ],
+ "keys_to_beat": [
+  "Out-point him with experience"
+ ],
+ "news": [
+  {
+   "date": "2026-11-27",
+   "text": "Faces UFC veteran Chris Gutierrez at UFC 335.",
+   "source": "https://sports.yahoo.com/mma/articles/ufc-335-adds-short-notice-150918032.html"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "MMA Knockout (via Yahoo)",
+   "author": "",
+   "title": "UFC 335 Adds Short-Notice Fight Featuring 8-Year UFC Veteran",
+   "url": "https://sports.yahoo.com/mma/articles/ufc-335-adds-short-notice-150918032.html",
+   "date": "2026-11-27"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-01"
+  }
+ ],
+ "depth": "moderate"
+}

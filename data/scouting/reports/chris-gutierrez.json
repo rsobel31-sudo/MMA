@@ -1,0 +1,48 @@
+{
+ "name": "Chris Gutierrez",
+ "updated": "2026-12-01T21:00:00+00:00",
+ "event": "UFC 335: Oliveira vs. Lopes",
+ "summary": "An American bantamweight from Factory X (22-9, age 35), an eight-year UFC veteran, added to UFC 335 on short notice against Cody Haddon. He lost a decision to Farid Basharat in October 2025, after a split win over John Castaneda.",
+ "how_they_fight": {
+  "Striking": "Leg kicks and counters; nine knockouts spread across R1-R3 (Frankie Edgar, R1).",
+  "Grappling": "One submission; good takedown defence.",
+  "Defense": "Submitted once (R2); otherwise his losses are decisions.",
+  "Pace & cardio": "Goes the distance: 12 decision wins, seven of them split.",
+  "Fight IQ": "Technical, patient."
+ },
+ "patterns": [
+  "Decisions, many of them split",
+  "Occasional knockout off kicks"
+ ],
+ "concerns": [
+  "Age 35; out 14 months",
+  "Short notice"
+ ],
+ "keys_to_beat": [
+  "Pressure and volume over three rounds"
+ ],
+ "news": [
+  {
+   "date": "2026-11-27",
+   "text": "Added to UFC 335 on short notice against Cody Haddon.",
+   "source": "https://sports.yahoo.com/mma/articles/ufc-335-adds-short-notice-150918032.html"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "MMA Knockout (via Yahoo)",
+   "author": "",
+   "title": "UFC 335 Adds Short-Notice Fight Featuring 8-Year UFC Veteran",
+   "url": "https://sports.yahoo.com/mma/articles/ufc-335-adds-short-notice-150918032.html",
+   "date": "2026-11-27"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-01"
+  }
+ ],
+ "depth": "moderate"
+}

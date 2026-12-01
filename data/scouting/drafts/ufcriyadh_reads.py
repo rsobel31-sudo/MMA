@@ -2,7 +2,8 @@
 
 logit: how far (log-odds, 0..0.8) the read moves the model toward `favours`, for what the model can't see.
 The model's number at the time is recorded (p_model, toward a) so the read can be graded against it.
-Drafted Tuesday 2026-11-24 from the reports (ufcriyadh_reports.py, ufc335_reports.py for Riley and Santos) and the
+Drafted Tuesday 2026-11-24, updated 2026-12-01 (Pinto vs. Spivac pulled; Daniyalbekov vs. Bryczek added; the
+Bruno Silva read renamed to the sheet's spelling so it applies) from the reports (ufcriyadh_reports.py, ufc335_reports.py for Riley and Santos) and the
 picks sheet of 2026-11-24 17:07 UTC. No pundit picks are published yet; Friday's run finalizes the reads with weigh-ins
 and pundit picks.
 
@@ -28,17 +29,17 @@ P = {
     ("Israel Adesanya", "Sharabutdin Magomedov"): (0.37, 0.611),
     ("Ian Garry", "Yaroslav Amosov"): (0.48, 0.620),
     ("Islam Dulatov", "Levan Chokheli"): (0.60, 0.653),
-    ("Mario Pinto", "Serghei Spivac"): (0.78, 0.738),
     ("Akbar Abdullaev", "Mairon Santos"): (0.63, 0.723),
     ("Ion Cutelaba", "Magomed Tuchalov"): (0.41, 0.384),
     ("Gabriel Santos", "Luke Riley"): (0.35, 0.420),
-    ("Bruno Gustavo da Silva", "Jafel Filho"): (0.12, 0.417),
+    ("Bruno Silva", "Jafel Filho"): (0.12, 0.433),
     ("Ivan Gnizditskiy", "Uran Satybaldiev"): (0.33, 0.500),
     ("Park Jun-yong", "Marco Tulio"): (0.55, 0.384),
     ("Matthieu Letho Duclos", "Modestino Rodrigues"): (0.62, 0.583),
     ("Abdul Hussein", "Hecher Sosa"): (0.55, 0.604),
     ("Elves Brener", "Mateusz Rebecki"): (0.39, 0.425),
     ("Mehemmedeli Osmanli", "Pavel Andrusca"): (None, None),
+    ("Anvarbek Daniyalbekov", "Robert Bryczek"): (0.72, None),
 }
 
 READS = [
@@ -54,9 +55,6 @@ READS = [
          factors=["Amosov's wrestling (against)", "Garry's volume at range", "Amosov's activity"]),
     dict(a="Islam Dulatov", b="Levan Chokheli", favours="Islam Dulatov", logit=0.0, confidence="low",
          reasoning="Model and market agree on Dulatov.", factors=["Dulatov's power"]),
-    dict(a="Mario Pinto", b="Serghei Spivac", favours="Mario Pinto", logit=0.0, confidence="low",
-         reasoning="Model and market agree on the unbeaten Pinto against Spivac's wrestling.",
-         factors=["Spivac's wrestling (against)", "Pinto's power"]),
     dict(a="Akbar Abdullaev", b="Mairon Santos", favours="Akbar Abdullaev", logit=0.0, confidence="low",
          reasoning="Model and market agree on Abdullaev in his UFC debut.", factors=["Abdullaev's debut"]),
     dict(a="Ion Cutelaba", b="Magomed Tuchalov", favours="Magomed Tuchalov", logit=0.0, confidence="low",
@@ -65,7 +63,7 @@ READS = [
          reasoning="Riley is unbeaten and active, though on two weeks' notice; Santos has been out nearly 22 months. The "
                    "model and market both favour Riley; no lean yet.",
          factors=["Santos's 22-month layoff", "Riley on short notice (against)", "Santos's submissions (against)"]),
-    dict(a="Bruno Gustavo da Silva", b="Jafel Filho", favours="Bruno Gustavo da Silva", logit=0.25, confidence="low",
+    dict(a="Bruno Silva", b="Jafel Filho", favours="Bruno Silva", logit=0.25, confidence="low",
          reasoning="The model's 12% for Silva comes from records that merge several Brazilian 'Bruno Silva's; the market has "
                    "him at 42%. The read moves part of the way back toward the market until his record is fixed.",
          factors=["Merged records in our data", "Jafel Filho's grappling (against)"]),
@@ -87,6 +85,10 @@ READS = [
          reasoning="The model can't price Osmanli. Andrusca is unbeaten and beat Nathaniel Wood; Osmanli is 22 and lost the "
                    "TUF final by disqualification. No lean.",
          factors=["Osmanli's thin data", "Andrusca's win over Wood"]),
+    dict(a="Anvarbek Daniyalbekov", b="Robert Bryczek", favours="Anvarbek Daniyalbekov", logit=0.0, confidence="low",
+         reasoning="A short-notice debut for Daniyalbekov, a heavy-handed regional finisher, against a 36-year-old who has lost "
+                   "two straight decisions. The model has Daniyalbekov at 72% on thin regional data; no line yet. No lean.",
+         factors=["Daniyalbekov's short-notice debut", "Bryczek's recent decision losses", "Bryczek's power (against)"]),
 ]
 # Picks published by Tuesday 2026-11-24: none yet.
 PUNDIT_PICKS = []

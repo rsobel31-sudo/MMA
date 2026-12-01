@@ -1,6 +1,6 @@
 {
  "name": "Serghei Spivac",
- "updated": "2026-11-17T21:00:00+00:00",
+ "updated": "2026-12-01T21:00:00+00:00",
  "event": "UFC Fight Night: Adesanya vs. Magomedov",
  "summary": "A Moldovan heavyweight grappler (18-7, age 31) who has alternated wins and losses: a decision win over Ante Delija in February and a decision loss to Vitor Petrino in August.",
  "how_they_fight": {
@@ -22,7 +22,13 @@
   "Stuff the first takedown and make him strike",
   "Punish his level changes"
  ],
- "news": [],
+ "news": [
+  {
+   "date": "2026-11-30",
+   "text": "His heavyweight bout with Mario Pinto was pulled from UFC Saudi Arabia.",
+   "source": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-loses-mario-171025018.html"
+  }
+ ],
  "sources": [
   {
    "outlet": "MMA Fighting",

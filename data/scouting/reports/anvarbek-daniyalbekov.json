@@ -1,0 +1,59 @@
+{
+ "name": "Anvarbek Daniyalbekov",
+ "updated": "2026-12-01T21:00:00+00:00",
+ "event": "UFC Fight Night: Adesanya vs. Magomedov",
+ "summary": "A Russian middleweight (14-1, age 31) making his UFC debut on under two weeks' notice. His only loss was a R1 disqualification at UAE Warriors (November 2025); he has won three since, most recently a decision at Fight Nights in August.",
+ "how_they_fight": {
+  "Striking": "A puncher: twelve of his 14 wins are knockouts, six in R1 and four in R2.",
+  "Grappling": "No submissions in our data.",
+  "Defense": "Never stopped.",
+  "Pace & cardio": "Two decision wins, both recent; most fights end early.",
+  "Fight IQ": "Pressure striker."
+ },
+ "patterns": [
+  "R1-R2 knockouts"
+ ],
+ "concerns": [
+  "UFC debut on short notice",
+  "Thin opposition"
+ ],
+ "keys_to_beat": [
+  "Wrestle him and drag him late"
+ ],
+ "news": [
+  {
+   "date": "2026-11-27",
+   "text": "Booked for his UFC debut against Robert Bryczek on under two weeks' notice.",
+   "source": "https://sports.yahoo.com/mma/articles/ufc-newcomer-booked-fight-less-182300517.html"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Says he will let his fists do the talking.",
+   "source": "https://sports.yahoo.com/mma/articles/debuting-anvarbek-daniyalbekov-plans-let-221017368.html"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "MMA Knockout (via Yahoo)",
+   "author": "",
+   "title": "UFC Newcomer Booked to Fight on Less Than 2 Weeks' Notice at UFC Saudi Arabia",
+   "url": "https://sports.yahoo.com/mma/articles/ufc-newcomer-booked-fight-less-182300517.html",
+   "date": "2026-11-27"
+  },
+  {
+   "outlet": "MMA Junkie (via Yahoo)",
+   "author": "",
+   "title": "Debuting Anvarbek Daniyalbekov plans to let fists talk at UFC Saudi Arabia",
+   "url": "https://sports.yahoo.com/mma/articles/debuting-anvarbek-daniyalbekov-plans-let-221017368.html",
+   "date": "2026-11-30"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-01"
+  }
+ ],
+ "depth": "thin"
+}

@@ -59,24 +59,6 @@
    "pundits": []
   },
   {
-   "a": "Mario Pinto",
-   "b": "Serghei Spivac",
-   "favours": "Mario Pinto",
-   "logit": 0.0,
-   "confidence": "low",
-   "reasoning": "Model and market agree on the unbeaten Pinto against Spivac's wrestling.",
-   "factors": [
-    "Spivac's wrestling (against)",
-    "Pinto's power"
-   ],
-   "event": "UFC Fight Night: Adesanya vs. Magomedov",
-   "date": "2026-12-05",
-   "p_model": 0.78,
-   "p_market": 0.738,
-   "created": "2026-11-24T21:00:00+00:00",
-   "pundits": []
-  },
-  {
    "a": "Akbar Abdullaev",
    "b": "Mairon Santos",
    "favours": "Akbar Abdullaev",
@@ -130,9 +112,9 @@
    "pundits": []
   },
   {
-   "a": "Bruno Gustavo da Silva",
+   "a": "Bruno Silva",
    "b": "Jafel Filho",
-   "favours": "Bruno Gustavo da Silva",
+   "favours": "Bruno Silva",
    "logit": 0.25,
    "confidence": "low",
    "reasoning": "The model's 12% for Silva comes from records that merge several Brazilian 'Bruno Silva's; the market has him at 42%. The read moves part of the way back toward the market until his record is fixed.",
@@ -143,7 +125,7 @@
    "event": "UFC Fight Night: Adesanya vs. Magomedov",
    "date": "2026-12-05",
    "p_model": 0.12,
-   "p_market": 0.417,
+   "p_market": 0.433,
    "created": "2026-11-24T21:00:00+00:00",
    "pundits": []
   },
@@ -249,6 +231,25 @@
    "event": "UFC Fight Night: Adesanya vs. Magomedov",
    "date": "2026-12-05",
    "p_model": null,
+   "p_market": null,
+   "created": "2026-11-24T21:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Anvarbek Daniyalbekov",
+   "b": "Robert Bryczek",
+   "favours": "Anvarbek Daniyalbekov",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "A short-notice debut for Daniyalbekov, a heavy-handed regional finisher, against a 36-year-old who has lost two straight decisions. The model has Daniyalbekov at 72% on thin regional data; no line yet. No lean.",
+   "factors": [
+    "Daniyalbekov's short-notice debut",
+    "Bryczek's recent decision losses",
+    "Bryczek's power (against)"
+   ],
+   "event": "UFC Fight Night: Adesanya vs. Magomedov",
+   "date": "2026-12-05",
+   "p_model": 0.72,
    "p_market": null,
    "created": "2026-11-24T21:00:00+00:00",
    "pundits": []

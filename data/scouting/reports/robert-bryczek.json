@@ -1,0 +1,48 @@
+{
+ "name": "Robert Bryczek",
+ "updated": "2026-12-01T21:00:00+00:00",
+ "event": "UFC Fight Night: Adesanya vs. Magomedov",
+ "summary": "A Polish middleweight from Veto Team (18-8, age 36), 1-3 in the UFC: he knocked out Brad Tavares (R3) in 2025 but lost decisions to Ihor Potieria, Cameron Rowston (May) and Rodolfo Vieira (September).",
+ "how_they_fight": {
+  "Striking": "Heavy hands: twelve knockouts, nine in R1, mostly before the UFC.",
+  "Grappling": "One submission; struggles against grapplers (Vieira, Rowston).",
+  "Defense": "Stopped twice in his career; six decision losses.",
+  "Pace & cardio": "Slows over three rounds; all three UFC losses on the cards.",
+  "Fight IQ": "Counter puncher."
+ },
+ "patterns": [
+  "R1 knockouts on the regional scene",
+  "Late knockout of Tavares"
+ ],
+ "concerns": [
+  "Two straight decision losses",
+  "Age 36"
+ ],
+ "keys_to_beat": [
+  "Out-work him over three rounds; take him down"
+ ],
+ "news": [
+  {
+   "date": "2026-11-27",
+   "text": "Faces the debuting Anvarbek Daniyalbekov at UFC Saudi Arabia.",
+   "source": "https://sports.yahoo.com/mma/articles/ufc-newcomer-booked-fight-less-182300517.html"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "MMA Knockout (via Yahoo)",
+   "author": "",
+   "title": "UFC Newcomer Booked to Fight on Less Than 2 Weeks' Notice at UFC Saudi Arabia",
+   "url": "https://sports.yahoo.com/mma/articles/ufc-newcomer-booked-fight-less-182300517.html",
+   "date": "2026-11-27"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-01"
+  }
+ ],
+ "depth": "moderate"
+}
