@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-01T12:17:34+00:00",
+ "fetched": "2026-12-02T12:18:20+00:00",
  "source": "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
  "signings": [
   {
@@ -1038,20 +1038,6 @@
  ],
  "releases": [
   {
-   "name": "Julian Erosa",
-   "date": "2026-10-31",
-   "division": "Featherweight",
-   "refs": [
-    "https://cagesidepress.com/2026/10/31/julian-erosa-knocks-out-jeongyeong-lee-in-wild-retirement-fight/"
-   ],
-   "reason": "Retired",
-   "confirmed_by": {
-    "source": "cagesidepress.com",
-    "url": "https://cagesidepress.com/2026/10/31/julian-erosa-knocks-out-jeongyeong-lee-in-wild-retirement-fight/"
-   },
-   "first_seen": "2026-11-01"
-  },
-  {
    "name": "Norma Dumont",
    "date": "2026-11-10",
    "division": "Women's Bantamweight",
@@ -1187,6 +1173,21 @@
     "url": "https://cagesidepress.com/2026/11/21/dan-hooker-defeats-brian-ortega-who-announces-retirement-after-fight/"
    },
    "first_seen": "2026-11-22"
+  },
+  {
+   "name": "Julian Erosa",
+   "date": "2026-10-31",
+   "division": "Featherweight",
+   "refs": [
+    "https://cagesidepress.com/2026/10/31/julian-erosa-knocks-out-jeongyeong-lee-in-wild-retirement-fight/"
+   ],
+   "reason": "Retired",
+   "confirmed_by": {
+    "source": "cagesidepress.com",
+    "url": "https://cagesidepress.com/2026/10/31/julian-erosa-knocks-out-jeongyeong-lee-in-wild-retirement-fight/"
+   },
+   "first_seen": "2026-11-01",
+   "left_table": "2026-12-02"
   },
   {
    "name": "Farid Basharat",

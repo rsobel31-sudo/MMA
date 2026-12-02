@@ -1731,6 +1731,10 @@
 "reach": "UFCStats only (178 cm), not used until a second source confirms it",
 "stats_official": "31"
 },
+"Bahatebole Batebolati": {
+"reach": "UFCStats only (180 cm), not used until a second source confirms it",
+"stats_official": "1"
+},
 "Bailey Schoenfelder": {
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
@@ -5303,6 +5307,8 @@
 "stats_verified": "2"
 },
 "Dorian Ramos": {
+"dob": "Sherdog + UFCStats agree",
+"height": "Sherdog + UFCStats agree",
 "reach": "UFCStats only (178 cm), not used until a second source confirms it",
 "stats_official": "1"
 },
@@ -7006,8 +7012,10 @@
 "stats_verified": "2"
 },
 "Han Seul Kim": {
+"dob": "Sherdog + UFCStats agree",
+"height": "Sherdog + UFCStats agree",
 "reach": "UFCStats only (185 cm), not used until a second source confirms it",
-"stats_official": "1"
+"stats_official": "3"
 },
 "Hannah Cifers": {
 "dob": "Sherdog + UFCStats agree",
@@ -9142,6 +9150,10 @@
 "height": "disputed: Sherdog 173 cm, UFCStats 168 cm",
 "stats_official": "1"
 },
+"John Adajar": {
+"reach": "UFCStats only (190 cm), not used until a second source confirms it",
+"stats_official": "1"
+},
 "John Albert": {
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
@@ -10100,6 +10112,8 @@
 "stats_verified": "2"
 },
 "Jun Young Hong": {
+"dob": "Sherdog + UFCStats agree",
+"height": "Sherdog + UFCStats agree",
 "reach": "UFCStats only (175 cm), not used until a second source confirms it",
 "stats_official": "2"
 },

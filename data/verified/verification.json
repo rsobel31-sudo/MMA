@@ -1,13 +1,13 @@
 {
  "results": {
-  "no second source": 849,
+  "no second source": 847,
   "method": 21,
-  "agree": 10748,
+  "agree": 10750,
   "round": 13,
   "winner": 3
  },
  "stats": {
-  "official only": 9563,
+  "official only": 9565,
   "verified": 1179,
   "disputed": 40
  },
@@ -978,23 +978,23 @@
   }
  ],
  "dob": {
-  "agree": 2515,
+  "agree": 2518,
   "differ, unresolved (Sherdog kept)": 109,
   "differ, Fight Matrix sides with Sherdog": 66
  },
  "height": {
-  "agree": 2508,
+  "agree": 2511,
   "differ": 187
  },
  "reach": {
-  "no second source": 1738,
+  "no second source": 1740,
   "agree": 707,
   "differ": 68
  },
  "odds": {
-  "odds bouts": 16845,
-  "matched": 13422,
-  "unmatched": 2031,
+  "odds bouts": 16852,
+  "matched": 13425,
+  "unmatched": 2035,
   "bad lines": 0,
   "pages disagree": 7,
   "both pages": 9046,
