@@ -4,15 +4,15 @@
  "results_url": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Adesanya_vs._Magomedov",
  "odds_url": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
  "book": "FanDuel",
- "fetched_at": "2026-12-01T17:05:56+00:00",
+ "fetched_at": "2026-12-02T18:15:29+00:00",
  "event_starts": "2026-12-05T13:00:00+00:00",
  "odds_urls": [
   "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453"
  ],
  "unpriced": [],
  "blend_weights": {
-  "model": 0.1932969580963699,
-  "market": 1.0063143217986856
+  "model": 0.19009885321200445,
+  "market": 1.008802195608454
  },
  "dec_cal": [
   0.426126,
@@ -31,14 +31,14 @@
    ],
    "rounds": 5,
    "title": false,
-   "p_model_a": 0.3597,
-   "p_stats_a": 0.3597,
+   "p_model_a": 0.3596,
+   "p_stats_a": 0.3596,
    "read_a": 0.0,
    "ml": {
-    "a": -178,
-    "b": 138
+    "a": -174,
+    "b": 136
    },
-   "markets": 2
+   "markets": 33
   },
   {
    "bout": "Ian Machado Garry vs Yaroslav Amosov",
@@ -50,14 +50,14 @@
    ],
    "rounds": 3,
    "title": false,
-   "p_model_a": 0.4793,
-   "p_stats_a": 0.4793,
+   "p_model_a": 0.4797,
+   "p_stats_a": 0.4797,
    "read_a": 0.0,
    "ml": {
     "a": -178,
     "b": 138
    },
-   "markets": 2
+   "markets": 23
   },
   {
    "bout": "Gabriel Santos vs Luke Riley",
@@ -69,14 +69,14 @@
    ],
    "rounds": 3,
    "title": false,
-   "p_model_a": 0.3515,
-   "p_stats_a": 0.3515,
+   "p_model_a": 0.3516,
+   "p_stats_a": 0.3516,
    "read_a": -0.0,
    "ml": {
-    "a": 110,
-    "b": -140
+    "a": 104,
+    "b": -132
    },
-   "markets": 2
+   "markets": 23
   },
   {
    "bout": "Islam Dulatov vs Levan Chokheli",
@@ -88,14 +88,14 @@
    ],
    "rounds": 3,
    "title": false,
-   "p_model_a": 0.6042,
-   "p_stats_a": 0.6042,
+   "p_model_a": 0.603,
+   "p_stats_a": 0.603,
    "read_a": 0.0,
    "ml": {
-    "a": -174,
-    "b": 136
+    "a": -178,
+    "b": 138
    },
-   "markets": 2
+   "markets": 23
   },
   {
    "bout": "Akbar Abdullaev vs Mairon Santos",
@@ -107,14 +107,14 @@
    ],
    "rounds": 3,
    "title": false,
-   "p_model_a": 0.63,
-   "p_stats_a": 0.63,
+   "p_model_a": 0.6317,
+   "p_stats_a": 0.6317,
    "read_a": 0.0,
    "ml": {
-    "a": -295,
-    "b": 220
+    "a": -350,
+    "b": 255
    },
-   "markets": 2
+   "markets": 23
   },
   {
    "bout": "Ion Cutelaba vs Magomed Tuchalov",
@@ -126,14 +126,14 @@
    ],
    "rounds": 3,
    "title": false,
-   "p_model_a": 0.4232,
-   "p_stats_a": 0.4232,
+   "p_model_a": 0.4227,
+   "p_stats_a": 0.4227,
    "read_a": -0.0,
    "ml": {
-    "a": 146,
-    "b": -188
+    "a": 154,
+    "b": -200
    },
-   "markets": 2
+   "markets": 23
   },
   {
    "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
@@ -145,14 +145,14 @@
    ],
    "rounds": 3,
    "title": false,
-   "p_model_a": 0.3973,
-   "p_stats_a": 0.362,
+   "p_model_a": 0.3964,
+   "p_stats_a": 0.3611,
    "read_a": 0.15,
    "ml": {
-    "a": 114,
-    "b": -146
+    "a": 118,
+    "b": -150
    },
-   "markets": 2
+   "markets": 23
   },
   {
    "bout": "Abdul Hussein vs Hecher Sosa",
@@ -164,14 +164,14 @@
    ],
    "rounds": 3,
    "title": false,
-   "p_model_a": 0.5484,
-   "p_stats_a": 0.5484,
+   "p_model_a": 0.5401,
+   "p_stats_a": 0.5401,
    "read_a": 0.0,
    "ml": {
-    "a": -188,
-    "b": 146
+    "a": -196,
+    "b": 152
    },
-   "markets": 2
+   "markets": 23
   },
   {
    "bout": "Elves Brener vs Mateusz Rebecki",
@@ -183,14 +183,14 @@
    ],
    "rounds": 3,
    "title": false,
-   "p_model_a": 0.3903,
-   "p_stats_a": 0.3903,
+   "p_model_a": 0.3908,
+   "p_stats_a": 0.3908,
    "read_a": -0.0,
    "ml": {
-    "a": 116,
-    "b": -148
+    "a": 108,
+    "b": -138
    },
-   "markets": 2
+   "markets": 23
   },
   {
    "bout": "Matthieu Duclos vs Modestino Rodrigues",
@@ -202,8 +202,8 @@
    ],
    "rounds": 3,
    "title": false,
-   "p_model_a": 0.6264,
-   "p_stats_a": 0.6264,
+   "p_model_a": 0.6269,
+   "p_stats_a": 0.6269,
    "read_a": 0.0,
    "ml": {
     "a": -150,
@@ -221,8 +221,8 @@
    ],
    "rounds": 3,
    "title": false,
-   "p_model_a": 0.1454,
-   "p_stats_a": 0.117,
+   "p_model_a": 0.1453,
+   "p_stats_a": 0.1169,
    "read_a": 0.25,
    "ml": {
     "a": 118,
@@ -240,8 +240,8 @@
    ],
    "rounds": 3,
    "title": false,
-   "p_model_a": 0.5479,
-   "p_stats_a": 0.5479,
+   "p_model_a": 0.5494,
+   "p_stats_a": 0.5494,
    "read_a": 0.0,
    "ml": {
     "a": 142,
@@ -259,14 +259,14 @@
    ],
    "rounds": 3,
    "title": false,
-   "p_model_a": 0.7239,
-   "p_stats_a": 0.7239,
+   "p_model_a": 0.7127,
+   "p_stats_a": 0.7127,
    "read_a": 0.0,
    "ml": {
-    "a": null,
-    "b": null
+    "a": -245,
+    "b": 186
    },
-   "markets": 0
+   "markets": 2
   }
  ],
  "skipped": [
@@ -374,6 +374,398 @@
  ],
  "markets": [
   {
+   "id": "45872:method:b:DEC",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Levan Chokheli by decision",
+   "odds": 850,
+   "decimal": 9.5,
+   "p_model": 0.2215,
+   "p_fanduel": 0.0915,
+   "p": 0.1448,
+   "edge": 0.0533,
+   "ev": 0.3757,
+   "kelly": 0.0442
+  },
+  {
+   "id": "45879:distance:True",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 250,
+   "decimal": 3.5,
+   "p_model": 0.4682,
+   "p_fanduel": 0.2699,
+   "p": 0.3633,
+   "edge": 0.0933,
+   "ev": 0.2715,
+   "kelly": 0.1086
+  },
+  {
+   "id": "45872:distance:True",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 370,
+   "decimal": 4.7,
+   "p_model": 0.3385,
+   "p_fanduel": 0.2019,
+   "p": 0.2646,
+   "edge": 0.0627,
+   "ev": 0.2435,
+   "kelly": 0.0658
+  },
+  {
+   "id": "45872:starts_round:3:True",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": 250,
+   "decimal": 3.5,
+   "p_model": 0.4405,
+   "p_fanduel": 0.2687,
+   "p": 0.3497,
+   "edge": 0.081,
+   "ev": 0.2239,
+   "kelly": 0.0896
+  },
+  {
+   "id": "45678:starts_round:2:False",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 720,
+   "decimal": 8.2,
+   "p_model": 0.1891,
+   "p_fanduel": 0.1158,
+   "p": 0.1488,
+   "edge": 0.033,
+   "ev": 0.22,
+   "kelly": 0.0306
+  },
+  {
+   "id": "45876:method:a:SUB",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Ion Cutelaba by submission",
+   "odds": 1700,
+   "decimal": 18.0,
+   "p_model": 0.0924,
+   "p_fanduel": 0.0486,
+   "p": 0.0673,
+   "edge": 0.0187,
+   "ev": 0.2107,
+   "kelly": 0.0124
+  },
+  {
+   "id": "45879:starts_round:3:True",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": 168,
+   "decimal": 2.68,
+   "p_model": 0.5534,
+   "p_fanduel": 0.3518,
+   "p": 0.4506,
+   "edge": 0.0988,
+   "ev": 0.2076,
+   "kelly": 0.1235
+  },
+  {
+   "id": "45879:method:b:DEC",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Uran Satybaldiev by decision",
+   "odds": 500,
+   "decimal": 6.0,
+   "p_model": 0.2693,
+   "p_fanduel": 0.1437,
+   "p": 0.1992,
+   "edge": 0.0554,
+   "ev": 0.1951,
+   "kelly": 0.039
+  },
+  {
+   "id": "45873:method:a:DEC",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Gabriel Santos by decision",
+   "odds": 390,
+   "decimal": 4.9,
+   "p_model": 0.3204,
+   "p_fanduel": 0.179,
+   "p": 0.2428,
+   "edge": 0.0638,
+   "ev": 0.1897,
+   "kelly": 0.0486
+  },
+  {
+   "id": "45678:win_round:a:1",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Ian Machado Garry in round 1",
+   "odds": 1300,
+   "decimal": 14.0,
+   "p_model": 0.1111,
+   "p_fanduel": 0.0638,
+   "p": 0.0845,
+   "edge": 0.0207,
+   "ev": 0.1827,
+   "kelly": 0.0141
+  },
+  {
+   "id": "45678:starts_round:3:False",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 380,
+   "decimal": 4.8,
+   "p_model": 0.3041,
+   "p_fanduel": 0.1955,
+   "p": 0.2458,
+   "edge": 0.0503,
+   "ev": 0.1798,
+   "kelly": 0.0473
+  },
+  {
+   "id": "45878:method:b:DEC",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Mairon Santos by decision",
+   "odds": 700,
+   "decimal": 8.0,
+   "p_model": 0.1943,
+   "p_fanduel": 0.1094,
+   "p": 0.1469,
+   "edge": 0.0374,
+   "ev": 0.1749,
+   "kelly": 0.025
+  },
+  {
+   "id": "45678:ends_round:1",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 700,
+   "decimal": 8.0,
+   "p_model": 0.1891,
+   "p_fanduel": 0.1116,
+   "p": 0.1462,
+   "edge": 0.0345,
+   "ev": 0.1692,
+   "kelly": 0.0242
+  },
+  {
+   "id": "45872:starts_round:2:True",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": 108,
+   "decimal": 2.08,
+   "p_model": 0.6455,
+   "p_fanduel": 0.4548,
+   "p": 0.5521,
+   "edge": 0.0973,
+   "ev": 0.1483,
+   "kelly": 0.1373
+  },
+  {
+   "id": "45875:win_round:a:1",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Abdul Hussein in round 1",
+   "odds": 500,
+   "decimal": 6.0,
+   "p_model": 0.2346,
+   "p_fanduel": 0.1488,
+   "p": 0.188,
+   "edge": 0.0392,
+   "ev": 0.1278,
+   "kelly": 0.0256
+  },
+  {
+   "id": "45879:starts_round:2:True",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -136,
+   "decimal": 1.7353,
+   "p_model": 0.7218,
+   "p_fanduel": 0.5452,
+   "p": 0.6381,
+   "edge": 0.093,
+   "ev": 0.1073,
+   "kelly": 0.146
+  },
+  {
+   "id": "45677:win_round:b:1",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Shara Magomedov in round 1",
+   "odds": 1300,
+   "decimal": 14.0,
+   "p_model": 0.0974,
+   "p_fanduel": 0.0638,
+   "p": 0.079,
+   "edge": 0.0152,
+   "ev": 0.1055,
+   "kelly": 0.0081
+  },
+  {
+   "id": "45875:starts_round:2:False",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 320,
+   "decimal": 4.2,
+   "p_model": 0.304,
+   "p_fanduel": 0.2247,
+   "p": 0.2625,
+   "edge": 0.0377,
+   "ev": 0.1023,
+   "kelly": 0.032
+  },
+  {
+   "id": "45873:distance:True",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 142,
+   "decimal": 2.42,
+   "p_model": 0.515,
+   "p_fanduel": 0.3894,
+   "p": 0.4514,
+   "edge": 0.062,
+   "ev": 0.0925,
+   "kelly": 0.0651
+  },
+  {
+   "id": "45677:method:b:KO/TKO",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Shara Magomedov by KO/TKO",
+   "odds": 420,
+   "decimal": 5.2,
+   "p_model": 0.2566,
+   "p_fanduel": 0.1699,
+   "p": 0.21,
+   "edge": 0.0401,
+   "ev": 0.092,
+   "kelly": 0.0219
+  },
+  {
+   "id": "45678:win_round:b:1",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Yaroslav Amosov in round 1",
+   "odds": 1600,
+   "decimal": 17.0,
+   "p_model": 0.078,
+   "p_fanduel": 0.0525,
+   "p": 0.0641,
+   "edge": 0.0116,
+   "ev": 0.0896,
+   "kelly": 0.0056
+  },
+  {
+   "id": "45677:method:a:DEC",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Israel Adesanya by decision",
+   "odds": 190,
+   "decimal": 2.9,
+   "p_model": 0.4512,
+   "p_fanduel": 0.3047,
+   "p": 0.3751,
+   "edge": 0.0704,
+   "ev": 0.0877,
+   "kelly": 0.0462
+  },
+  {
    "id": "45877:ml:b",
    "bout": "Bruno Silva vs Jafel Filho",
    "market": [
@@ -383,12 +775,331 @@
    "selection": "Jafel Filho to win",
    "odds": -150,
    "decimal": 1.6667,
-   "p_model": 0.6485,
+   "p_model": 0.6474,
    "p_fanduel": 0.5667,
-   "p": 0.6485,
-   "edge": 0.0818,
-   "ev": 0.0809,
-   "kelly": 0.1213
+   "p": 0.6474,
+   "edge": 0.0807,
+   "ev": 0.079,
+   "kelly": 0.1186
+  },
+  {
+   "id": "45677:win_round:b:2",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Shara Magomedov in round 2",
+   "odds": 1600,
+   "decimal": 17.0,
+   "p_model": 0.0752,
+   "p_fanduel": 0.0525,
+   "p": 0.0629,
+   "edge": 0.0104,
+   "ev": 0.0692,
+   "kelly": 0.0043
+  },
+  {
+   "id": "45875:starts_round:3:False",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 142,
+   "decimal": 2.42,
+   "p_model": 0.492,
+   "p_fanduel": 0.3903,
+   "p": 0.4406,
+   "edge": 0.0502,
+   "ev": 0.0662,
+   "kelly": 0.0466
+  },
+  {
+   "id": "45876:distance:True",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 172,
+   "decimal": 2.72,
+   "p_model": 0.4383,
+   "p_fanduel": 0.3469,
+   "p": 0.3916,
+   "edge": 0.0448,
+   "ev": 0.0652,
+   "kelly": 0.0379
+  },
+  {
+   "id": "45876:method:b:DEC",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Magomed Tuchalov by decision",
+   "odds": 480,
+   "decimal": 5.8,
+   "p_model": 0.2213,
+   "p_fanduel": 0.1508,
+   "p": 0.1834,
+   "edge": 0.0326,
+   "ev": 0.0639,
+   "kelly": 0.0133
+  },
+  {
+   "id": "45879:method:a:DEC",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Ivan Gnizditskiy by decision",
+   "odds": 550,
+   "decimal": 6.5,
+   "p_model": 0.1989,
+   "p_fanduel": 0.1327,
+   "p": 0.1631,
+   "edge": 0.0304,
+   "ev": 0.0602,
+   "kelly": 0.011
+  },
+  {
+   "id": "45875:ends_round:1",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 310,
+   "decimal": 4.1,
+   "p_model": 0.304,
+   "p_fanduel": 0.2178,
+   "p": 0.2586,
+   "edge": 0.0408,
+   "ev": 0.0601,
+   "kelly": 0.0194
+  },
+  {
+   "id": "45874:method:b:KO/TKO",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Mateusz Rebecki by KO/TKO",
+   "odds": 490,
+   "decimal": 5.9,
+   "p_model": 0.2169,
+   "p_fanduel": 0.1475,
+   "p": 0.1796,
+   "edge": 0.0321,
+   "ev": 0.0594,
+   "kelly": 0.0121
+  },
+  {
+   "id": "45875:method:b:DEC",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Hecher Sosa by decision",
+   "odds": 330,
+   "decimal": 4.3,
+   "p_model": 0.2953,
+   "p_fanduel": 0.2013,
+   "p": 0.2453,
+   "edge": 0.044,
+   "ev": 0.0546,
+   "kelly": 0.0165
+  },
+  {
+   "id": "45872:win_round:a:3",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Islam Dulatov in round 3",
+   "odds": 1600,
+   "decimal": 17.0,
+   "p_model": 0.0709,
+   "p_fanduel": 0.0525,
+   "p": 0.0611,
+   "edge": 0.0085,
+   "ev": 0.0382,
+   "kelly": 0.0024
+  },
+  {
+   "id": "45876:starts_round:3:True",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": 114,
+   "decimal": 2.14,
+   "p_model": 0.5287,
+   "p_fanduel": 0.4405,
+   "p": 0.4845,
+   "edge": 0.044,
+   "ev": 0.0368,
+   "kelly": 0.0323
+  },
+  {
+   "id": "45875:distance:False",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -111,
+   "decimal": 1.9009,
+   "p_model": 0.588,
+   "p_fanduel": 0.4958,
+   "p": 0.5423,
+   "edge": 0.0464,
+   "ev": 0.0308,
+   "kelly": 0.0342
+  },
+  {
+   "id": "45874:distance:True",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 110,
+   "decimal": 2.1,
+   "p_model": 0.5299,
+   "p_fanduel": 0.4494,
+   "p": 0.4896,
+   "edge": 0.0402,
+   "ev": 0.0281,
+   "kelly": 0.0256
+  },
+  {
+   "id": "45875:method:a:SUB",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Abdul Hussein by submission",
+   "odds": 360,
+   "decimal": 4.6,
+   "p_model": 0.2603,
+   "p_fanduel": 0.1881,
+   "p": 0.2221,
+   "edge": 0.034,
+   "ev": 0.0218,
+   "kelly": 0.006
+  },
+  {
+   "id": "45678:ends_round:2",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 900,
+   "decimal": 10.0,
+   "p_model": 0.115,
+   "p_fanduel": 0.0893,
+   "p": 0.1014,
+   "edge": 0.0121,
+   "ev": 0.0142,
+   "kelly": 0.0016
+  },
+  {
+   "id": "45873:starts_round:3:True",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -120,
+   "decimal": 1.8333,
+   "p_model": 0.5905,
+   "p_fanduel": 0.5146,
+   "p": 0.5528,
+   "edge": 0.0383,
+   "ev": 0.0135,
+   "kelly": 0.0162
+  },
+  {
+   "id": "45875:method:a:KO/TKO",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Abdul Hussein by KO/TKO",
+   "odds": 500,
+   "decimal": 6.0,
+   "p_model": 0.1962,
+   "p_fanduel": 0.1442,
+   "p": 0.1686,
+   "edge": 0.0244,
+   "ev": 0.0119,
+   "kelly": 0.0024
+  },
+  {
+   "id": "45872:win_round:a:2",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Islam Dulatov in round 2",
+   "odds": 700,
+   "decimal": 8.0,
+   "p_model": 0.1423,
+   "p_fanduel": 0.1116,
+   "p": 0.1261,
+   "edge": 0.0145,
+   "ev": 0.0091,
+   "kelly": 0.0013
+  },
+  {
+   "id": "45874:method:b:DEC",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Mateusz Rebecki by decision",
+   "odds": 250,
+   "decimal": 3.5,
+   "p_model": 0.3293,
+   "p_fanduel": 0.2486,
+   "p": 0.2873,
+   "edge": 0.0387,
+   "ev": 0.0054,
+   "kelly": 0.0022
   },
   {
    "id": "45677:ml:b",
@@ -398,14 +1109,48 @@
     "b"
    ],
    "selection": "Shara Magomedov to win",
-   "odds": 138,
-   "decimal": 2.38,
-   "p_model": 0.4225,
-   "p_fanduel": 0.3962,
-   "p": 0.4225,
-   "edge": 0.0263,
-   "ev": 0.0056,
-   "kelly": 0.004
+   "odds": 136,
+   "decimal": 2.36,
+   "p_model": 0.4259,
+   "p_fanduel": 0.4002,
+   "p": 0.4259,
+   "edge": 0.0257,
+   "ev": 0.0052,
+   "kelly": 0.0038
+  },
+  {
+   "id": "45872:ends_round:3",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 1000,
+   "decimal": 11.0,
+   "p_model": 0.1019,
+   "p_fanduel": 0.0812,
+   "p": 0.091,
+   "edge": 0.0099,
+   "ev": 0.0013,
+   "kelly": 0.0001
+  },
+  {
+   "id": "46014:ml:a",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Anvarbek Daniyalbekov to win",
+   "odds": -245,
+   "decimal": 1.4082,
+   "p_model": 0.7084,
+   "p_fanduel": 0.6701,
+   "p": 0.7084,
+   "edge": 0.0383,
+   "ev": -0.0025,
+   "kelly": 0.0
   },
   {
    "id": "45873:ml:b",
@@ -415,13 +1160,67 @@
     "b"
    ],
    "selection": "Luke Riley to win",
-   "odds": -140,
-   "decimal": 1.7143,
-   "p_model": 0.58,
-   "p_fanduel": 0.5506,
-   "p": 0.58,
-   "edge": 0.0294,
-   "ev": -0.0058,
+   "odds": -132,
+   "decimal": 1.7576,
+   "p_model": 0.5663,
+   "p_fanduel": 0.5372,
+   "p": 0.5663,
+   "edge": 0.0291,
+   "ev": -0.0047,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:starts_round:2:True",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -215,
+   "decimal": 1.4651,
+   "p_model": 0.707,
+   "p_fanduel": 0.6465,
+   "p": 0.6775,
+   "edge": 0.031,
+   "ev": -0.0074,
+   "kelly": 0.0
+  },
+  {
+   "id": "45875:win_round:a:2",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Abdul Hussein in round 2",
+   "odds": 650,
+   "decimal": 7.5,
+   "p_model": 0.1467,
+   "p_fanduel": 0.119,
+   "p": 0.1323,
+   "edge": 0.0132,
+   "ev": -0.0079,
+   "kelly": 0.0
+  },
+  {
+   "id": "45678:win_round:a:2",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Ian Machado Garry in round 2",
+   "odds": 1600,
+   "decimal": 17.0,
+   "p_model": 0.0641,
+   "p_fanduel": 0.0525,
+   "p": 0.058,
+   "edge": 0.0055,
+   "ev": -0.0136,
    "kelly": 0.0
   },
   {
@@ -434,11 +1233,47 @@
    "selection": "Matthieu Duclos to win",
    "odds": -150,
    "decimal": 1.6667,
-   "p_model": 0.5915,
+   "p_model": 0.5913,
    "p_fanduel": 0.5667,
-   "p": 0.5915,
-   "edge": 0.0248,
-   "ev": -0.0142,
+   "p": 0.5913,
+   "edge": 0.0246,
+   "ev": -0.0144,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:starts_round:3:True",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -144,
+   "decimal": 1.6944,
+   "p_model": 0.6038,
+   "p_fanduel": 0.5581,
+   "p": 0.5811,
+   "edge": 0.023,
+   "ev": -0.0153,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:starts_round:5:True",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "starts_round",
+    5,
+    true
+   ],
+   "selection": "Fight starts round 5",
+   "odds": -160,
+   "decimal": 1.625,
+   "p_model": 0.6235,
+   "p_fanduel": 0.5817,
+   "p": 0.6028,
+   "edge": 0.0211,
+   "ev": -0.0205,
    "kelly": 0.0
   },
   {
@@ -449,13 +1284,13 @@
     "b"
    ],
    "selection": "Mateusz Rebecki to win",
-   "odds": -148,
-   "decimal": 1.6757,
-   "p_model": 0.5846,
-   "p_fanduel": 0.5631,
-   "p": 0.5846,
-   "edge": 0.0215,
-   "ev": -0.0204,
+   "odds": -138,
+   "decimal": 1.7246,
+   "p_model": 0.5679,
+   "p_fanduel": 0.5467,
+   "p": 0.5679,
+   "edge": 0.0212,
+   "ev": -0.0205,
    "kelly": 0.0
   },
   {
@@ -466,13 +1301,48 @@
     "b"
    ],
    "selection": "Uran Satybaldiev to win",
-   "odds": -146,
-   "decimal": 1.6849,
-   "p_model": 0.5796,
-   "p_fanduel": 0.5595,
-   "p": 0.5796,
+   "odds": -150,
+   "decimal": 1.6667,
+   "p_model": 0.5868,
+   "p_fanduel": 0.5667,
+   "p": 0.5868,
    "edge": 0.0201,
-   "ev": -0.0234,
+   "ev": -0.022,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:distance:True",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": -136,
+   "decimal": 1.7353,
+   "p_model": 0.5809,
+   "p_fanduel": 0.5428,
+   "p": 0.5619,
+   "edge": 0.0192,
+   "ev": -0.0249,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:win_round:b:1",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Luke Riley in round 1",
+   "odds": 490,
+   "decimal": 5.9,
+   "p_model": 0.1798,
+   "p_fanduel": 0.1513,
+   "p": 0.1651,
+   "edge": 0.0137,
+   "ev": -0.0262,
    "kelly": 0.0
   },
   {
@@ -483,13 +1353,30 @@
     "a"
    ],
    "selection": "Islam Dulatov to win",
-   "odds": -174,
-   "decimal": 1.5747,
-   "p_model": 0.6198,
-   "p_fanduel": 0.5998,
-   "p": 0.6198,
-   "edge": 0.0201,
-   "ev": -0.0239,
+   "odds": -178,
+   "decimal": 1.5618,
+   "p_model": 0.6235,
+   "p_fanduel": 0.6038,
+   "p": 0.6235,
+   "edge": 0.0197,
+   "ev": -0.0262,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:distance:True",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 186,
+   "decimal": 2.86,
+   "p_model": 0.3508,
+   "p_fanduel": 0.3299,
+   "p": 0.3403,
+   "edge": 0.0104,
+   "ev": -0.0268,
    "kelly": 0.0
   },
   {
@@ -500,13 +1387,31 @@
     "a"
    ],
    "selection": "Akbar Abdullaev to win",
-   "odds": -295,
-   "decimal": 1.339,
-   "p_model": 0.727,
-   "p_fanduel": 0.705,
-   "p": 0.727,
-   "edge": 0.022,
-   "ev": -0.0265,
+   "odds": -350,
+   "decimal": 1.2857,
+   "p_model": 0.7553,
+   "p_fanduel": 0.7341,
+   "p": 0.7553,
+   "edge": 0.0212,
+   "ev": -0.0289,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:starts_round:3:True",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": 120,
+   "decimal": 2.2,
+   "p_model": 0.45,
+   "p_fanduel": 0.4297,
+   "p": 0.4398,
+   "edge": 0.0101,
+   "ev": -0.0324,
    "kelly": 0.0
   },
   {
@@ -517,13 +1422,13 @@
     "b"
    ],
    "selection": "Magomed Tuchalov to win",
-   "odds": -188,
-   "decimal": 1.5319,
-   "p_model": 0.631,
-   "p_fanduel": 0.6162,
-   "p": 0.631,
-   "edge": 0.0147,
-   "ev": -0.0334,
+   "odds": -200,
+   "decimal": 1.5,
+   "p_model": 0.6435,
+   "p_fanduel": 0.6287,
+   "p": 0.6435,
+   "edge": 0.0148,
+   "ev": -0.0347,
    "kelly": 0.0
   },
   {
@@ -536,11 +1441,46 @@
    "selection": "Junyong Park to win",
    "odds": 142,
    "decimal": 2.42,
-   "p_model": 0.3976,
+   "p_model": 0.3975,
    "p_fanduel": 0.3894,
-   "p": 0.3976,
-   "edge": 0.0082,
-   "ev": -0.0378,
+   "p": 0.3975,
+   "edge": 0.0081,
+   "ev": -0.0381,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:starts_round:4:True",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "starts_round",
+    4,
+    true
+   ],
+   "selection": "Fight starts round 4",
+   "odds": -215,
+   "decimal": 1.4651,
+   "p_model": 0.6706,
+   "p_fanduel": 0.6414,
+   "p": 0.6561,
+   "edge": 0.0148,
+   "ev": -0.0387,
+   "kelly": 0.0
+  },
+  {
+   "id": "45678:distance:True",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": -188,
+   "decimal": 1.5319,
+   "p_model": 0.6376,
+   "p_fanduel": 0.6162,
+   "p": 0.627,
+   "edge": 0.0107,
+   "ev": -0.0395,
    "kelly": 0.0
   },
   {
@@ -551,13 +1491,103 @@
     "a"
    ],
    "selection": "Abdul Hussein to win",
-   "odds": -188,
-   "decimal": 1.5319,
-   "p_model": 0.6258,
-   "p_fanduel": 0.6162,
-   "p": 0.6258,
-   "edge": 0.0095,
-   "ev": -0.0414,
+   "odds": -196,
+   "decimal": 1.5102,
+   "p_model": 0.6335,
+   "p_fanduel": 0.6253,
+   "p": 0.6335,
+   "edge": 0.0082,
+   "ev": -0.0433,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:starts_round:2:True",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -320,
+   "decimal": 1.3125,
+   "p_model": 0.7416,
+   "p_fanduel": 0.7154,
+   "p": 0.7287,
+   "edge": 0.0133,
+   "ev": -0.0436,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:starts_round:2:True",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -205,
+   "decimal": 1.4878,
+   "p_model": 0.6502,
+   "p_fanduel": 0.6324,
+   "p": 0.6414,
+   "edge": 0.0089,
+   "ev": -0.0457,
+   "kelly": 0.0
+  },
+  {
+   "id": "45678:win_round:b:2",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Yaroslav Amosov in round 2",
+   "odds": 1900,
+   "decimal": 20.0,
+   "p_model": 0.0509,
+   "p_fanduel": 0.0446,
+   "p": 0.0477,
+   "edge": 0.003,
+   "ev": -0.0463,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:starts_round:2:True",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -360,
+   "decimal": 1.2778,
+   "p_model": 0.7512,
+   "p_fanduel": 0.738,
+   "p": 0.7447,
+   "edge": 0.0066,
+   "ev": -0.0485,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:starts_round:2:True",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -800,
+   "decimal": 1.125,
+   "p_model": 0.8501,
+   "p_fanduel": 0.8399,
+   "p": 0.845,
+   "edge": 0.0052,
+   "ev": -0.0493,
    "kelly": 0.0
   },
   {
@@ -570,11 +1600,47 @@
    "selection": "Yaroslav Amosov to win",
    "odds": 138,
    "decimal": 2.38,
-   "p_model": 0.3994,
+   "p_model": 0.399,
    "p_fanduel": 0.3962,
-   "p": 0.3994,
-   "edge": 0.0032,
-   "ev": -0.0494,
+   "p": 0.399,
+   "edge": 0.0028,
+   "ev": -0.0503,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:method:a:DEC",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Ion Cutelaba by decision",
+   "odds": 370,
+   "decimal": 4.7,
+   "p_model": 0.217,
+   "p_fanduel": 0.1861,
+   "p": 0.2011,
+   "edge": 0.015,
+   "ev": -0.0547,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:starts_round:3:True",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -350,
+   "decimal": 1.2857,
+   "p_model": 0.7334,
+   "p_fanduel": 0.7313,
+   "p": 0.7324,
+   "edge": 0.001,
+   "ev": -0.0584,
    "kelly": 0.0
   },
   {
@@ -587,11 +1653,119 @@
    "selection": "Ian Machado Garry to win",
    "odds": -178,
    "decimal": 1.5618,
-   "p_model": 0.6006,
+   "p_model": 0.601,
    "p_fanduel": 0.6038,
-   "p": 0.6006,
-   "edge": -0.0032,
-   "ev": -0.062,
+   "p": 0.601,
+   "edge": -0.0028,
+   "ev": -0.0614,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:method:a:KO/TKO",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Akbar Abdullaev by KO/TKO",
+   "odds": -105,
+   "decimal": 1.9524,
+   "p_model": 0.5132,
+   "p_fanduel": 0.4485,
+   "p": 0.4807,
+   "edge": 0.0323,
+   "ev": -0.0614,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:win_round:b:5",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "win_round",
+    "b",
+    5
+   ],
+   "selection": "Shara Magomedov in round 5",
+   "odds": 3500,
+   "decimal": 36.0,
+   "p_model": 0.0273,
+   "p_fanduel": 0.0248,
+   "p": 0.026,
+   "edge": 0.0012,
+   "ev": -0.063,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:starts_round:3:False",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 250,
+   "decimal": 3.5,
+   "p_model": 0.2666,
+   "p_fanduel": 0.2687,
+   "p": 0.2676,
+   "edge": -0.001,
+   "ev": -0.0634,
+   "kelly": 0.0
+  },
+  {
+   "id": "45879:win_round:b:3",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Uran Satybaldiev in round 3",
+   "odds": 1800,
+   "decimal": 19.0,
+   "p_model": 0.0516,
+   "p_fanduel": 0.047,
+   "p": 0.0493,
+   "edge": 0.0023,
+   "ev": -0.064,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:win_round:a:2",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Akbar Abdullaev in round 2",
+   "odds": 460,
+   "decimal": 5.6,
+   "p_model": 0.1733,
+   "p_fanduel": 0.1594,
+   "p": 0.1663,
+   "edge": 0.0068,
+   "ev": -0.0689,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:method:b:KO/TKO",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Luke Riley by KO/TKO",
+   "odds": 210,
+   "decimal": 3.1,
+   "p_model": 0.3176,
+   "p_fanduel": 0.283,
+   "p": 0.3,
+   "edge": 0.017,
+   "ev": -0.07,
    "kelly": 0.0
   },
   {
@@ -604,11 +1778,80 @@
    "selection": "Marco Tulio to win",
    "odds": -184,
    "decimal": 1.5435,
-   "p_model": 0.6024,
+   "p_model": 0.6025,
    "p_fanduel": 0.6106,
-   "p": 0.6024,
-   "edge": -0.0082,
-   "ev": -0.0702,
+   "p": 0.6025,
+   "edge": -0.0081,
+   "ev": -0.07,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:distance:False",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -245,
+   "decimal": 1.4082,
+   "p_model": 0.6492,
+   "p_fanduel": 0.6701,
+   "p": 0.6597,
+   "edge": -0.0104,
+   "ev": -0.071,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:starts_round:3:False",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -152,
+   "decimal": 1.6579,
+   "p_model": 0.55,
+   "p_fanduel": 0.5703,
+   "p": 0.5602,
+   "edge": -0.0101,
+   "ev": -0.0713,
+   "kelly": 0.0
+  },
+  {
+   "id": "45872:ends_round:2",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 370,
+   "decimal": 4.7,
+   "p_model": 0.205,
+   "p_fanduel": 0.19,
+   "p": 0.1974,
+   "edge": 0.0074,
+   "ev": -0.0722,
+   "kelly": 0.0
+  },
+  {
+   "id": "45875:ends_round:2",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 410,
+   "decimal": 5.1,
+   "p_model": 0.188,
+   "p_fanduel": 0.1751,
+   "p": 0.1814,
+   "edge": 0.0064,
+   "ev": -0.0747,
    "kelly": 0.0
   },
   {
@@ -619,13 +1862,174 @@
     "b"
    ],
    "selection": "Hecher Sosa to win",
+   "odds": 152,
+   "decimal": 2.52,
+   "p_model": 0.3665,
+   "p_fanduel": 0.3747,
+   "p": 0.3665,
+   "edge": -0.0082,
+   "ev": -0.0763,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:starts_round:2:False",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 260,
+   "decimal": 3.6,
+   "p_model": 0.2488,
+   "p_fanduel": 0.262,
+   "p": 0.2553,
+   "edge": -0.0066,
+   "ev": -0.0808,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:starts_round:2:False",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 156,
+   "decimal": 2.56,
+   "p_model": 0.3498,
+   "p_fanduel": 0.3676,
+   "p": 0.3586,
+   "edge": -0.0089,
+   "ev": -0.082,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:win_round:a:3",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Akbar Abdullaev in round 3",
+   "odds": 1000,
+   "decimal": 11.0,
+   "p_model": 0.0858,
+   "p_fanduel": 0.0812,
+   "p": 0.0834,
+   "edge": 0.0023,
+   "ev": -0.0821,
+   "kelly": 0.0
+  },
+  {
+   "id": "45678:distance:False",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
    "odds": 146,
    "decimal": 2.46,
-   "p_model": 0.3742,
+   "p_model": 0.3624,
    "p_fanduel": 0.3838,
-   "p": 0.3742,
-   "edge": -0.0095,
-   "ev": -0.0794,
+   "p": 0.373,
+   "edge": -0.0107,
+   "ev": -0.0824,
+   "kelly": 0.0
+  },
+  {
+   "id": "45678:method:b:DEC",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Yaroslav Amosov by decision",
+   "odds": 300,
+   "decimal": 4.0,
+   "p_model": 0.2418,
+   "p_fanduel": 0.2167,
+   "p": 0.229,
+   "edge": 0.0123,
+   "ev": -0.0838,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:win_round:a:1",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Akbar Abdullaev in round 1",
+   "odds": 210,
+   "decimal": 3.1,
+   "p_model": 0.3031,
+   "p_fanduel": 0.288,
+   "p": 0.2955,
+   "edge": 0.0075,
+   "ev": -0.084,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:starts_round:2:False",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 490,
+   "decimal": 5.9,
+   "p_model": 0.1499,
+   "p_fanduel": 0.1601,
+   "p": 0.155,
+   "edge": -0.0052,
+   "ev": -0.0857,
+   "kelly": 0.0
+  },
+  {
+   "id": "45678:starts_round:2:True",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -1350,
+   "decimal": 1.0741,
+   "p_model": 0.8109,
+   "p_fanduel": 0.8842,
+   "p": 0.8512,
+   "edge": -0.033,
+   "ev": -0.0857,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:method:a:DEC",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Elves Brener by decision",
+   "odds": 370,
+   "decimal": 4.7,
+   "p_model": 0.2005,
+   "p_fanduel": 0.1851,
+   "p": 0.1927,
+   "edge": 0.0076,
+   "ev": -0.0943,
    "kelly": 0.0
   },
   {
@@ -636,13 +2040,13 @@
     "a"
    ],
    "selection": "Ion Cutelaba to win",
-   "odds": 146,
-   "decimal": 2.46,
-   "p_model": 0.369,
-   "p_fanduel": 0.3838,
-   "p": 0.369,
-   "edge": -0.0147,
-   "ev": -0.0922,
+   "odds": 154,
+   "decimal": 2.54,
+   "p_model": 0.3565,
+   "p_fanduel": 0.3713,
+   "p": 0.3565,
+   "edge": -0.0148,
+   "ev": -0.0945,
    "kelly": 0.0
   },
   {
@@ -653,13 +2057,66 @@
     "a"
    ],
    "selection": "Israel Adesanya to win",
-   "odds": -178,
-   "decimal": 1.5618,
-   "p_model": 0.5775,
-   "p_fanduel": 0.6038,
-   "p": 0.5775,
-   "edge": -0.0263,
-   "ev": -0.0981,
+   "odds": -174,
+   "decimal": 1.5747,
+   "p_model": 0.5741,
+   "p_fanduel": 0.5998,
+   "p": 0.5741,
+   "edge": -0.0257,
+   "ev": -0.096,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:distance:False",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": 106,
+   "decimal": 2.06,
+   "p_model": 0.4191,
+   "p_fanduel": 0.4572,
+   "p": 0.4381,
+   "edge": -0.0192,
+   "ev": -0.0976,
+   "kelly": 0.0
+  },
+  {
+   "id": "45872:method:a:DEC",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Islam Dulatov by decision",
+   "odds": 700,
+   "decimal": 8.0,
+   "p_model": 0.117,
+   "p_fanduel": 0.1087,
+   "p": 0.1128,
+   "edge": 0.0041,
+   "ev": -0.0977,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:starts_round:4:False",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "starts_round",
+    4,
+    false
+   ],
+   "selection": "Fight does not start round 4",
+   "odds": 162,
+   "decimal": 2.62,
+   "p_model": 0.3294,
+   "p_fanduel": 0.3586,
+   "p": 0.3439,
+   "edge": -0.0148,
+   "ev": -0.0991,
    "kelly": 0.0
   },
   {
@@ -670,30 +2127,13 @@
     "a"
    ],
    "selection": "Ivan Gnizditskiy to win",
-   "odds": 114,
-   "decimal": 2.14,
-   "p_model": 0.4204,
-   "p_fanduel": 0.4405,
-   "p": 0.4204,
+   "odds": 118,
+   "decimal": 2.18,
+   "p_model": 0.4132,
+   "p_fanduel": 0.4333,
+   "p": 0.4132,
    "edge": -0.0201,
-   "ev": -0.1004,
-   "kelly": 0.0
-  },
-  {
-   "id": "45872:ml:b",
-   "bout": "Islam Dulatov vs Levan Chokheli",
-   "market": [
-    "ml",
-    "b"
-   ],
-   "selection": "Levan Chokheli to win",
-   "odds": 136,
-   "decimal": 2.36,
-   "p_model": 0.3802,
-   "p_fanduel": 0.4002,
-   "p": 0.3802,
-   "edge": -0.0201,
-   "ev": -0.1028,
+   "ev": -0.0993,
    "kelly": 0.0
   },
   {
@@ -704,13 +2144,173 @@
     "a"
    ],
    "selection": "Elves Brener to win",
-   "odds": 116,
-   "decimal": 2.16,
-   "p_model": 0.4154,
-   "p_fanduel": 0.4369,
-   "p": 0.4154,
-   "edge": -0.0215,
-   "ev": -0.1028,
+   "odds": 108,
+   "decimal": 2.08,
+   "p_model": 0.4321,
+   "p_fanduel": 0.4533,
+   "p": 0.4321,
+   "edge": -0.0212,
+   "ev": -0.1013,
+   "kelly": 0.0
+  },
+  {
+   "id": "45678:method:a:DEC",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Ian Machado Garry by decision",
+   "odds": 135,
+   "decimal": 2.35,
+   "p_model": 0.3958,
+   "p_fanduel": 0.3689,
+   "p": 0.3823,
+   "edge": 0.0133,
+   "ev": -0.1017,
+   "kelly": 0.0
+  },
+  {
+   "id": "45875:starts_round:2:True",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -460,
+   "decimal": 1.2174,
+   "p_model": 0.696,
+   "p_fanduel": 0.7753,
+   "p": 0.7375,
+   "edge": -0.0377,
+   "ev": -0.1021,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:starts_round:5:False",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "starts_round",
+    5,
+    false
+   ],
+   "selection": "Fight does not start round 5",
+   "odds": 126,
+   "decimal": 2.26,
+   "p_model": 0.3765,
+   "p_fanduel": 0.4183,
+   "p": 0.3972,
+   "edge": -0.0211,
+   "ev": -0.1023,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:win_round:b:3",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Shara Magomedov in round 3",
+   "odds": 2200,
+   "decimal": 23.0,
+   "p_model": 0.0392,
+   "p_fanduel": 0.0388,
+   "p": 0.039,
+   "edge": 0.0002,
+   "ev": -0.1031,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:starts_round:3:False",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 114,
+   "decimal": 2.14,
+   "p_model": 0.3962,
+   "p_fanduel": 0.4419,
+   "p": 0.4189,
+   "edge": -0.023,
+   "ev": -0.1036,
+   "kelly": 0.0
+  },
+  {
+   "id": "45872:ml:b",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Levan Chokheli to win",
+   "odds": 138,
+   "decimal": 2.38,
+   "p_model": 0.3765,
+   "p_fanduel": 0.3962,
+   "p": 0.3765,
+   "edge": -0.0197,
+   "ev": -0.1039,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:starts_round:2:False",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 230,
+   "decimal": 3.3,
+   "p_model": 0.2584,
+   "p_fanduel": 0.2846,
+   "p": 0.2713,
+   "edge": -0.0133,
+   "ev": -0.1048,
+   "kelly": 0.0
+  },
+  {
+   "id": "45879:ends_round:3",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 950,
+   "decimal": 10.5,
+   "p_model": 0.0852,
+   "p_fanduel": 0.085,
+   "p": 0.0851,
+   "edge": 0.0001,
+   "ev": -0.1061,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:method:a:SUB",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Israel Adesanya by submission",
+   "odds": 3000,
+   "decimal": 31.0,
+   "p_model": 0.0291,
+   "p_fanduel": 0.0285,
+   "p": 0.0288,
+   "edge": 0.0003,
+   "ev": -0.107,
    "kelly": 0.0
   },
   {
@@ -723,11 +2323,11 @@
    "selection": "Modestino Rodrigues to win",
    "odds": 118,
    "decimal": 2.18,
-   "p_model": 0.4085,
+   "p_model": 0.4087,
    "p_fanduel": 0.4333,
-   "p": 0.4085,
-   "edge": -0.0248,
-   "ev": -0.1094,
+   "p": 0.4087,
+   "edge": -0.0246,
+   "ev": -0.1091,
    "kelly": 0.0
   },
   {
@@ -738,13 +2338,239 @@
     "a"
    ],
    "selection": "Gabriel Santos to win",
-   "odds": 110,
-   "decimal": 2.1,
-   "p_model": 0.42,
-   "p_fanduel": 0.4494,
-   "p": 0.42,
-   "edge": -0.0294,
-   "ev": -0.1179,
+   "odds": 104,
+   "decimal": 2.04,
+   "p_model": 0.4337,
+   "p_fanduel": 0.4628,
+   "p": 0.4337,
+   "edge": -0.0291,
+   "ev": -0.1152,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:method:b:KO/TKO",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Magomed Tuchalov by KO/TKO",
+   "odds": 250,
+   "decimal": 3.5,
+   "p_model": 0.2553,
+   "p_fanduel": 0.2499,
+   "p": 0.2526,
+   "edge": 0.0027,
+   "ev": -0.1158,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:ends_round:2",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 650,
+   "decimal": 7.5,
+   "p_model": 0.1166,
+   "p_fanduel": 0.119,
+   "p": 0.1178,
+   "edge": -0.0012,
+   "ev": -0.1163,
+   "kelly": 0.0
+  },
+  {
+   "id": "45678:method:a:KO/TKO",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Ian Machado Garry by KO/TKO",
+   "odds": 400,
+   "decimal": 5.0,
+   "p_model": 0.18,
+   "p_fanduel": 0.1734,
+   "p": 0.1767,
+   "edge": 0.0033,
+   "ev": -0.1165,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:win_round:b:1",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Mateusz Rebecki in round 1",
+   "odds": 550,
+   "decimal": 6.5,
+   "p_model": 0.1339,
+   "p_fanduel": 0.1374,
+   "p": 0.1356,
+   "edge": -0.0018,
+   "ev": -0.1186,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:ends_round:1",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 480,
+   "decimal": 5.8,
+   "p_model": 0.1499,
+   "p_fanduel": 0.1539,
+   "p": 0.1519,
+   "edge": -0.002,
+   "ev": -0.1188,
+   "kelly": 0.0
+  },
+  {
+   "id": "45678:starts_round:3:True",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -600,
+   "decimal": 1.1667,
+   "p_model": 0.6959,
+   "p_fanduel": 0.8045,
+   "p": 0.7542,
+   "edge": -0.0503,
+   "ev": -0.1201,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:distance:False",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -225,
+   "decimal": 1.4444,
+   "p_model": 0.5617,
+   "p_fanduel": 0.6531,
+   "p": 0.6084,
+   "edge": -0.0448,
+   "ev": -0.1212,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:ends_round:2",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 330,
+   "decimal": 4.3,
+   "p_model": 0.2003,
+   "p_fanduel": 0.2076,
+   "p": 0.2039,
+   "edge": -0.0037,
+   "ev": -0.1231,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:distance:False",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -140,
+   "decimal": 1.7143,
+   "p_model": 0.4701,
+   "p_fanduel": 0.5506,
+   "p": 0.5104,
+   "edge": -0.0402,
+   "ev": -0.125,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:ends_round:1",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 145,
+   "decimal": 2.45,
+   "p_model": 0.3498,
+   "p_fanduel": 0.3644,
+   "p": 0.3571,
+   "edge": -0.0074,
+   "ev": -0.1252,
+   "kelly": 0.0
+  },
+  {
+   "id": "45872:distance:False",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -530,
+   "decimal": 1.1887,
+   "p_model": 0.6615,
+   "p_fanduel": 0.7981,
+   "p": 0.7354,
+   "edge": -0.0627,
+   "ev": -0.1258,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:ends_round:1",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 240,
+   "decimal": 3.4,
+   "p_model": 0.2488,
+   "p_fanduel": 0.2626,
+   "p": 0.2557,
+   "edge": -0.0069,
+   "ev": -0.1308,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:starts_round:3:False",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -106,
+   "decimal": 1.9434,
+   "p_model": 0.4095,
+   "p_fanduel": 0.4854,
+   "p": 0.4472,
+   "edge": -0.0383,
+   "ev": -0.131,
    "kelly": 0.0
   },
   {
@@ -755,13 +2581,774 @@
     "b"
    ],
    "selection": "Mairon Santos to win",
-   "odds": 220,
-   "decimal": 3.2,
-   "p_model": 0.273,
-   "p_fanduel": 0.295,
+   "odds": 255,
+   "decimal": 3.55,
+   "p_model": 0.2447,
+   "p_fanduel": 0.2659,
+   "p": 0.2447,
+   "edge": -0.0212,
+   "ev": -0.1314,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:starts_round:3:False",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -146,
+   "decimal": 1.6849,
+   "p_model": 0.4713,
+   "p_fanduel": 0.5595,
+   "p": 0.5155,
+   "edge": -0.044,
+   "ev": -0.1314,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:ends_round:3",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 750,
+   "decimal": 8.5,
+   "p_model": 0.0991,
+   "p_fanduel": 0.105,
+   "p": 0.1021,
+   "edge": -0.003,
+   "ev": -0.1325,
+   "kelly": 0.0
+  },
+  {
+   "id": "45875:starts_round:3:True",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -182,
+   "decimal": 1.5495,
+   "p_model": 0.508,
+   "p_fanduel": 0.6097,
+   "p": 0.5594,
+   "edge": -0.0502,
+   "ev": -0.1332,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:method:b:DEC",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Luke Riley by decision",
+   "odds": 340,
+   "decimal": 4.4,
+   "p_model": 0.1946,
+   "p_fanduel": 0.1994,
+   "p": 0.197,
+   "edge": -0.0024,
+   "ev": -0.1333,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:starts_round:2:False",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 168,
+   "decimal": 2.68,
+   "p_model": 0.293,
+   "p_fanduel": 0.3535,
+   "p": 0.3225,
+   "edge": -0.031,
+   "ev": -0.1357,
+   "kelly": 0.0
+  },
+  {
+   "id": "45875:win_round:a:3",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Abdul Hussein in round 3",
+   "odds": 1000,
+   "decimal": 11.0,
+   "p_model": 0.0752,
+   "p_fanduel": 0.0812,
+   "p": 0.0781,
+   "edge": -0.003,
+   "ev": -0.1405,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:win_round:b:3",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Magomed Tuchalov in round 3",
+   "odds": 1200,
+   "decimal": 13.0,
+   "p_model": 0.0636,
+   "p_fanduel": 0.0687,
+   "p": 0.0661,
+   "edge": -0.0026,
+   "ev": -0.1406,
+   "kelly": 0.0
+  },
+  {
+   "id": "45875:distance:True",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": -115,
+   "decimal": 1.8696,
+   "p_model": 0.412,
+   "p_fanduel": 0.5042,
+   "p": 0.4577,
+   "edge": -0.0464,
+   "ev": -0.1442,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:win_round:b:4",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "win_round",
+    "b",
+    4
+   ],
+   "selection": "Shara Magomedov in round 4",
+   "odds": 2700,
+   "decimal": 28.0,
+   "p_model": 0.0292,
+   "p_fanduel": 0.0319,
+   "p": 0.0305,
+   "edge": -0.0014,
+   "ev": -0.145,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:ends_round:3",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 800,
+   "decimal": 9.0,
+   "p_model": 0.0904,
+   "p_fanduel": 0.0992,
+   "p": 0.0947,
+   "edge": -0.0045,
+   "ev": -0.1475,
+   "kelly": 0.0
+  },
+  {
+   "id": "45879:method:b:SUB",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Uran Satybaldiev by submission",
+   "odds": 400,
+   "decimal": 5.0,
+   "p_model": 0.1678,
+   "p_fanduel": 0.1725,
+   "p": 0.1701,
+   "edge": -0.0024,
+   "ev": -0.1494,
+   "kelly": 0.0
+  },
+  {
+   "id": "45872:method:a:SUB",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Islam Dulatov by submission",
+   "odds": 900,
+   "decimal": 10.0,
+   "p_model": 0.0831,
+   "p_fanduel": 0.087,
+   "p": 0.085,
+   "edge": -0.0019,
+   "ev": -0.1497,
+   "kelly": 0.0
+  },
+  {
+   "id": "45872:win_round:b:3",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Levan Chokheli in round 3",
+   "odds": 2500,
+   "decimal": 26.0,
+   "p_model": 0.031,
+   "p_fanduel": 0.0343,
+   "p": 0.0326,
+   "edge": -0.0017,
+   "ev": -0.1512,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:win_round:a:1",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Elves Brener in round 1",
+   "odds": 600,
+   "decimal": 7.0,
+   "p_model": 0.115,
+   "p_fanduel": 0.1276,
+   "p": 0.1211,
+   "edge": -0.0064,
+   "ev": -0.1522,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:distance:False",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -184,
+   "decimal": 1.5435,
+   "p_model": 0.485,
+   "p_fanduel": 0.6106,
+   "p": 0.5486,
+   "edge": -0.062,
+   "ev": -0.1533,
+   "kelly": 0.0
+  },
+  {
+   "id": "45872:method:a:KO/TKO",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Islam Dulatov by KO/TKO",
+   "odds": 120,
+   "decimal": 2.2,
+   "p_model": 0.3744,
+   "p_fanduel": 0.3953,
+   "p": 0.3848,
+   "edge": -0.0105,
+   "ev": -0.1534,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:ends_round:1",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 210,
+   "decimal": 3.1,
+   "p_model": 0.2584,
+   "p_fanduel": 0.288,
    "p": 0.273,
-   "edge": -0.022,
-   "ev": -0.1265,
+   "edge": -0.0151,
+   "ev": -0.1538,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:win_round:a:1",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Ion Cutelaba in round 1",
+   "odds": 850,
+   "decimal": 9.5,
+   "p_model": 0.0836,
+   "p_fanduel": 0.094,
+   "p": 0.0887,
+   "edge": -0.0053,
+   "ev": -0.1576,
+   "kelly": 0.0
+  },
+  {
+   "id": "45678:method:b:SUB",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Yaroslav Amosov by submission",
+   "odds": 550,
+   "decimal": 6.5,
+   "p_model": 0.1242,
+   "p_fanduel": 0.1334,
+   "p": 0.1287,
+   "edge": -0.0046,
+   "ev": -0.1632,
+   "kelly": 0.0
+  },
+  {
+   "id": "45872:starts_round:3:False",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -350,
+   "decimal": 1.2857,
+   "p_model": 0.5595,
+   "p_fanduel": 0.7313,
+   "p": 0.6503,
+   "edge": -0.081,
+   "ev": -0.1639,
+   "kelly": 0.0
+  },
+  {
+   "id": "46014:ml:b",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Robert Bryczek to win",
+   "odds": 186,
+   "decimal": 2.86,
+   "p_model": 0.2916,
+   "p_fanduel": 0.3299,
+   "p": 0.2916,
+   "edge": -0.0383,
+   "ev": -0.1659,
+   "kelly": 0.0
+  },
+  {
+   "id": "45875:ends_round:3",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 700,
+   "decimal": 8.0,
+   "p_model": 0.0959,
+   "p_fanduel": 0.1116,
+   "p": 0.1035,
+   "edge": -0.0081,
+   "ev": -0.1719,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:ends_round:5",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "ends_round",
+    5
+   ],
+   "selection": "Fight ends in round 5",
+   "odds": 1700,
+   "decimal": 18.0,
+   "p_model": 0.0425,
+   "p_fanduel": 0.0496,
+   "p": 0.0459,
+   "edge": -0.0037,
+   "ev": -0.1729,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:win_round:b:2",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Luke Riley in round 2",
+   "odds": 650,
+   "decimal": 7.5,
+   "p_model": 0.102,
+   "p_fanduel": 0.119,
+   "p": 0.1102,
+   "edge": -0.0088,
+   "ev": -0.1733,
+   "kelly": 0.0
+  },
+  {
+   "id": "45875:win_round:b:1",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Hecher Sosa in round 1",
+   "odds": 1000,
+   "decimal": 11.0,
+   "p_model": 0.0695,
+   "p_fanduel": 0.0812,
+   "p": 0.0751,
+   "edge": -0.0061,
+   "ev": -0.1738,
+   "kelly": 0.0
+  },
+  {
+   "id": "45879:distance:False",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -340,
+   "decimal": 1.2941,
+   "p_model": 0.5318,
+   "p_fanduel": 0.7301,
+   "p": 0.6367,
+   "edge": -0.0933,
+   "ev": -0.176,
+   "kelly": 0.0
+  },
+  {
+   "id": "45879:ends_round:2",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 350,
+   "decimal": 4.5,
+   "p_model": 0.1684,
+   "p_fanduel": 0.1984,
+   "p": 0.1829,
+   "edge": -0.0155,
+   "ev": -0.1769,
+   "kelly": 0.0
+  },
+  {
+   "id": "45879:win_round:b:2",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Uran Satybaldiev in round 2",
+   "odds": 650,
+   "decimal": 7.5,
+   "p_model": 0.101,
+   "p_fanduel": 0.119,
+   "p": 0.1097,
+   "edge": -0.0094,
+   "ev": -0.1773,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:ends_round:2",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 320,
+   "decimal": 4.2,
+   "p_model": 0.1783,
+   "p_fanduel": 0.2126,
+   "p": 0.1949,
+   "edge": -0.0177,
+   "ev": -0.1816,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:ends_round:1",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 155,
+   "decimal": 2.55,
+   "p_model": 0.293,
+   "p_fanduel": 0.3501,
+   "p": 0.3209,
+   "edge": -0.0292,
+   "ev": -0.1817,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:win_round:b:2",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Magomed Tuchalov in round 2",
+   "odds": 490,
+   "decimal": 5.9,
+   "p_model": 0.126,
+   "p_fanduel": 0.1513,
+   "p": 0.1382,
+   "edge": -0.0132,
+   "ev": -0.1848,
+   "kelly": 0.0
+  },
+  {
+   "id": "45879:starts_round:3:False",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -220,
+   "decimal": 1.4545,
+   "p_model": 0.4466,
+   "p_fanduel": 0.6482,
+   "p": 0.5494,
+   "edge": -0.0988,
+   "ev": -0.2008,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:win_round:b:1",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Magomed Tuchalov in round 1",
+   "odds": 240,
+   "decimal": 3.4,
+   "p_model": 0.2094,
+   "p_fanduel": 0.2626,
+   "p": 0.235,
+   "edge": -0.0276,
+   "ev": -0.2011,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:ends_round:2",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 380,
+   "decimal": 4.8,
+   "p_model": 0.1473,
+   "p_fanduel": 0.186,
+   "p": 0.1658,
+   "edge": -0.0202,
+   "ev": -0.2043,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:method:a:SUB",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Elves Brener by submission",
+   "odds": 650,
+   "decimal": 7.5,
+   "p_model": 0.0964,
+   "p_fanduel": 0.116,
+   "p": 0.1058,
+   "edge": -0.0102,
+   "ev": -0.2064,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:win_round:a:2",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Elves Brener in round 2",
+   "odds": 900,
+   "decimal": 10.0,
+   "p_model": 0.0702,
+   "p_fanduel": 0.0893,
+   "p": 0.0792,
+   "edge": -0.0101,
+   "ev": -0.2081,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:win_round:a:3",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Ion Cutelaba in round 3",
+   "odds": 2500,
+   "decimal": 26.0,
+   "p_model": 0.0268,
+   "p_fanduel": 0.0343,
+   "p": 0.0303,
+   "edge": -0.004,
+   "ev": -0.211,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:win_round:a:2",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Ion Cutelaba in round 2",
+   "odds": 1200,
+   "decimal": 13.0,
+   "p_model": 0.0523,
+   "p_fanduel": 0.0687,
+   "p": 0.06,
+   "edge": -0.0087,
+   "ev": -0.2205,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:method:a:KO/TKO",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Elves Brener by KO/TKO",
+   "odds": 460,
+   "decimal": 5.6,
+   "p_model": 0.1243,
+   "p_fanduel": 0.1554,
+   "p": 0.1391,
+   "edge": -0.0162,
+   "ev": -0.2209,
+   "kelly": 0.0
+  },
+  {
+   "id": "45872:starts_round:2:False",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": -136,
+   "decimal": 1.7353,
+   "p_model": 0.3545,
+   "p_fanduel": 0.5452,
+   "p": 0.4479,
+   "edge": -0.0973,
+   "ev": -0.2227,
+   "kelly": 0.0
+  },
+  {
+   "id": "45879:win_round:a:2",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Ivan Gnizditskiy in round 2",
+   "odds": 900,
+   "decimal": 10.0,
+   "p_model": 0.0674,
+   "p_fanduel": 0.0893,
+   "p": 0.0776,
+   "edge": -0.0117,
+   "ev": -0.2238,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:method:a:SUB",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Akbar Abdullaev by submission",
+   "odds": 1300,
+   "decimal": 14.0,
+   "p_model": 0.049,
+   "p_fanduel": 0.0625,
+   "p": 0.0554,
+   "edge": -0.0071,
+   "ev": -0.2245,
+   "kelly": 0.0
+  },
+  {
+   "id": "45879:win_round:a:3",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Ivan Gnizditskiy in round 3",
+   "odds": 1900,
+   "decimal": 20.0,
+   "p_model": 0.0336,
+   "p_fanduel": 0.0446,
+   "p": 0.0387,
+   "edge": -0.0059,
+   "ev": -0.2251,
    "kelly": 0.0
   },
   {
@@ -774,11 +3361,993 @@
    "selection": "Bruno Silva to win",
    "odds": 118,
    "decimal": 2.18,
-   "p_model": 0.3515,
+   "p_model": 0.3526,
    "p_fanduel": 0.4333,
-   "p": 0.3515,
-   "edge": -0.0818,
-   "ev": -0.2338,
+   "p": 0.3526,
+   "edge": -0.0807,
+   "ev": -0.2314,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:ends_round:4",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "ends_round",
+    4
+   ],
+   "selection": "Fight ends in round 4",
+   "odds": 1300,
+   "decimal": 14.0,
+   "p_model": 0.0472,
+   "p_fanduel": 0.0638,
+   "p": 0.0549,
+   "edge": -0.0089,
+   "ev": -0.2317,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:win_round:b:2",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Mateusz Rebecki in round 2",
+   "odds": 750,
+   "decimal": 8.5,
+   "p_model": 0.0772,
+   "p_fanduel": 0.105,
+   "p": 0.0901,
+   "edge": -0.0149,
+   "ev": -0.2337,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:ends_round:2",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 330,
+   "decimal": 4.3,
+   "p_model": 0.1511,
+   "p_fanduel": 0.2076,
+   "p": 0.1776,
+   "edge": -0.03,
+   "ev": -0.2362,
+   "kelly": 0.0
+  },
+  {
+   "id": "45872:win_round:a:1",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Islam Dulatov in round 1",
+   "odds": 160,
+   "decimal": 2.6,
+   "p_model": 0.2444,
+   "p_fanduel": 0.3434,
+   "p": 0.2914,
+   "edge": -0.052,
+   "ev": -0.2423,
+   "kelly": 0.0
+  },
+  {
+   "id": "45678:ends_round:3",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 1000,
+   "decimal": 11.0,
+   "p_model": 0.0583,
+   "p_fanduel": 0.0812,
+   "p": 0.0689,
+   "edge": -0.0123,
+   "ev": -0.2425,
+   "kelly": 0.0
+  },
+  {
+   "id": "45879:starts_round:2:False",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 108,
+   "decimal": 2.08,
+   "p_model": 0.2782,
+   "p_fanduel": 0.4548,
+   "p": 0.3619,
+   "edge": -0.093,
+   "ev": -0.2473,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:method:a:DEC",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Akbar Abdullaev by decision",
+   "odds": 310,
+   "decimal": 4.1,
+   "p_model": 0.1565,
+   "p_fanduel": 0.2136,
+   "p": 0.1833,
+   "edge": -0.0302,
+   "ev": -0.2483,
+   "kelly": 0.0
+  },
+  {
+   "id": "45879:method:a:KO/TKO",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Ivan Gnizditskiy by KO/TKO",
+   "odds": 270,
+   "decimal": 3.7,
+   "p_model": 0.176,
+   "p_fanduel": 0.2331,
+   "p": 0.2031,
+   "edge": -0.03,
+   "ev": -0.2487,
+   "kelly": 0.0
+  },
+  {
+   "id": "45872:win_round:b:2",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Levan Chokheli in round 2",
+   "odds": 900,
+   "decimal": 10.0,
+   "p_model": 0.0628,
+   "p_fanduel": 0.0893,
+   "p": 0.075,
+   "edge": -0.0143,
+   "ev": -0.2503,
+   "kelly": 0.0
+  },
+  {
+   "id": "45875:win_round:b:2",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Hecher Sosa in round 2",
+   "odds": 1400,
+   "decimal": 15.0,
+   "p_model": 0.0412,
+   "p_fanduel": 0.0595,
+   "p": 0.0496,
+   "edge": -0.0099,
+   "ev": -0.2561,
+   "kelly": 0.0
+  },
+  {
+   "id": "45678:win_round:a:3",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Ian Machado Garry in round 3",
+   "odds": 1800,
+   "decimal": 19.0,
+   "p_model": 0.0318,
+   "p_fanduel": 0.047,
+   "p": 0.0387,
+   "edge": -0.0083,
+   "ev": -0.2649,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:win_round:b:3",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Luke Riley in round 3",
+   "odds": 1100,
+   "decimal": 12.0,
+   "p_model": 0.0503,
+   "p_fanduel": 0.0744,
+   "p": 0.0613,
+   "edge": -0.0132,
+   "ev": -0.265,
+   "kelly": 0.0
+  },
+  {
+   "id": "45872:ends_round:1",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": -155,
+   "decimal": 1.6452,
+   "p_model": 0.3545,
+   "p_fanduel": 0.5427,
+   "p": 0.4467,
+   "edge": -0.096,
+   "ev": -0.2651,
+   "kelly": 0.0
+  },
+  {
+   "id": "45872:method:b:KO/TKO",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Levan Chokheli by KO/TKO",
+   "odds": 220,
+   "decimal": 3.2,
+   "p_model": 0.1892,
+   "p_fanduel": 0.2718,
+   "p": 0.2278,
+   "edge": -0.0439,
+   "ev": -0.2709,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:ends_round:3",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 700,
+   "decimal": 8.0,
+   "p_model": 0.0739,
+   "p_fanduel": 0.1116,
+   "p": 0.091,
+   "edge": -0.0206,
+   "ev": -0.2717,
+   "kelly": 0.0
+  },
+  {
+   "id": "45875:method:b:KO/TKO",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Hecher Sosa by KO/TKO",
+   "odds": 550,
+   "decimal": 6.5,
+   "p_model": 0.0936,
+   "p_fanduel": 0.1331,
+   "p": 0.1118,
+   "edge": -0.0213,
+   "ev": -0.2731,
+   "kelly": 0.0
+  },
+  {
+   "id": "45875:method:b:SUB",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Hecher Sosa by submission",
+   "odds": 1500,
+   "decimal": 16.0,
+   "p_model": 0.0379,
+   "p_fanduel": 0.0541,
+   "p": 0.0453,
+   "edge": -0.0088,
+   "ev": -0.2753,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:win_round:a:3",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Elves Brener in round 3",
+   "odds": 1500,
+   "decimal": 16.0,
+   "p_model": 0.0356,
+   "p_fanduel": 0.0558,
+   "p": 0.0446,
+   "edge": -0.0112,
+   "ev": -0.2857,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:method:b:SUB",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Magomed Tuchalov by submission",
+   "odds": 300,
+   "decimal": 4.0,
+   "p_model": 0.1437,
+   "p_fanduel": 0.2187,
+   "p": 0.1781,
+   "edge": -0.0406,
+   "ev": -0.2875,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:ends_round:3",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 800,
+   "decimal": 9.0,
+   "p_model": 0.0628,
+   "p_fanduel": 0.0992,
+   "p": 0.0791,
+   "edge": -0.0201,
+   "ev": -0.2879,
+   "kelly": 0.0
+  },
+  {
+   "id": "45879:ends_round:1",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": -105,
+   "decimal": 1.9524,
+   "p_model": 0.2782,
+   "p_fanduel": 0.4573,
+   "p": 0.363,
+   "edge": -0.0943,
+   "ev": -0.2912,
+   "kelly": 0.0
+  },
+  {
+   "id": "45879:win_round:a:1",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Ivan Gnizditskiy in round 1",
+   "odds": 380,
+   "decimal": 4.8,
+   "p_model": 0.1156,
+   "p_fanduel": 0.186,
+   "p": 0.1474,
+   "edge": -0.0386,
+   "ev": -0.2926,
+   "kelly": 0.0
+  },
+  {
+   "id": "45678:win_round:b:3",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Yaroslav Amosov in round 3",
+   "odds": 2000,
+   "decimal": 21.0,
+   "p_model": 0.0265,
+   "p_fanduel": 0.0425,
+   "p": 0.0336,
+   "edge": -0.0089,
+   "ev": -0.2943,
+   "kelly": 0.0
+  },
+  {
+   "id": "45879:win_round:b:1",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Uran Satybaldiev in round 1",
+   "odds": 230,
+   "decimal": 3.3,
+   "p_model": 0.1626,
+   "p_fanduel": 0.2706,
+   "p": 0.2116,
+   "edge": -0.059,
+   "ev": -0.3018,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:win_round:b:3",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Mateusz Rebecki in round 3",
+   "odds": 1300,
+   "decimal": 14.0,
+   "p_model": 0.0383,
+   "p_fanduel": 0.0638,
+   "p": 0.0495,
+   "edge": -0.0143,
+   "ev": -0.3067,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:method:b:DEC",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Shara Magomedov by decision",
+   "odds": 310,
+   "decimal": 4.1,
+   "p_model": 0.1297,
+   "p_fanduel": 0.2155,
+   "p": 0.1683,
+   "edge": -0.0472,
+   "ev": -0.31,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:ends_round:3",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 600,
+   "decimal": 7.0,
+   "p_model": 0.0755,
+   "p_fanduel": 0.1276,
+   "p": 0.0985,
+   "edge": -0.0291,
+   "ev": -0.3106,
+   "kelly": 0.0
+  },
+  {
+   "id": "45879:method:b:KO/TKO",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Uran Satybaldiev by KO/TKO",
+   "odds": 260,
+   "decimal": 3.6,
+   "p_model": 0.1474,
+   "p_fanduel": 0.2396,
+   "p": 0.1892,
+   "edge": -0.0503,
+   "ev": -0.3187,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:win_round:a:1",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Gabriel Santos in round 1",
+   "odds": 550,
+   "decimal": 6.5,
+   "p_model": 0.0787,
+   "p_fanduel": 0.1374,
+   "p": 0.1044,
+   "edge": -0.0329,
+   "ev": -0.3213,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:method:a:SUB",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Gabriel Santos by submission",
+   "odds": 500,
+   "decimal": 6.0,
+   "p_model": 0.086,
+   "p_fanduel": 0.1462,
+   "p": 0.1126,
+   "edge": -0.0336,
+   "ev": -0.3242,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:win_round:a:2",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Israel Adesanya in round 2",
+   "odds": 1100,
+   "decimal": 12.0,
+   "p_model": 0.0415,
+   "p_fanduel": 0.0744,
+   "p": 0.0557,
+   "edge": -0.0187,
+   "ev": -0.3317,
+   "kelly": 0.0
+  },
+  {
+   "id": "45678:method:a:SUB",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Ian Machado Garry by submission",
+   "odds": 1800,
+   "decimal": 19.0,
+   "p_model": 0.0269,
+   "p_fanduel": 0.0456,
+   "p": 0.0351,
+   "edge": -0.0105,
+   "ev": -0.3332,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:win_round:b:1",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Mairon Santos in round 1",
+   "odds": 950,
+   "decimal": 10.5,
+   "p_model": 0.0467,
+   "p_fanduel": 0.085,
+   "p": 0.0632,
+   "edge": -0.0218,
+   "ev": -0.3363,
+   "kelly": 0.0
+  },
+  {
+   "id": "45872:win_round:b:1",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Levan Chokheli in round 1",
+   "odds": 340,
+   "decimal": 4.4,
+   "p_model": 0.1101,
+   "p_fanduel": 0.2029,
+   "p": 0.1507,
+   "edge": -0.0522,
+   "ev": -0.3369,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:method:b:KO/TKO",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Mairon Santos by KO/TKO",
+   "odds": 550,
+   "decimal": 6.5,
+   "p_model": 0.0756,
+   "p_fanduel": 0.1347,
+   "p": 0.1014,
+   "edge": -0.0333,
+   "ev": -0.3408,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:win_round:a:1",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Israel Adesanya in round 1",
+   "odds": 800,
+   "decimal": 9.0,
+   "p_model": 0.0525,
+   "p_fanduel": 0.0992,
+   "p": 0.0725,
+   "edge": -0.0267,
+   "ev": -0.3477,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:method:b:SUB",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Shara Magomedov by submission",
+   "odds": 4000,
+   "decimal": 41.0,
+   "p_model": 0.0117,
+   "p_fanduel": 0.0215,
+   "p": 0.0159,
+   "edge": -0.0057,
+   "ev": -0.3492,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:win_round:a:2",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Gabriel Santos in round 2",
+   "odds": 850,
+   "decimal": 9.5,
+   "p_model": 0.0491,
+   "p_fanduel": 0.094,
+   "p": 0.0682,
+   "edge": -0.0258,
+   "ev": -0.352,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:win_round:b:2",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Mairon Santos in round 2",
+   "odds": 1600,
+   "decimal": 17.0,
+   "p_model": 0.0269,
+   "p_fanduel": 0.0525,
+   "p": 0.0377,
+   "edge": -0.0148,
+   "ev": -0.3593,
+   "kelly": 0.0
+  },
+  {
+   "id": "45875:win_round:b:3",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Hecher Sosa in round 3",
+   "odds": 2000,
+   "decimal": 21.0,
+   "p_model": 0.0207,
+   "p_fanduel": 0.0425,
+   "p": 0.0297,
+   "edge": -0.0128,
+   "ev": -0.3755,
+   "kelly": 0.0
+  },
+  {
+   "id": "45879:method:a:SUB",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Ivan Gnizditskiy by submission",
+   "odds": 1000,
+   "decimal": 11.0,
+   "p_model": 0.0406,
+   "p_fanduel": 0.0784,
+   "p": 0.0566,
+   "edge": -0.0218,
+   "ev": -0.3775,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:win_round:a:5",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "win_round",
+    "a",
+    5
+   ],
+   "selection": "Israel Adesanya in round 5",
+   "odds": 2700,
+   "decimal": 28.0,
+   "p_model": 0.0152,
+   "p_fanduel": 0.0319,
+   "p": 0.0221,
+   "edge": -0.0098,
+   "ev": -0.3819,
+   "kelly": 0.0
+  },
+  {
+   "id": "45678:method:b:KO/TKO",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Yaroslav Amosov by KO/TKO",
+   "odds": 1300,
+   "decimal": 14.0,
+   "p_model": 0.0312,
+   "p_fanduel": 0.0619,
+   "p": 0.0441,
+   "edge": -0.0179,
+   "ev": -0.383,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:method:a:KO/TKO",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Israel Adesanya by KO/TKO",
+   "odds": 240,
+   "decimal": 3.4,
+   "p_model": 0.1217,
+   "p_fanduel": 0.2599,
+   "p": 0.1807,
+   "edge": -0.0792,
+   "ev": -0.3856,
+   "kelly": 0.0
+  },
+  {
+   "id": "45876:method:a:KO/TKO",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Ion Cutelaba by KO/TKO",
+   "odds": 500,
+   "decimal": 6.0,
+   "p_model": 0.0703,
+   "p_fanduel": 0.1458,
+   "p": 0.102,
+   "edge": -0.0438,
+   "ev": -0.3878,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:win_round:a:4",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "win_round",
+    "a",
+    4
+   ],
+   "selection": "Israel Adesanya in round 4",
+   "odds": 2200,
+   "decimal": 23.0,
+   "p_model": 0.0179,
+   "p_fanduel": 0.0388,
+   "p": 0.0264,
+   "edge": -0.0124,
+   "ev": -0.3921,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:method:a:KO/TKO",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Gabriel Santos by KO/TKO",
+   "odds": 500,
+   "decimal": 6.0,
+   "p_model": 0.067,
+   "p_fanduel": 0.1462,
+   "p": 0.0998,
+   "edge": -0.0464,
+   "ev": -0.4012,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:win_round:b:3",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Mairon Santos in round 3",
+   "odds": 2700,
+   "decimal": 28.0,
+   "p_model": 0.0134,
+   "p_fanduel": 0.0319,
+   "p": 0.0207,
+   "edge": -0.0112,
+   "ev": -0.4208,
+   "kelly": 0.0
+  },
+  {
+   "id": "45875:method:a:DEC",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Abdul Hussein by decision",
+   "odds": 210,
+   "decimal": 3.1,
+   "p_model": 0.1167,
+   "p_fanduel": 0.2792,
+   "p": 0.1845,
+   "edge": -0.0947,
+   "ev": -0.4281,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:win_round:a:3",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Gabriel Santos in round 3",
+   "odds": 1300,
+   "decimal": 14.0,
+   "p_model": 0.0252,
+   "p_fanduel": 0.0638,
+   "p": 0.0402,
+   "edge": -0.0235,
+   "ev": -0.4365,
+   "kelly": 0.0
+  },
+  {
+   "id": "45677:win_round:a:3",
+   "bout": "Israel Adesanya vs Shara Magomedov",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Israel Adesanya in round 3",
+   "odds": 1300,
+   "decimal": 14.0,
+   "p_model": 0.0236,
+   "p_fanduel": 0.0638,
+   "p": 0.039,
+   "edge": -0.0247,
+   "ev": -0.4535,
+   "kelly": 0.0
+  },
+  {
+   "id": "45878:method:b:SUB",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Mairon Santos by submission",
+   "odds": 2700,
+   "decimal": 28.0,
+   "p_model": 0.0113,
+   "p_fanduel": 0.0313,
+   "p": 0.0189,
+   "edge": -0.0124,
+   "ev": -0.4714,
+   "kelly": 0.0
+  },
+  {
+   "id": "45872:method:b:SUB",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Levan Chokheli by submission",
+   "odds": 1800,
+   "decimal": 19.0,
+   "p_model": 0.0147,
+   "p_fanduel": 0.0458,
+   "p": 0.0261,
+   "edge": -0.0197,
+   "ev": -0.5042,
+   "kelly": 0.0
+  },
+  {
+   "id": "45873:method:b:SUB",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Luke Riley by submission",
+   "odds": 1800,
+   "decimal": 19.0,
+   "p_model": 0.0145,
+   "p_fanduel": 0.0462,
+   "p": 0.026,
+   "edge": -0.0202,
+   "ev": -0.5066,
+   "kelly": 0.0
+  },
+  {
+   "id": "45874:method:b:SUB",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Mateusz Rebecki by submission",
+   "odds": 490,
+   "decimal": 5.9,
+   "p_model": 0.0325,
+   "p_fanduel": 0.1475,
+   "p": 0.0709,
+   "edge": -0.0766,
+   "ev": -0.582,
    "kelly": 0.0
   }
  ]
