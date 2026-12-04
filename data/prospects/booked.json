@@ -1,4 +1,16 @@
 {
+ "https://www.sherdog.com/fighter/Adam-Livingston-383060": {
+  "date": "2027-02-20",
+  "event": "UFC 337 - Feb. 20",
+  "name": "Adam Livingston",
+  "promotion": "UFC",
+  "sherdog_event": "https://www.sherdog.com/events/UFC-337-Feb-20-115387",
+  "sources": [
+   "Sherdog",
+   "Wikipedia"
+  ],
+  "wikipedia_event": "https://en.wikipedia.org/wiki/UFC_337"
+ },
  "https://www.sherdog.com/fighter/Alik-Lorenz-347505": {
   "date": "2026-11-21",
   "event": "UFC Fight Night 294 - Prochazka vs. Stirling",
@@ -37,15 +49,15 @@
  },
  "https://www.sherdog.com/fighter/Ivan-Gnizditskiy-291329": {
   "date": "2026-12-05",
-  "event": "UFC Fight Night 295 - Adesanya vs. Magomedov",
+  "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
   "name": "Ivan Gnizditskiy",
   "promotion": "UFC",
-  "sherdog_event": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Magomedov-114777",
+  "sherdog_event": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
   "sources": [
    "Sherdog",
    "Wikipedia"
   ],
-  "wikipedia_event": "https://en.wikipedia.org/wiki/UFC_Fight_Night_295"
+  "wikipedia_event": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Adesanya_vs._Kopylov"
  },
  "https://www.sherdog.com/fighter/Joel-Faglier-325449": {
   "date": "2026-10-17",
@@ -97,15 +109,15 @@
  },
  "https://www.sherdog.com/fighter/Modestino-Rodrigues-397486": {
   "date": "2026-12-05",
-  "event": "UFC Fight Night 295 - Adesanya vs. Magomedov",
+  "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
   "name": "Modestino Rodrigues",
   "promotion": "UFC",
-  "sherdog_event": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Magomedov-114777",
+  "sherdog_event": "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Kopylov-114777",
   "sources": [
    "Sherdog",
    "Wikipedia"
   ],
-  "wikipedia_event": "https://en.wikipedia.org/wiki/UFC_Fight_Night_295"
+  "wikipedia_event": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Adesanya_vs._Kopylov"
  },
  "https://www.sherdog.com/fighter/Piero-Guaylupo-432139": {
   "date": "2027-01-16",

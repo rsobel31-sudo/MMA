@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-03T12:21:24+00:00",
+ "fetched": "2026-12-04T12:18:02+00:00",
  "source": "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
  "signings": [
   {
@@ -197,9 +197,9 @@
    "date": "2026-09-01",
    "division": "Lightweight",
    "refs": [
-    "https://mmajunkie.usatoday.com/story/sports/ufc/2026/09/01/dana-whites-contender-series-90-live-updates-round-by-round-coverage--live/91567374007/"
+    "https://cagesidepress.com/2026/12/02/ufc-337-adds-billy-quarantillo-adam-livingston/"
    ],
-   "info": "",
+   "info": "UFC 337 (Orlando) – Billy Quarantillo",
    "confirmed_by": {
     "source": "Cageside Press",
     "url": "https://cagesidepress.com/2026/09/01/dana-whites-contender-series-season-10-week-4-results/"
@@ -214,20 +214,6 @@
     "https://mmajunkie.usatoday.com/story/sports/ufc/2026/09/01/dana-whites-contender-series-90-live-updates-round-by-round-coverage--live/91567374007/"
    ],
    "info": "",
-   "confirmed_by": {
-    "source": "Cageside Press",
-    "url": "https://cagesidepress.com/2026/09/01/dana-whites-contender-series-season-10-week-4-results/"
-   },
-   "first_seen": "2026-10-10"
-  },
-  {
-   "name": "Modestino Rodrigues",
-   "date": "2026-09-01",
-   "division": "Middleweight",
-   "refs": [
-    "https://lasueur.com/matthieu-letho-duclos-retour-ufc-date-adversaire-5-10-2026"
-   ],
-   "info": "UFC Fight Night 295 (Riyadh) – Matthieu Letho Duclos",
    "confirmed_by": {
     "source": "Cageside Press",
     "url": "https://cagesidepress.com/2026/09/01/dana-whites-contender-series-season-10-week-4-results/"
@@ -301,20 +287,6 @@
    "confirmed_by": {
     "source": "Cageside Press",
     "url": "https://cagesidepress.com/2026/09/08/dana-whites-contender-series-season-10-week-5-results/"
-   },
-   "first_seen": "2026-10-10"
-  },
-  {
-   "name": "Akbar Abdullaev",
-   "date": "2026-09-15",
-   "division": "Lightweight",
-   "refs": [
-    "https://www.sherdog.com/news/news/Dana-Whites-Contender-Series-greatest-talent-gets-UFC-debut-opponent-203484/"
-   ],
-   "info": "UFC Fight Night 295 (Riyadh) – Mairon Santos",
-   "confirmed_by": {
-    "source": "si.com",
-    "url": "https://www.si.com/fannation/mma/news/ufc-announces-stacked-ufc-qatar-card-featuring-jiri-prochazka-return"
    },
    "first_seen": "2026-10-10"
   },
@@ -570,20 +542,6 @@
    "first_seen": "2026-10-14"
   },
   {
-   "name": "Ivan Gnizditskiy",
-   "date": "2026-10-15",
-   "division": "Light Heavyweight",
-   "refs": [
-    "https://mmajunkie.usatoday.com/story/sports/ufc/2026/10/22/ufc-saudi-arabia-ivan-gnizditskiy-vs-uran-satybaldiev/92381487007/"
-   ],
-   "info": "UFC Fight Night 295 (Riyadh) – Uran Satybaldiev",
-   "confirmed_by": {
-    "source": "Sherdog",
-    "url": "https://www.sherdog.com/news/news/70-finisher-Ivan-Gnizditskiy-joins-UFC-despite-missing-DWCS-203246"
-   },
-   "first_seen": "2026-10-16"
-  },
-  {
    "name": "George Mangos",
    "date": "2026-10-27",
    "division": "Featherweight",
@@ -689,17 +647,6 @@
    "first_seen": "2026-11-14"
   },
   {
-   "name": "Anvarbek Daniyalbekov",
-   "date": "2026-11-24",
-   "division": "Middleweight",
-   "refs": [
-    "https://mma.pl/ufc-szykuje-kolejna-walke-polaka-chodzi-o-grudniowa-gale/"
-   ],
-   "info": "UFC Fight Night 295 (Riyadh) – Robert Bryczek",
-   "confirmed_by": null,
-   "first_seen": "2026-11-25"
-  },
-  {
    "name": "Christopher Ewert",
    "date": "2026-11-30",
    "division": "Light Heavyweight",
@@ -712,6 +659,63 @@
     "url": "https://www.mmafighting.com/ufc/523986/damian-pinas-gets-replacement-opponent-for-ufc-335"
    },
    "first_seen": "2026-12-01"
+  },
+  {
+   "name": "Modestino Rodrigues",
+   "date": "2026-09-01",
+   "division": "Middleweight",
+   "refs": [
+    "https://lasueur.com/matthieu-letho-duclos-retour-ufc-date-adversaire-5-10-2026"
+   ],
+   "info": "UFC Fight Night 295 (Riyadh) – Matthieu Letho Duclos",
+   "confirmed_by": {
+    "source": "Cageside Press",
+    "url": "https://cagesidepress.com/2026/09/01/dana-whites-contender-series-season-10-week-4-results/"
+   },
+   "first_seen": "2026-10-10",
+   "left_table": "2026-12-04"
+  },
+  {
+   "name": "Akbar Abdullaev",
+   "date": "2026-09-15",
+   "division": "Lightweight",
+   "refs": [
+    "https://www.sherdog.com/news/news/Dana-Whites-Contender-Series-greatest-talent-gets-UFC-debut-opponent-203484/"
+   ],
+   "info": "UFC Fight Night 295 (Riyadh) – Mairon Santos",
+   "confirmed_by": {
+    "source": "si.com",
+    "url": "https://www.si.com/fannation/mma/news/ufc-announces-stacked-ufc-qatar-card-featuring-jiri-prochazka-return"
+   },
+   "first_seen": "2026-10-10",
+   "left_table": "2026-12-04"
+  },
+  {
+   "name": "Ivan Gnizditskiy",
+   "date": "2026-10-15",
+   "division": "Light Heavyweight",
+   "refs": [
+    "https://mmajunkie.usatoday.com/story/sports/ufc/2026/10/22/ufc-saudi-arabia-ivan-gnizditskiy-vs-uran-satybaldiev/92381487007/"
+   ],
+   "info": "UFC Fight Night 295 (Riyadh) – Uran Satybaldiev",
+   "confirmed_by": {
+    "source": "Sherdog",
+    "url": "https://www.sherdog.com/news/news/70-finisher-Ivan-Gnizditskiy-joins-UFC-despite-missing-DWCS-203246"
+   },
+   "first_seen": "2026-10-16",
+   "left_table": "2026-12-04"
+  },
+  {
+   "name": "Anvarbek Daniyalbekov",
+   "date": "2026-11-24",
+   "division": "Middleweight",
+   "refs": [
+    "https://mma.pl/ufc-szykuje-kolejna-walke-polaka-chodzi-o-grudniowa-gale/"
+   ],
+   "info": "UFC Fight Night 295 (Riyadh) – Robert Bryczek",
+   "confirmed_by": null,
+   "first_seen": "2026-11-25",
+   "left_table": "2026-12-04"
   },
   {
    "name": "Alik Lorenz",
