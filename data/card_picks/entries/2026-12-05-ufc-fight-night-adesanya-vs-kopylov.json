@@ -1,0 +1,111 @@
+{
+ "note": "A card reshaped in fight week: Kopylov replaces Magomedov in the main event on about three days' notice. Everyone made weight. One winner override (Adesanya, for the late notice in a five-rounder) and one method override (Daniyalbekov by knockout). Most finish picks are R1, because these fighters' finishes come early; Tuchalov in R2 because Cutelaba fades after the first.",
+ "picks": [
+  {
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "winner": "Israel Adesanya",
+   "method": "DEC",
+   "confidence": 0.53,
+   "why": "Override of the model (Kopylov by KO). Kopylov took this on about three days' notice for his first five-rounder, and the market (62% Adesanya) and the read lean on that; Adesanya, though stopped in his last three losses, has the camp and the 25-minute experience. If he wins it's most likely on range over five rounds as Kopylov tires, so a decision."
+  },
+  {
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "winner": "Yaroslav Amosov",
+   "method": "DEC",
+   "confidence": 0.5,
+   "why": "Following the model (Amosov 52%) against the market (Garry 60%); Amosov's wrestling and control over three rounds, and he has never been stopped. A coin flip; Riggs (Uncrowned) also has Amosov."
+  },
+  {
+   "bout": "Luke Riley vs Gabriel Santos",
+   "winner": "Luke Riley",
+   "method": "KO/TKO",
+   "confidence": 0.6,
+   "why": "Riley finishes early (five of his ten finishes in R1) and Santos is off a 22-month layoff; the rust shows early, so R1.",
+   "round": 1
+  },
+  {
+   "bout": "Levan Chokheli vs Islam Dulatov",
+   "winner": "Islam Dulatov",
+   "method": "KO/TKO",
+   "confidence": 0.6,
+   "why": "Dulatov has 11 of 12 finishes in R1, and Chokheli's two stoppage losses both came in R1.",
+   "round": 1
+  },
+  {
+   "bout": "Mairon Santos vs Akbar Abdullaev",
+   "winner": "Akbar Abdullaev",
+   "method": "KO/TKO",
+   "confidence": 0.68,
+   "why": "Abdullaev's ten R1 finishes in 13; Santos has only been stopped once (R3), so it's a risk, but Abdullaev's knockouts come early or not at all.",
+   "round": 1
+  },
+  {
+   "bout": "Magomed Tuchalov vs Ion Cuțelaba",
+   "winner": "Magomed Tuchalov",
+   "method": "KO/TKO",
+   "confidence": 0.6,
+   "why": "Cutelaba is dangerous in R1 and fades after it (finished in R1, R2 and R3 before); Tuchalov weathers the opening burst and finishes him tired in R2.",
+   "round": 2
+  },
+  {
+   "bout": "Uran Satybaldiev vs Ivan Gnizditskiy",
+   "winner": "Uran Satybaldiev",
+   "method": "DEC",
+   "confidence": 0.55,
+   "why": "The model and market both favour Satybaldiev; Gnizditskiy is all finishes but thinly recorded, and Satybaldiev has never been stopped, so over three rounds."
+  },
+  {
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "winner": "Abdul Hussein",
+   "method": "SUB",
+   "confidence": 0.55,
+   "why": "Model pick; Hussein has 11 finishes in R1 and a grappling-heavy game. Riggs picks Sosa, so a low confidence.",
+   "round": 1
+  },
+  {
+   "bout": "Mateusz Rębecki vs Elves Brener",
+   "winner": "Mateusz Rębecki",
+   "method": "DEC",
+   "confidence": 0.57,
+   "why": "Rebecki's pressure over three rounds; Brener's danger is early submissions, and Rebecki has only been finished once."
+  },
+  {
+   "bout": "Modestino Rodrigues vs Matthieu Letho Duclos",
+   "winner": "Matthieu Letho Duclos",
+   "method": "KO/TKO",
+   "confidence": 0.56,
+   "why": "Duclos finishes early (five of nine in R1) and Rodrigues's one stoppage loss came in R1.",
+   "round": 1
+  },
+  {
+   "bout": "Bruno Gustavo da Silva vs Jafel Filho",
+   "winner": "Jafel Filho",
+   "method": "SUB",
+   "confidence": 0.58,
+   "why": "The model can't price Silva (merged records). Filho is a back-taker with eight of eleven submissions in R1, and Silva was submitted in R1 by Chairez in June.",
+   "round": 1
+  },
+  {
+   "bout": "Pavel Andrusca vs Mehemmedeli Osmanli",
+   "winner": "Pavel Andrusca",
+   "method": "DEC",
+   "confidence": 0.58,
+   "why": "The model can't price Osmanli. Andrusca is unbeaten and outpointed Nathaniel Wood; Osmanli is a 22-year-old submission grappler, and Andrusca should keep it standing and win on the cards."
+  },
+  {
+   "bout": "Marco Tulio vs Park Jun-yong",
+   "winner": "Park Jun-yong",
+   "method": "DEC",
+   "confidence": 0.5,
+   "why": "Model pick (Park 55%) against the market (Tulio 62%); Park's experience and pace over three rounds against Tulio's early power. A coin flip."
+  },
+  {
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "winner": "Anvarbek Daniyalbekov",
+   "method": "KO/TKO",
+   "confidence": 0.7,
+   "why": "Method override (the model has a decision). Daniyalbekov has twelve knockouts in 14 wins, six in R1; Bryczek, at 36, was stopped twice in his career, both in R1. If it ends, it ends early.",
+   "round": 1
+  }
+ ]
+}

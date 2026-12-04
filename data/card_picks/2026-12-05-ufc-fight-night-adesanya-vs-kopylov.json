@@ -1,0 +1,812 @@
+{
+ "event": "UFC Fight Night: Adesanya vs. Kopylov",
+ "date": "2026-12-05",
+ "results_url": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Adesanya_vs._Kopylov",
+ "locks_at": "2026-12-05T13:00:00+00:00",
+ "locked_at": "2026-12-04T17:06:49+00:00",
+ "note": "A card reshaped in fight week: Kopylov replaces Magomedov in the main event on about three days' notice. Everyone made weight. One winner override (Adesanya, for the late notice in a five-rounder) and one method override (Daniyalbekov by knockout). Most finish picks are R1, because these fighters' finishes come early; Tuchalov in R2 because Cutelaba fades after the first.",
+ "dec_cal": [
+  0.426126,
+  0.678813,
+  -0.339195
+ ],
+ "method_adjust": {
+  "KO/TKO": 1.177,
+  "SUB": 1.0,
+  "DEC": 1.0
+ },
+ "rounds_picked": true,
+ "bouts": [
+  {
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "a": "Israel Adesanya",
+   "b": "Roman Kopylov",
+   "segment": "Main card",
+   "weight_class": "Middleweight",
+   "rounds": 5,
+   "title": false,
+   "pick": {
+    "winner": "Israel Adesanya",
+    "side": "a",
+    "method": "DEC",
+    "round": 5,
+    "confidence": 0.53,
+    "why": "Override of the model (Kopylov by KO). Kopylov took this on about three days' notice for his first five-rounder, and the market (62% Adesanya) and the read lean on that; Adesanya, though stopped in his last three losses, has the camp and the 25-minute experience. If he wins it's most likely on range over five rounds as Kopylov tires, so a decision."
+   },
+   "model": {
+    "p_a": 0.3371,
+    "winner": "Roman Kopylov",
+    "method": "KO/TKO",
+    "p_win": 0.6629,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.0451,
+      "SUB": 0.0218,
+      "DEC": 0.2702
+     },
+     "b": {
+      "KO/TKO": 0.5126,
+      "SUB": 0.0164,
+      "DEC": 0.134
+     }
+    },
+    "round": 2,
+    "p_exact": 0.164,
+    "round_chances": {
+     "KO/TKO": [
+      0.293,
+      0.32,
+      0.17,
+      0.127,
+      0.089
+     ],
+     "SUB": [
+      0.224,
+      0.296,
+      0.221,
+      0.173,
+      0.085
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      2,
+      5,
+      4,
+      2,
+      0
+     ],
+     "losses": [
+      0,
+      2,
+      0,
+      1,
+      1
+     ]
+    }
+   },
+   "market_p_a": 0.6219
+  },
+  {
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "a": "Ian Machado Garry",
+   "b": "Yaroslav Amosov",
+   "segment": "Main card",
+   "weight_class": "Welterweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Yaroslav Amosov",
+    "side": "b",
+    "method": "DEC",
+    "round": 3,
+    "confidence": 0.5,
+    "why": "Following the model (Amosov 52%) against the market (Garry 60%); Amosov's wrestling and control over three rounds, and he has never been stopped. A coin flip; Riggs (Uncrowned) also has Amosov."
+   },
+   "model": {
+    "p_a": 0.4796,
+    "winner": "Yaroslav Amosov",
+    "method": "DEC",
+    "p_win": 0.5204,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.1588,
+      "SUB": 0.0202,
+      "DEC": 0.3006
+     },
+     "b": {
+      "KO/TKO": 0.0471,
+      "SUB": 0.1592,
+      "DEC": 0.3141
+     }
+    },
+    "round": 3,
+    "p_exact": 0.3141,
+    "round_chances": {
+     "KO/TKO": [
+      0.593,
+      0.294,
+      0.113
+     ],
+     "SUB": [
+      0.559,
+      0.312,
+      0.129
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      15,
+      6,
+      1
+     ],
+     "losses": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.5998
+  },
+  {
+   "bout": "Luke Riley vs Gabriel Santos",
+   "a": "Luke Riley",
+   "b": "Gabriel Santos",
+   "segment": "Main card",
+   "weight_class": "Featherweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Luke Riley",
+    "side": "a",
+    "method": "KO/TKO",
+    "round": 1,
+    "confidence": 0.6,
+    "why": "Riley finishes early (five of his ten finishes in R1) and Santos is off a 22-month layoff; the rust shows early, so R1."
+   },
+   "model": {
+    "p_a": 0.6482,
+    "winner": "Luke Riley",
+    "method": "KO/TKO",
+    "p_win": 0.6482,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.4104,
+      "SUB": 0.0159,
+      "DEC": 0.2219
+     },
+     "b": {
+      "KO/TKO": 0.0557,
+      "SUB": 0.0608,
+      "DEC": 0.2353
+     }
+    },
+    "round": 1,
+    "p_exact": 0.2192,
+    "round_chances": {
+     "KO/TKO": [
+      0.534,
+      0.332,
+      0.135
+     ],
+     "SUB": [
+      0.493,
+      0.352,
+      0.154
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      5,
+      4,
+      1
+     ],
+     "losses": [
+      1,
+      1,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.5339
+  },
+  {
+   "bout": "Levan Chokheli vs Islam Dulatov",
+   "a": "Levan Chokheli",
+   "b": "Islam Dulatov",
+   "segment": "Main card",
+   "weight_class": "Welterweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Islam Dulatov",
+    "side": "b",
+    "method": "KO/TKO",
+    "round": 1,
+    "confidence": 0.6,
+    "why": "Dulatov has 11 of 12 finishes in R1, and Chokheli's two stoppage losses both came in R1."
+   },
+   "model": {
+    "p_a": 0.3957,
+    "winner": "Islam Dulatov",
+    "method": "KO/TKO",
+    "p_win": 0.6043,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.1932,
+      "SUB": 0.0128,
+      "DEC": 0.1897
+     },
+     "b": {
+      "KO/TKO": 0.4166,
+      "SUB": 0.0786,
+      "DEC": 0.1091
+     }
+    },
+    "round": 1,
+    "p_exact": 0.2679,
+    "round_chances": {
+     "KO/TKO": [
+      0.643,
+      0.245,
+      0.111
+     ],
+     "SUB": [
+      0.605,
+      0.265,
+      0.13
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      11,
+      1,
+      0
+     ],
+     "losses": [
+      2,
+      0,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.3932
+  },
+  {
+   "bout": "Mairon Santos vs Akbar Abdullaev",
+   "a": "Mairon Santos",
+   "b": "Akbar Abdullaev",
+   "segment": "Main card",
+   "weight_class": "Lightweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Akbar Abdullaev",
+    "side": "b",
+    "method": "KO/TKO",
+    "round": 1,
+    "confidence": 0.68,
+    "why": "Abdullaev's ten R1 finishes in 13; Santos has only been stopped once (R3), so it's a risk, but Abdullaev's knockouts come early or not at all."
+   },
+   "model": {
+    "p_a": 0.3686,
+    "winner": "Akbar Abdullaev",
+    "method": "KO/TKO",
+    "p_win": 0.6314,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.1179,
+      "SUB": 0.015,
+      "DEC": 0.2357
+     },
+     "b": {
+      "KO/TKO": 0.4789,
+      "SUB": 0.0389,
+      "DEC": 0.1137
+     }
+    },
+    "round": 1,
+    "p_exact": 0.2816,
+    "round_chances": {
+     "KO/TKO": [
+      0.588,
+      0.245,
+      0.167
+     ],
+     "SUB": [
+      0.549,
+      0.265,
+      0.186
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      10,
+      1,
+      2
+     ],
+     "losses": [
+      0,
+      0,
+      1
+     ]
+    }
+   },
+   "market_p_a": 0.2644
+  },
+  {
+   "bout": "Magomed Tuchalov vs Ion Cuțelaba",
+   "a": "Magomed Tuchalov",
+   "b": "Ion Cuțelaba",
+   "segment": "Main card",
+   "weight_class": "Light Heavyweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Magomed Tuchalov",
+    "side": "a",
+    "method": "KO/TKO",
+    "round": 2,
+    "confidence": 0.6,
+    "why": "Cutelaba is dangerous in R1 and fades after it (finished in R1, R2 and R3 before); Tuchalov weathers the opening burst and finishes him tired in R2."
+   },
+   "model": {
+    "p_a": 0.5779,
+    "winner": "Magomed Tuchalov",
+    "method": "KO/TKO",
+    "p_win": 0.5779,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.2617,
+      "SUB": 0.1252,
+      "DEC": 0.191
+     },
+     "b": {
+      "KO/TKO": 0.0895,
+      "SUB": 0.0999,
+      "DEC": 0.2326
+     }
+    },
+    "round": 1,
+    "p_exact": 0.1418,
+    "round_chances": {
+     "KO/TKO": [
+      0.542,
+      0.325,
+      0.132
+     ],
+     "SUB": [
+      0.503,
+      0.346,
+      0.151
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      3,
+      2,
+      0
+     ],
+     "losses": [
+      4,
+      3,
+      1
+     ]
+    }
+   },
+   "market_p_a": 0.6219
+  },
+  {
+   "bout": "Uran Satybaldiev vs Ivan Gnizditskiy",
+   "a": "Uran Satybaldiev",
+   "b": "Ivan Gnizditskiy",
+   "segment": "Preliminary card",
+   "weight_class": "Light Heavyweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Uran Satybaldiev",
+    "side": "a",
+    "method": "DEC",
+    "round": 3,
+    "confidence": 0.55,
+    "why": "The model and market both favour Satybaldiev; Gnizditskiy is all finishes but thinly recorded, and Satybaldiev has never been stopped, so over three rounds."
+   },
+   "model": {
+    "p_a": 0.6404,
+    "winner": "Uran Satybaldiev",
+    "method": "DEC",
+    "p_win": 0.6404,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.1823,
+      "SUB": 0.1762,
+      "DEC": 0.2819
+     },
+     "b": {
+      "KO/TKO": 0.167,
+      "SUB": 0.0327,
+      "DEC": 0.1599
+     }
+    },
+    "round": 3,
+    "p_exact": 0.2819,
+    "round_chances": {
+     "KO/TKO": [
+      0.538,
+      0.31,
+      0.153
+     ],
+     "SUB": [
+      0.492,
+      0.333,
+      0.174
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      3,
+      2,
+      1
+     ],
+     "losses": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.5699
+  },
+  {
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "a": "Abdul Hussein",
+   "b": "Hecher Sosa",
+   "segment": "Preliminary card",
+   "weight_class": "Bantamweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Abdul Hussein",
+    "side": "a",
+    "method": "SUB",
+    "round": 1,
+    "confidence": 0.55,
+    "why": "Model pick; Hussein has 11 finishes in R1 and a grappling-heavy game. Riggs picks Sosa, so a low confidence."
+   },
+   "model": {
+    "p_a": 0.5296,
+    "winner": "Abdul Hussein",
+    "method": "SUB",
+    "p_win": 0.5296,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.2036,
+      "SUB": 0.2294,
+      "DEC": 0.0966
+     },
+     "b": {
+      "KO/TKO": 0.1218,
+      "SUB": 0.0419,
+      "DEC": 0.3067
+     }
+    },
+    "round": 1,
+    "p_exact": 0.1296,
+    "round_chances": {
+     "KO/TKO": [
+      0.603,
+      0.272,
+      0.125
+     ],
+     "SUB": [
+      0.565,
+      0.291,
+      0.143
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      11,
+      3,
+      1
+     ],
+     "losses": [
+      1,
+      0,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.6219
+  },
+  {
+   "bout": "Mateusz Rębecki vs Elves Brener",
+   "a": "Mateusz Rębecki",
+   "b": "Elves Brener",
+   "segment": "Preliminary card",
+   "weight_class": "Lightweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Mateusz Rębecki",
+    "side": "a",
+    "method": "DEC",
+    "round": 3,
+    "confidence": 0.57,
+    "why": "Rebecki's pressure over three rounds; Brener's danger is early submissions, and Rebecki has only been finished once."
+   },
+   "model": {
+    "p_a": 0.6122,
+    "winner": "Mateusz Rębecki",
+    "method": "DEC",
+    "p_win": 0.6122,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.2539,
+      "SUB": 0.0324,
+      "DEC": 0.3259
+     },
+     "b": {
+      "KO/TKO": 0.1283,
+      "SUB": 0.0845,
+      "DEC": 0.1749
+     }
+    },
+    "round": 3,
+    "p_exact": 0.3259,
+    "round_chances": {
+     "KO/TKO": [
+      0.574,
+      0.25,
+      0.176
+     ],
+     "SUB": [
+      0.538,
+      0.269,
+      0.193
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      11,
+      2,
+      3
+     ],
+     "losses": [
+      0,
+      0,
+      1
+     ]
+    }
+   },
+   "market_p_a": 0.5467
+  },
+  {
+   "bout": "Modestino Rodrigues vs Matthieu Letho Duclos",
+   "a": "Modestino Rodrigues",
+   "b": "Matthieu Letho Duclos",
+   "segment": "Preliminary card",
+   "weight_class": "Middleweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Matthieu Letho Duclos",
+    "side": "b",
+    "method": "KO/TKO",
+    "round": 1,
+    "confidence": 0.56,
+    "why": "Duclos finishes early (five of nine in R1) and Rodrigues's one stoppage loss came in R1."
+   },
+   "model": {
+    "p_a": 0.3728,
+    "winner": "Matthieu Letho Duclos",
+    "method": "KO/TKO",
+    "p_win": 0.6272,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.3072,
+      "SUB": 0.007,
+      "DEC": 0.0585
+     },
+     "b": {
+      "KO/TKO": 0.4491,
+      "SUB": 0.0092,
+      "DEC": 0.169
+     }
+    },
+    "round": 1,
+    "p_exact": 0.2493,
+    "round_chances": {
+     "KO/TKO": [
+      0.555,
+      0.325,
+      0.12
+     ],
+     "SUB": [
+      0.513,
+      0.346,
+      0.14
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      5,
+      4,
+      0
+     ],
+     "losses": [
+      1,
+      0,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.463
+  },
+  {
+   "bout": "Bruno Gustavo da Silva vs Jafel Filho",
+   "a": "Bruno Gustavo da Silva",
+   "b": "Jafel Filho",
+   "segment": "Preliminary card",
+   "weight_class": "Flyweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Jafel Filho",
+    "side": "b",
+    "method": "SUB",
+    "round": 1,
+    "confidence": 0.58,
+    "why": "The model can't price Silva (merged records). Filho is a back-taker with eight of eleven submissions in R1, and Silva was submitted in R1 by Chairez in June."
+   },
+   "model": null,
+   "market_p_a": 0.4417
+  },
+  {
+   "bout": "Pavel Andrusca vs Mehemmedeli Osmanli",
+   "a": "Pavel Andrusca",
+   "b": "Mehemmedeli Osmanli",
+   "segment": "Preliminary card",
+   "weight_class": "Bantamweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Pavel Andrusca",
+    "side": "a",
+    "method": "DEC",
+    "round": 3,
+    "confidence": 0.58,
+    "why": "The model can't price Osmanli. Andrusca is unbeaten and outpointed Nathaniel Wood; Osmanli is a 22-year-old submission grappler, and Andrusca should keep it standing and win on the cards."
+   },
+   "model": null,
+   "market_p_a": null
+  },
+  {
+   "bout": "Marco Tulio vs Park Jun-yong",
+   "a": "Marco Tulio",
+   "b": "Park Jun-yong",
+   "segment": "Preliminary card",
+   "weight_class": "Middleweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Park Jun-yong",
+    "side": "b",
+    "method": "DEC",
+    "round": 3,
+    "confidence": 0.5,
+    "why": "Model pick (Park 55%) against the market (Tulio 62%); Park's experience and pace over three rounds against Tulio's early power. A coin flip."
+   },
+   "model": {
+    "p_a": 0.4489,
+    "winner": "Park Jun-yong",
+    "method": "DEC",
+    "p_win": 0.5511,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.2397,
+      "SUB": 0.0149,
+      "DEC": 0.1942
+     },
+     "b": {
+      "KO/TKO": 0.1068,
+      "SUB": 0.059,
+      "DEC": 0.3853
+     }
+    },
+    "round": 3,
+    "p_exact": 0.3853,
+    "round_chances": {
+     "KO/TKO": [
+      0.523,
+      0.344,
+      0.132
+     ],
+     "SUB": [
+      0.484,
+      0.365,
+      0.151
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      6,
+      4,
+      1
+     ],
+     "losses": [
+      0,
+      2,
+      0
+     ]
+    }
+   },
+   "market_p_a": null
+  },
+  {
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "a": "Anvarbek Daniyalbekov",
+   "b": "Robert Bryczek",
+   "segment": "Preliminary card",
+   "weight_class": "Middleweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Anvarbek Daniyalbekov",
+    "side": "a",
+    "method": "KO/TKO",
+    "round": 1,
+    "confidence": 0.7,
+    "why": "Method override (the model has a decision). Daniyalbekov has twelve knockouts in 14 wins, six in R1; Bryczek, at 36, was stopped twice in his career, both in R1. If it ends, it ends early."
+   },
+   "model": {
+    "p_a": 0.7156,
+    "winner": "Anvarbek Daniyalbekov",
+    "method": "DEC",
+    "p_win": 0.7156,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.2951,
+      "SUB": 0.0147,
+      "DEC": 0.4058
+     },
+     "b": {
+      "KO/TKO": 0.1489,
+      "SUB": 0.0159,
+      "DEC": 0.1196
+     }
+    },
+    "round": 3,
+    "p_exact": 0.4058,
+    "round_chances": {
+     "KO/TKO": [
+      0.551,
+      0.301,
+      0.148
+     ],
+     "SUB": [
+      0.512,
+      0.321,
+      0.167
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      6,
+      4,
+      2
+     ],
+     "losses": [
+      2,
+      0,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.7136
+  }
+ ],
+ "graded": false
+}
