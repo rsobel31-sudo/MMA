@@ -1,22 +1,25 @@
 {
- "checked": "2026-12-04T11:54:18+00:00",
- "ok": true,
- "failed": [],
+ "checked": "2026-12-04T17:00:57+00:00",
+ "ok": false,
+ "failed": [
+  "News: Cageside Press",
+  "Search: Cageside Press"
+ ],
  "sources": [
   {
    "source": "Sherdog fighter pages",
    "used_by": "fight records, prospects, refresh",
    "ok": true,
    "detail": "18 bouts on a known fighter page",
-   "seconds": 0.7,
+   "seconds": 1.3,
    "last_ok": "2026-12-04"
   },
   {
    "source": "Sherdog event listings",
    "used_by": "prospect fights this week",
    "ok": true,
-   "detail": "257 upcoming events listed",
-   "seconds": 1.8,
+   "detail": "258 upcoming events listed",
+   "seconds": 2.4,
    "last_ok": "2026-12-04"
   },
   {
@@ -24,7 +27,7 @@
    "used_by": "weekly refresh",
    "ok": true,
    "detail": "5 UFC events in the last 45 days",
-   "seconds": 1.4,
+   "seconds": 1.6,
    "last_ok": "2026-12-04"
   },
   {
@@ -40,7 +43,7 @@
    "used_by": "ratings, prospects",
    "ok": true,
    "detail": "18 bouts with ratings",
-   "seconds": 1.7,
+   "seconds": 1.6,
    "last_ok": "2026-12-04"
   },
   {
@@ -48,7 +51,7 @@
    "used_by": "betting sheet (FanDuel)",
    "ok": true,
    "detail": "15 events; UFC Saudi Arabia: 14 bouts, 14 with FanDuel moneylines",
-   "seconds": 2.5,
+   "seconds": 2.4,
    "last_ok": "2026-12-04"
   },
   {
@@ -56,7 +59,7 @@
    "used_by": "closing lines, signings",
    "ok": true,
    "detail": "17 bouts with lines",
-   "seconds": 2.7,
+   "seconds": 3.0,
    "last_ok": "2026-12-04"
   },
   {
@@ -64,7 +67,7 @@
    "used_by": "upcoming cards, results",
    "ok": true,
    "detail": "9 scheduled UFC events",
-   "seconds": 0.7,
+   "seconds": 0.8,
    "last_ok": "2026-12-04"
   },
   {
@@ -104,7 +107,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "50 items, 50 from the last 14 days",
-   "seconds": 0.3,
+   "seconds": 0.2,
    "last_ok": "2026-12-04"
   },
   {
@@ -118,9 +121,9 @@
   {
    "source": "News: Cageside Press",
    "used_by": "scouting",
-   "ok": true,
-   "detail": "10 items, 10 from the last 14 days",
-   "seconds": 1.0,
+   "ok": false,
+   "detail": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+   "seconds": 24.5,
    "last_ok": "2026-12-04"
   },
   {
@@ -128,7 +131,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "10 items, 10 from the last 14 days",
-   "seconds": 0.4,
+   "seconds": 0.7,
    "last_ok": "2026-12-04"
   },
   {
@@ -136,7 +139,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "25 items, 25 from the last 14 days",
-   "seconds": 1.7,
+   "seconds": 1.9,
    "last_ok": "2026-12-04"
   },
   {
@@ -144,7 +147,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "50 items, 26 from the last 14 days",
-   "seconds": 1.2,
+   "seconds": 1.5,
    "last_ok": "2026-12-04"
   },
   {
@@ -152,7 +155,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "10 items, 10 from the last 14 days",
-   "seconds": 1.8,
+   "seconds": 1.6,
    "last_ok": "2026-12-04"
   },
   {
@@ -160,23 +163,23 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "22 items, 8 from the last 14 days",
-   "seconds": 0.2,
+   "seconds": 0.3,
    "last_ok": "2026-12-04"
   },
   {
    "source": "News: Yahoo Sports",
    "used_by": "scouting",
    "ok": true,
-   "detail": "33 items, 33 from the last 14 days",
+   "detail": "28 items, 28 from the last 14 days",
    "seconds": 0.4,
    "last_ok": "2026-12-04"
   },
   {
    "source": "Search: Cageside Press",
    "used_by": "scouting",
-   "ok": true,
-   "detail": "20 search results",
-   "seconds": 6.4,
+   "ok": false,
+   "detail": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+   "seconds": 10.2,
    "last_ok": "2026-12-04"
   },
   {
@@ -184,7 +187,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "20 search results",
-   "seconds": 3.8,
+   "seconds": 3.9,
    "last_ok": "2026-12-04"
   },
   {
@@ -192,7 +195,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "20 search results",
-   "seconds": 4.6,
+   "seconds": 3.8,
    "last_ok": "2026-12-04"
   }
  ]
