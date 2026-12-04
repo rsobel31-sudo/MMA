@@ -1,0 +1,3726 @@
+{
+ "event": "UFC Fight Night: Adesanya vs. Kopylov",
+ "date": "2026-12-05",
+ "locks_at": "2026-12-05T13:00:00+00:00",
+ "fetched_at": "2026-12-04T17:04:19+00:00",
+ "book": "FanDuel",
+ "odds_url": "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453",
+ "results_url": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Adesanya_vs._Kopylov",
+ "bouts": [
+  {
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "a": "Israel Adesanya",
+   "b": "Roman Kopylov",
+   "rounds": 5,
+   "title": false
+  },
+  {
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "a": "Ian Machado Garry",
+   "b": "Yaroslav Amosov",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Gabriel Santos vs Luke Riley",
+   "a": "Gabriel Santos",
+   "b": "Luke Riley",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "a": "Islam Dulatov",
+   "b": "Levan Chokheli",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "a": "Akbar Abdullaev",
+   "b": "Mairon Santos",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "a": "Ion Cutelaba",
+   "b": "Magomed Tuchalov",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "a": "Ivan Gnizditskiy",
+   "b": "Uran Satybaldiev",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "a": "Abdul Hussein",
+   "b": "Hecher Sosa",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "a": "Elves Brener",
+   "b": "Mateusz Rebecki",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "a": "Matthieu Duclos",
+   "b": "Modestino Rodrigues",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Bruno Silva vs Jafel Filho",
+   "a": "Bruno Silva",
+   "b": "Jafel Filho",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Mahammadali Osmanli vs Pavel Andrusca",
+   "a": "Mahammadali Osmanli",
+   "b": "Pavel Andrusca",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Junyong Park vs Marco Tulio",
+   "a": "Junyong Park",
+   "b": "Marco Tulio",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "a": "Anvarbek Daniyalbekov",
+   "b": "Robert Bryczek",
+   "rounds": 3,
+   "title": false
+  }
+ ],
+ "markets": [
+  {
+   "id": "46054:ml:a",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Israel Adesanya to win",
+   "odds": -188,
+   "p_fanduel": 0.6219
+  },
+  {
+   "id": "46054:ml:b",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Roman Kopylov to win",
+   "odds": 152,
+   "p_fanduel": 0.3781
+  },
+  {
+   "id": "46054:distance:False",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -156,
+   "p_fanduel": 0.575
+  },
+  {
+   "id": "46054:distance:True",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 122,
+   "p_fanduel": 0.425
+  },
+  {
+   "id": "46054:ends_round:1",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 340,
+   "p_fanduel": 0.2029
+  },
+  {
+   "id": "46054:ends_round:2",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 500,
+   "p_fanduel": 0.1488
+  },
+  {
+   "id": "46054:ends_round:3",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 750,
+   "p_fanduel": 0.105
+  },
+  {
+   "id": "46054:ends_round:4",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "ends_round",
+    4
+   ],
+   "selection": "Fight ends in round 4",
+   "odds": 1000,
+   "p_fanduel": 0.0812
+  },
+  {
+   "id": "46054:ends_round:5",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "ends_round",
+    5
+   ],
+   "selection": "Fight ends in round 5",
+   "odds": 1200,
+   "p_fanduel": 0.0687
+  },
+  {
+   "id": "46054:method:a:DEC",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Israel Adesanya by decision",
+   "odds": 180,
+   "p_fanduel": 0.3147
+  },
+  {
+   "id": "46054:method:a:KO/TKO",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Israel Adesanya by KO/TKO",
+   "odds": 230,
+   "p_fanduel": 0.267
+  },
+  {
+   "id": "46054:method:a:SUB",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Israel Adesanya by submission",
+   "odds": 2700,
+   "p_fanduel": 0.0315
+  },
+  {
+   "id": "46054:method:b:DEC",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Roman Kopylov by decision",
+   "odds": 750,
+   "p_fanduel": 0.1037
+  },
+  {
+   "id": "46054:method:b:KO/TKO",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Roman Kopylov by KO/TKO",
+   "odds": 260,
+   "p_fanduel": 0.2448
+  },
+  {
+   "id": "46054:method:b:SUB",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Roman Kopylov by submission",
+   "odds": 2200,
+   "p_fanduel": 0.0383
+  },
+  {
+   "id": "46054:starts_round:2:False",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 360,
+   "p_fanduel": 0.2044
+  },
+  {
+   "id": "46054:starts_round:2:True",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -550,
+   "p_fanduel": 0.7956
+  },
+  {
+   "id": "46054:starts_round:3:False",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 178,
+   "p_fanduel": 0.339
+  },
+  {
+   "id": "46054:starts_round:3:True",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -235,
+   "p_fanduel": 0.661
+  },
+  {
+   "id": "46054:starts_round:4:False",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "starts_round",
+    4,
+    false
+   ],
+   "selection": "Fight does not start round 4",
+   "odds": 116,
+   "p_fanduel": 0.4369
+  },
+  {
+   "id": "46054:starts_round:4:True",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "starts_round",
+    4,
+    true
+   ],
+   "selection": "Fight starts round 4",
+   "odds": -148,
+   "p_fanduel": 0.5631
+  },
+  {
+   "id": "46054:starts_round:5:False",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "starts_round",
+    5,
+    false
+   ],
+   "selection": "Fight does not start round 5",
+   "odds": -118,
+   "p_fanduel": 0.5104
+  },
+  {
+   "id": "46054:starts_round:5:True",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "starts_round",
+    5,
+    true
+   ],
+   "selection": "Fight starts round 5",
+   "odds": -108,
+   "p_fanduel": 0.4896
+  },
+  {
+   "id": "46054:win_round:a:1",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Israel Adesanya in round 1",
+   "odds": 700,
+   "p_fanduel": 0.1116
+  },
+  {
+   "id": "46054:win_round:a:2",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Israel Adesanya in round 2",
+   "odds": 1100,
+   "p_fanduel": 0.0744
+  },
+  {
+   "id": "46054:win_round:a:3",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Israel Adesanya in round 3",
+   "odds": 1400,
+   "p_fanduel": 0.0595
+  },
+  {
+   "id": "46054:win_round:a:4",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "win_round",
+    "a",
+    4
+   ],
+   "selection": "Israel Adesanya in round 4",
+   "odds": 1900,
+   "p_fanduel": 0.0446
+  },
+  {
+   "id": "46054:win_round:a:5",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "win_round",
+    "a",
+    5
+   ],
+   "selection": "Israel Adesanya in round 5",
+   "odds": 2200,
+   "p_fanduel": 0.0388
+  },
+  {
+   "id": "46054:win_round:b:1",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Roman Kopylov in round 1",
+   "odds": 800,
+   "p_fanduel": 0.0992
+  },
+  {
+   "id": "46054:win_round:b:2",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Roman Kopylov in round 2",
+   "odds": 1100,
+   "p_fanduel": 0.0744
+  },
+  {
+   "id": "46054:win_round:b:3",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Roman Kopylov in round 3",
+   "odds": 1600,
+   "p_fanduel": 0.0525
+  },
+  {
+   "id": "46054:win_round:b:4",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "win_round",
+    "b",
+    4
+   ],
+   "selection": "Roman Kopylov in round 4",
+   "odds": 1900,
+   "p_fanduel": 0.0446
+  },
+  {
+   "id": "46054:win_round:b:5",
+   "bout": "Israel Adesanya vs Roman Kopylov",
+   "market": [
+    "win_round",
+    "b",
+    5
+   ],
+   "selection": "Roman Kopylov in round 5",
+   "odds": 2200,
+   "p_fanduel": 0.0388
+  },
+  {
+   "id": "45678:ml:a",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Ian Machado Garry to win",
+   "odds": -170,
+   "p_fanduel": 0.5998
+  },
+  {
+   "id": "45678:ml:b",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Yaroslav Amosov to win",
+   "odds": 138,
+   "p_fanduel": 0.4002
+  },
+  {
+   "id": "45678:distance:False",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": 146,
+   "p_fanduel": 0.3838
+  },
+  {
+   "id": "45678:distance:True",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": -188,
+   "p_fanduel": 0.6162
+  },
+  {
+   "id": "45678:ends_round:1",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 700,
+   "p_fanduel": 0.1116
+  },
+  {
+   "id": "45678:ends_round:2",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 900,
+   "p_fanduel": 0.0893
+  },
+  {
+   "id": "45678:ends_round:3",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 1000,
+   "p_fanduel": 0.0812
+  },
+  {
+   "id": "45678:method:a:DEC",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Ian Machado Garry by decision",
+   "odds": 135,
+   "p_fanduel": 0.3689
+  },
+  {
+   "id": "45678:method:a:KO/TKO",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Ian Machado Garry by KO/TKO",
+   "odds": 400,
+   "p_fanduel": 0.1734
+  },
+  {
+   "id": "45678:method:a:SUB",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Ian Machado Garry by submission",
+   "odds": 1800,
+   "p_fanduel": 0.0456
+  },
+  {
+   "id": "45678:method:b:DEC",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Yaroslav Amosov by decision",
+   "odds": 300,
+   "p_fanduel": 0.2167
+  },
+  {
+   "id": "45678:method:b:KO/TKO",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Yaroslav Amosov by KO/TKO",
+   "odds": 1300,
+   "p_fanduel": 0.0619
+  },
+  {
+   "id": "45678:method:b:SUB",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Yaroslav Amosov by submission",
+   "odds": 550,
+   "p_fanduel": 0.1334
+  },
+  {
+   "id": "45678:starts_round:2:False",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 720,
+   "p_fanduel": 0.1158
+  },
+  {
+   "id": "45678:starts_round:2:True",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -1350,
+   "p_fanduel": 0.8842
+  },
+  {
+   "id": "45678:starts_round:3:False",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 380,
+   "p_fanduel": 0.1955
+  },
+  {
+   "id": "45678:starts_round:3:True",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -600,
+   "p_fanduel": 0.8045
+  },
+  {
+   "id": "45678:win_round:a:1",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Ian Machado Garry in round 1",
+   "odds": 1300,
+   "p_fanduel": 0.0638
+  },
+  {
+   "id": "45678:win_round:a:2",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Ian Machado Garry in round 2",
+   "odds": 1600,
+   "p_fanduel": 0.0525
+  },
+  {
+   "id": "45678:win_round:a:3",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Ian Machado Garry in round 3",
+   "odds": 1800,
+   "p_fanduel": 0.047
+  },
+  {
+   "id": "45678:win_round:b:1",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Yaroslav Amosov in round 1",
+   "odds": 1600,
+   "p_fanduel": 0.0525
+  },
+  {
+   "id": "45678:win_round:b:2",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Yaroslav Amosov in round 2",
+   "odds": 1900,
+   "p_fanduel": 0.0446
+  },
+  {
+   "id": "45678:win_round:b:3",
+   "bout": "Ian Machado Garry vs Yaroslav Amosov",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Yaroslav Amosov in round 3",
+   "odds": 2000,
+   "p_fanduel": 0.0425
+  },
+  {
+   "id": "45873:ml:a",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Gabriel Santos to win",
+   "odds": 104,
+   "p_fanduel": 0.4661
+  },
+  {
+   "id": "45873:ml:b",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Luke Riley to win",
+   "odds": -128,
+   "p_fanduel": 0.5339
+  },
+  {
+   "id": "45873:distance:False",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -174,
+   "p_fanduel": 0.5998
+  },
+  {
+   "id": "45873:distance:True",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 136,
+   "p_fanduel": 0.4002
+  },
+  {
+   "id": "45873:ends_round:1",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 220,
+   "p_fanduel": 0.279
+  },
+  {
+   "id": "45873:ends_round:2",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 340,
+   "p_fanduel": 0.2029
+  },
+  {
+   "id": "45873:ends_round:3",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 600,
+   "p_fanduel": 0.1276
+  },
+  {
+   "id": "45873:method:a:DEC",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Gabriel Santos by decision",
+   "odds": 370,
+   "p_fanduel": 0.1835
+  },
+  {
+   "id": "45873:method:a:KO/TKO",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Gabriel Santos by KO/TKO",
+   "odds": 500,
+   "p_fanduel": 0.1437
+  },
+  {
+   "id": "45873:method:a:SUB",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Gabriel Santos by submission",
+   "odds": 500,
+   "p_fanduel": 0.1437
+  },
+  {
+   "id": "45873:method:b:DEC",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Luke Riley by decision",
+   "odds": 330,
+   "p_fanduel": 0.2005
+  },
+  {
+   "id": "45873:method:b:KO/TKO",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Luke Riley by KO/TKO",
+   "odds": 200,
+   "p_fanduel": 0.2875
+  },
+  {
+   "id": "45873:method:b:SUB",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Luke Riley by submission",
+   "odds": 2000,
+   "p_fanduel": 0.0411
+  },
+  {
+   "id": "45873:starts_round:2:False",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 240,
+   "p_fanduel": 0.2771
+  },
+  {
+   "id": "45873:starts_round:2:True",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -330,
+   "p_fanduel": 0.7229
+  },
+  {
+   "id": "45873:starts_round:3:False",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -102,
+   "p_fanduel": 0.4753
+  },
+  {
+   "id": "45873:starts_round:3:True",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -126,
+   "p_fanduel": 0.5247
+  },
+  {
+   "id": "45873:win_round:a:1",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Gabriel Santos in round 1",
+   "odds": 550,
+   "p_fanduel": 0.1374
+  },
+  {
+   "id": "45873:win_round:a:2",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Gabriel Santos in round 2",
+   "odds": 900,
+   "p_fanduel": 0.0893
+  },
+  {
+   "id": "45873:win_round:a:3",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Gabriel Santos in round 3",
+   "odds": 1300,
+   "p_fanduel": 0.0638
+  },
+  {
+   "id": "45873:win_round:b:1",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Luke Riley in round 1",
+   "odds": 500,
+   "p_fanduel": 0.1488
+  },
+  {
+   "id": "45873:win_round:b:2",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Luke Riley in round 2",
+   "odds": 650,
+   "p_fanduel": 0.119
+  },
+  {
+   "id": "45873:win_round:b:3",
+   "bout": "Gabriel Santos vs Luke Riley",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Luke Riley in round 3",
+   "odds": 1100,
+   "p_fanduel": 0.0744
+  },
+  {
+   "id": "45872:ml:a",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Islam Dulatov to win",
+   "odds": -176,
+   "p_fanduel": 0.6068
+  },
+  {
+   "id": "45872:ml:b",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Levan Chokheli to win",
+   "odds": 142,
+   "p_fanduel": 0.3932
+  },
+  {
+   "id": "45872:distance:False",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -530,
+   "p_fanduel": 0.7947
+  },
+  {
+   "id": "45872:distance:True",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 360,
+   "p_fanduel": 0.2053
+  },
+  {
+   "id": "45872:ends_round:1",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": -140,
+   "p_fanduel": 0.5208
+  },
+  {
+   "id": "45872:ends_round:2",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 390,
+   "p_fanduel": 0.1822
+  },
+  {
+   "id": "45872:ends_round:3",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 750,
+   "p_fanduel": 0.105
+  },
+  {
+   "id": "45872:method:a:DEC",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Islam Dulatov by decision",
+   "odds": 700,
+   "p_fanduel": 0.1086
+  },
+  {
+   "id": "45872:method:a:KO/TKO",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Islam Dulatov by KO/TKO",
+   "odds": 115,
+   "p_fanduel": 0.404
+  },
+  {
+   "id": "45872:method:a:SUB",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Islam Dulatov by submission",
+   "odds": 900,
+   "p_fanduel": 0.0869
+  },
+  {
+   "id": "45872:method:b:DEC",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Levan Chokheli by decision",
+   "odds": 850,
+   "p_fanduel": 0.0914
+  },
+  {
+   "id": "45872:method:b:KO/TKO",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Levan Chokheli by KO/TKO",
+   "odds": 220,
+   "p_fanduel": 0.2714
+  },
+  {
+   "id": "45872:method:b:SUB",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Levan Chokheli by submission",
+   "odds": 2200,
+   "p_fanduel": 0.0378
+  },
+  {
+   "id": "45872:starts_round:2:False",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": -126,
+   "p_fanduel": 0.5247
+  },
+  {
+   "id": "45872:starts_round:2:True",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -102,
+   "p_fanduel": 0.4753
+  },
+  {
+   "id": "45872:starts_round:3:False",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -290,
+   "p_fanduel": 0.7008
+  },
+  {
+   "id": "45872:starts_round:3:True",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": 215,
+   "p_fanduel": 0.2992
+  },
+  {
+   "id": "45872:win_round:a:1",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Islam Dulatov in round 1",
+   "odds": 165,
+   "p_fanduel": 0.3369
+  },
+  {
+   "id": "45872:win_round:a:2",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Islam Dulatov in round 2",
+   "odds": 750,
+   "p_fanduel": 0.105
+  },
+  {
+   "id": "45872:win_round:a:3",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Islam Dulatov in round 3",
+   "odds": 1100,
+   "p_fanduel": 0.0744
+  },
+  {
+   "id": "45872:win_round:b:1",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Levan Chokheli in round 1",
+   "odds": 370,
+   "p_fanduel": 0.19
+  },
+  {
+   "id": "45872:win_round:b:2",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Levan Chokheli in round 2",
+   "odds": 900,
+   "p_fanduel": 0.0893
+  },
+  {
+   "id": "45872:win_round:b:3",
+   "bout": "Islam Dulatov vs Levan Chokheli",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Levan Chokheli in round 3",
+   "odds": 2200,
+   "p_fanduel": 0.0388
+  },
+  {
+   "id": "45878:ml:a",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Akbar Abdullaev to win",
+   "odds": -340,
+   "p_fanduel": 0.7356
+  },
+  {
+   "id": "45878:ml:b",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Mairon Santos to win",
+   "odds": 260,
+   "p_fanduel": 0.2644
+  },
+  {
+   "id": "45878:distance:False",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -230,
+   "p_fanduel": 0.658
+  },
+  {
+   "id": "45878:distance:True",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 176,
+   "p_fanduel": 0.342
+  },
+  {
+   "id": "45878:ends_round:1",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 160,
+   "p_fanduel": 0.3434
+  },
+  {
+   "id": "45878:ends_round:2",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 330,
+   "p_fanduel": 0.2076
+  },
+  {
+   "id": "45878:ends_round:3",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 700,
+   "p_fanduel": 0.1116
+  },
+  {
+   "id": "45878:method:a:DEC",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Akbar Abdullaev by decision",
+   "odds": 290,
+   "p_fanduel": 0.2252
+  },
+  {
+   "id": "45878:method:a:KO/TKO",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Akbar Abdullaev by KO/TKO",
+   "odds": -105,
+   "p_fanduel": 0.4498
+  },
+  {
+   "id": "45878:method:a:SUB",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Akbar Abdullaev by submission",
+   "odds": 1700,
+   "p_fanduel": 0.0488
+  },
+  {
+   "id": "45878:method:b:DEC",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Mairon Santos by decision",
+   "odds": 700,
+   "p_fanduel": 0.1098
+  },
+  {
+   "id": "45878:method:b:KO/TKO",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Mairon Santos by KO/TKO",
+   "odds": 550,
+   "p_fanduel": 0.1351
+  },
+  {
+   "id": "45878:method:b:SUB",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Mairon Santos by submission",
+   "odds": 2700,
+   "p_fanduel": 0.0314
+  },
+  {
+   "id": "45878:starts_round:2:False",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 170,
+   "p_fanduel": 0.3501
+  },
+  {
+   "id": "45878:starts_round:2:True",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -220,
+   "p_fanduel": 0.6499
+  },
+  {
+   "id": "45878:starts_round:3:False",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -140,
+   "p_fanduel": 0.5506
+  },
+  {
+   "id": "45878:starts_round:3:True",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": 110,
+   "p_fanduel": 0.4494
+  },
+  {
+   "id": "45878:win_round:a:1",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Akbar Abdullaev in round 1",
+   "odds": 230,
+   "p_fanduel": 0.2706
+  },
+  {
+   "id": "45878:win_round:a:2",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Akbar Abdullaev in round 2",
+   "odds": 460,
+   "p_fanduel": 0.1594
+  },
+  {
+   "id": "45878:win_round:a:3",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Akbar Abdullaev in round 3",
+   "odds": 1000,
+   "p_fanduel": 0.0812
+  },
+  {
+   "id": "45878:win_round:b:1",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Mairon Santos in round 1",
+   "odds": 1000,
+   "p_fanduel": 0.0812
+  },
+  {
+   "id": "45878:win_round:b:2",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Mairon Santos in round 2",
+   "odds": 1600,
+   "p_fanduel": 0.0525
+  },
+  {
+   "id": "45878:win_round:b:3",
+   "bout": "Akbar Abdullaev vs Mairon Santos",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Mairon Santos in round 3",
+   "odds": 2500,
+   "p_fanduel": 0.0343
+  },
+  {
+   "id": "45876:ml:a",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Ion Cutelaba to win",
+   "odds": 152,
+   "p_fanduel": 0.3781
+  },
+  {
+   "id": "45876:ml:b",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Magomed Tuchalov to win",
+   "odds": -188,
+   "p_fanduel": 0.6219
+  },
+  {
+   "id": "45876:distance:False",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -230,
+   "p_fanduel": 0.658
+  },
+  {
+   "id": "45876:distance:True",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 176,
+   "p_fanduel": 0.342
+  },
+  {
+   "id": "45876:ends_round:1",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 155,
+   "p_fanduel": 0.3501
+  },
+  {
+   "id": "45876:ends_round:2",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 310,
+   "p_fanduel": 0.2178
+  },
+  {
+   "id": "45876:ends_round:3",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 800,
+   "p_fanduel": 0.0992
+  },
+  {
+   "id": "45876:method:a:DEC",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Ion Cutelaba by decision",
+   "odds": 370,
+   "p_fanduel": 0.1855
+  },
+  {
+   "id": "45876:method:a:KO/TKO",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Ion Cutelaba by KO/TKO",
+   "odds": 500,
+   "p_fanduel": 0.1453
+  },
+  {
+   "id": "45876:method:a:SUB",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Ion Cutelaba by submission",
+   "odds": 1500,
+   "p_fanduel": 0.0545
+  },
+  {
+   "id": "45876:method:b:DEC",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Magomed Tuchalov by decision",
+   "odds": 490,
+   "p_fanduel": 0.1478
+  },
+  {
+   "id": "45876:method:b:KO/TKO",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Magomed Tuchalov by KO/TKO",
+   "odds": 250,
+   "p_fanduel": 0.2491
+  },
+  {
+   "id": "45876:method:b:SUB",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Magomed Tuchalov by submission",
+   "odds": 300,
+   "p_fanduel": 0.2179
+  },
+  {
+   "id": "45876:starts_round:2:False",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 168,
+   "p_fanduel": 0.3535
+  },
+  {
+   "id": "45876:starts_round:2:True",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -215,
+   "p_fanduel": 0.6465
+  },
+  {
+   "id": "45876:starts_round:3:False",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -148,
+   "p_fanduel": 0.5631
+  },
+  {
+   "id": "45876:starts_round:3:True",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": 116,
+   "p_fanduel": 0.4369
+  },
+  {
+   "id": "45876:win_round:a:1",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Ion Cutelaba in round 1",
+   "odds": 850,
+   "p_fanduel": 0.094
+  },
+  {
+   "id": "45876:win_round:a:2",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Ion Cutelaba in round 2",
+   "odds": 1100,
+   "p_fanduel": 0.0744
+  },
+  {
+   "id": "45876:win_round:a:3",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Ion Cutelaba in round 3",
+   "odds": 2500,
+   "p_fanduel": 0.0343
+  },
+  {
+   "id": "45876:win_round:b:1",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Magomed Tuchalov in round 1",
+   "odds": 240,
+   "p_fanduel": 0.2626
+  },
+  {
+   "id": "45876:win_round:b:2",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Magomed Tuchalov in round 2",
+   "odds": 490,
+   "p_fanduel": 0.1513
+  },
+  {
+   "id": "45876:win_round:b:3",
+   "bout": "Ion Cutelaba vs Magomed Tuchalov",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Magomed Tuchalov in round 3",
+   "odds": 1200,
+   "p_fanduel": 0.0687
+  },
+  {
+   "id": "45879:ml:a",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Ivan Gnizditskiy to win",
+   "odds": 122,
+   "p_fanduel": 0.4301
+  },
+  {
+   "id": "45879:ml:b",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Uran Satybaldiev to win",
+   "odds": -148,
+   "p_fanduel": 0.5699
+  },
+  {
+   "id": "45879:distance:False",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -310,
+   "p_fanduel": 0.7139
+  },
+  {
+   "id": "45879:distance:True",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 230,
+   "p_fanduel": 0.2861
+  },
+  {
+   "id": "45879:ends_round:1",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 105,
+   "p_fanduel": 0.4355
+  },
+  {
+   "id": "45879:ends_round:2",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 360,
+   "p_fanduel": 0.1941
+  },
+  {
+   "id": "45879:ends_round:3",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 800,
+   "p_fanduel": 0.0992
+  },
+  {
+   "id": "45879:method:a:DEC",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Ivan Gnizditskiy by decision",
+   "odds": 550,
+   "p_fanduel": 0.1336
+  },
+  {
+   "id": "45879:method:a:KO/TKO",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Ivan Gnizditskiy by KO/TKO",
+   "odds": 260,
+   "p_fanduel": 0.2411
+  },
+  {
+   "id": "45879:method:a:SUB",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Ivan Gnizditskiy by submission",
+   "odds": 1200,
+   "p_fanduel": 0.0668
+  },
+  {
+   "id": "45879:method:b:DEC",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Uran Satybaldiev by decision",
+   "odds": 490,
+   "p_fanduel": 0.1471
+  },
+  {
+   "id": "45879:method:b:KO/TKO",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Uran Satybaldiev by KO/TKO",
+   "odds": 260,
+   "p_fanduel": 0.2411
+  },
+  {
+   "id": "45879:method:b:SUB",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Uran Satybaldiev by submission",
+   "odds": 410,
+   "p_fanduel": 0.1702
+  },
+  {
+   "id": "45879:starts_round:2:False",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 120,
+   "p_fanduel": 0.4297
+  },
+  {
+   "id": "45879:starts_round:2:True",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -152,
+   "p_fanduel": 0.5703
+  },
+  {
+   "id": "45879:starts_round:3:False",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -190,
+   "p_fanduel": 0.619
+  },
+  {
+   "id": "45879:starts_round:3:True",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": 148,
+   "p_fanduel": 0.381
+  },
+  {
+   "id": "45879:win_round:a:1",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Ivan Gnizditskiy in round 1",
+   "odds": 400,
+   "p_fanduel": 0.1786
+  },
+  {
+   "id": "45879:win_round:a:2",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Ivan Gnizditskiy in round 2",
+   "odds": 950,
+   "p_fanduel": 0.085
+  },
+  {
+   "id": "45879:win_round:a:3",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Ivan Gnizditskiy in round 3",
+   "odds": 1800,
+   "p_fanduel": 0.047
+  },
+  {
+   "id": "45879:win_round:b:1",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Uran Satybaldiev in round 1",
+   "odds": 250,
+   "p_fanduel": 0.2551
+  },
+  {
+   "id": "45879:win_round:b:2",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Uran Satybaldiev in round 2",
+   "odds": 650,
+   "p_fanduel": 0.119
+  },
+  {
+   "id": "45879:win_round:b:3",
+   "bout": "Ivan Gnizditskiy vs Uran Satybaldiev",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Uran Satybaldiev in round 3",
+   "odds": 1400,
+   "p_fanduel": 0.0595
+  },
+  {
+   "id": "45875:ml:a",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Abdul Hussein to win",
+   "odds": -188,
+   "p_fanduel": 0.6219
+  },
+  {
+   "id": "45875:ml:b",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Hecher Sosa to win",
+   "odds": 152,
+   "p_fanduel": 0.3781
+  },
+  {
+   "id": "45875:distance:False",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -111,
+   "p_fanduel": 0.4958
+  },
+  {
+   "id": "45875:distance:True",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": -115,
+   "p_fanduel": 0.5042
+  },
+  {
+   "id": "45875:ends_round:1",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 310,
+   "p_fanduel": 0.2178
+  },
+  {
+   "id": "45875:ends_round:2",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 410,
+   "p_fanduel": 0.1751
+  },
+  {
+   "id": "45875:ends_round:3",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 700,
+   "p_fanduel": 0.1116
+  },
+  {
+   "id": "45875:method:a:DEC",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Abdul Hussein by decision",
+   "odds": 210,
+   "p_fanduel": 0.2792
+  },
+  {
+   "id": "45875:method:a:KO/TKO",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Abdul Hussein by KO/TKO",
+   "odds": 500,
+   "p_fanduel": 0.1442
+  },
+  {
+   "id": "45875:method:a:SUB",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Abdul Hussein by submission",
+   "odds": 360,
+   "p_fanduel": 0.1881
+  },
+  {
+   "id": "45875:method:b:DEC",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Hecher Sosa by decision",
+   "odds": 330,
+   "p_fanduel": 0.2013
+  },
+  {
+   "id": "45875:method:b:KO/TKO",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Hecher Sosa by KO/TKO",
+   "odds": 550,
+   "p_fanduel": 0.1331
+  },
+  {
+   "id": "45875:method:b:SUB",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Hecher Sosa by submission",
+   "odds": 1500,
+   "p_fanduel": 0.0541
+  },
+  {
+   "id": "45875:starts_round:2:False",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 320,
+   "p_fanduel": 0.2247
+  },
+  {
+   "id": "45875:starts_round:2:True",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -460,
+   "p_fanduel": 0.7753
+  },
+  {
+   "id": "45875:starts_round:3:False",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 142,
+   "p_fanduel": 0.3903
+  },
+  {
+   "id": "45875:starts_round:3:True",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -182,
+   "p_fanduel": 0.6097
+  },
+  {
+   "id": "45875:win_round:a:1",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Abdul Hussein in round 1",
+   "odds": 500,
+   "p_fanduel": 0.1488
+  },
+  {
+   "id": "45875:win_round:a:2",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Abdul Hussein in round 2",
+   "odds": 650,
+   "p_fanduel": 0.119
+  },
+  {
+   "id": "45875:win_round:a:3",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Abdul Hussein in round 3",
+   "odds": 1000,
+   "p_fanduel": 0.0812
+  },
+  {
+   "id": "45875:win_round:b:1",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Hecher Sosa in round 1",
+   "odds": 1000,
+   "p_fanduel": 0.0812
+  },
+  {
+   "id": "45875:win_round:b:2",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Hecher Sosa in round 2",
+   "odds": 1400,
+   "p_fanduel": 0.0595
+  },
+  {
+   "id": "45875:win_round:b:3",
+   "bout": "Abdul Hussein vs Hecher Sosa",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Hecher Sosa in round 3",
+   "odds": 2000,
+   "p_fanduel": 0.0425
+  },
+  {
+   "id": "45874:ml:a",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Elves Brener to win",
+   "odds": 112,
+   "p_fanduel": 0.4533
+  },
+  {
+   "id": "45874:ml:b",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Mateusz Rebecki to win",
+   "odds": -132,
+   "p_fanduel": 0.5467
+  },
+  {
+   "id": "45874:distance:False",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -140,
+   "p_fanduel": 0.5506
+  },
+  {
+   "id": "45874:distance:True",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 110,
+   "p_fanduel": 0.4494
+  },
+  {
+   "id": "45874:ends_round:1",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 240,
+   "p_fanduel": 0.2626
+  },
+  {
+   "id": "45874:ends_round:2",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 380,
+   "p_fanduel": 0.186
+  },
+  {
+   "id": "45874:ends_round:3",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 700,
+   "p_fanduel": 0.1116
+  },
+  {
+   "id": "45874:method:a:DEC",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Elves Brener by decision",
+   "odds": 370,
+   "p_fanduel": 0.1851
+  },
+  {
+   "id": "45874:method:a:KO/TKO",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Elves Brener by KO/TKO",
+   "odds": 460,
+   "p_fanduel": 0.1554
+  },
+  {
+   "id": "45874:method:a:SUB",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Elves Brener by submission",
+   "odds": 650,
+   "p_fanduel": 0.116
+  },
+  {
+   "id": "45874:method:b:DEC",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Mateusz Rebecki by decision",
+   "odds": 250,
+   "p_fanduel": 0.2486
+  },
+  {
+   "id": "45874:method:b:KO/TKO",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Mateusz Rebecki by KO/TKO",
+   "odds": 490,
+   "p_fanduel": 0.1475
+  },
+  {
+   "id": "45874:method:b:SUB",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Mateusz Rebecki by submission",
+   "odds": 490,
+   "p_fanduel": 0.1475
+  },
+  {
+   "id": "45874:starts_round:2:False",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 260,
+   "p_fanduel": 0.262
+  },
+  {
+   "id": "45874:starts_round:2:True",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -360,
+   "p_fanduel": 0.738
+  },
+  {
+   "id": "45874:starts_round:3:False",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 114,
+   "p_fanduel": 0.4419
+  },
+  {
+   "id": "45874:starts_round:3:True",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -144,
+   "p_fanduel": 0.5581
+  },
+  {
+   "id": "45874:win_round:a:1",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Elves Brener in round 1",
+   "odds": 600,
+   "p_fanduel": 0.1276
+  },
+  {
+   "id": "45874:win_round:a:2",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Elves Brener in round 2",
+   "odds": 900,
+   "p_fanduel": 0.0893
+  },
+  {
+   "id": "45874:win_round:a:3",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Elves Brener in round 3",
+   "odds": 1500,
+   "p_fanduel": 0.0558
+  },
+  {
+   "id": "45874:win_round:b:1",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Mateusz Rebecki in round 1",
+   "odds": 550,
+   "p_fanduel": 0.1374
+  },
+  {
+   "id": "45874:win_round:b:2",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Mateusz Rebecki in round 2",
+   "odds": 750,
+   "p_fanduel": 0.105
+  },
+  {
+   "id": "45874:win_round:b:3",
+   "bout": "Elves Brener vs Mateusz Rebecki",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Mateusz Rebecki in round 3",
+   "odds": 1300,
+   "p_fanduel": 0.0638
+  },
+  {
+   "id": "45882:ml:a",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Matthieu Duclos to win",
+   "odds": -126,
+   "p_fanduel": 0.537
+  },
+  {
+   "id": "45882:ml:b",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Modestino Rodrigues to win",
+   "odds": 108,
+   "p_fanduel": 0.463
+  },
+  {
+   "id": "45882:distance:False",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -460,
+   "p_fanduel": 0.7753
+  },
+  {
+   "id": "45882:distance:True",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 320,
+   "p_fanduel": 0.2247
+  },
+  {
+   "id": "45882:ends_round:1",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": -165,
+   "p_fanduel": 0.5559
+  },
+  {
+   "id": "45882:ends_round:2",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 390,
+   "p_fanduel": 0.1822
+  },
+  {
+   "id": "45882:ends_round:3",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 1900,
+   "p_fanduel": 0.0446
+  },
+  {
+   "id": "45882:method:a:DEC",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Matthieu Duclos by decision",
+   "odds": 600,
+   "p_fanduel": 0.1249
+  },
+  {
+   "id": "45882:method:a:KO/TKO",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Matthieu Duclos by KO/TKO",
+   "odds": 145,
+   "p_fanduel": 0.3569
+  },
+  {
+   "id": "45882:method:a:SUB",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Matthieu Duclos by submission",
+   "odds": 1700,
+   "p_fanduel": 0.0486
+  },
+  {
+   "id": "45882:method:b:DEC",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Modestino Rodrigues by decision",
+   "odds": 800,
+   "p_fanduel": 0.0972
+  },
+  {
+   "id": "45882:method:b:KO/TKO",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Modestino Rodrigues by KO/TKO",
+   "odds": 170,
+   "p_fanduel": 0.3239
+  },
+  {
+   "id": "45882:method:b:SUB",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Modestino Rodrigues by submission",
+   "odds": 1700,
+   "p_fanduel": 0.0486
+  },
+  {
+   "id": "45882:starts_round:2:False",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": -146,
+   "p_fanduel": 0.5595
+  },
+  {
+   "id": "45882:starts_round:2:True",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": 114,
+   "p_fanduel": 0.4405
+  },
+  {
+   "id": "45882:starts_round:3:False",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -360,
+   "p_fanduel": 0.738
+  },
+  {
+   "id": "45882:starts_round:3:True",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": 260,
+   "p_fanduel": 0.262
+  },
+  {
+   "id": "45882:win_round:a:1",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Matthieu Duclos in round 1",
+   "odds": 200,
+   "p_fanduel": 0.2976
+  },
+  {
+   "id": "45882:win_round:a:2",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Matthieu Duclos in round 2",
+   "odds": 850,
+   "p_fanduel": 0.094
+  },
+  {
+   "id": "45882:win_round:a:3",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Matthieu Duclos in round 3",
+   "odds": 3300,
+   "p_fanduel": 0.0263
+  },
+  {
+   "id": "45882:win_round:b:1",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Modestino Rodrigues in round 1",
+   "odds": 230,
+   "p_fanduel": 0.2706
+  },
+  {
+   "id": "45882:win_round:b:2",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Modestino Rodrigues in round 2",
+   "odds": 850,
+   "p_fanduel": 0.094
+  },
+  {
+   "id": "45882:win_round:b:3",
+   "bout": "Matthieu Duclos vs Modestino Rodrigues",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Modestino Rodrigues in round 3",
+   "odds": 3300,
+   "p_fanduel": 0.0263
+  },
+  {
+   "id": "45877:ml:a",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Bruno Silva to win",
+   "odds": 118,
+   "p_fanduel": 0.4417
+  },
+  {
+   "id": "45877:ml:b",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Jafel Filho to win",
+   "odds": -138,
+   "p_fanduel": 0.5583
+  },
+  {
+   "id": "45877:distance:False",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -132,
+   "p_fanduel": 0.5372
+  },
+  {
+   "id": "45877:distance:True",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 104,
+   "p_fanduel": 0.4628
+  },
+  {
+   "id": "45877:ends_round:1",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 260,
+   "p_fanduel": 0.248
+  },
+  {
+   "id": "45877:ends_round:2",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 400,
+   "p_fanduel": 0.1786
+  },
+  {
+   "id": "45877:ends_round:3",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 650,
+   "p_fanduel": 0.119
+  },
+  {
+   "id": "45877:method:a:DEC",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Bruno Silva by decision",
+   "odds": 330,
+   "p_fanduel": 0.202
+  },
+  {
+   "id": "45877:method:a:KO/TKO",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Bruno Silva by KO/TKO",
+   "odds": 500,
+   "p_fanduel": 0.1448
+  },
+  {
+   "id": "45877:method:a:SUB",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Bruno Silva by submission",
+   "odds": 750,
+   "p_fanduel": 0.1022
+  },
+  {
+   "id": "45877:method:b:DEC",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Jafel Filho by decision",
+   "odds": 260,
+   "p_fanduel": 0.2413
+  },
+  {
+   "id": "45877:method:b:KO/TKO",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Jafel Filho by KO/TKO",
+   "odds": 900,
+   "p_fanduel": 0.0869
+  },
+  {
+   "id": "45877:method:b:SUB",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Jafel Filho by submission",
+   "odds": 290,
+   "p_fanduel": 0.2228
+  },
+  {
+   "id": "45877:starts_round:2:False",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 270,
+   "p_fanduel": 0.2545
+  },
+  {
+   "id": "45877:starts_round:2:True",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -380,
+   "p_fanduel": 0.7455
+  },
+  {
+   "id": "45877:starts_round:3:False",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 122,
+   "p_fanduel": 0.425
+  },
+  {
+   "id": "45877:starts_round:3:True",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -156,
+   "p_fanduel": 0.575
+  },
+  {
+   "id": "45877:win_round:a:1",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Bruno Silva in round 1",
+   "odds": 700,
+   "p_fanduel": 0.1116
+  },
+  {
+   "id": "45877:win_round:a:2",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Bruno Silva in round 2",
+   "odds": 1000,
+   "p_fanduel": 0.0812
+  },
+  {
+   "id": "45877:win_round:a:3",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Bruno Silva in round 3",
+   "odds": 1500,
+   "p_fanduel": 0.0558
+  },
+  {
+   "id": "45877:win_round:b:1",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Jafel Filho in round 1",
+   "odds": 500,
+   "p_fanduel": 0.1488
+  },
+  {
+   "id": "45877:win_round:b:2",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Jafel Filho in round 2",
+   "odds": 750,
+   "p_fanduel": 0.105
+  },
+  {
+   "id": "45877:win_round:b:3",
+   "bout": "Bruno Silva vs Jafel Filho",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Jafel Filho in round 3",
+   "odds": 1100,
+   "p_fanduel": 0.0744
+  },
+  {
+   "id": "45880:ml:a",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Junyong Park to win",
+   "odds": 154,
+   "p_fanduel": 0.378
+  },
+  {
+   "id": "45880:ml:b",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Marco Tulio to win",
+   "odds": -184,
+   "p_fanduel": 0.622
+  },
+  {
+   "id": "45880:distance:False",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -130,
+   "p_fanduel": 0.5331
+  },
+  {
+   "id": "45880:distance:True",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 102,
+   "p_fanduel": 0.4669
+  },
+  {
+   "id": "45880:ends_round:1",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 300,
+   "p_fanduel": 0.2232
+  },
+  {
+   "id": "45880:ends_round:2",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 390,
+   "p_fanduel": 0.1822
+  },
+  {
+   "id": "45880:ends_round:3",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 550,
+   "p_fanduel": 0.1374
+  },
+  {
+   "id": "45880:method:a:DEC",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Junyong Park by decision",
+   "odds": 310,
+   "p_fanduel": 0.2127
+  },
+  {
+   "id": "45880:method:a:KO/TKO",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Junyong Park by KO/TKO",
+   "odds": 1200,
+   "p_fanduel": 0.0671
+  },
+  {
+   "id": "45880:method:a:SUB",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Junyong Park by submission",
+   "odds": 700,
+   "p_fanduel": 0.109
+  },
+  {
+   "id": "45880:method:b:DEC",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Marco Tulio by decision",
+   "odds": 260,
+   "p_fanduel": 0.2423
+  },
+  {
+   "id": "45880:method:b:KO/TKO",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Marco Tulio by KO/TKO",
+   "odds": 170,
+   "p_fanduel": 0.323
+  },
+  {
+   "id": "45880:method:b:SUB",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Marco Tulio by submission",
+   "odds": 1800,
+   "p_fanduel": 0.0459
+  },
+  {
+   "id": "45880:starts_round:2:False",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 320,
+   "p_fanduel": 0.2247
+  },
+  {
+   "id": "45880:starts_round:2:True",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -460,
+   "p_fanduel": 0.7753
+  },
+  {
+   "id": "45880:starts_round:3:False",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 138,
+   "p_fanduel": 0.3982
+  },
+  {
+   "id": "45880:starts_round:3:True",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -174,
+   "p_fanduel": 0.6018
+  },
+  {
+   "id": "45880:win_round:a:1",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Junyong Park in round 1",
+   "odds": 1100,
+   "p_fanduel": 0.0744
+  },
+  {
+   "id": "45880:win_round:a:2",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Junyong Park in round 2",
+   "odds": 1500,
+   "p_fanduel": 0.0558
+  },
+  {
+   "id": "45880:win_round:a:3",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Junyong Park in round 3",
+   "odds": 1900,
+   "p_fanduel": 0.0446
+  },
+  {
+   "id": "45880:win_round:b:1",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Marco Tulio in round 1",
+   "odds": 480,
+   "p_fanduel": 0.1539
+  },
+  {
+   "id": "45880:win_round:b:2",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Marco Tulio in round 2",
+   "odds": 550,
+   "p_fanduel": 0.1374
+  },
+  {
+   "id": "45880:win_round:b:3",
+   "bout": "Junyong Park vs Marco Tulio",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Marco Tulio in round 3",
+   "odds": 800,
+   "p_fanduel": 0.0992
+  },
+  {
+   "id": "46014:ml:a",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Anvarbek Daniyalbekov to win",
+   "odds": -290,
+   "p_fanduel": 0.7136
+  },
+  {
+   "id": "46014:ml:b",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Robert Bryczek to win",
+   "odds": 235,
+   "p_fanduel": 0.2864
+  },
+  {
+   "id": "46014:distance:False",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -225,
+   "p_fanduel": 0.6531
+  },
+  {
+   "id": "46014:distance:True",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 172,
+   "p_fanduel": 0.3469
+  },
+  {
+   "id": "46014:ends_round:1",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 190,
+   "p_fanduel": 0.3079
+  },
+  {
+   "id": "46014:ends_round:2",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 310,
+   "p_fanduel": 0.2178
+  },
+  {
+   "id": "46014:ends_round:3",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 550,
+   "p_fanduel": 0.1374
+  },
+  {
+   "id": "46014:method:a:DEC",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Anvarbek Daniyalbekov by decision",
+   "odds": 260,
+   "p_fanduel": 0.2436
+  },
+  {
+   "id": "46014:method:a:KO/TKO",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Anvarbek Daniyalbekov by KO/TKO",
+   "odds": 125,
+   "p_fanduel": 0.3897
+  },
+  {
+   "id": "46014:method:a:SUB",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Anvarbek Daniyalbekov by submission",
+   "odds": 1300,
+   "p_fanduel": 0.0626
+  },
+  {
+   "id": "46014:method:b:DEC",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Robert Bryczek by decision",
+   "odds": 800,
+   "p_fanduel": 0.0974
+  },
+  {
+   "id": "46014:method:b:KO/TKO",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Robert Bryczek by KO/TKO",
+   "odds": 400,
+   "p_fanduel": 0.1754
+  },
+  {
+   "id": "46014:method:b:SUB",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Robert Bryczek by submission",
+   "odds": 2700,
+   "p_fanduel": 0.0313
+  },
+  {
+   "id": "46014:starts_round:2:False",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 200,
+   "p_fanduel": 0.3115
+  },
+  {
+   "id": "46014:starts_round:2:True",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -280,
+   "p_fanduel": 0.6885
+  },
+  {
+   "id": "46014:starts_round:3:False",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -122,
+   "p_fanduel": 0.5188
+  },
+  {
+   "id": "46014:starts_round:3:True",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -104,
+   "p_fanduel": 0.4812
+  },
+  {
+   "id": "46014:win_round:a:1",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Anvarbek Daniyalbekov in round 1",
+   "odds": 310,
+   "p_fanduel": 0.2178
+  },
+  {
+   "id": "46014:win_round:a:2",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Anvarbek Daniyalbekov in round 2",
+   "odds": 470,
+   "p_fanduel": 0.1566
+  },
+  {
+   "id": "46014:win_round:a:3",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Anvarbek Daniyalbekov in round 3",
+   "odds": 850,
+   "p_fanduel": 0.094
+  },
+  {
+   "id": "46014:win_round:b:1",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Robert Bryczek in round 1",
+   "odds": 800,
+   "p_fanduel": 0.0992
+  },
+  {
+   "id": "46014:win_round:b:2",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Robert Bryczek in round 2",
+   "odds": 1300,
+   "p_fanduel": 0.0638
+  },
+  {
+   "id": "46014:win_round:b:3",
+   "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Robert Bryczek in round 3",
+   "odds": 1800,
+   "p_fanduel": 0.047
+  }
+ ]
+}
