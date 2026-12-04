@@ -1,4 +1,4 @@
-"""Scouting reads for UFC Fight Night: Adesanya vs. Magomedov (UFC Saudi Arabia, Riyadh, 2026-12-05).
+"""Scouting reads for UFC Fight Night: Adesanya vs. Kopylov (UFC Saudi Arabia, Riyadh, 2026-12-05).
 
 logit: how far (log-odds, 0..0.8) the read moves the model toward `favours`, for what the model can't see.
 The model's number at the time is recorded (p_model, toward a) so the read can be graded against it.
@@ -20,35 +20,36 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT.parents[1]))
 from mma_predictor.reads import Pundits, check_read  # noqa: E402
 
-EVENT, DATE = "UFC Fight Night: Adesanya vs. Magomedov", "2026-12-05"
-RESULTS = "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Adesanya_vs._Magomedov"
-CREATED = "2026-11-24T21:00:00+00:00"
+EVENT, DATE = "UFC Fight Night: Adesanya vs. Kopylov", "2026-12-05"
+RESULTS = "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Adesanya_vs._Kopylov"
+CREATED = "2026-12-04T18:30:00+00:00"
 
-# Model (stats only) and FanDuel no-vig numbers toward a, from the picks sheet of 2026-11-24 17:07 UTC.
+# Model (stats only) and FanDuel no-vig numbers toward a, from the picks sheet of Friday 2026-12-04 ~18:00 UTC.
 P = {
-    ("Israel Adesanya", "Sharabutdin Magomedov"): (0.37, 0.611),
-    ("Ian Garry", "Yaroslav Amosov"): (0.48, 0.620),
-    ("Islam Dulatov", "Levan Chokheli"): (0.60, 0.653),
-    ("Akbar Abdullaev", "Mairon Santos"): (0.63, 0.723),
-    ("Ion Cutelaba", "Magomed Tuchalov"): (0.41, 0.384),
-    ("Gabriel Santos", "Luke Riley"): (0.35, 0.420),
-    ("Bruno Silva", "Jafel Filho"): (0.12, 0.433),
-    ("Ivan Gnizditskiy", "Uran Satybaldiev"): (0.33, 0.500),
-    ("Park Jun-yong", "Marco Tulio"): (0.55, 0.384),
-    ("Matthieu Letho Duclos", "Modestino Rodrigues"): (0.62, 0.583),
-    ("Abdul Hussein", "Hecher Sosa"): (0.55, 0.604),
-    ("Elves Brener", "Mateusz Rebecki"): (0.39, 0.425),
+    ("Israel Adesanya", "Roman Kopylov"): (0.34, 0.622),
+    ("Ian Garry", "Yaroslav Amosov"): (0.48, 0.600),
+    ("Islam Dulatov", "Levan Chokheli"): (0.60, 0.607),
+    ("Akbar Abdullaev", "Mairon Santos"): (0.63, 0.736),
+    ("Ion Cutelaba", "Magomed Tuchalov"): (0.42, 0.378),
+    ("Gabriel Santos", "Luke Riley"): (0.35, 0.466),
+    ("Bruno Silva", "Jafel Filho"): (0.11, 0.442),
+    ("Ivan Gnizditskiy", "Uran Satybaldiev"): (0.36, 0.430),
+    ("Park Jun-yong", "Marco Tulio"): (0.55, 0.378),
+    ("Matthieu Letho Duclos", "Modestino Rodrigues"): (0.63, 0.537),
+    ("Abdul Hussein", "Hecher Sosa"): (0.53, 0.622),
+    ("Elves Brener", "Mateusz Rebecki"): (0.39, 0.453),
     ("Mehemmedeli Osmanli", "Pavel Andrusca"): (None, None),
-    ("Anvarbek Daniyalbekov", "Robert Bryczek"): (0.72, None),
+    ("Anvarbek Daniyalbekov", "Robert Bryczek"): (0.72, 0.714),
 }
 
 READS = [
-    dict(a="Israel Adesanya", b="Sharabutdin Magomedov", favours="Israel Adesanya", logit=0.0, confidence="low",
-         reasoning="The model has Magomedov at 63% on Adesanya's four straight losses and age; the market has Adesanya at 61% "
-                   "on class and the new camp. Magomedov has never fought a former champion or gone five rounds. No lean "
-                   "until fight week.",
-         factors=["Adesanya's four-fight skid and reduced durability (against)", "Magomedov's first five-rounder",
-                  "Adesanya's new camp"]),
+    dict(a="Israel Adesanya", b="Roman Kopylov", favours="Israel Adesanya", logit=0.15, confidence="low",
+         reasoning="Magomedov withdrew in fight week and Kopylov took the main event on about three days' notice, in his first "
+                   "five-round fight; the model can't see the notice or the camp Adesanya had. It does see what matters most: "
+                   "Adesanya has been stopped in each of his last three losses (two R2 knockouts), and Kopylov is in form (R1 "
+                   "knockout of Gautier in October). A small lean for the late notice only.",
+         factors=["Kopylov on about three days' notice", "First five-rounder for Kopylov",
+                  "Adesanya stopped in his last three losses (against)", "Kopylov's form (against)"]),
     dict(a="Ian Garry", b="Yaroslav Amosov", favours="Ian Garry", logit=0.0, confidence="low",
          reasoning="Garry's range and volume against Amosov's wrestling; Amosov is unbeaten but inactive and 33. The model has "
                    "a coin flip, the market Garry at 62%. No lean yet.",
@@ -90,8 +91,29 @@ READS = [
                    "two straight decisions. The model has Daniyalbekov at 72% on thin regional data; no line yet. No lean.",
          factors=["Daniyalbekov's short-notice debut", "Bryczek's recent decision losses", "Bryczek's power (against)"]),
 ]
-# Picks published by Tuesday 2026-11-24: none yet.
-PUNDIT_PICKS = []
+# Picks published by Friday 2026-12-04 that we could read (MMA Fighting, Bloody Elbow, MMA Mania and MMA Weekly refused
+# automated reads this week).
+UNC = "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-full-card-predictions-will-israel-adesanya-finally-end-his-losing-streak-223024019.html"
+XF = "https://sports.yahoo.com/mma/articles/predictions-odds-analysis-ufc-saudi-173500728.html"
+PUNDIT_PICKS = [
+    ("Israel Adesanya", "Roman Kopylov", "Uncrowned", "Drake Riggs", "Israel Adesanya", None, UNC),
+    ("Ian Garry", "Yaroslav Amosov", "Uncrowned", "Drake Riggs", "Yaroslav Amosov", None, UNC),
+    ("Gabriel Santos", "Luke Riley", "Uncrowned", "Drake Riggs", "Luke Riley", None, UNC),
+    ("Islam Dulatov", "Levan Chokheli", "Uncrowned", "Drake Riggs", "Islam Dulatov", None, UNC),
+    ("Akbar Abdullaev", "Mairon Santos", "Uncrowned", "Drake Riggs", "Akbar Abdullaev", None, UNC),
+    ("Ion Cutelaba", "Magomed Tuchalov", "Uncrowned", "Drake Riggs", "Magomed Tuchalov", None, UNC),
+    ("Ivan Gnizditskiy", "Uran Satybaldiev", "Uncrowned", "Drake Riggs", "Uran Satybaldiev", None, UNC),
+    ("Abdul Hussein", "Hecher Sosa", "Uncrowned", "Drake Riggs", "Hecher Sosa", None, UNC),
+    ("Elves Brener", "Mateusz Rebecki", "Uncrowned", "Drake Riggs", "Mateusz Rebecki", None, UNC),
+    ("Matthieu Letho Duclos", "Modestino Rodrigues", "Uncrowned", "Drake Riggs", "Matthieu Letho Duclos", None, UNC),
+    ("Bruno Silva", "Jafel Filho", "Uncrowned", "Drake Riggs", "Jafel Filho", None, UNC),
+    ("Mehemmedeli Osmanli", "Pavel Andrusca", "Uncrowned", "Drake Riggs", "Pavel Andrusca", None, UNC),
+    ("Park Jun-yong", "Marco Tulio", "Uncrowned", "Drake Riggs", "Park Jun-yong", None, UNC),
+    ("Anvarbek Daniyalbekov", "Robert Bryczek", "Uncrowned", "Drake Riggs", "Anvarbek Daniyalbekov", None, UNC),
+    ("Islam Dulatov", "Levan Chokheli", "SB Nation", "Andrew Richardson", "Islam Dulatov", "KO/TKO", XF),
+    ("Akbar Abdullaev", "Mairon Santos", "SB Nation", "Andrew Richardson", "Akbar Abdullaev", "DEC", XF),
+    ("Ion Cutelaba", "Magomed Tuchalov", "SB Nation", "Andrew Richardson", "Ion Cutelaba", "SUB", XF),
+]
 
 
 def _p(a, b):
@@ -109,7 +131,7 @@ for r in READS:
                       for a, b, o, au, pk, m, u in PUNDIT_PICKS if {a, b} == {r["a"], r["b"]}])
     check_read(r)
     bouts.append(r)
-(ROOT / "reads" / "2026-12-05-ufc-fight-night-adesanya-vs-magomedov.json").write_text(
+(ROOT / "reads" / "2026-12-05-ufc-fight-night-adesanya-vs-kopylov.json").write_text(
     json.dumps({"event": EVENT, "date": DATE, "results_url": RESULTS, "bouts": bouts}, indent=1, ensure_ascii=False) + "\n")
 if PUNDIT_PICKS:
     pun = Pundits(ROOT / "pundits.jsonl")
