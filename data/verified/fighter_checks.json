@@ -10077,6 +10077,10 @@
 "reach": "UFCStats only (188 cm), not used until a second source confirms it",
 "stats_official": "2"
 },
+"Julieta Martinez": {
+"reach": "UFCStats only (158 cm), not used until a second source confirms it",
+"stats_official": "1"
+},
 "Julija Stoliarenko": {
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
@@ -11483,6 +11487,12 @@
 "reach": "UFCStats + StatsFight agree",
 "stats_official": "2",
 "stats_verified": "1"
+},
+"Leslie Hernandez": {
+"dob": "Sherdog + UFCStats agree",
+"height": "Sherdog + UFCStats agree",
+"reach": "UFCStats only (163 cm), not used until a second source confirms it",
+"stats_official": "1"
 },
 "Leslie Smith": {
 "dob": "Sherdog + UFCStats agree",

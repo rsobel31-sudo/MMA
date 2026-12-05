@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-04",
+ "fetched": "2026-12-05",
  "source": "https://en.wikipedia.org/wiki/List_of_UFC_events",
  "events": [
   {
@@ -379,6 +379,28 @@
      "weight_class": "Light Heavyweight",
      "a": "Damian Pinas",
      "b": "Christopher Ewert",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 13,
+     "segment": "Announced",
+     "weight_class": "Bantamweight",
+     "a": "Malcolm Wellmaker",
+     "b": "John Yannis",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 14,
+     "segment": "Announced",
+     "weight_class": "Catchweight (165 lb)",
+     "a": "King Green",
+     "b": "Jared Gordon",
      "title": false,
      "result": "",
      "rounds": 3,
