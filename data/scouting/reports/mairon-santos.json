@@ -1,6 +1,6 @@
 {
  "name": "Mairon Santos",
- "updated": "2026-11-17T21:00:00+00:00",
+ "updated": "2026-12-06T19:30:00+00:00",
  "event": "UFC Fight Night: Adesanya vs. Magomedov",
  "summary": "A Brazilian (17-1, age 26) from Xtreme Couture, winner of The Ultimate Fighter 32 at featherweight. He is 4-0 in the UFC and moves to lightweight after missing weight for his win over Muhammadjon Naimov in December 2025.",
  "how_they_fight": {
@@ -11,7 +11,8 @@
   "Fight IQ": "Steady; won a split over Marshall."
  },
  "patterns": [
-  "Late finishes as well as early (three R3 knockouts)"
+  "Late finishes as well as early (three R3 knockouts)",
+  "Head kick off an opponent's level change; survives bad rounds and finishes"
  ],
  "concerns": [
   "First fight at lightweight",
@@ -25,6 +26,11 @@
    "date": "2026-11-03",
    "text": "Moves to lightweight for this fight after missing the featherweight limit for the Naimov fight.",
    "source": "https://www.bjpenn.com/mma-news/akbar-abdullaev/report-akbar-abdullaev-ufc-debut-booked-greatest-talent-dwcs-history/"
+  },
+  {
+   "date": "2026-12-05",
+   "text": "Knocked out the debuting Akbar Abdullaev with a head kick at 0:44 of R2 after losing R1 badly. 5-0 in the UFC.",
+   "source": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
   }
  ],
  "sources": [

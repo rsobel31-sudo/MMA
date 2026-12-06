@@ -1,6 +1,6 @@
 {
  "name": "Jafel Filho",
- "updated": "2026-11-17T21:00:00+00:00",
+ "updated": "2026-12-06T19:30:00+00:00",
  "event": "UFC Fight Night: Adesanya vs. Magomedov",
  "summary": "A Brazilian flyweight from Nova Uniao (17-5, age 33). He is 4-3 in the UFC: three R1 submissions (Barez, Osbourne, Carpenter) and decision losses to Allan Nascimento and Cody Durden (April).",
  "how_they_fight": {
@@ -11,7 +11,8 @@
   "Fight IQ": "Scrambles for the back."
  },
  "patterns": [
-  "R1 submissions off scrambles"
+  "R1 submissions off scrambles",
+  "Triangle from guard, not just back-takes"
  ],
  "concerns": [
   "Two straight losses on the cards to grinders"
@@ -19,7 +20,13 @@
  "keys_to_beat": [
   "Keep it standing or win the grappling exchanges"
  ],
- "news": [],
+ "news": [
+  {
+   "date": "2026-12-05",
+   "text": "Submitted Bruno Silva with a triangle choke from his back at 3:23 of R1.",
+   "source": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+  }
+ ],
  "sources": [
   {
    "outlet": "MMA Fighting",

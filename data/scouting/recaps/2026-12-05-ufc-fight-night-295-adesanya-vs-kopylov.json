@@ -2,7 +2,1206 @@
  "id": "2026-12-05-ufc-fight-night-295-adesanya-vs-kopylov",
  "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
  "date": "2026-12-05",
- "stories": {},
+ "stories": {
+  "roman-kopylov-israel-adesanya": {
+   "summary": "Adesanya won a quiet first round with inside leg kicks and his jab, but Kopylov wobbled him with a looping overhand right late in round 2 and finished the round on top with ground and pound. From there Kopylov walked him down, hurting him repeatedly (one Sherdog scorer had round 4 10-8), and took every round after the first on all three Sherdog cards. Adesanya said afterwards he broke his foot in round 1 or 2.",
+   "turning_point": "The overhand right that wobbled Adesanya late in round 2.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+     "round_scores": [
+      [
+       1,
+       "10-9 Adesanya",
+       "10-9 Adesanya",
+       "10-9 Adesanya"
+      ],
+      [
+       2,
+       "10-9 Kopylov",
+       "10-9 Kopylov",
+       "10-9 Kopylov"
+      ],
+      [
+       3,
+       "10-9 Kopylov",
+       "10-9 Kopylov",
+       "10-9 Kopylov"
+      ],
+      [
+       4,
+       "10-9 Kopylov",
+       "10-9 Kopylov",
+       "10-8 Kopylov"
+      ],
+      [
+       5,
+       "10-9 Kopylov",
+       "10-9 Kopylov",
+       "10-9 Kopylov"
+      ]
+     ]
+    },
+    {
+     "outlet": "MMA Mania",
+     "url": "https://www.mmamania.com/ufc-results/490369/disheartened-israel-adesanya-reveals-foot-injury-after-ufc-saudi-arabia-loss-i-kept-throwing-it"
+    },
+    {
+     "outlet": "MMA Mania",
+     "url": "https://www.mmamania.com/ufc-results/490239/ufc-saudi-arabia-results-biggest-winners-loser-from-adesanya-vs-kopylov"
+    }
+   ],
+   "written": "2026-12-06",
+   "verdict": "wrong, claim failed",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Kopylov on three days' notice tires over five rounds; Adesanya wins on range",
+     "tag": "short_notice",
+     "favoured": "Israel Adesanya",
+     "verdict": "failed",
+     "note": "Kopylov was the stronger fighter in rounds 4 and 5; the notice never showed."
+    },
+    {
+     "by": "read",
+     "claim": "First five-rounder for Kopylov",
+     "tag": "cardio",
+     "favoured": "Israel Adesanya",
+     "verdict": "failed",
+     "note": "He won the championship rounds clearly."
+    },
+    {
+     "by": "read",
+     "claim": "Adesanya stopped in his last three losses (against)",
+     "tag": "durability",
+     "favoured": "Roman Kopylov",
+     "verdict": "mixed",
+     "note": "Hurt several times but survived 25 minutes, with a broken foot by his own account."
+    },
+    {
+     "by": "read",
+     "claim": "Kopylov's form (against)",
+     "tag": "form",
+     "favoured": "Roman Kopylov",
+     "verdict": "held",
+     "note": "Third straight win."
+    },
+    {
+     "by": "model",
+     "claim": "Fresher body",
+     "tag": "wear_and_tear",
+     "favoured": "Roman Kopylov",
+     "verdict": "held",
+     "note": "Adesanya slowed and absorbed; Kopylov did not."
+    },
+    {
+     "by": "model",
+     "claim": "Power vs chin",
+     "tag": "power_vs_chin",
+     "favoured": "Roman Kopylov",
+     "verdict": "held",
+     "note": "Kopylov hurt him repeatedly, though no finish."
+    },
+    {
+     "by": "model",
+     "claim": "Height",
+     "tag": "height",
+     "favoured": "Israel Adesanya",
+     "verdict": "failed",
+     "note": "Range helped only in round 1."
+    },
+    {
+     "by": "model",
+     "claim": "Age",
+     "tag": "age_curve",
+     "favoured": "Roman Kopylov",
+     "verdict": "held",
+     "note": "The 37-year-old faded."
+    },
+    {
+     "by": "model",
+     "claim": "Reach",
+     "tag": "reach",
+     "favoured": "Israel Adesanya",
+     "verdict": "failed",
+     "note": "Kopylov closed the distance at will from round 2."
+    }
+   ]
+  },
+  "ian-garry-yaroslav-amosov": {
+   "summary": "Amosov took Garry down and rode him through the first two rounds, all three Sherdog scorers giving him both, but never advanced or threatened a submission. Garry started landing body kicks and knees off the breaks in round 3, and in round 4 a front kick to the liver folded Amosov; Garry chased him with punches, denied a takedown and finished him at 3:48.",
+   "turning_point": "The front kick to the liver in round 4.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+     "round_scores": [
+      [
+       1,
+       "10-9 Amosov",
+       "10-9 Amosov",
+       "10-9 Amosov"
+      ],
+      [
+       2,
+       "10-9 Amosov",
+       "10-9 Amosov",
+       "10-9 Amosov"
+      ],
+      [
+       3,
+       "10-9 Garry",
+       "10-9 Garry",
+       "10-9 Garry"
+      ]
+     ]
+    },
+    {
+     "outlet": "MMA Fighting",
+     "url": "https://www.mmafighting.com/ufc/524805/ufc-saudi-arabia-post-fight-show-reaction-to-israel-adesanyas-fifth-straight-loss-ian-machado-garrys-big-finish"
+    },
+    {
+     "outlet": "MMA Fighting",
+     "url": "https://www.mmafighting.com/ufc/524694/ian-ducks-no-fades-islam-makhachev-pros-react-to-ian-machado-garrys-knockout-win-at-ufc-saudi-arabia"
+    },
+    {
+     "outlet": "LowKick MMA",
+     "url": "https://www.lowkickmma.com/ian-machado-garry-unleashes-his-killer-instinct-to-stop-yaroslav-amosov-at-ufc-saudi-arabia/"
+    }
+   ],
+   "written": "2026-12-06",
+   "verdict": "wrong, claim failed",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Amosov's wrestling and control over three rounds; never stopped",
+     "tag": "wrestling",
+     "favoured": "Yaroslav Amosov",
+     "verdict": "mixed",
+     "note": "He won rounds 1 and 2 with it, then faded and was stopped for the first time."
+    },
+    {
+     "by": "read",
+     "claim": "Amosov's wrestling (against)",
+     "tag": "wrestling",
+     "favoured": "Yaroslav Amosov",
+     "verdict": "mixed",
+     "note": "Won two rounds, did no damage."
+    },
+    {
+     "by": "read",
+     "claim": "Garry's volume at range",
+     "tag": "volume",
+     "favoured": "Ian Garry",
+     "verdict": "held",
+     "note": "Body kicks and knees broke Amosov down."
+    },
+    {
+     "by": "read",
+     "claim": "Amosov's activity",
+     "tag": "inactivity",
+     "favoured": "Ian Garry",
+     "verdict": "held",
+     "note": "Faded badly after 10 minutes."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling edge",
+     "tag": "wrestling_edge",
+     "favoured": "Yaroslav Amosov",
+     "verdict": "mixed",
+     "note": "Takedowns came, control without damage."
+    },
+    {
+     "by": "model",
+     "claim": "Height",
+     "tag": "height",
+     "favoured": "Ian Garry",
+     "verdict": "held",
+     "note": "Kicks from range set up the finish."
+    }
+   ]
+  },
+  "luke-riley-gabriel-santos": {
+   "summary": "Riley out-boxed Santos at range in round 1, but Santos took him down twice in round 2, took his back and rocked him with a late spinning backfist to win the round. Riley kept it standing in round 3 with a low stance and stayed busy behind the jab for a 29-28 sweep, then lashed out at the booing crowd.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+     "round_scores": [
+      [
+       1,
+       "10-9 Riley",
+       "10-9 Riley",
+       "10-9 Riley"
+      ],
+      [
+       2,
+       "10-9 Santos",
+       "10-9 Santos",
+       "10-9 Santos"
+      ],
+      [
+       3,
+       "10-9 Riley",
+       "10-9 Riley",
+       "10-9 Riley"
+      ]
+     ]
+    },
+    {
+     "outlet": "MMA Fighting",
+     "url": "https://www.mmafighting.com/ufc/524672/ufc-saudi-arabia-results-luke-riley-lashes-out-at-crowd-after-hard-fought-decision-win-over-gabriel-santos"
+    },
+    {
+     "outlet": "LowKick MMA",
+     "url": "https://www.lowkickmma.com/mairon-santos-knocks-out-undefeated-akbar-abdullaev-with-brutal-head-kick-at-ufc-saudi-arabia/"
+    },
+    {
+     "outlet": "BJPenn.com",
+     "url": "https://www.bjpenn.com/mma-news/luke-riley/ufc-saudi-arabia-results-luke-riley-defeats-gabriel-santos-highlights/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ufc-saudi-arabia-results-luke-riley-defeats-gabriel-santos-highlights"
+    }
+   ],
+   "written": "2026-12-06",
+   "verdict": "right, partly for our reasons",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Riley finishes early; Santos's rust shows",
+     "tag": "inactivity",
+     "favoured": "Luke Riley",
+     "verdict": "failed",
+     "note": "Santos had no visible rust: he won round 2 and took Riley down repeatedly."
+    },
+    {
+     "by": "read",
+     "claim": "Santos's 22-month layoff",
+     "tag": "inactivity",
+     "favoured": "Luke Riley",
+     "verdict": "failed",
+     "note": "Santos was sharp and competitive."
+    },
+    {
+     "by": "read",
+     "claim": "Riley on short notice (against)",
+     "tag": "short_notice",
+     "favoured": "Gabriel Santos",
+     "verdict": "untested",
+     "note": "No sign either way."
+    },
+    {
+     "by": "read",
+     "claim": "Santos's submissions (against)",
+     "tag": "grappling",
+     "favoured": "Gabriel Santos",
+     "verdict": "mixed",
+     "note": "He took the back but got nothing."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling edge",
+     "tag": "wrestling_edge",
+     "favoured": "Gabriel Santos",
+     "verdict": "held",
+     "note": "Santos landed several takedowns."
+    },
+    {
+     "by": "model",
+     "claim": "Striking rating",
+     "tag": "striking_rating",
+     "favoured": "Luke Riley",
+     "verdict": "held",
+     "note": "Riley won the standing exchanges."
+    },
+    {
+     "by": "model",
+     "claim": "Overall rating",
+     "tag": "overall",
+     "favoured": "Luke Riley",
+     "verdict": "held",
+     "note": "Won on the cards."
+    },
+    {
+     "by": "model",
+     "claim": "Power vs chin",
+     "tag": "power_vs_chin",
+     "favoured": "Luke Riley",
+     "verdict": "failed",
+     "note": "No knockdowns; Riley was the one rocked."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling rating",
+     "tag": "wrestling_rating",
+     "favoured": "Luke Riley",
+     "verdict": "mixed",
+     "note": "Defended late, was taken down early."
+    }
+   ]
+  },
+  "levan-chokheli-islam-dulatov": {
+   "summary": "Chokheli won round 1 and kept chopping at Dulatov's lead leg; Dulatov rallied in round 2, but by round 3 he was hobbling and switching stances. Chokheli finished on top with elbows after escaping a guillotine and took a split decision that all three Sherdog scorers gave him 29-28.",
+   "turning_point": "The low kicks that left Dulatov hobbling in round 3.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+     "round_scores": [
+      [
+       1,
+       "10-9 Chokheli",
+       "10-9 Chokheli",
+       "10-9 Chokheli"
+      ],
+      [
+       2,
+       "10-9 Dulatov",
+       "10-9 Dulatov",
+       "10-9 Dulatov"
+      ],
+      [
+       3,
+       "10-9 Chokheli",
+       "10-9 Chokheli",
+       "10-9 Chokheli"
+      ]
+     ]
+    },
+    {
+     "outlet": "BJPenn.com",
+     "url": "https://www.bjpenn.com/mma-news/ufc-saudi-arabia/ufc-saudi-arabia-adesanya-vs-kopylov-live-results-and-highlights/"
+    }
+   ],
+   "written": "2026-12-06",
+   "verdict": "wrong, claim failed",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Dulatov finishes early; Chokheli's stoppage losses came in R1",
+     "tag": "power",
+     "favoured": "Islam Dulatov",
+     "verdict": "failed",
+     "note": "Chokheli was never hurt badly and won on leg kicks."
+    },
+    {
+     "by": "read",
+     "claim": "Dulatov's power",
+     "tag": "power",
+     "favoured": "Islam Dulatov",
+     "verdict": "failed",
+     "note": "No knockdowns."
+    },
+    {
+     "by": "model",
+     "claim": "Power vs chin",
+     "tag": "power_vs_chin",
+     "favoured": "Islam Dulatov",
+     "verdict": "failed",
+     "note": "Chokheli absorbed it."
+    }
+   ]
+  },
+  "mairon-santos-akbar-abdullaev": {
+   "summary": "Abdullaev, in his UFC debut, won round 1 clearly: a knee to the body, a right hand that stunned Santos and punches on all fours at the bell. Forty-four seconds into round 2, as Abdullaev ducked in behind punches, Santos caught him with a head kick that knocked him out cold.",
+   "turning_point": "The head kick at 0:44 of round 2.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+     "round_scores": [
+      [
+       1,
+       "10-9 Abdullaev",
+       "10-9 Abdullaev",
+       "10-9 Abdullaev"
+      ]
+     ]
+    },
+    {
+     "outlet": "LowKick MMA",
+     "url": "https://www.lowkickmma.com/mairon-santos-knocks-out-undefeated-akbar-abdullaev-with-brutal-head-kick-at-ufc-saudi-arabia/"
+    }
+   ],
+   "written": "2026-12-06",
+   "verdict": "wrong, claim failed",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Abdullaev's early knockouts; Santos rarely stopped",
+     "tag": "power",
+     "favoured": "Akbar Abdullaev",
+     "verdict": "mixed",
+     "note": "Abdullaev nearly finished him in round 1, then was knocked out."
+    },
+    {
+     "by": "read",
+     "claim": "Abdullaev's debut",
+     "tag": "debut",
+     "favoured": "Akbar Abdullaev",
+     "verdict": "mixed",
+     "note": "Dominant for a round, then caught."
+    },
+    {
+     "by": "model",
+     "claim": "Striking rating",
+     "tag": "striking_rating",
+     "favoured": "Akbar Abdullaev",
+     "verdict": "mixed",
+     "note": "Won the exchanges until one kick."
+    },
+    {
+     "by": "model",
+     "claim": "Overall rating",
+     "tag": "overall",
+     "favoured": "Akbar Abdullaev",
+     "verdict": "failed",
+     "note": "Lost."
+    },
+    {
+     "by": "model",
+     "claim": "Outside rating",
+     "tag": "outside_rating",
+     "favoured": "Akbar Abdullaev",
+     "verdict": "failed",
+     "note": "Knocked out at range."
+    }
+   ]
+  },
+  "magomed-tuchalov-ion-cutelaba": {
+   "summary": "A tentative kickboxing match: Tuchalov circled away and landed elbows on the breaks, Cutelaba pressed forward with punches and kept coming despite a cut by his right eye, then won a late scramble in round 3 to finish on top. Two judges gave Tuchalov the split decision; all three Sherdog scorers had Cutelaba 29-28.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+     "round_scores": [
+      [
+       1,
+       "10-9 Cutelaba",
+       "10-9 Cutelaba",
+       "10-9 Cutelaba"
+      ],
+      [
+       2,
+       "10-9 Tuchalov",
+       "10-9 Tuchalov",
+       "10-9 Tuchalov"
+      ],
+      [
+       3,
+       "10-9 Cutelaba",
+       "10-9 Cutelaba",
+       "10-9 Cutelaba"
+      ]
+     ]
+    },
+    {
+     "outlet": "Cageside Press",
+     "url": "https://cagesidepress.com/2026/12/05/ufc-saudi-arabia-magomed-tuchalov-squeaks-out-split-decision-to-maintain-undefeated-record/"
+    }
+   ],
+   "written": "2026-12-06",
+   "verdict": "right on the cards, wrong on the fight",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Cutelaba fades after R1; Tuchalov finishes him in R2",
+     "tag": "cardio",
+     "favoured": "Magomed Tuchalov",
+     "verdict": "failed",
+     "note": "Cutelaba was the busier man late and won round 3."
+    },
+    {
+     "by": "read",
+     "claim": "Cutelaba's cardio",
+     "tag": "cardio",
+     "favoured": "Magomed Tuchalov",
+     "verdict": "failed",
+     "note": "He did not fade."
+    },
+    {
+     "by": "model",
+     "claim": "Fresher body",
+     "tag": "wear_and_tear",
+     "favoured": "Magomed Tuchalov",
+     "verdict": "mixed",
+     "note": "Tuchalov won on two cards, not on the fight."
+    },
+    {
+     "by": "model",
+     "claim": "Experience",
+     "tag": "experience",
+     "favoured": "Ion Cutelaba",
+     "verdict": "held",
+     "note": "Cutelaba managed the fight better on Sherdog's cards."
+    },
+    {
+     "by": "model",
+     "claim": "Height",
+     "tag": "height",
+     "favoured": "Magomed Tuchalov",
+     "verdict": "mixed",
+     "note": "Elbows on the break, little else."
+    },
+    {
+     "by": "model",
+     "claim": "Outside rating",
+     "tag": "outside_rating",
+     "favoured": "Ion Cutelaba",
+     "verdict": "held",
+     "note": "Cutelaba out-pressured him."
+    },
+    {
+     "by": "model",
+     "claim": "Submission threat",
+     "tag": "submission_threat",
+     "favoured": "Magomed Tuchalov",
+     "verdict": "untested",
+     "note": "No submission attempts."
+    }
+   ]
+  },
+  "uran-satybaldiev-ivan-gnizditskiy": {
+   "summary": "Satybaldiev took Gnizditskiy down and ground-and-pounded through round 1, but in round 2 Gnizditskiy reversed, mounted him and locked a tight arm-triangle. Satybaldiev escaped twice, came back on top and finished with elbows and punches at 4:03, some of them near the back of the head, which LowKick and fans criticised.",
+   "turning_point": "Satybaldiev's escape from the arm-triangle in round 2.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+     "round_scores": [
+      [
+       1,
+       "10-9 Satybaldiev",
+       "10-9 Satybaldiev",
+       "10-9 Satybaldiev"
+      ]
+     ]
+    },
+    {
+     "outlet": "LowKick MMA",
+     "url": "https://www.lowkickmma.com/uran-satybaldiev-controversial-ufc-win/"
+    },
+    {
+     "outlet": "MMA Junkie",
+     "url": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-video-uran-182644483.html"
+    },
+    {
+     "outlet": "Cageside Press",
+     "url": "https://cagesidepress.com/2026/12/05/ufc-saudi-arabia-uran-satybaldiev-returns-from-layoff-stops-ivan-gnizditskiy/"
+    }
+   ],
+   "written": "2026-12-06",
+   "verdict": "right, other reasons",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Satybaldiev never stopped; wins over three rounds",
+     "tag": "durability",
+     "favoured": "Uran Satybaldiev",
+     "verdict": "mixed",
+     "note": "He won, but by finish, after nearly being submitted."
+    },
+    {
+     "by": "read",
+     "claim": "Thin data on Gnizditskiy",
+     "tag": "thin_data",
+     "favoured": "Ivan Gnizditskiy",
+     "verdict": "held",
+     "note": "He was competitive and nearly won, more than the model's 36% suggested."
+    },
+    {
+     "by": "read",
+     "claim": "Gnizditskiy's finishing record",
+     "tag": "finishing",
+     "favoured": "Ivan Gnizditskiy",
+     "verdict": "mixed",
+     "note": "Came close with the arm-triangle."
+    }
+   ]
+  },
+  "abdul-hussein-hecher-sosa": {
+   "summary": "Sosa won round 1 on the feet, but Hussein turned it with clinch work, elbows and knees and repeated takedowns in rounds 2 and 3, though he did little from top. A 29-28 sweep, matching all three Sherdog cards.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+     "round_scores": [
+      [
+       1,
+       "10-9 Sosa",
+       "10-9 Sosa",
+       "10-9 Sosa"
+      ],
+      [
+       2,
+       "10-9 Hussein",
+       "10-9 Hussein",
+       "10-9 Hussein"
+      ],
+      [
+       3,
+       "10-9 Hussein",
+       "10-9 Hussein",
+       "10-9 Hussein"
+      ]
+     ]
+    },
+    {
+     "outlet": "BJPenn.com",
+     "url": "https://www.bjpenn.com/mma-news/ufc-saudi-arabia/ufc-saudi-arabia-adesanya-vs-kopylov-live-results-and-highlights/"
+    }
+   ],
+   "written": "2026-12-06",
+   "verdict": "right, partly for our reasons",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Hussein's early finishes and grappling",
+     "tag": "grappling",
+     "favoured": "Abdul Hussein",
+     "verdict": "mixed",
+     "note": "Grappling won it; no submission threat."
+    },
+    {
+     "by": "read",
+     "claim": "Hussein's form",
+     "tag": "form",
+     "favoured": "Abdul Hussein",
+     "verdict": "held",
+     "note": "Won."
+    },
+    {
+     "by": "model",
+     "claim": "Overall rating",
+     "tag": "overall",
+     "favoured": "Abdul Hussein",
+     "verdict": "held",
+     "note": "Won two of three rounds."
+    },
+    {
+     "by": "model",
+     "claim": "Height",
+     "tag": "height",
+     "favoured": "Hecher Sosa",
+     "verdict": "held",
+     "note": "Sosa won the range round."
+    }
+   ]
+  },
+  "elves-brener-mateusz-rebecki": {
+   "summary": "Rebecki edged a close first round and took Brener down early in round 2, but Brener scrambled up, took the back, climbed to mount and dropped elbows; Rebecki turned to all fours and the referee stopped it at 4:01.",
+   "turning_point": "Brener's scramble to the back from under Rebecki's takedown in round 2.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+     "round_scores": [
+      [
+       1,
+       "10-9 Rebecki",
+       "10-9 Rebecki",
+       "10-9 Rebecki"
+      ]
+     ]
+    },
+    {
+     "outlet": "BJPenn.com",
+     "url": "https://www.bjpenn.com/mma-news/ufc-saudi-arabia/ufc-saudi-arabia-adesanya-vs-kopylov-live-results-and-highlights/"
+    }
+   ],
+   "written": "2026-12-06",
+   "verdict": "wrong, claim failed",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Rebecki's pressure over three rounds; Brener's danger is early submissions",
+     "tag": "grappling",
+     "favoured": "Mateusz Rebecki",
+     "verdict": "failed",
+     "note": "Brener won the scramble and finished with strikes from mount."
+    },
+    {
+     "by": "read",
+     "claim": "Rebecki's pressure",
+     "tag": "pressure",
+     "favoured": "Mateusz Rebecki",
+     "verdict": "mixed",
+     "note": "Won round 1, lost the fight on the mat."
+    },
+    {
+     "by": "read",
+     "claim": "Brener's submissions (against)",
+     "tag": "grappling",
+     "favoured": "Elves Brener",
+     "verdict": "held",
+     "note": "His grappling won it."
+    },
+    {
+     "by": "model",
+     "claim": "Striking exchange",
+     "tag": "striking_exchange",
+     "favoured": "Mateusz Rebecki",
+     "verdict": "untested",
+     "note": "Ended on the ground."
+    },
+    {
+     "by": "model",
+     "claim": "Overall rating",
+     "tag": "overall",
+     "favoured": "Mateusz Rebecki",
+     "verdict": "failed",
+     "note": "Lost."
+    },
+    {
+     "by": "model",
+     "claim": "Fresher body",
+     "tag": "wear_and_tear",
+     "favoured": "Elves Brener",
+     "verdict": "held",
+     "note": "Brener was the stronger man late in round 2."
+    }
+   ]
+  },
+  "matthieu-letho-duclos-modestino-rodrigues": {
+   "summary": "Rodrigues won round 1 with straight punches and a clubbing right hook. Duclos turned it by wrestling: top control and steady ground and pound in rounds 2 and 3, Rodrigues bleeding underneath and nearly catching a triangle armbar at the final bell. 29-28 on every card, Sherdog's included.",
+   "turning_point": "Duclos's takedowns from round 2.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+     "round_scores": [
+      [
+       1,
+       "10-9 Rodrigues",
+       "10-9 Rodrigues",
+       "10-9 Rodrigues"
+      ],
+      [
+       2,
+       "10-9 Duclos",
+       "10-9 Duclos",
+       "10-9 Duclos"
+      ],
+      [
+       3,
+       "10-9 Duclos",
+       "10-9 Duclos",
+       "10-9 Duclos"
+      ]
+     ]
+    },
+    {
+     "outlet": "Cageside Press",
+     "url": "https://cagesidepress.com/2026/12/05/ufc-saudi-arabia-matthieu-duclos-takes-decision-over-modestino-rodrigues/"
+    }
+   ],
+   "written": "2026-12-06",
+   "verdict": "right, other reasons",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Duclos finishes early; Rodrigues's stoppage loss came in R1",
+     "tag": "power",
+     "favoured": "Matthieu Letho Duclos",
+     "verdict": "failed",
+     "note": "Rodrigues won round 1; Duclos won on top control."
+    },
+    {
+     "by": "read",
+     "claim": "Duclos's form",
+     "tag": "form",
+     "favoured": "Matthieu Letho Duclos",
+     "verdict": "held",
+     "note": "Won."
+    },
+    {
+     "by": "model",
+     "claim": "Overall rating",
+     "tag": "overall",
+     "favoured": "Matthieu Letho Duclos",
+     "verdict": "held",
+     "note": "Won."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling rating",
+     "tag": "wrestling_rating",
+     "favoured": "Matthieu Letho Duclos",
+     "verdict": "held",
+     "note": "Wrestling won rounds 2 and 3."
+    },
+    {
+     "by": "model",
+     "claim": "Fresher body",
+     "tag": "wear_and_tear",
+     "favoured": "Modestino Rodrigues",
+     "verdict": "failed",
+     "note": "Rodrigues faded."
+    },
+    {
+     "by": "model",
+     "claim": "Striking rating",
+     "tag": "striking_rating",
+     "favoured": "Matthieu Letho Duclos",
+     "verdict": "failed",
+     "note": "Rodrigues won the striking."
+    }
+   ]
+  },
+  "jafel-filho-bruno-silva": {
+   "summary": "Silva took Filho down after a few exchanges and pressed with short punches from top, but Filho snaked his legs into a triangle, briefly switched to an armbar and then finished the choke; Silva tapped at 3:23 of round 1.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+    },
+    {
+     "outlet": "MMA Junkie",
+     "url": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-video-emotional-163740542.html"
+    }
+   ],
+   "written": "2026-12-06",
+   "verdict": "right, for our reasons",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Filho's R1 back-takes and submissions; Silva submitted in R1 in June",
+     "tag": "grappling",
+     "favoured": "Jafel Filho",
+     "verdict": "held",
+     "note": "Triangle choke at 3:23 of round 1."
+    },
+    {
+     "by": "read",
+     "claim": "Merged records in our data",
+     "tag": "thin_data",
+     "favoured": "Bruno Silva",
+     "verdict": "failed",
+     "note": "The read moved toward Silva; Filho finished him quickly."
+    },
+    {
+     "by": "read",
+     "claim": "Jafel Filho's grappling (against)",
+     "tag": "grappling",
+     "favoured": "Jafel Filho",
+     "verdict": "held",
+     "note": "Won it."
+    },
+    {
+     "by": "model",
+     "claim": "Submission threat",
+     "tag": "submission_threat",
+     "favoured": "Jafel Filho",
+     "verdict": "held",
+     "note": "Submission win."
+    },
+    {
+     "by": "model",
+     "claim": "Fresher body",
+     "tag": "wear_and_tear",
+     "favoured": "Jafel Filho",
+     "verdict": "held",
+     "note": "Won."
+    },
+    {
+     "by": "model",
+     "claim": "Overall rating",
+     "tag": "overall",
+     "favoured": "Jafel Filho",
+     "verdict": "held",
+     "note": "Won."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling rating",
+     "tag": "wrestling_rating",
+     "favoured": "Jafel Filho",
+     "verdict": "mixed",
+     "note": "Taken down, won from the bottom."
+    },
+    {
+     "by": "model",
+     "claim": "Experience",
+     "tag": "experience",
+     "favoured": "Bruno Silva",
+     "verdict": "failed",
+     "note": "Lost."
+    }
+   ]
+  },
+  "pavel-andrusca-mehemmedali-osmanli": {
+   "summary": "Andrusca chained takedowns from the first minute, but Osmanli dropped him badly with a right hook late in round 1 and nearly caught an anaconda. Andrusca recovered and ground out rounds 2 and 3 with takedowns, elbows and clinch work against the fence for a split decision (29-28 Andrusca on all three Sherdog cards).",
+   "turning_point": "Andrusca surviving the round 1 knockdown.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+     "round_scores": [
+      [
+       1,
+       "10-9 Osmanli",
+       "10-9 Andrusca",
+       "10-9 Osmanli"
+      ],
+      [
+       2,
+       "10-9 Andrusca",
+       "10-9 Andrusca",
+       "10-9 Andrusca"
+      ],
+      [
+       3,
+       "10-9 Andrusca",
+       "10-9 Andrusca",
+       "10-9 Andrusca"
+      ]
+     ]
+    },
+    {
+     "outlet": "Cageside Press",
+     "url": "https://cagesidepress.com/2026/12/05/ufc-saudi-arabia-pavel-andrusca-outlasts-mahammadali-osmanli-in-grueling-back-and-forth-split-decision/"
+    }
+   ],
+   "written": "2026-12-06",
+   "verdict": "right, for our reasons",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Andrusca keeps it standing and wins on the cards",
+     "tag": "style",
+     "favoured": "Pavel Andrusca",
+     "verdict": "mixed",
+     "note": "Won on the cards, by wrestling rather than standing."
+    },
+    {
+     "by": "read",
+     "claim": "Osmanli's thin data",
+     "tag": "thin_data",
+     "favoured": "Mehemmedali Osmanli",
+     "verdict": "held",
+     "note": "Osmanli was far more competitive than unknown."
+    },
+    {
+     "by": "read",
+     "claim": "Andrusca's win over Wood",
+     "tag": "form",
+     "favoured": "Pavel Andrusca",
+     "verdict": "held",
+     "note": "Won again."
+    },
+    {
+     "by": "model",
+     "claim": "Overall rating",
+     "tag": "overall",
+     "favoured": "Pavel Andrusca",
+     "verdict": "held",
+     "note": "Won."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling rating",
+     "tag": "wrestling_rating",
+     "favoured": "Pavel Andrusca",
+     "verdict": "held",
+     "note": "Takedowns won rounds 2 and 3."
+    },
+    {
+     "by": "model",
+     "claim": "Striking rating",
+     "tag": "striking_rating",
+     "favoured": "Pavel Andrusca",
+     "verdict": "failed",
+     "note": "Dropped by Osmanli."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling edge",
+     "tag": "wrestling_edge",
+     "favoured": "Pavel Andrusca",
+     "verdict": "held",
+     "note": "Repeated takedowns."
+    }
+   ]
+  },
+  "jun-yong-park-marco-tulio": {
+   "summary": "Park pressed Tulio to the fence, took his back for a rear-naked choke attempt in round 1 and controlled most of the fight; Tulio landed some hard hooks in round 2. In round 3 Park mounted him and rained elbows. One judge somehow gave it to Tulio; all three Sherdog scorers had Park 30-27.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+     "round_scores": [
+      [
+       1,
+       "10-9 Park",
+       "10-9 Park",
+       "10-9 Park"
+      ],
+      [
+       2,
+       "10-9 Park",
+       "10-9 Park",
+       "10-9 Park"
+      ],
+      [
+       3,
+       "10-9 Park",
+       "10-9 Park",
+       "10-9 Park"
+      ]
+     ]
+    },
+    {
+     "outlet": "Cageside Press",
+     "url": "https://cagesidepress.com/2026/12/05/ufc-saudi-arabia-junyong-park-uses-relentless-wrestling-and-pressure-to-grab-10th-ufc-win/"
+    }
+   ],
+   "written": "2026-12-06",
+   "verdict": "right, for our reasons",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Park's experience and pace over three rounds",
+     "tag": "pace",
+     "favoured": "Jun Yong Park",
+     "verdict": "held",
+     "note": "Won every round on Sherdog's cards."
+    },
+    {
+     "by": "model",
+     "claim": "Overall rating",
+     "tag": "overall",
+     "favoured": "Jun Yong Park",
+     "verdict": "held",
+     "note": "Won."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling rating",
+     "tag": "wrestling_rating",
+     "favoured": "Jun Yong Park",
+     "verdict": "held",
+     "note": "Mounted and controlled."
+    },
+    {
+     "by": "model",
+     "claim": "Outside rating",
+     "tag": "outside_rating",
+     "favoured": "Jun Yong Park",
+     "verdict": "mixed",
+     "note": "Won by wrestling, not at range."
+    }
+   ]
+  },
+  "anvarbek-daniyalbekov-robert-bryczek": {
+   "summary": "A short-notice debut won on the ground: Daniyalbekov sprawled on Bryczek's takedown attempts, took his back and punched him on all fours for long stretches, adding knees, but could not finish. 30-27, 30-27, 30-26.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863",
+     "round_scores": [
+      [
+       1,
+       "10-9 Bryczek",
+       "10-9 Daniyalbekov",
+       "10-9 Daniyalbekov"
+      ],
+      [
+       2,
+       "10-9 Daniyalbekov",
+       "10-9 Daniyalbekov",
+       "10-9 Daniyalbekov"
+      ],
+      [
+       3,
+       "10-9 Daniyalbekov",
+       "10-9 Daniyalbekov",
+       "10-9 Daniyalbekov"
+      ]
+     ]
+    },
+    {
+     "outlet": "BJPenn.com",
+     "url": "https://www.bjpenn.com/mma-news/ufc-saudi-arabia/ufc-saudi-arabia-adesanya-vs-kopylov-live-results-and-highlights/"
+    }
+   ],
+   "written": "2026-12-06",
+   "verdict": "right, partly for our reasons",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Daniyalbekov knocks him out early",
+     "tag": "power",
+     "favoured": "Anvarbek Daniyalbekov",
+     "verdict": "failed",
+     "note": "Went the distance."
+    },
+    {
+     "by": "read",
+     "claim": "Daniyalbekov's short-notice debut",
+     "tag": "short_notice",
+     "favoured": "Anvarbek Daniyalbekov",
+     "verdict": "held",
+     "note": "No sign of it hurting him."
+    },
+    {
+     "by": "read",
+     "claim": "Bryczek's recent decision losses",
+     "tag": "form",
+     "favoured": "Anvarbek Daniyalbekov",
+     "verdict": "held",
+     "note": "A fourth decision loss."
+    },
+    {
+     "by": "read",
+     "claim": "Bryczek's power (against)",
+     "tag": "power",
+     "favoured": "Robert Bryczek",
+     "verdict": "failed",
+     "note": "Never landed anything big."
+    },
+    {
+     "by": "model",
+     "claim": "Overall rating",
+     "tag": "overall",
+     "favoured": "Anvarbek Daniyalbekov",
+     "verdict": "held",
+     "note": "Won every round on two Sherdog cards."
+    },
+    {
+     "by": "model",
+     "claim": "Fresher body",
+     "tag": "wear_and_tear",
+     "favoured": "Anvarbek Daniyalbekov",
+     "verdict": "held",
+     "note": "Pushed the pace all fight."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling rating",
+     "tag": "wrestling_rating",
+     "favoured": "Anvarbek Daniyalbekov",
+     "verdict": "held",
+     "note": "Won on the mat."
+    },
+    {
+     "by": "model",
+     "claim": "Striking rating",
+     "tag": "striking_rating",
+     "favoured": "Anvarbek Daniyalbekov",
+     "verdict": "held",
+     "note": "Out-landed him."
+    },
+    {
+     "by": "model",
+     "claim": "Age",
+     "tag": "age_curve",
+     "favoured": "Anvarbek Daniyalbekov",
+     "verdict": "held",
+     "note": "The 36-year-old faded."
+    }
+   ]
+  }
+ },
  "coverage": {
   "roman-kopylov-israel-adesanya": {
    "a": "Roman Kopylov",
@@ -17,14 +1216,14 @@
      "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
     },
     {
-     "outlet": "MMA Fighting",
+     "outlet": "MMA Mania",
      "kind": "recap",
-     "url": "https://www.mmafighting.com/ufc/524574/ufc-saudi-arabia-results-adesanya-vs-kopylov"
+     "url": "https://www.mmamania.com/ufc-results/490369/disheartened-israel-adesanya-reveals-foot-injury-after-ufc-saudi-arabia-loss-i-kept-throwing-it"
     },
     {
-     "outlet": "Sherdog",
+     "outlet": "MMA Mania",
      "kind": "recap",
-     "url": "https://sports.yahoo.com/mma/articles/opinion-israel-adesanya-fighting-more-002940989.html"
+     "url": "https://www.mmamania.com/ufc-results/490239/ufc-saudi-arabia-results-biggest-winners-loser-from-adesanya-vs-kopylov"
     }
    ],
    "round_scores": [
@@ -74,9 +1273,19 @@
      "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
     },
     {
-     "outlet": "Cageside Press",
+     "outlet": "MMA Fighting",
      "kind": "recap",
-     "url": "https://cagesidepress.com/2026/12/05/kopylov-garry-lead-post-fight-bonuses-ufc-saudi-arabia/"
+     "url": "https://www.mmafighting.com/ufc/524805/ufc-saudi-arabia-post-fight-show-reaction-to-israel-adesanyas-fifth-straight-loss-ian-machado-garrys-big-finish"
+    },
+    {
+     "outlet": "MMA Fighting",
+     "kind": "recap",
+     "url": "https://www.mmafighting.com/ufc/524694/ian-ducks-no-fades-islam-makhachev-pros-react-to-ian-machado-garrys-knockout-win-at-ufc-saudi-arabia"
+    },
+    {
+     "outlet": "LowKick MMA",
+     "kind": "recap",
+     "url": "https://www.lowkickmma.com/ian-machado-garry-unleashes-his-killer-instinct-to-stop-yaroslav-amosov-at-ufc-saudi-arabia/"
     }
    ],
    "round_scores": [
@@ -114,14 +1323,19 @@
      "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
     },
     {
-     "outlet": "BJPenn.com",
+     "outlet": "MMA Fighting",
      "kind": "recap",
-     "url": "https://www.bjpenn.com/mma-news/luke-riley/ufc-saudi-arabia-results-luke-riley-defeats-gabriel-santos-highlights/"
+     "url": "https://www.mmafighting.com/ufc/524672/ufc-saudi-arabia-results-luke-riley-lashes-out-at-crowd-after-hard-fought-decision-win-over-gabriel-santos"
+    },
+    {
+     "outlet": "LowKick MMA",
+     "kind": "recap",
+     "url": "https://www.lowkickmma.com/mairon-santos-knocks-out-undefeated-akbar-abdullaev-with-brutal-head-kick-at-ufc-saudi-arabia/"
     },
     {
      "outlet": "BJPenn.com",
      "kind": "recap",
-     "url": "https://www.bjpenn.com/mma-news/ufc-saudi-arabia/ufc-saudi-arabia-adesanya-vs-kopylov-live-results-and-highlights/"
+     "url": "https://www.bjpenn.com/mma-news/luke-riley/ufc-saudi-arabia-results-luke-riley-defeats-gabriel-santos-highlights/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ufc-saudi-arabia-results-luke-riley-defeats-gabriel-santos-highlights"
     }
    ],
    "round_scores": [
@@ -199,9 +1413,9 @@
      "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
     },
     {
-     "outlet": "Cageside Press",
+     "outlet": "LowKick MMA",
      "kind": "recap",
-     "url": "https://cagesidepress.com/2026/12/05/kopylov-garry-lead-post-fight-bonuses-ufc-saudi-arabia/"
+     "url": "https://www.lowkickmma.com/mairon-santos-knocks-out-undefeated-akbar-abdullaev-with-brutal-head-kick-at-ufc-saudi-arabia/"
     }
    ],
    "round_scores": [
@@ -265,6 +1479,16 @@
      "outlet": "Sherdog",
      "kind": "play-by-play",
      "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+    },
+    {
+     "outlet": "LowKick MMA",
+     "kind": "recap",
+     "url": "https://www.lowkickmma.com/uran-satybaldiev-controversial-ufc-win/"
+    },
+    {
+     "outlet": "MMA Junkie",
+     "kind": "recap",
+     "url": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-video-uran-182644483.html"
     },
     {
      "outlet": "Cageside Press",
@@ -403,9 +1627,9 @@
      "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
     },
     {
-     "outlet": "Cageside Press",
+     "outlet": "MMA Junkie",
      "kind": "recap",
-     "url": "https://cagesidepress.com/2026/12/05/kopylov-garry-lead-post-fight-bonuses-ufc-saudi-arabia/"
+     "url": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-video-emotional-163740542.html"
     }
    ],
    "round_scores": null,

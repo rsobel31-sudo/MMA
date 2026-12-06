@@ -1,6 +1,6 @@
 {
  "name": "Levan Chokheli",
- "updated": "2026-11-17T21:00:00+00:00",
+ "updated": "2026-12-06T19:30:00+00:00",
  "event": "UFC Fight Night: Adesanya vs. Magomedov",
  "summary": "A Georgian welterweight (15-4, 1 NC, age 30) out of Kassel, Germany, a Bellator veteran. He knocked out Leon Shahbazyan in 23 seconds in his UFC debut in June.",
  "how_they_fight": {
@@ -11,7 +11,8 @@
   "Fight IQ": "Front-runner who looks for the early knockout."
  },
  "patterns": [
-  "Explosive starts; nearly all finishes in R1"
+  "Explosive starts; nearly all finishes in R1",
+  "Low kicks that compromise the opponent's stance by R3"
  ],
  "concerns": [
   "Stopped twice in R1 himself",
@@ -21,7 +22,13 @@
   "Survive his first two minutes",
   "Counter as he rushes in"
  ],
- "news": [],
+ "news": [
+  {
+   "date": "2026-12-05",
+   "text": "Beat Islam Dulatov by split decision (29-28 on all three Sherdog cards), chopping his lead leg until he hobbled.",
+   "source": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+  }
+ ],
  "sources": [
   {
    "outlet": "Sherdog",

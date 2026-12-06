@@ -1,6 +1,6 @@
 {
  "name": "Elves Brener",
- "updated": "2026-11-17T21:00:00+00:00",
+ "updated": "2026-12-06T19:30:00+00:00",
  "event": "UFC Fight Night: Adesanya vs. Magomedov",
  "summary": "A Brazilian lightweight from Chute Boxe Diego Lima (17-6, age 29), 4-3 in the UFC. He knocked out Josiah Harrell in R1 in September after a three-fight skid (Orolbai, Joel Alvarez R3 KO, Ribovics).",
  "how_they_fight": {
@@ -11,7 +11,8 @@
   "Fight IQ": "Scrambly; finds chokes."
  },
  "patterns": [
-  "R1 submissions; can finish late"
+  "R1 submissions; can finish late",
+  "Scrambles from bottom to the back and mount; finishes with ground strikes"
  ],
  "concerns": [
   "Five decision losses: gets out-pointed by busier fighters"
@@ -19,7 +20,13 @@
  "keys_to_beat": [
   "Out-work him over three rounds"
  ],
- "news": [],
+ "news": [
+  {
+   "date": "2026-12-05",
+   "text": "Stopped Mateusz Rebecki at 4:01 of R2: scrambled from under a takedown to the back and mount and finished with punches. Second straight knockout.",
+   "source": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+  }
+ ],
  "sources": [
   {
    "outlet": "Sherdog",

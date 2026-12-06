@@ -1,6 +1,6 @@
 {
  "name": "Roman Kopylov",
- "updated": "2026-12-04T18:00:00+00:00",
+ "updated": "2026-12-06T19:30:00+00:00",
  "event": "UFC Fight Night: Adesanya vs. Kopylov",
  "summary": "A Russian southpaw pressure striker (age 35) on a two-fight win streak: a decision over Marco Tulio (May) and a R1 knockout of Ateba Gautier at UFC 332 (October). Beaten on points by the better middleweights (Paulo Costa, Gregory Rodrigues). Replaces Shara Magomedov against Israel Adesanya on about three days' notice, in his first five-round fight.",
  "how_they_fight": {
@@ -12,7 +12,8 @@
  },
  "patterns": [
   "Southpaw kicks and pressure",
-  "Mixes in wrestling"
+  "Mixes in wrestling",
+  "Looping overhand right and forward pressure; strong in rounds 4-5 even on short notice"
  ],
  "concerns": [
   "About three days' notice for a five-round main event",
@@ -33,6 +34,11 @@
    "date": "2026-12-04",
    "text": "Made weight for the main event (186).",
    "source": "https://sports.yahoo.com/mma/articles/ufc-saudi-arabia-weigh-results-123703337.html"
+  },
+  {
+   "date": "2026-12-05",
+   "text": "Beat Israel Adesanya by unanimous decision on three days' notice in his first five-rounder: wobbled him late in R2 and won every round after the first on Sherdog's cards. Third straight win.",
+   "source": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
   }
  ],
  "sources": [

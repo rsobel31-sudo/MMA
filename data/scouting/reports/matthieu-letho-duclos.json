@@ -1,6 +1,6 @@
 {
  "name": "Matthieu Letho Duclos",
- "updated": "2026-11-17T21:00:00+00:00",
+ "updated": "2026-12-06T19:30:00+00:00",
  "event": "UFC Fight Night: Adesanya vs. Magomedov",
  "summary": "A French middleweight from Venum Training Camp Paris (11-3, age 31), long at 191 cm with a 196 cm reach. He knocked out Luis Felipe Dias in R1 in his UFC debut in September; he was stopped by Marco Tulio on the 2024 Contender Series.",
  "how_they_fight": {
@@ -11,7 +11,8 @@
   "Fight IQ": "Uses his length."
  },
  "patterns": [
-  "Finishes in R1-R2"
+  "Finishes in R1-R2",
+  "Wrestles when losing on the feet; heavy top control"
  ],
  "concerns": [
   "Stopped three times early"
@@ -19,7 +20,13 @@
  "keys_to_beat": [
   "Close the distance and land first"
  ],
- "news": [],
+ "news": [
+  {
+   "date": "2026-12-05",
+   "text": "Beat Modestino Rodrigues 29-28 x3: lost R1 standing, won R2-R3 with takedowns and ground and pound.",
+   "source": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+  }
+ ],
  "sources": [
   {
    "outlet": "MMA Fighting",

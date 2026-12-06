@@ -1,6 +1,6 @@
 {
  "name": "Ion Cutelaba",
- "updated": "2026-11-17T21:00:00+00:00",
+ "updated": "2026-12-06T19:30:00+00:00",
  "event": "UFC Fight Night: Adesanya vs. Magomedov",
  "summary": "A Moldovan light heavyweight veteran (20-14 in our data, age 32) known for explosive starts. He was knocked out by Navajo Stirling in R2 in June after a R1 submission of Oumar Sy in March.",
  "how_they_fight": {
@@ -11,7 +11,8 @@
   "Fight IQ": "All-in early."
  },
  "patterns": [
-  "Explosive R1; nearly all finishes in R1"
+  "Explosive R1; nearly all finishes in R1",
+  "Kept pressing through three rounds and a cut"
  ],
  "concerns": [
   "Fades after R1",
@@ -20,7 +21,13 @@
  "keys_to_beat": [
   "Survive his first round, then pressure him"
  ],
- "news": [],
+ "news": [
+  {
+   "date": "2026-12-05",
+   "text": "Lost a disputed split decision to Magomed Tuchalov (Sherdog's scorers all had him 29-28); did not fade, won R3.",
+   "source": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+  }
+ ],
  "sources": [
   {
    "outlet": "MMA Fighting",

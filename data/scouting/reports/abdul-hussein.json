@@ -1,6 +1,6 @@
 {
  "name": "Abdul Hussein",
- "updated": "2026-11-17T21:00:00+00:00",
+ "updated": "2026-12-06T19:30:00+00:00",
  "event": "UFC Fight Night: Adesanya vs. Magomedov",
  "summary": "A Finnish bantamweight (16-2, age 29) who submitted Cody Gibson in R3 in his UFC debut in July after a long UAE Warriors run.",
  "how_they_fight": {
@@ -11,7 +11,8 @@
   "Fight IQ": "Patient grappler."
  },
  "patterns": [
-  "Submissions, mostly in R1"
+  "Submissions, mostly in R1",
+  "Clinch and takedowns to turn a fight he is losing standing"
  ],
  "concerns": [
   "Second UFC fight"
@@ -19,7 +20,13 @@
  "keys_to_beat": [
   "Stay off the mat"
  ],
- "news": [],
+ "news": [
+  {
+   "date": "2026-12-05",
+   "text": "Beat Hecher Sosa 29-28 x3: lost R1 on the feet, won R2-R3 with clinch work and takedowns.",
+   "source": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+  }
+ ],
  "sources": [
   {
    "outlet": "MMA Knockout (via Yahoo)",

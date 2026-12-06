@@ -1,6 +1,6 @@
 {
  "name": "Park Jun-yong",
- "updated": "2026-11-17T21:00:00+00:00",
+ "updated": "2026-12-06T19:30:00+00:00",
  "event": "UFC Fight Night: Adesanya vs. Magomedov",
  "summary": "A South Korean middleweight from World Top Team (19-7, age 35), a UFC veteran who lost a decision to Ikram Aliskerov in October 2025 after decision wins over Brad Tavares and Ismail Naurdiev.",
  "how_they_fight": {
@@ -11,7 +11,8 @@
   "Fight IQ": "Grinds out close fights; three split-decision wins."
  },
  "patterns": [
-  "Grinds decisions; strong late"
+  "Grinds decisions; strong late",
+  "Pressure to the fence, back takes and mount"
  ],
  "concerns": [
   "Age 35",
@@ -20,7 +21,13 @@
  "keys_to_beat": [
   "Hurt him early with power"
  ],
- "news": [],
+ "news": [
+  {
+   "date": "2026-12-05",
+   "text": "Beat Marco Tulio by split decision, though all three Sherdog scorers had him 30-27: back take in R1, mount and elbows in R3. His 10th UFC win.",
+   "source": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+  }
+ ],
  "sources": [
   {
    "outlet": "Sherdog",
