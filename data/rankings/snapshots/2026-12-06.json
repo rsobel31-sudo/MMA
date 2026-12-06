@@ -1,0 +1,1643 @@
+{
+"date": "2026-12-06",
+"through": "2026-12-05",
+"divisions": {
+"Welterweight": [
+{
+"name": "Islam Makhachev",
+"rank": 1,
+"proven": 2375.9
+},
+{
+"name": "Shavkat Rakhmonov",
+"rank": 2,
+"proven": 2208.6
+},
+{
+"name": "Max Holloway",
+"rank": 3,
+"proven": 2196.3
+},
+{
+"name": "Michael Morales",
+"rank": 4,
+"proven": 2172.0
+},
+{
+"name": "Ian Garry",
+"rank": 5,
+"proven": 2158.7
+},
+{
+"name": "Carlos Prates",
+"rank": 6,
+"proven": 2155.9
+},
+{
+"name": "Mike Malott",
+"rank": 7,
+"proven": 2118.9
+},
+{
+"name": "Sean Brady",
+"rank": 8,
+"proven": 2113.3
+},
+{
+"name": "Gabriel Bonfim",
+"rank": 9,
+"proven": 2106.3
+},
+{
+"name": "Yaroslav Amosov",
+"rank": 10,
+"proven": 2074.7
+},
+{
+"name": "Jack Della Maddalena",
+"rank": 11,
+"proven": 2068.7
+},
+{
+"name": "Belal Muhammad",
+"rank": 12,
+"proven": 2059.6
+},
+{
+"name": "Leon Edwards",
+"rank": 13,
+"proven": 2033.9
+},
+{
+"name": "Jacobe Smith",
+"rank": 14,
+"proven": 2021.1
+},
+{
+"name": "Roberto Soldic",
+"rank": 15,
+"proven": 2018.5
+},
+{
+"name": "Uros Medic",
+"rank": 16,
+"proven": 2010.8
+},
+{
+"name": "Myktybek Orolbai",
+"rank": 17,
+"proven": 1995.0
+},
+{
+"name": "Tahir Abdullayev",
+"rank": 18,
+"proven": 1991.9
+},
+{
+"name": "Joel Alvarez",
+"rank": 19,
+"proven": 1988.5
+},
+{
+"name": "Sam Patterson",
+"rank": 20,
+"proven": 1988.4
+},
+{
+"name": "Kevin Holland",
+"rank": 21,
+"proven": 1980.5
+},
+{
+"name": "Joaquin Buckley",
+"rank": 22,
+"proven": 1975.4
+},
+{
+"name": "Neil Magny",
+"rank": 23,
+"proven": 1974.2
+},
+{
+"name": "Stephen Thompson",
+"rank": 24,
+"proven": 1960.3
+},
+{
+"name": "Daniil Donchenko",
+"rank": 25,
+"proven": 1958.2
+},
+{
+"name": "Conor McGregor",
+"rank": 26,
+"proven": 1956.5
+},
+{
+"name": "Carlos Leal",
+"rank": 27,
+"proven": 1956.4
+},
+{
+"name": "Jeremiah Wells",
+"rank": 28,
+"proven": 1948.2
+},
+{
+"name": "Gunnar Nelson",
+"rank": 29,
+"proven": 1933.4
+},
+{
+"name": "Nicolas Dalby",
+"rank": 30,
+"proven": 1926.7
+}
+],
+"Heavyweight": [
+{
+"name": "Ciryl Gane",
+"rank": 1,
+"proven": 2271.8
+},
+{
+"name": "Alex Pereira",
+"rank": 2,
+"proven": 2210.1
+},
+{
+"name": "Tom Aspinall",
+"rank": 3,
+"proven": 2195.0
+},
+{
+"name": "Alexander Volkov",
+"rank": 4,
+"proven": 2185.8
+},
+{
+"name": "Sergei Pavlovich",
+"rank": 5,
+"proven": 2138.5
+},
+{
+"name": "Curtis Blaydes",
+"rank": 6,
+"proven": 2073.8
+},
+{
+"name": "Josh Hokit",
+"rank": 7,
+"proven": 2049.4
+},
+{
+"name": "Johnny Walker",
+"rank": 8,
+"proven": 2040.0
+},
+{
+"name": "Waldo Cortes-Acosta",
+"rank": 9,
+"proven": 2024.1
+},
+{
+"name": "Mario Pinto",
+"rank": 10,
+"proven": 2011.7
+},
+{
+"name": "Valter Walker",
+"rank": 11,
+"proven": 1990.5
+},
+{
+"name": "Rizvan Kuniev",
+"rank": 12,
+"proven": 1957.6
+},
+{
+"name": "Vitor Petrino",
+"rank": 13,
+"proven": 1956.5
+},
+{
+"name": "Serghei Spivac",
+"rank": 14,
+"proven": 1945.2
+},
+{
+"name": "Derrick Lewis",
+"rank": 15,
+"proven": 1925.6
+},
+{
+"name": "Jovan Leka",
+"rank": 16,
+"proven": 1911.7
+},
+{
+"name": "Tyrell Fortune",
+"rank": 17,
+"proven": 1895.3
+},
+{
+"name": "Ante Delija",
+"rank": 18,
+"proven": 1888.2
+},
+{
+"name": "Ryan Spann",
+"rank": 19,
+"proven": 1883.9
+},
+{
+"name": "Marcin Tybura",
+"rank": 20,
+"proven": 1883.1
+},
+{
+"name": "Gokhan Saricam",
+"rank": 21,
+"proven": 1878.0
+},
+{
+"name": "Tallison Teixeira",
+"rank": 22,
+"proven": 1862.1
+},
+{
+"name": "Anthony Wint",
+"rank": 23,
+"proven": 1858.9
+},
+{
+"name": "Alexander Poppeck",
+"rank": 24,
+"proven": 1843.7
+},
+{
+"name": "Shamil Gaziev",
+"rank": 25,
+"proven": 1838.7
+},
+{
+"name": "Robelis Despaigne",
+"rank": 26,
+"proven": 1834.0
+},
+{
+"name": "Tanner Boser",
+"rank": 27,
+"proven": 1814.0
+},
+{
+"name": "Brando Pericic",
+"rank": 28,
+"proven": 1809.2
+},
+{
+"name": "Steven Asplund",
+"rank": 29,
+"proven": 1799.0
+},
+{
+"name": "Joel Faglier",
+"rank": 30,
+"proven": 1793.0
+}
+],
+"Light Heavyweight": [
+{
+"name": "Carlos Ulberg",
+"rank": 1,
+"proven": 2233.1
+},
+{
+"name": "Magomed Ankalaev",
+"rank": 2,
+"proven": 2165.2
+},
+{
+"name": "Navajo Stirling",
+"rank": 3,
+"proven": 2112.3
+},
+{
+"name": "Dominick Reyes",
+"rank": 4,
+"proven": 2103.0
+},
+{
+"name": "Robert Whittaker",
+"rank": 5,
+"proven": 2102.6
+},
+{
+"name": "Paulo Costa",
+"rank": 6,
+"proven": 2082.4
+},
+{
+"name": "Reinier de Ridder",
+"rank": 7,
+"proven": 2066.2
+},
+{
+"name": "Abdul-Rakhman Yakhyaev",
+"rank": 8,
+"proven": 2052.0
+},
+{
+"name": "Volkan Oezdemir",
+"rank": 9,
+"proven": 2030.2
+},
+{
+"name": "Jiri Prochazka",
+"rank": 10,
+"proven": 2003.6
+},
+{
+"name": "Bogdan Guskov",
+"rank": 11,
+"proven": 1956.2
+},
+{
+"name": "Azamat Murzakanov",
+"rank": 12,
+"proven": 1950.6
+},
+{
+"name": "Alonzo Menifield",
+"rank": 13,
+"proven": 1950.0
+},
+{
+"name": "Muhammad Saidov",
+"rank": 14,
+"proven": 1947.0
+},
+{
+"name": "Roman Dolidze",
+"rank": 15,
+"proven": 1945.6
+},
+{
+"name": "Lucas Fernando",
+"rank": 16,
+"proven": 1945.1
+},
+{
+"name": "Khalil Rountree",
+"rank": 17,
+"proven": 1940.1
+},
+{
+"name": "Jamahal Hill",
+"rank": 18,
+"proven": 1918.6
+},
+{
+"name": "Modestas Bukauskas",
+"rank": 19,
+"proven": 1911.0
+},
+{
+"name": "Dustin Jacoby",
+"rank": 20,
+"proven": 1910.4
+},
+{
+"name": "Uran Satybaldiev",
+"rank": 21,
+"proven": 1902.7
+},
+{
+"name": "Iwo Baraniewski",
+"rank": 22,
+"proven": 1901.9
+},
+{
+"name": "Nikita Krylov",
+"rank": 23,
+"proven": 1877.5
+},
+{
+"name": "Jimmy Crute",
+"rank": 24,
+"proven": 1873.9
+},
+{
+"name": "Diyar Nurgozhay",
+"rank": 25,
+"proven": 1861.4
+},
+{
+"name": "Ion Cutelaba",
+"rank": 26,
+"proven": 1837.1
+},
+{
+"name": "Billy Elekana",
+"rank": 27,
+"proven": 1828.2
+},
+{
+"name": "Magomed Tuchalov",
+"rank": 28,
+"proven": 1815.4
+},
+{
+"name": "Mingyang Zhang",
+"rank": 29,
+"proven": 1812.4
+},
+{
+"name": "Julius Walker",
+"rank": 30,
+"proven": 1811.4
+}
+],
+"Middleweight": [
+{
+"name": "Khamzat Chimaev",
+"rank": 1,
+"proven": 2229.5
+},
+{
+"name": "Dricus Du Plessis",
+"rank": 2,
+"proven": 2227.7
+},
+{
+"name": "Nassourdine Imavov",
+"rank": 3,
+"proven": 2151.7
+},
+{
+"name": "Kamaru Usman",
+"rank": 4,
+"proven": 2150.3
+},
+{
+"name": "Sean Strickland",
+"rank": 5,
+"proven": 2144.8
+},
+{
+"name": "Brendan Allen",
+"rank": 6,
+"proven": 2140.7
+},
+{
+"name": "Caio Borralho",
+"rank": 7,
+"proven": 2102.3
+},
+{
+"name": "Joe Pyfer",
+"rank": 8,
+"proven": 2083.6
+},
+{
+"name": "Gregory Rodrigues",
+"rank": 9,
+"proven": 2081.9
+},
+{
+"name": "Ikram Aliskerov",
+"rank": 10,
+"proven": 2081.2
+},
+{
+"name": "Bo Nickal",
+"rank": 11,
+"proven": 2030.4
+},
+{
+"name": "Anthony Hernandez",
+"rank": 12,
+"proven": 2027.6
+},
+{
+"name": "Christian Leroy Duncan",
+"rank": 13,
+"proven": 2025.5
+},
+{
+"name": "Abubakar Vagaev",
+"rank": 14,
+"proven": 2015.5
+},
+{
+"name": "Roman Kopylov",
+"rank": 15,
+"proven": 2007.9
+},
+{
+"name": "Sharabutdin Magomedov",
+"rank": 16,
+"proven": 1988.6
+},
+{
+"name": "Cezary Oleksiejczuk",
+"rank": 17,
+"proven": 1986.6
+},
+{
+"name": "Israel Adesanya",
+"rank": 18,
+"proven": 1958.1
+},
+{
+"name": "Damian Pinas",
+"rank": 19,
+"proven": 1954.3
+},
+{
+"name": "Jared Cannonier",
+"rank": 20,
+"proven": 1952.7
+},
+{
+"name": "Vicente Luque",
+"rank": 21,
+"proven": 1945.0
+},
+{
+"name": "Ryan Gandra",
+"rank": 22,
+"proven": 1933.0
+},
+{
+"name": "Nursulton Ruziboev",
+"rank": 23,
+"proven": 1930.7
+},
+{
+"name": "Baisangur Susurkaev",
+"rank": 24,
+"proven": 1929.8
+},
+{
+"name": "Edmen Shahbazyan",
+"rank": 25,
+"proven": 1929.2
+},
+{
+"name": "Jun Yong Park",
+"rank": 26,
+"proven": 1926.2
+},
+{
+"name": "Yousri Belgaroui",
+"rank": 27,
+"proven": 1905.5
+},
+{
+"name": "Matthieu Letho Duclos",
+"rank": 28,
+"proven": 1899.7
+},
+{
+"name": "Nick Galanti",
+"rank": 29,
+"proven": 1891.0
+},
+{
+"name": "Marvin Vettori",
+"rank": 30,
+"proven": 1888.0
+}
+],
+"Lightweight": [
+{
+"name": "Justin Gaethje",
+"rank": 1,
+"proven": 2233.4
+},
+{
+"name": "Ilia Topuria",
+"rank": 2,
+"proven": 2214.0
+},
+{
+"name": "Arman Tsarukyan",
+"rank": 3,
+"proven": 2203.1
+},
+{
+"name": "Paddy Pimblett",
+"rank": 4,
+"proven": 2123.1
+},
+{
+"name": "Salahdine Parnasse",
+"rank": 5,
+"proven": 2116.3
+},
+{
+"name": "Quillan Salkilld",
+"rank": 6,
+"proven": 2100.1
+},
+{
+"name": "Charles Oliveira",
+"rank": 7,
+"proven": 2063.6
+},
+{
+"name": "Grant Dawson",
+"rank": 8,
+"proven": 2032.9
+},
+{
+"name": "Mateusz Gamrot",
+"rank": 9,
+"proven": 2015.5
+},
+{
+"name": "Tom Nolan",
+"rank": 10,
+"proven": 2014.4
+},
+{
+"name": "Mauricio Ruffy",
+"rank": 11,
+"proven": 2012.2
+},
+{
+"name": "Rafael Fiziev",
+"rank": 12,
+"proven": 2009.0
+},
+{
+"name": "Esteban Ribovics",
+"rank": 13,
+"proven": 2001.3
+},
+{
+"name": "Manoel Sousa",
+"rank": 14,
+"proven": 1994.6
+},
+{
+"name": "Jalin Turner",
+"rank": 15,
+"proven": 1988.0
+},
+{
+"name": "Axel Sola",
+"rank": 16,
+"proven": 1986.3
+},
+{
+"name": "Tofiq Musayev",
+"rank": 17,
+"proven": 1981.7
+},
+{
+"name": "Chris Duncan",
+"rank": 18,
+"proven": 1968.6
+},
+{
+"name": "Alexander Hernandez",
+"rank": 19,
+"proven": 1961.9
+},
+{
+"name": "King Green",
+"rank": 20,
+"proven": 1939.8
+},
+{
+"name": "Dan Hooker",
+"rank": 21,
+"proven": 1939.4
+},
+{
+"name": "Thomas Gantt",
+"rank": 22,
+"proven": 1935.9
+},
+{
+"name": "Cristian Perez",
+"rank": 23,
+"proven": 1932.2
+},
+{
+"name": "Elves Brener",
+"rank": 24,
+"proven": 1932.0
+},
+{
+"name": "MarQuel Mederos",
+"rank": 25,
+"proven": 1929.1
+},
+{
+"name": "Beneil Dariush",
+"rank": 26,
+"proven": 1924.9
+},
+{
+"name": "Michael Chandler",
+"rank": 27,
+"proven": 1924.6
+},
+{
+"name": "Chris Padilla",
+"rank": 28,
+"proven": 1923.9
+},
+{
+"name": "Kody Steele",
+"rank": 29,
+"proven": 1920.1
+},
+{
+"name": "Rafa Garcia",
+"rank": 30,
+"proven": 1917.8
+}
+],
+"Featherweight": [
+{
+"name": "Alexander Volkanovski",
+"rank": 1,
+"proven": 2217.0
+},
+{
+"name": "Aljamain Sterling",
+"rank": 2,
+"proven": 2090.4
+},
+{
+"name": "Diego Lopes",
+"rank": 3,
+"proven": 2088.8
+},
+{
+"name": "Kevin Vallejos",
+"rank": 4,
+"proven": 2083.3
+},
+{
+"name": "Movsar Evloev",
+"rank": 5,
+"proven": 2076.7
+},
+{
+"name": "Lerone Murphy",
+"rank": 6,
+"proven": 2062.5
+},
+{
+"name": "Yair Rodriguez",
+"rank": 7,
+"proven": 2061.5
+},
+{
+"name": "Arnold Allen",
+"rank": 8,
+"proven": 2049.3
+},
+{
+"name": "Joanderson Brito",
+"rank": 9,
+"proven": 2034.5
+},
+{
+"name": "Mairon Santos",
+"rank": 10,
+"proven": 2012.3
+},
+{
+"name": "Luke Riley",
+"rank": 11,
+"proven": 2006.5
+},
+{
+"name": "Youssef Zalal",
+"rank": 12,
+"proven": 1993.5
+},
+{
+"name": "Aaron Pico",
+"rank": 13,
+"proven": 1990.2
+},
+{
+"name": "Jean Silva",
+"rank": 14,
+"proven": 1972.1
+},
+{
+"name": "Pat Sabatini",
+"rank": 15,
+"proven": 1967.5
+},
+{
+"name": "Vinicius Oliveira",
+"rank": 16,
+"proven": 1967.4
+},
+{
+"name": "Marcio Barbosa",
+"rank": 17,
+"proven": 1967.3
+},
+{
+"name": "Melquizael Costa",
+"rank": 18,
+"proven": 1960.6
+},
+{
+"name": "Rodrigo Vera",
+"rank": 19,
+"proven": 1960.4
+},
+{
+"name": "Steve Garcia",
+"rank": 20,
+"proven": 1959.7
+},
+{
+"name": "Murtazali Magomedov",
+"rank": 21,
+"proven": 1954.3
+},
+{
+"name": "Nathaniel Wood",
+"rank": 22,
+"proven": 1940.1
+},
+{
+"name": "Pavel Andrusca",
+"rank": 23,
+"proven": 1938.6
+},
+{
+"name": "Losene Keita",
+"rank": 24,
+"proven": 1932.8
+},
+{
+"name": "Tommy McMillen",
+"rank": 25,
+"proven": 1918.7
+},
+{
+"name": "Brian Ortega",
+"rank": 26,
+"proven": 1914.0
+},
+{
+"name": "Jose Mauro Delano",
+"rank": 27,
+"proven": 1912.4
+},
+{
+"name": "Sean Woodson",
+"rank": 28,
+"proven": 1900.4
+},
+{
+"name": "Jamall Emmers",
+"rank": 29,
+"proven": 1898.4
+},
+{
+"name": "Dan Ige",
+"rank": 30,
+"proven": 1895.5
+}
+],
+"Bantamweight": [
+{
+"name": "Petr Yan",
+"rank": 1,
+"proven": 2181.0
+},
+{
+"name": "Merab Dvalishvili",
+"rank": 2,
+"proven": 2135.9
+},
+{
+"name": "Yadong Song",
+"rank": 3,
+"proven": 2108.2
+},
+{
+"name": "Mario Bautista",
+"rank": 4,
+"proven": 2107.9
+},
+{
+"name": "Sean O'Malley",
+"rank": 5,
+"proven": 2091.3
+},
+{
+"name": "Cory Sandhagen",
+"rank": 6,
+"proven": 2066.1
+},
+{
+"name": "Umar Nurmagomedov",
+"rank": 7,
+"proven": 2058.3
+},
+{
+"name": "David Martinez",
+"rank": 8,
+"proven": 2041.1
+},
+{
+"name": "Payton Talbott",
+"rank": 9,
+"proven": 2037.1
+},
+{
+"name": "Montel Jackson",
+"rank": 10,
+"proven": 2030.4
+},
+{
+"name": "Marlon Vera",
+"rank": 11,
+"proven": 2002.0
+},
+{
+"name": "Asaf Chopurov",
+"rank": 12,
+"proven": 1998.7
+},
+{
+"name": "Raul Rosas Jr.",
+"rank": 13,
+"proven": 1998.4
+},
+{
+"name": "Farid Basharat",
+"rank": 14,
+"proven": 1994.0
+},
+{
+"name": "Elijah Smith",
+"rank": 15,
+"proven": 1966.1
+},
+{
+"name": "Juan Diaz",
+"rank": 16,
+"proven": 1963.7
+},
+{
+"name": "Bryce Mitchell",
+"rank": 17,
+"proven": 1962.2
+},
+{
+"name": "Raoni Barcelos",
+"rank": 18,
+"proven": 1957.9
+},
+{
+"name": "Jean Matsumoto",
+"rank": 19,
+"proven": 1956.4
+},
+{
+"name": "Abdul Hussein",
+"rank": 20,
+"proven": 1951.8
+},
+{
+"name": "Borislav Nikolic",
+"rank": 21,
+"proven": 1946.9
+},
+{
+"name": "Aiemann Zahabi",
+"rank": 22,
+"proven": 1940.9
+},
+{
+"name": "Deiveson Figueiredo",
+"rank": 23,
+"proven": 1937.1
+},
+{
+"name": "Rob Font",
+"rank": 24,
+"proven": 1932.8
+},
+{
+"name": "Kai Asakura",
+"rank": 25,
+"proven": 1927.0
+},
+{
+"name": "Said Nurmagomedov",
+"rank": 26,
+"proven": 1907.4
+},
+{
+"name": "Adrian Yanez",
+"rank": 27,
+"proven": 1903.1
+},
+{
+"name": "Charles Jourdain",
+"rank": 28,
+"proven": 1900.6
+},
+{
+"name": "Chris Gutierrez",
+"rank": 29,
+"proven": 1897.6
+},
+{
+"name": "Ethyn Ewing",
+"rank": 30,
+"proven": 1895.7
+}
+],
+"Women's Bantamweight": [
+{
+"name": "Kayla Harrison",
+"rank": 1,
+"proven": 2078.2
+},
+{
+"name": "Beatriz Mesquita",
+"rank": 2,
+"proven": 1911.8
+},
+{
+"name": "Raquel Pennington",
+"rank": 3,
+"proven": 1859.5
+},
+{
+"name": "Ailin Perez",
+"rank": 4,
+"proven": 1857.9
+},
+{
+"name": "Luana Santos",
+"rank": 5,
+"proven": 1848.9
+},
+{
+"name": "Joselyne Edwards",
+"rank": 6,
+"proven": 1846.0
+},
+{
+"name": "Norma Dumont",
+"rank": 7,
+"proven": 1824.5
+},
+{
+"name": "Julianna Pena",
+"rank": 8,
+"proven": 1812.2
+},
+{
+"name": "Michelle Montague",
+"rank": 9,
+"proven": 1800.0
+},
+{
+"name": "Nina Nikolija Milosevic",
+"rank": 10,
+"proven": 1780.0
+},
+{
+"name": "Yana Santos",
+"rank": 11,
+"proven": 1769.1
+},
+{
+"name": "Chelsea Chandler",
+"rank": 12,
+"proven": 1754.1
+},
+{
+"name": "Jacqueline Cavalcanti",
+"rank": 13,
+"proven": 1736.0
+},
+{
+"name": "Alice Pereira",
+"rank": 14,
+"proven": 1732.5
+},
+{
+"name": "Miesha Tate",
+"rank": 15,
+"proven": 1723.6
+},
+{
+"name": "Karol Rosa",
+"rank": 16,
+"proven": 1718.7
+},
+{
+"name": "Nora Cornolle",
+"rank": 17,
+"proven": 1706.8
+},
+{
+"name": "Macy Chiasson",
+"rank": 18,
+"proven": 1701.0
+},
+{
+"name": "Melissa Mullins",
+"rank": 19,
+"proven": 1630.1
+},
+{
+"name": "Melissa Croden",
+"rank": 20,
+"proven": 1629.9
+},
+{
+"name": "Josiane Nunes",
+"rank": 21,
+"proven": 1579.0
+},
+{
+"name": "Darya Zheleznyakova",
+"rank": 22,
+"proven": 1563.8
+},
+{
+"name": "Priscila Cachoeira",
+"rank": 23,
+"proven": 1527.4
+}
+],
+"Women's Flyweight": [
+{
+"name": "Valentina Shevchenko",
+"rank": 1,
+"proven": 2078.3
+},
+{
+"name": "Weili Zhang",
+"rank": 2,
+"proven": 2030.8
+},
+{
+"name": "Natalia Silva",
+"rank": 3,
+"proven": 1991.0
+},
+{
+"name": "Alexa Grasso",
+"rank": 4,
+"proven": 1988.9
+},
+{
+"name": "Erin Blanchfield",
+"rank": 5,
+"proven": 1968.3
+},
+{
+"name": "Manon Fiorot",
+"rank": 6,
+"proven": 1949.3
+},
+{
+"name": "Jasmine Jasudavicius",
+"rank": 7,
+"proven": 1939.6
+},
+{
+"name": "Rose Namajunas",
+"rank": 8,
+"proven": 1921.5
+},
+{
+"name": "Maycee Barber",
+"rank": 9,
+"proven": 1869.5
+},
+{
+"name": "Casey O'Neill",
+"rank": 10,
+"proven": 1865.3
+},
+{
+"name": "Katlyn Cerminara",
+"rank": 11,
+"proven": 1858.1
+},
+{
+"name": "Lucia Szabova",
+"rank": 12,
+"proven": 1857.6
+},
+{
+"name": "Karine Silva",
+"rank": 13,
+"proven": 1834.8
+},
+{
+"name": "Cong Wang",
+"rank": 14,
+"proven": 1826.4
+},
+{
+"name": "Miranda Maverick",
+"rank": 15,
+"proven": 1805.0
+},
+{
+"name": "Regina Tarin",
+"rank": 16,
+"proven": 1779.2
+},
+{
+"name": "Carli Judice",
+"rank": 17,
+"proven": 1772.4
+},
+{
+"name": "Tracy Cortez",
+"rank": 18,
+"proven": 1765.5
+},
+{
+"name": "Jamey-Lyn Horth",
+"rank": 19,
+"proven": 1762.2
+},
+{
+"name": "Dione Barbosa",
+"rank": 20,
+"proven": 1745.1
+},
+{
+"name": "J.J. Aldrich",
+"rank": 21,
+"proven": 1726.9
+},
+{
+"name": "Eduarda Moura",
+"rank": 22,
+"proven": 1721.0
+},
+{
+"name": "Melissa Gatto",
+"rank": 23,
+"proven": 1684.7
+},
+{
+"name": "Gabriella Fernandes",
+"rank": 24,
+"proven": 1669.6
+},
+{
+"name": "Veronica Hardy",
+"rank": 25,
+"proven": 1664.4
+},
+{
+"name": "Mackenzie Stiller",
+"rank": 26,
+"proven": 1655.4
+},
+{
+"name": "Tereza Bleda",
+"rank": 27,
+"proven": 1651.3
+},
+{
+"name": "Jeisla Chaves",
+"rank": 28,
+"proven": 1617.8
+},
+{
+"name": "Ernesta Kareckaite",
+"rank": 29,
+"proven": 1604.3
+},
+{
+"name": "Yuneisy Duben",
+"rank": 30,
+"proven": 1602.0
+}
+],
+"Flyweight": [
+{
+"name": "Joshua Van",
+"rank": 1,
+"proven": 2087.0
+},
+{
+"name": "Manel Kape",
+"rank": 2,
+"proven": 2081.0
+},
+{
+"name": "Kyoji Horiguchi",
+"rank": 3,
+"proven": 2069.7
+},
+{
+"name": "Tatsuro Taira",
+"rank": 4,
+"proven": 2047.5
+},
+{
+"name": "Alexandre Pantoja",
+"rank": 5,
+"proven": 2024.4
+},
+{
+"name": "Brandon Moreno",
+"rank": 6,
+"proven": 1975.7
+},
+{
+"name": "Asu Almabayev",
+"rank": 7,
+"proven": 1956.3
+},
+{
+"name": "Rei Tsuruya",
+"rank": 8,
+"proven": 1949.6
+},
+{
+"name": "Amir Albazi",
+"rank": 9,
+"proven": 1947.9
+},
+{
+"name": "Tagir Ulanbekov",
+"rank": 10,
+"proven": 1938.8
+},
+{
+"name": "Imanol Rodriguez",
+"rank": 11,
+"proven": 1936.0
+},
+{
+"name": "Lone'er Kavanagh",
+"rank": 12,
+"proven": 1919.5
+},
+{
+"name": "Andre Lima",
+"rank": 13,
+"proven": 1916.7
+},
+{
+"name": "Bilal Hasan",
+"rank": 14,
+"proven": 1916.0
+},
+{
+"name": "Marcos Degli",
+"rank": 15,
+"proven": 1910.1
+},
+{
+"name": "Brandon Royval",
+"rank": 16,
+"proven": 1909.3
+},
+{
+"name": "Kai Kara-France",
+"rank": 17,
+"proven": 1897.3
+},
+{
+"name": "Tim Elliott",
+"rank": 18,
+"proven": 1880.7
+},
+{
+"name": "Charles Johnson",
+"rank": 19,
+"proven": 1866.4
+},
+{
+"name": "Nyamjargal Tumendemberel",
+"rank": 20,
+"proven": 1866.2
+},
+{
+"name": "Joseph Morales",
+"rank": 21,
+"proven": 1858.1
+},
+{
+"name": "Alessandro Costa",
+"rank": 22,
+"proven": 1854.3
+},
+{
+"name": "Alex Perez",
+"rank": 23,
+"proven": 1845.6
+},
+{
+"name": "Mitch Raposo",
+"rank": 24,
+"proven": 1844.4
+},
+{
+"name": "Eduardo Henrique",
+"rank": 25,
+"proven": 1841.5
+},
+{
+"name": "Steve Erceg",
+"rank": 26,
+"proven": 1834.5
+},
+{
+"name": "Jose Ochoa",
+"rank": 27,
+"proven": 1833.3
+},
+{
+"name": "Namsrai Batbayar",
+"rank": 28,
+"proven": 1822.2
+},
+{
+"name": "Dong Hun Choi",
+"rank": 29,
+"proven": 1821.8
+},
+{
+"name": "Edgar Chairez",
+"rank": 30,
+"proven": 1797.2
+}
+],
+"Women's Strawweight": [
+{
+"name": "Tatiana Suarez",
+"rank": 1,
+"proven": 2026.6
+},
+{
+"name": "Virna Jandiroba",
+"rank": 2,
+"proven": 1940.8
+},
+{
+"name": "Mackenzie Dern",
+"rank": 3,
+"proven": 1928.4
+},
+{
+"name": "Denise Gomes",
+"rank": 4,
+"proven": 1920.4
+},
+{
+"name": "Fatima Kline",
+"rank": 5,
+"proven": 1891.2
+},
+{
+"name": "Alexia Thainara",
+"rank": 6,
+"proven": 1882.7
+},
+{
+"name": "Gillian Robertson",
+"rank": 7,
+"proven": 1872.0
+},
+{
+"name": "Jaqueline Amorim",
+"rank": 8,
+"proven": 1852.1
+},
+{
+"name": "Amanda Lemos",
+"rank": 9,
+"proven": 1825.4
+},
+{
+"name": "Piera Rodriguez",
+"rank": 10,
+"proven": 1815.0
+},
+{
+"name": "Valesca Machado",
+"rank": 11,
+"proven": 1814.3
+},
+{
+"name": "Carol Foro",
+"rank": 12,
+"proven": 1806.3
+},
+{
+"name": "Xiaonan Yan",
+"rank": 13,
+"proven": 1805.5
+},
+{
+"name": "Iasmin Lucindo",
+"rank": 14,
+"proven": 1802.5
+},
+{
+"name": "Tabatha Ricci",
+"rank": 15,
+"proven": 1800.2
+},
+{
+"name": "Julia Polastri",
+"rank": 16,
+"proven": 1796.1
+},
+{
+"name": "Jessica Andrade",
+"rank": 17,
+"proven": 1795.4
+},
+{
+"name": "Shanelle Dyer",
+"rank": 18,
+"proven": 1781.3
+},
+{
+"name": "Angela Hill",
+"rank": 19,
+"proven": 1765.1
+},
+{
+"name": "Stephanie Luciano",
+"rank": 20,
+"proven": 1760.8
+},
+{
+"name": "Mizuki Inoue",
+"rank": 21,
+"proven": 1758.4
+},
+{
+"name": "Ketlen Souza",
+"rank": 22,
+"proven": 1754.8
+},
+{
+"name": "Talita Alencar",
+"rank": 23,
+"proven": 1751.7
+},
+{
+"name": "Delphine Benouaich",
+"rank": 24,
+"proven": 1732.6
+},
+{
+"name": "Ming Shi",
+"rank": 25,
+"proven": 1716.0
+},
+{
+"name": "Sam Hughes",
+"rank": 26,
+"proven": 1714.5
+},
+{
+"name": "Jingnan Xiong",
+"rank": 27,
+"proven": 1712.6
+},
+{
+"name": "Giovanna Canuto",
+"rank": 28,
+"proven": 1702.7
+},
+{
+"name": "Amanda Ribas",
+"rank": 29,
+"proven": 1702.0
+},
+{
+"name": "Yazmin Jauregui",
+"rank": 30,
+"proven": 1685.2
+}
+]
+}
+}

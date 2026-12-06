@@ -1,212 +1,7 @@
 {
- "fetched": "2026-12-05",
+ "fetched": "2026-12-06",
  "source": "https://en.wikipedia.org/wiki/List_of_UFC_events",
  "events": [
-  {
-   "name": "UFC Fight Night: Adesanya vs. Kopylov",
-   "date": "2026-12-05",
-   "venue": "anb Arena",
-   "location": "Riyadh, Saudi Arabia",
-   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Adesanya_vs._Kopylov",
-   "bouts": [
-    {
-     "order": 0,
-     "segment": "Main card",
-     "weight_class": "Middleweight",
-     "a": "Israel Adesanya",
-     "b": "Roman Kopylov",
-     "title": false,
-     "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
-     "rounds": 5,
-     "main_event": true
-    },
-    {
-     "order": 1,
-     "segment": "Main card",
-     "weight_class": "Welterweight",
-     "a": "Ian Machado Garry",
-     "b": "Yaroslav Amosov",
-     "title": false,
-     "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 2,
-     "segment": "Main card",
-     "weight_class": "Featherweight",
-     "a": "Luke Riley",
-     "b": "Gabriel Santos",
-     "title": false,
-     "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 3,
-     "segment": "Main card",
-     "weight_class": "Welterweight",
-     "a": "Levan Chokheli",
-     "b": "Islam Dulatov",
-     "title": false,
-     "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 4,
-     "segment": "Main card",
-     "weight_class": "Lightweight",
-     "a": "Mairon Santos",
-     "b": "Akbar Abdullaev",
-     "title": false,
-     "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 5,
-     "segment": "Main card",
-     "weight_class": "Light Heavyweight",
-     "a": "Magomed Tuchalov",
-     "b": "Ion Cu\u021belaba",
-     "title": false,
-     "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 6,
-     "segment": "Preliminary card",
-     "weight_class": "Light Heavyweight",
-     "a": "Uran Satybaldiev",
-     "b": "Ivan Gnizditskiy",
-     "title": false,
-     "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 7,
-     "segment": "Preliminary card",
-     "weight_class": "Bantamweight",
-     "a": "Abdul Hussein",
-     "b": "Hecher Sosa",
-     "title": false,
-     "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 8,
-     "segment": "Preliminary card",
-     "weight_class": "Lightweight",
-     "a": "Mateusz R\u0119becki",
-     "b": "Elves Brener",
-     "title": false,
-     "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 9,
-     "segment": "Preliminary card",
-     "weight_class": "Middleweight",
-     "a": "Modestino Rodrigues",
-     "b": "Matthieu Letho Duclos",
-     "title": false,
-     "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 10,
-     "segment": "Preliminary card",
-     "weight_class": "Flyweight",
-     "a": "Bruno Gustavo da Silva",
-     "b": "Jafel Filho",
-     "title": false,
-     "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 11,
-     "segment": "Preliminary card",
-     "weight_class": "Bantamweight",
-     "a": "Pavel Andrusca",
-     "b": "Mehemmedeli Osmanli",
-     "title": false,
-     "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 12,
-     "segment": "Preliminary card",
-     "weight_class": "Middleweight",
-     "a": "Marco Tulio",
-     "b": "Park Jun-yong",
-     "title": false,
-     "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 13,
-     "segment": "Preliminary card",
-     "weight_class": "Middleweight",
-     "a": "Anvarbek Daniyalbekov",
-     "b": "Robert Bryczek",
-     "title": false,
-     "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
-     "rounds": 3,
-     "main_event": false
-    }
-   ]
-  },
   {
    "name": "UFC 335: Oliveira vs. Lopes",
    "date": "2026-12-12",
@@ -259,9 +54,9 @@
     {
      "order": 3,
      "segment": "Main card",
-     "weight_class": "Bantamweight",
-     "a": "Kyler Phillips",
-     "b": "Ethyn Ewing",
+     "weight_class": "Light Heavyweight",
+     "a": "Damian Pinas",
+     "b": "Christopher Ewert",
      "title": false,
      "result": "",
      "decided": false,
@@ -272,6 +67,20 @@
     },
     {
      "order": 4,
+     "segment": "Main card",
+     "weight_class": "Catchweight (165 lbs)",
+     "a": "King Green",
+     "b": "Jared Gordon",
+     "title": false,
+     "result": "",
+     "decided": false,
+     "round": "",
+     "time": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 5,
      "segment": "Preliminary card",
      "weight_class": "Lightweight",
      "a": "Chase Hooper",
@@ -285,7 +94,7 @@
      "main_event": false
     },
     {
-     "order": 5,
+     "order": 6,
      "segment": "Preliminary card",
      "weight_class": "Bantamweight",
      "a": "Chris Guti\u00e9rrez",
@@ -299,7 +108,7 @@
      "main_event": false
     },
     {
-     "order": 6,
+     "order": 7,
      "segment": "Early preliminary card",
      "weight_class": "Women's Bantamweight",
      "a": "Jacqueline Cavalcanti",
@@ -313,7 +122,7 @@
      "main_event": false
     },
     {
-     "order": 7,
+     "order": 8,
      "segment": "Early preliminary card",
      "weight_class": "Light Heavyweight",
      "a": "Quentin Pasley",
@@ -327,7 +136,7 @@
      "main_event": false
     },
     {
-     "order": 8,
+     "order": 9,
      "segment": "Early preliminary card",
      "weight_class": "Flyweight",
      "a": "Roque Concei\u00e7\u00e3o Jr.",
@@ -337,17 +146,6 @@
      "decided": false,
      "round": "",
      "time": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 9,
-     "segment": "Announced",
-     "weight_class": "Welterweight",
-     "a": "Ronald Humphrey",
-     "b": "TBD",
-     "title": false,
-     "result": "",
      "rounds": 3,
      "main_event": false
     },
@@ -365,42 +163,9 @@
     {
      "order": 11,
      "segment": "Announced",
-     "weight_class": "Women's Flyweight",
-     "a": "Carli Judice",
-     "b": "TBD",
-     "title": false,
-     "result": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 12,
-     "segment": "Announced",
-     "weight_class": "Light Heavyweight",
-     "a": "Damian Pinas",
-     "b": "Christopher Ewert",
-     "title": false,
-     "result": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 13,
-     "segment": "Announced",
-     "weight_class": "Bantamweight",
+     "weight_class": "Featherweight",
      "a": "Malcolm Wellmaker",
      "b": "John Yannis",
-     "title": false,
-     "result": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 14,
-     "segment": "Announced",
-     "weight_class": "Catchweight (165 lb)",
-     "a": "King Green",
-     "b": "Jared Gordon",
      "title": false,
      "result": "",
      "rounds": 3,
@@ -1042,18 +807,71 @@
     {
      "order": 0,
      "segment": "Announced",
+     "weight_class": "UFC Middleweight Championship",
+     "a": "Sean Strickland",
+     "b": "Nassourdine Imavov",
+     "title": true,
+     "result": "",
+     "rounds": 5,
+     "main_event": true
+    },
+    {
+     "order": 1,
+     "segment": "Announced",
+     "weight_class": "Welterweight",
+     "a": "Jorge Masvidal",
+     "b": "Mike Perry",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 2,
+     "segment": "Announced",
      "weight_class": "Lightweight",
      "a": "Billy Quarantillo",
      "b": "Adam Livingston",
      "title": false,
      "result": "",
-     "rounds": 5,
-     "main_event": true
+     "rounds": 3,
+     "main_event": false
     }
    ]
   },
   {
    "name": "UFC Fight Night 300",
+   "date": "2027-02-27",
+   "venue": "[ 14 ]",
+   "location": "",
+   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night_300",
+   "bouts": [
+    {
+     "order": 0,
+     "segment": "Announced",
+     "weight_class": "Lightweight",
+     "a": "Rafael Fiziev",
+     "b": "Esteban Ribovics",
+     "title": false,
+     "result": "",
+     "rounds": 5,
+     "main_event": true
+    },
+    {
+     "order": 1,
+     "segment": "Announced",
+     "weight_class": "Welterweight",
+     "a": "Bruce Whitehead",
+     "b": "Salhahuddin Everett",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    }
+   ]
+  },
+  {
+   "name": "UFC Fight Night 301",
    "date": "2027-03-06",
    "venue": "Meta Apex",
    "location": "Las Vegas, Nevada, U.S.",

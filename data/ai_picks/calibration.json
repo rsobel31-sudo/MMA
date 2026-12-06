@@ -1,21 +1,21 @@
 {
  "dec_cal": [
-  0.426126,
-  0.678813,
-  -0.339195
+  0.41885,
+  0.660058,
+  -0.339422
  ],
- "fitted_on": 4443,
+ "fitted_on": 4326,
  "dec_cal_kind": "mismatch_line",
  "method": "refit + matchup mismatch (line, else model)",
- "reviewed": "2026-11-22",
- "through": "2026-11-21",
+ "reviewed": "2026-12-06",
+ "through": "2026-12-05",
  "evidence": {
-  "raw (no correction)": 0.6741,
-  "refit, all years equal": 0.66176,
-  "refit, recent years weighted": 0.66217,
-  "refit + matchup mismatch (model)": 0.66134,
-  "refit + matchup mismatch (line, else model)": 0.65961,
-  "current": 0.65796
+  "raw (no correction)": 0.67511,
+  "refit, all years equal": 0.66173,
+  "refit, recent years weighted": 0.66229,
+  "refit + matchup mismatch (model)": 0.66126,
+  "refit + matchup mismatch (line, else model)": 0.65949,
+  "current": 0.6582
  },
  "previous": {
   "dec_cal": [

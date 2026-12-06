@@ -1,0 +1,535 @@
+{
+ "id": "2026-12-05-ufc-fight-night-295-adesanya-vs-kopylov",
+ "event": "UFC Fight Night 295 - Adesanya vs. Kopylov",
+ "date": "2026-12-05",
+ "stories": {},
+ "coverage": {
+  "roman-kopylov-israel-adesanya": {
+   "a": "Roman Kopylov",
+   "b": "Israel Adesanya",
+   "winner": "Roman Kopylov",
+   "method": "DEC",
+   "round": 5,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+    },
+    {
+     "outlet": "MMA Fighting",
+     "kind": "recap",
+     "url": "https://www.mmafighting.com/ufc/524574/ufc-saudi-arabia-results-adesanya-vs-kopylov"
+    },
+    {
+     "outlet": "Sherdog",
+     "kind": "recap",
+     "url": "https://sports.yahoo.com/mma/articles/opinion-israel-adesanya-fighting-more-002940989.html"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Adesanya",
+     "10-9 Adesanya",
+     "10-9 Adesanya"
+    ],
+    [
+     2,
+     "10-9 Kopylov",
+     "10-9 Kopylov",
+     "10-9 Kopylov"
+    ],
+    [
+     3,
+     "10-9 Kopylov",
+     "10-9 Kopylov",
+     "10-9 Kopylov"
+    ],
+    [
+     4,
+     "10-9 Kopylov",
+     "10-9 Kopylov",
+     "10-8 Kopylov"
+    ],
+    [
+     5,
+     "10-9 Kopylov",
+     "10-9 Kopylov",
+     "10-9 Kopylov"
+    ]
+   ],
+   "closeness": "close"
+  },
+  "ian-garry-yaroslav-amosov": {
+   "a": "Ian Garry",
+   "b": "Yaroslav Amosov",
+   "winner": "Ian Garry",
+   "method": "KO/TKO",
+   "round": 4,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+    },
+    {
+     "outlet": "Cageside Press",
+     "kind": "recap",
+     "url": "https://cagesidepress.com/2026/12/05/kopylov-garry-lead-post-fight-bonuses-ufc-saudi-arabia/"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Amosov",
+     "10-9 Amosov",
+     "10-9 Amosov"
+    ],
+    [
+     2,
+     "10-9 Amosov",
+     "10-9 Amosov",
+     "10-9 Amosov"
+    ],
+    [
+     3,
+     "10-9 Garry",
+     "10-9 Garry",
+     "10-9 Garry"
+    ]
+   ],
+   "closeness": "from behind"
+  },
+  "luke-riley-gabriel-santos": {
+   "a": "Luke Riley",
+   "b": "Gabriel Santos",
+   "winner": "Luke Riley",
+   "method": "DEC",
+   "round": 3,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+    },
+    {
+     "outlet": "BJPenn.com",
+     "kind": "recap",
+     "url": "https://www.bjpenn.com/mma-news/luke-riley/ufc-saudi-arabia-results-luke-riley-defeats-gabriel-santos-highlights/"
+    },
+    {
+     "outlet": "BJPenn.com",
+     "kind": "recap",
+     "url": "https://www.bjpenn.com/mma-news/ufc-saudi-arabia/ufc-saudi-arabia-adesanya-vs-kopylov-live-results-and-highlights/"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Riley",
+     "10-9 Riley",
+     "10-9 Riley"
+    ],
+    [
+     2,
+     "10-9 Santos",
+     "10-9 Santos",
+     "10-9 Santos"
+    ],
+    [
+     3,
+     "10-9 Riley",
+     "10-9 Riley",
+     "10-9 Riley"
+    ]
+   ],
+   "closeness": "close"
+  },
+  "levan-chokheli-islam-dulatov": {
+   "a": "Levan Chokheli",
+   "b": "Islam Dulatov",
+   "winner": "Levan Chokheli",
+   "method": "S-DEC",
+   "round": 3,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+    },
+    {
+     "outlet": "BJPenn.com",
+     "kind": "recap",
+     "url": "https://www.bjpenn.com/mma-news/ufc-saudi-arabia/ufc-saudi-arabia-adesanya-vs-kopylov-live-results-and-highlights/"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Chokheli",
+     "10-9 Chokheli",
+     "10-9 Chokheli"
+    ],
+    [
+     2,
+     "10-9 Dulatov",
+     "10-9 Dulatov",
+     "10-9 Dulatov"
+    ],
+    [
+     3,
+     "10-9 Chokheli",
+     "10-9 Chokheli",
+     "10-9 Chokheli"
+    ]
+   ],
+   "closeness": "close"
+  },
+  "mairon-santos-akbar-abdullaev": {
+   "a": "Mairon Santos",
+   "b": "Akbar Abdullaev",
+   "winner": "Mairon Santos",
+   "method": "KO/TKO",
+   "round": 2,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+    },
+    {
+     "outlet": "Cageside Press",
+     "kind": "recap",
+     "url": "https://cagesidepress.com/2026/12/05/kopylov-garry-lead-post-fight-bonuses-ufc-saudi-arabia/"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Abdullaev",
+     "10-9 Abdullaev",
+     "10-9 Abdullaev"
+    ]
+   ],
+   "closeness": "from behind"
+  },
+  "magomed-tuchalov-ion-cutelaba": {
+   "a": "Magomed Tuchalov",
+   "b": "Ion Cutelaba",
+   "winner": "Magomed Tuchalov",
+   "method": "S-DEC",
+   "round": 3,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+    },
+    {
+     "outlet": "Cageside Press",
+     "kind": "recap",
+     "url": "https://cagesidepress.com/2026/12/05/ufc-saudi-arabia-magomed-tuchalov-squeaks-out-split-decision-to-maintain-undefeated-record/"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Cutelaba",
+     "10-9 Cutelaba",
+     "10-9 Cutelaba"
+    ],
+    [
+     2,
+     "10-9 Tuchalov",
+     "10-9 Tuchalov",
+     "10-9 Tuchalov"
+    ],
+    [
+     3,
+     "10-9 Cutelaba",
+     "10-9 Cutelaba",
+     "10-9 Cutelaba"
+    ]
+   ],
+   "closeness": "disputed"
+  },
+  "uran-satybaldiev-ivan-gnizditskiy": {
+   "a": "Uran Satybaldiev",
+   "b": "Ivan Gnizditskiy",
+   "winner": "Uran Satybaldiev",
+   "method": "KO/TKO",
+   "round": 2,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+    },
+    {
+     "outlet": "Cageside Press",
+     "kind": "recap",
+     "url": "https://cagesidepress.com/2026/12/05/ufc-saudi-arabia-uran-satybaldiev-returns-from-layoff-stops-ivan-gnizditskiy/"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Satybaldiev",
+     "10-9 Satybaldiev",
+     "10-9 Satybaldiev"
+    ]
+   ],
+   "closeness": null
+  },
+  "abdul-hussein-hecher-sosa": {
+   "a": "Abdul Hussein",
+   "b": "Hecher Sosa",
+   "winner": "Abdul Hussein",
+   "method": "DEC",
+   "round": 3,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+    },
+    {
+     "outlet": "BJPenn.com",
+     "kind": "recap",
+     "url": "https://www.bjpenn.com/mma-news/ufc-saudi-arabia/ufc-saudi-arabia-adesanya-vs-kopylov-live-results-and-highlights/"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Sosa",
+     "10-9 Sosa",
+     "10-9 Sosa"
+    ],
+    [
+     2,
+     "10-9 Hussein",
+     "10-9 Hussein",
+     "10-9 Hussein"
+    ],
+    [
+     3,
+     "10-9 Hussein",
+     "10-9 Hussein",
+     "10-9 Hussein"
+    ]
+   ],
+   "closeness": "close"
+  },
+  "elves-brener-mateusz-rebecki": {
+   "a": "Elves Brener",
+   "b": "Mateusz Rebecki",
+   "winner": "Elves Brener",
+   "method": "KO/TKO",
+   "round": 2,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+    },
+    {
+     "outlet": "BJPenn.com",
+     "kind": "recap",
+     "url": "https://www.bjpenn.com/mma-news/ufc-saudi-arabia/ufc-saudi-arabia-adesanya-vs-kopylov-live-results-and-highlights/"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Rebecki",
+     "10-9 Rebecki",
+     "10-9 Rebecki"
+    ]
+   ],
+   "closeness": "from behind"
+  },
+  "matthieu-letho-duclos-modestino-rodrigues": {
+   "a": "Matthieu Letho Duclos",
+   "b": "Modestino Rodrigues",
+   "winner": "Matthieu Letho Duclos",
+   "method": "DEC",
+   "round": 3,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+    },
+    {
+     "outlet": "Cageside Press",
+     "kind": "recap",
+     "url": "https://cagesidepress.com/2026/12/05/ufc-saudi-arabia-matthieu-duclos-takes-decision-over-modestino-rodrigues/"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Rodrigues",
+     "10-9 Rodrigues",
+     "10-9 Rodrigues"
+    ],
+    [
+     2,
+     "10-9 Duclos",
+     "10-9 Duclos",
+     "10-9 Duclos"
+    ],
+    [
+     3,
+     "10-9 Duclos",
+     "10-9 Duclos",
+     "10-9 Duclos"
+    ]
+   ],
+   "closeness": "close"
+  },
+  "jafel-filho-bruno-silva": {
+   "a": "Jafel Filho",
+   "b": "Bruno Silva",
+   "winner": "Jafel Filho",
+   "method": "SUB",
+   "round": 1,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+    },
+    {
+     "outlet": "Cageside Press",
+     "kind": "recap",
+     "url": "https://cagesidepress.com/2026/12/05/kopylov-garry-lead-post-fight-bonuses-ufc-saudi-arabia/"
+    }
+   ],
+   "round_scores": null,
+   "closeness": null
+  },
+  "pavel-andrusca-mehemmedali-osmanli": {
+   "a": "Pavel Andrusca",
+   "b": "Mehemmedali Osmanli",
+   "winner": "Pavel Andrusca",
+   "method": "S-DEC",
+   "round": 3,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+    },
+    {
+     "outlet": "Cageside Press",
+     "kind": "recap",
+     "url": "https://cagesidepress.com/2026/12/05/ufc-saudi-arabia-pavel-andrusca-outlasts-mahammadali-osmanli-in-grueling-back-and-forth-split-decision/"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Osmanli",
+     "10-9 Andrusca",
+     "10-9 Osmanli"
+    ],
+    [
+     2,
+     "10-9 Andrusca",
+     "10-9 Andrusca",
+     "10-9 Andrusca"
+    ],
+    [
+     3,
+     "10-9 Andrusca",
+     "10-9 Andrusca",
+     "10-9 Andrusca"
+    ]
+   ],
+   "closeness": "close"
+  },
+  "jun-yong-park-marco-tulio": {
+   "a": "Jun Yong Park",
+   "b": "Marco Tulio",
+   "winner": "Jun Yong Park",
+   "method": "S-DEC",
+   "round": 3,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+    },
+    {
+     "outlet": "Cageside Press",
+     "kind": "recap",
+     "url": "https://cagesidepress.com/2026/12/05/ufc-saudi-arabia-junyong-park-uses-relentless-wrestling-and-pressure-to-grab-10th-ufc-win/"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Park",
+     "10-9 Park",
+     "10-9 Park"
+    ],
+    [
+     2,
+     "10-9 Park",
+     "10-9 Park",
+     "10-9 Park"
+    ],
+    [
+     3,
+     "10-9 Park",
+     "10-9 Park",
+     "10-9 Park"
+    ]
+   ],
+   "closeness": "clear"
+  },
+  "anvarbek-daniyalbekov-robert-bryczek": {
+   "a": "Anvarbek Daniyalbekov",
+   "b": "Robert Bryczek",
+   "winner": "Anvarbek Daniyalbekov",
+   "method": "DEC",
+   "round": 3,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-Adesanya-vs-Kopylov-playbyplay-results-round-scoring-203863"
+    },
+    {
+     "outlet": "BJPenn.com",
+     "kind": "recap",
+     "url": "https://www.bjpenn.com/mma-news/ufc-saudi-arabia/ufc-saudi-arabia-adesanya-vs-kopylov-live-results-and-highlights/"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Bryczek",
+     "10-9 Daniyalbekov",
+     "10-9 Daniyalbekov"
+    ],
+    [
+     2,
+     "10-9 Daniyalbekov",
+     "10-9 Daniyalbekov",
+     "10-9 Daniyalbekov"
+    ],
+    [
+     3,
+     "10-9 Daniyalbekov",
+     "10-9 Daniyalbekov",
+     "10-9 Daniyalbekov"
+    ]
+   ],
+   "closeness": "close"
+  }
+ }
+}
