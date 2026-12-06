@@ -1,0 +1,108 @@
+{
+ "event": "UFC Fight Night: Adesanya vs. Kopylov",
+ "date": "2026-12-05",
+ "sources": [
+  "Wikipedia event page",
+  "Sherdog fighter records"
+ ],
+ "bouts": {
+  "Abdul Hussein vs Hecher Sosa": {
+   "winner": "a",
+   "method": "DEC",
+   "round": 3,
+   "seconds": 300,
+   "round_agreed": true
+  },
+  "Akbar Abdullaev vs Mairon Santos": {
+   "winner": "b",
+   "method": "KO/TKO",
+   "round": 2,
+   "seconds": 44,
+   "round_agreed": true
+  },
+  "Anvarbek Daniyalbekov vs Robert Bryczek": {
+   "winner": "a",
+   "method": "DEC",
+   "round": 3,
+   "seconds": 300,
+   "round_agreed": true
+  },
+  "Bruno Silva vs Jafel Filho": {
+   "winner": "b",
+   "method": "SUB",
+   "round": 1,
+   "seconds": 203,
+   "round_agreed": true
+  },
+  "Elves Brener vs Mateusz Rebecki": {
+   "winner": "a",
+   "method": "KO/TKO",
+   "round": 2,
+   "seconds": 241,
+   "round_agreed": true
+  },
+  "Gabriel Santos vs Luke Riley": {
+   "winner": "b",
+   "method": "DEC",
+   "round": 3,
+   "seconds": 300,
+   "round_agreed": true
+  },
+  "Ian Machado Garry vs Yaroslav Amosov": {
+   "winner": "a",
+   "method": "KO/TKO",
+   "round": 4,
+   "seconds": 228,
+   "round_agreed": true
+  },
+  "Ion Cutelaba vs Magomed Tuchalov": {
+   "winner": "b",
+   "method": "DEC",
+   "round": 3,
+   "seconds": 300,
+   "round_agreed": true
+  },
+  "Islam Dulatov vs Levan Chokheli": {
+   "winner": "b",
+   "method": "DEC",
+   "round": 3,
+   "seconds": 300,
+   "round_agreed": true
+  },
+  "Israel Adesanya vs Roman Kopylov": {
+   "winner": "b",
+   "method": "DEC",
+   "round": 5,
+   "seconds": 300,
+   "round_agreed": true
+  },
+  "Ivan Gnizditskiy vs Uran Satybaldiev": {
+   "winner": "b",
+   "method": "KO/TKO",
+   "round": 2,
+   "seconds": 243,
+   "round_agreed": true
+  },
+  "Junyong Park vs Marco Tulio": {
+   "winner": "a",
+   "method": "DEC",
+   "round": 3,
+   "seconds": 300,
+   "round_agreed": true
+  },
+  "Mahammadali Osmanli vs Pavel Andrusca": {
+   "winner": "b",
+   "method": "DEC",
+   "round": 3,
+   "seconds": 300,
+   "round_agreed": true
+  },
+  "Matthieu Duclos vs Modestino Rodrigues": {
+   "winner": "a",
+   "method": "DEC",
+   "round": 3,
+   "seconds": 300,
+   "round_agreed": true
+  }
+ }
+}

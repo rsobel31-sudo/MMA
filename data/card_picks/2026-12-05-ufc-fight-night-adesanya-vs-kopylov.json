@@ -85,7 +85,25 @@
      ]
     }
    },
-   "market_p_a": 0.6219
+   "market_p_a": 0.6219,
+   "result": {
+    "winner": "Roman Kopylov",
+    "side": "b",
+    "method": "DEC",
+    "round": 5
+   },
+   "claude": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   },
+   "model_score": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   }
   },
   {
    "bout": "Ian Machado Garry vs Yaroslav Amosov",
@@ -147,7 +165,25 @@
      ]
     }
    },
-   "market_p_a": 0.5998
+   "market_p_a": 0.5998,
+   "result": {
+    "winner": "Ian Machado Garry",
+    "side": "a",
+    "method": "KO/TKO",
+    "round": 4
+   },
+   "claude": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   },
+   "model_score": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   }
   },
   {
    "bout": "Luke Riley vs Gabriel Santos",
@@ -209,7 +245,25 @@
      ]
     }
    },
-   "market_p_a": 0.5339
+   "market_p_a": 0.5339,
+   "result": {
+    "winner": "Luke Riley",
+    "side": "a",
+    "method": "DEC",
+    "round": 3
+   },
+   "claude": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   },
+   "model_score": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   }
   },
   {
    "bout": "Levan Chokheli vs Islam Dulatov",
@@ -271,7 +325,25 @@
      ]
     }
    },
-   "market_p_a": 0.3932
+   "market_p_a": 0.3932,
+   "result": {
+    "winner": "Levan Chokheli",
+    "side": "a",
+    "method": "DEC",
+    "round": 3
+   },
+   "claude": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   },
+   "model_score": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   }
   },
   {
    "bout": "Mairon Santos vs Akbar Abdullaev",
@@ -333,7 +405,25 @@
      ]
     }
    },
-   "market_p_a": 0.2644
+   "market_p_a": 0.2644,
+   "result": {
+    "winner": "Mairon Santos",
+    "side": "a",
+    "method": "KO/TKO",
+    "round": 2
+   },
+   "claude": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   },
+   "model_score": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   }
   },
   {
    "bout": "Magomed Tuchalov vs Ion Cuțelaba",
@@ -395,7 +485,25 @@
      ]
     }
    },
-   "market_p_a": 0.6219
+   "market_p_a": 0.6219,
+   "result": {
+    "winner": "Magomed Tuchalov",
+    "side": "a",
+    "method": "DEC",
+    "round": 3
+   },
+   "claude": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   },
+   "model_score": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   }
   },
   {
    "bout": "Uran Satybaldiev vs Ivan Gnizditskiy",
@@ -457,7 +565,25 @@
      ]
     }
    },
-   "market_p_a": 0.5699
+   "market_p_a": 0.5699,
+   "result": {
+    "winner": "Uran Satybaldiev",
+    "side": "a",
+    "method": "KO/TKO",
+    "round": 2
+   },
+   "claude": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   },
+   "model_score": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   }
   },
   {
    "bout": "Abdul Hussein vs Hecher Sosa",
@@ -519,7 +645,25 @@
      ]
     }
    },
-   "market_p_a": 0.6219
+   "market_p_a": 0.6219,
+   "result": {
+    "winner": "Abdul Hussein",
+    "side": "a",
+    "method": "DEC",
+    "round": 3
+   },
+   "claude": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   },
+   "model_score": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   }
   },
   {
    "bout": "Mateusz Rębecki vs Elves Brener",
@@ -581,7 +725,25 @@
      ]
     }
    },
-   "market_p_a": 0.5467
+   "market_p_a": 0.5467,
+   "result": {
+    "winner": "Elves Brener",
+    "side": "b",
+    "method": "KO/TKO",
+    "round": 2
+   },
+   "claude": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   },
+   "model_score": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   }
   },
   {
    "bout": "Modestino Rodrigues vs Matthieu Letho Duclos",
@@ -643,7 +805,25 @@
      ]
     }
    },
-   "market_p_a": 0.463
+   "market_p_a": 0.463,
+   "result": {
+    "winner": "Matthieu Letho Duclos",
+    "side": "b",
+    "method": "DEC",
+    "round": 3
+   },
+   "claude": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   },
+   "model_score": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   }
   },
   {
    "bout": "Bruno Gustavo da Silva vs Jafel Filho",
@@ -662,7 +842,19 @@
     "why": "The model can't price Silva (merged records). Filho is a back-taker with eight of eleven submissions in R1, and Silva was submitted in R1 by Chairez in June."
    },
    "model": null,
-   "market_p_a": 0.4417
+   "market_p_a": 0.4417,
+   "result": {
+    "winner": "Jafel Filho",
+    "side": "b",
+    "method": "SUB",
+    "round": 1
+   },
+   "claude": {
+    "winner": true,
+    "method": true,
+    "round": true,
+    "points": 4
+   }
   },
   {
    "bout": "Pavel Andrusca vs Mehemmedeli Osmanli",
@@ -681,7 +873,19 @@
     "why": "The model can't price Osmanli. Andrusca is unbeaten and outpointed Nathaniel Wood; Osmanli is a 22-year-old submission grappler, and Andrusca should keep it standing and win on the cards."
    },
    "model": null,
-   "market_p_a": null
+   "market_p_a": null,
+   "result": {
+    "winner": "Pavel Andrusca",
+    "side": "a",
+    "method": "DEC",
+    "round": 3
+   },
+   "claude": {
+    "winner": true,
+    "method": true,
+    "round": true,
+    "points": 4
+   }
   },
   {
    "bout": "Marco Tulio vs Park Jun-yong",
@@ -743,7 +947,25 @@
      ]
     }
    },
-   "market_p_a": null
+   "market_p_a": null,
+   "result": {
+    "winner": "Park Jun-yong",
+    "side": "b",
+    "method": "DEC",
+    "round": 3
+   },
+   "claude": {
+    "winner": true,
+    "method": true,
+    "round": true,
+    "points": 4
+   },
+   "model_score": {
+    "winner": true,
+    "method": true,
+    "round": true,
+    "points": 4
+   }
   },
   {
    "bout": "Anvarbek Daniyalbekov vs Robert Bryczek",
@@ -805,8 +1027,27 @@
      ]
     }
    },
-   "market_p_a": 0.7136
+   "market_p_a": 0.7136,
+   "result": {
+    "winner": "Anvarbek Daniyalbekov",
+    "side": "a",
+    "method": "DEC",
+    "round": 3
+   },
+   "claude": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   },
+   "model_score": {
+    "winner": true,
+    "method": true,
+    "round": true,
+    "points": 4
+   }
   }
  ],
- "graded": false
+ "graded": true,
+ "graded_at": "2026-12-06T17:01:56+00:00"
 }

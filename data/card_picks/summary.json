@@ -1,102 +1,102 @@
 {
- "updated": "2026-11-29T17:00:49+00:00",
- "cards": 8,
- "bouts": 102,
+ "updated": "2026-12-06T17:01:57+00:00",
+ "cards": 9,
+ "bouts": 116,
  "scoring": {
   "winner": 2,
   "method": 1,
   "round": 1
  },
  "claude": {
-  "n": 102,
-  "winners": 71,
-  "methods": 45,
-  "rounds": 26,
-  "points": 213,
-  "possible": 394,
-  "log_loss": 0.6291
+  "n": 116,
+  "winners": 80,
+  "methods": 48,
+  "rounds": 29,
+  "points": 237,
+  "possible": 450,
+  "log_loss": 0.6332
  },
  "model": {
-  "n": 102,
-  "winners": 68,
-  "methods": 40,
-  "rounds": 25,
-  "points": 201,
-  "log_loss": 0.6711
+  "n": 114,
+  "winners": 76,
+  "methods": 42,
+  "rounds": 27,
+  "points": 221,
+  "log_loss": 0.666
  },
  "finish_rounds": {
-  "n": 17,
-  "right": 7
+  "n": 18,
+  "right": 8
  },
  "market": {
-  "n": 91,
-  "winners": 66
+  "n": 103,
+  "winners": 74
  },
  "overrides": {
-  "n": 15,
+  "n": 16,
   "claude_right": 9
  },
  "method_overrides": {
-  "n": 16,
+  "n": 17,
   "claude_right": 7,
-  "model_right": 4
+  "model_right": 5
  },
  "by_method": {
   "KO/TKO": {
-   "picked": 43,
+   "picked": 49,
    "right": 19,
-   "happened": 48
+   "happened": 52
   },
   "SUB": {
-   "picked": 11,
-   "right": 5,
-   "happened": 13
+   "picked": 13,
+   "right": 6,
+   "happened": 14
   },
   "DEC": {
-   "picked": 48,
-   "right": 21,
-   "happened": 41
+   "picked": 54,
+   "right": 23,
+   "happened": 50
   }
  },
  "method_calibration": {
-  "n": 102,
+  "n": 114,
   "KO/TKO": {
-   "expected": 35.43,
-   "actual": 48,
-   "z": 2.77
+   "expected": 40.82,
+   "actual": 52,
+   "z": 2.32
   },
   "SUB": {
-   "expected": 17.5,
+   "expected": 18.88,
    "actual": 13,
-   "z": -1.24
+   "z": -1.55
   },
   "DEC": {
-   "expected": 49.07,
-   "actual": 41,
-   "z": -1.66
+   "expected": 54.3,
+   "actual": 49,
+   "z": -1.03
   }
  },
  "confidence": [
   {
    "from": 0.5,
    "to": 0.6,
-   "n": 35,
-   "said": 0.545,
-   "won": 0.714
+   "n": 44,
+   "said": 0.546,
+   "won": 0.705
   },
   {
    "from": 0.6,
    "to": 0.7,
-   "n": 37,
-   "said": 0.646,
-   "won": 0.649
+   "n": 41,
+   "said": 0.644,
+   "won": 0.634
   },
   {
    "from": 0.7,
    "to": 0.8,
-   "n": 24,
-   "said": 0.738,
-   "won": 0.708
+   "n": 25,
+   "said": 0.737,
+   "won": 0.72
   },
   {
    "from": 0.8,
@@ -110,15 +110,15 @@
   {
    "kind": "change",
    "area": "methods",
-   "text": "KO/TKO: the model expected 35 of 102, 48 happened (z +2.77). `card-picks grade` re-weights KO/TKO in data/card_picks/method_adjust.json; if the gap is in decisions, also re-run `picks calibrate`."
+   "text": "KO/TKO: the model expected 41 of 114, 52 happened (z +2.32). `card-picks grade` re-weights KO/TKO in data/card_picks/method_adjust.json; if the gap is in decisions, also re-run `picks calibrate`."
   },
   {
    "kind": "wait",
-   "text": "Overrides: Claude has picked against the model 15 times; 30 needed before judging them."
+   "text": "Overrides: Claude has picked against the model 16 times; 30 needed before judging them."
   }
  ],
  "method_adjust": {
-  "KO/TKO": 1.177,
+  "KO/TKO": 1.137,
   "SUB": 1.0,
   "DEC": 1.0
  }

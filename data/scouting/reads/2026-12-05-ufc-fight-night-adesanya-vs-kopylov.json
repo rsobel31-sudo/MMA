@@ -29,7 +29,15 @@
      "method": null,
      "url": "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-full-card-predictions-will-israel-adesanya-finally-end-his-losing-streak-223024019.html"
     }
-   ]
+   ],
+   "y": 0,
+   "signed_logit": 0.15,
+   "winner": "Roman Kopylov",
+   "result": {
+    "method": "DEC",
+    "round": 5,
+    "seconds": 300
+   }
   },
   {
    "a": "Ian Garry",
@@ -56,7 +64,15 @@
      "method": null,
      "url": "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-full-card-predictions-will-israel-adesanya-finally-end-his-losing-streak-223024019.html"
     }
-   ]
+   ],
+   "y": 1,
+   "signed_logit": 0.0,
+   "winner": "Ian Garry",
+   "result": {
+    "method": "KO/TKO",
+    "round": 4,
+    "seconds": 228
+   }
   },
   {
    "a": "Islam Dulatov",
@@ -88,7 +104,15 @@
      "method": "KO/TKO",
      "url": "https://sports.yahoo.com/mma/articles/predictions-odds-analysis-ufc-saudi-173500728.html"
     }
-   ]
+   ],
+   "y": 0,
+   "signed_logit": 0.0,
+   "winner": "Levan Chokheli",
+   "result": {
+    "method": "DEC",
+    "round": 3,
+    "seconds": 300
+   }
   },
   {
    "a": "Akbar Abdullaev",
@@ -120,7 +144,15 @@
      "method": "DEC",
      "url": "https://sports.yahoo.com/mma/articles/predictions-odds-analysis-ufc-saudi-173500728.html"
     }
-   ]
+   ],
+   "y": 0,
+   "signed_logit": 0.0,
+   "winner": "Mairon Santos",
+   "result": {
+    "method": "KO/TKO",
+    "round": 2,
+    "seconds": 44
+   }
   },
   {
    "a": "Ion Cutelaba",
@@ -152,7 +184,15 @@
      "method": "SUB",
      "url": "https://sports.yahoo.com/mma/articles/predictions-odds-analysis-ufc-saudi-173500728.html"
     }
-   ]
+   ],
+   "y": 0,
+   "signed_logit": -0.0,
+   "winner": "Magomed Tuchalov",
+   "result": {
+    "method": "DEC",
+    "round": 3,
+    "seconds": 300
+   }
   },
   {
    "a": "Gabriel Santos",
@@ -179,7 +219,15 @@
      "method": null,
      "url": "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-full-card-predictions-will-israel-adesanya-finally-end-his-losing-streak-223024019.html"
     }
-   ]
+   ],
+   "y": 0,
+   "signed_logit": -0.0,
+   "winner": "Luke Riley",
+   "result": {
+    "method": "DEC",
+    "round": 3,
+    "seconds": 300
+   }
   },
   {
    "a": "Bruno Silva",
@@ -205,7 +253,15 @@
      "method": null,
      "url": "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-full-card-predictions-will-israel-adesanya-finally-end-his-losing-streak-223024019.html"
     }
-   ]
+   ],
+   "y": 0,
+   "signed_logit": 0.25,
+   "winner": "Jafel Filho",
+   "result": {
+    "method": "SUB",
+    "round": 1,
+    "seconds": 203
+   }
   },
   {
    "a": "Ivan Gnizditskiy",
@@ -231,7 +287,15 @@
      "method": null,
      "url": "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-full-card-predictions-will-israel-adesanya-finally-end-his-losing-streak-223024019.html"
     }
-   ]
+   ],
+   "y": 0,
+   "signed_logit": 0.15,
+   "winner": "Uran Satybaldiev",
+   "result": {
+    "method": "KO/TKO",
+    "round": 2,
+    "seconds": 243
+   }
   },
   {
    "a": "Park Jun-yong",
@@ -257,7 +321,15 @@
      "method": null,
      "url": "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-full-card-predictions-will-israel-adesanya-finally-end-his-losing-streak-223024019.html"
     }
-   ]
+   ],
+   "y": 1,
+   "signed_logit": -0.0,
+   "winner": "Park Jun-yong",
+   "result": {
+    "method": "DEC",
+    "round": 3,
+    "seconds": 300
+   }
   },
   {
    "a": "Matthieu Letho Duclos",
@@ -282,7 +354,15 @@
      "method": null,
      "url": "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-full-card-predictions-will-israel-adesanya-finally-end-his-losing-streak-223024019.html"
     }
-   ]
+   ],
+   "y": 1,
+   "signed_logit": 0.0,
+   "winner": "Matthieu Letho Duclos",
+   "result": {
+    "method": "DEC",
+    "round": 3,
+    "seconds": 300
+   }
   },
   {
    "a": "Abdul Hussein",
@@ -307,7 +387,15 @@
      "method": null,
      "url": "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-full-card-predictions-will-israel-adesanya-finally-end-his-losing-streak-223024019.html"
     }
-   ]
+   ],
+   "y": 1,
+   "signed_logit": 0.0,
+   "winner": "Abdul Hussein",
+   "result": {
+    "method": "DEC",
+    "round": 3,
+    "seconds": 300
+   }
   },
   {
    "a": "Elves Brener",
@@ -333,7 +421,15 @@
      "method": null,
      "url": "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-full-card-predictions-will-israel-adesanya-finally-end-his-losing-streak-223024019.html"
     }
-   ]
+   ],
+   "y": 1,
+   "signed_logit": -0.0,
+   "winner": "Elves Brener",
+   "result": {
+    "method": "KO/TKO",
+    "round": 2,
+    "seconds": 241
+   }
   },
   {
    "a": "Mehemmedeli Osmanli",
@@ -359,7 +455,15 @@
      "method": null,
      "url": "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-full-card-predictions-will-israel-adesanya-finally-end-his-losing-streak-223024019.html"
     }
-   ]
+   ],
+   "y": 0,
+   "signed_logit": -0.0,
+   "winner": "Pavel Andrusca",
+   "result": {
+    "method": "DEC",
+    "round": 3,
+    "seconds": 300
+   }
   },
   {
    "a": "Anvarbek Daniyalbekov",
@@ -386,7 +490,15 @@
      "method": null,
      "url": "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-full-card-predictions-will-israel-adesanya-finally-end-his-losing-streak-223024019.html"
     }
-   ]
+   ],
+   "y": 1,
+   "signed_logit": 0.0,
+   "winner": "Anvarbek Daniyalbekov",
+   "result": {
+    "method": "DEC",
+    "round": 3,
+    "seconds": 300
+   }
   }
  ]
 }
