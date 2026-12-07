@@ -544,7 +544,7 @@ Charlie Ward,1980-12-17,180.3,,,Middleweight,sherdog,M,Ireland,SBG Ireland,0,0,s
 Jovan Leka,2002-03-15,193.0,,,Heavyweight,ufc-roster,M,Serbia,Family Fight Team,0,0,sherdog,https://www.sherdog.com/fighter/Jovan-Leka-403812,1
 Magomed Bibulatov,1988-08-22,165.1,,,Bantamweight,sherdog,M,Russia,Fight Club Akhmat,0,0,sherdog,https://www.sherdog.com/fighter/Magomed-Bibulatov-141553,1
 Martin Kampmann,1982-04-17,182.9,,,Welterweight,sherdog,M,Denmark,Xtreme Couture,0,0,sherdog,https://www.sherdog.com/fighter/Martin-Kampmann-5344,1
-Mairon Santos,2000-06-10,175.3,182.9,,Featherweight,ufc-roster,M,Brazil,Xtreme Couture,0,0,sherdog,https://www.sherdog.com/fighter/Mairon-Santos-297155,1
+Mairon Santos,2000-06-10,175.3,182.9,,Lightweight,ufc-roster,M,Brazil,Xtreme Couture,0,0,sherdog,https://www.sherdog.com/fighter/Mairon-Santos-297155,1
 Mark O. Madsen,1984-09-23,177.8,182.9,,Lightweight,sherdog,M,Denmark,Rumble Sports,0,0,sherdog,https://www.sherdog.com/fighter/Mark-O-Madsen-145559,1
 Randy Costa,1994-07-06,177.8,185.4,,Bantamweight,sherdog,M,United States,Lauzon MMA,0,0,sherdog,https://www.sherdog.com/fighter/Randy-Costa-189731,1
 Ramsey Nijem,1988-04-01,180.3,,,Lightweight,sherdog,M,United States,Skrap Pack,0,0,sherdog,https://www.sherdog.com/fighter/Ramsey-Nijem-36963,1
@@ -620,7 +620,7 @@ Satoru Kitaoka,1980-02-04,167.6,,,Lightweight,sherdog,M,Japan,Lotus Setagaya,0,0
 Omari Akhmedov,1987-10-12,182.9,,,Middleweight,sherdog,M,Russia,American Top Team,0,0,sherdog,https://www.sherdog.com/fighter/Omari-Akhmedov-83462,1
 Manoel Sousa,1997-06-04,175.3,177.8,,Lightweight,ufc-roster,M,Brazil,Academia Octogono,0,0,sherdog,https://www.sherdog.com/fighter/Manoel-Sousa-319559,1
 Chris Padilla,1995-09-14,175.3,188.0,,Lightweight,ufc-roster,M,United States,California Mixed Martial Arts,0,0,sherdog,https://www.sherdog.com/fighter/Chris-Padilla-124527,1
-Amanda Nunes,1988-05-30,172.7,175.3,,Bantamweight,sherdog,F,Brazil,Lioness Studio,0,0,sherdog,https://www.sherdog.com/fighter/Amanda-Nunes-31496,1
+Amanda Nunes,1988-05-30,172.7,175.3,,Bantamweight,ufc-roster,F,Brazil,Lioness Studio,0,0,sherdog,https://www.sherdog.com/fighter/Amanda-Nunes-31496,1
 Rousimar Palhares,1980-02-20,172.7,,,Welterweight,sherdog,M,Brazil,Team Nogueira,0,0,sherdog,https://www.sherdog.com/fighter/Rousimar-Palhares-16286,1
 Neil Magny,1987-08-03,190.5,203.2,,Welterweight,ufc-roster,M,United States,Elevation Fight Team,0,0,sherdog,https://www.sherdog.com/fighter/Neil-Magny-69166,1
 Lisa Kyriacou,1993-11-17,165.1,,,Flyweight,sherdog,F,Australia,Absolute MMA,0,0,sherdog,https://www.sherdog.com/fighter/Lisa-Kyriacou-300319,1
@@ -651,7 +651,7 @@ Al Iaquinta,1987-04-30,170.2,,,Lightweight,sherdog,M,United States,Serra-Longo F
 Masuto Kawana,1995-01-30,170.2,,,Featherweight,sherdog,M,Japan,Lotus Setagaya,0,0,sherdog,https://www.sherdog.com/fighter/Masuto-Kawana-387670,1
 Daisuke Nakamura,1980-06-10,175.3,,,Featherweight,sherdog,M,Japan,U-File Camp,0,0,sherdog,https://www.sherdog.com/fighter/Daisuke-Nakamura-4910,1
 John Cofer,1984-04-29,175.3,,,Featherweight,sherdog,M,United States,Hardcore Gym,0,0,sherdog,https://www.sherdog.com/fighter/John-Cofer-33523,1
-Pavel Andrusca,2002-05-08,167.6,,,Featherweight,ufc-roster,M,Moldova,,0,0,sherdog,https://www.sherdog.com/fighter/Pavel-Andrusca-384442,1
+Pavel Andrusca,2002-05-08,167.6,,,Bantamweight,ufc-roster,M,Moldova,,0,0,sherdog,https://www.sherdog.com/fighter/Pavel-Andrusca-384442,1
 Alan Omer,1988-09-14,175.3,,,Welterweight,sherdog,M,Iraq,Stallion Cage,0,0,sherdog,https://www.sherdog.com/fighter/Alan-Omer-23437,1
 Jong Man Kim,1978-03-03,170.2,,,Featherweight,sherdog,M,South Korea,,0,0,sherdog,https://www.sherdog.com/fighter/Jong-Man-Kim-8536,1
 Luis Henrique,1993-08-21,188.0,,,Heavyweight,sherdog,M,Brazil,Tata Fight Team,0,0,sherdog,https://www.sherdog.com/fighter/Luis-Henrique-6608,1
@@ -1326,7 +1326,7 @@ Mike Rhodes,1989-12-04,185.4,,,Middleweight,sherdog,M,United States,Roufusport,0
 Ron Faircloth,1971-08-16,175.3,,,Light Heavyweight,sherdog,M,United States,Chosen Few,0,0,sherdog,https://www.sherdog.com/fighter/Ron-Faircloth-2290,1
 Brandon Magana,,,,,Welterweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Brandon-Magana-14035,1
 Klaudia Sygula,1998-12-30,172.7,175.3,,Bantamweight,sherdog,F,Poland,FitFabric Shark Top Team,0,0,sherdog,https://www.sherdog.com/fighter/Klaudia-Sygula-328753,1
-Luis Gurule,1993-11-16,165.1,162.6,,Bantamweight,ufc-roster,M,United States,Factory X,0,0,sherdog,https://www.sherdog.com/fighter/Luis-Gurule-390304,1
+Luis Gurule,1993-11-16,165.1,162.6,,Flyweight,ufc-roster,M,United States,Factory X,0,0,sherdog,https://www.sherdog.com/fighter/Luis-Gurule-390304,1
 Scott Carson,,188.0,,,Heavyweight,sherdog,M,United States,Reign MMA,0,0,sherdog,https://www.sherdog.com/fighter/Scott-Carson-2581,1
 Dileno Lopes,1984-09-26,165.1,,,Bantamweight,sherdog,M,Brazil,Nova Uniao Manaus,0,0,sherdog,https://www.sherdog.com/fighter/Dileno-Lopes-29635,1
 Tanner Boser,1991-08-02,188.0,190.5,,Heavyweight,ufc-roster,M,Canada,Shaved Bears MMA,0,0,sherdog,https://www.sherdog.com/fighter/Tanner-Boser-114961,1
@@ -2050,7 +2050,7 @@ Johnny Munoz Jr.,1993-02-16,175.3,180.3,,Bantamweight,sherdog,M,United States,C-
 Maycee Barber,1998-05-18,165.1,165.1,,Flyweight,ufc-roster,F,United States,Team Alpha Male,0,0,sherdog,https://www.sherdog.com/fighter/Maycee-Barber-253613,1
 Kris Moutinho,1992-08-09,170.2,,,Lightweight,sherdog,M,United States,Rivera Athletic Center,0,0,sherdog,https://www.sherdog.com/fighter/Kris-Moutinho-126341,1
 Damir Ismagulov,1991-02-03,177.8,,,Lightweight,sherdog,M,Russia,Boets MMA,0,0,sherdog,https://www.sherdog.com/fighter/Damir-Ismagulov-181183,1
-Melquizael Costa,1996-09-14,177.8,180.3,,Featherweight,ufc-roster,M,Brazil,Chute Boxe Joao Emilio,0,0,sherdog,https://www.sherdog.com/fighter/Melquizael-Costa-168403,1
+Melquizael Costa,1996-09-14,177.8,180.3,,Lightweight,ufc-roster,M,Brazil,Chute Boxe Joao Emilio,0,0,sherdog,https://www.sherdog.com/fighter/Melquizael-Costa-168403,1
 Elizeu Zaleski dos Santos,1986-11-12,180.3,185.4,,Welterweight,sherdog,M,Brazil,CM System,0,0,sherdog,https://www.sherdog.com/fighter/Elizeu-Zaleski-dos-Santos-63825,1
 Oumar Sy,1995-11-21,193.0,210.8,,Light Heavyweight,ufc-roster,M,France,Bulgarian Top Team,0,0,sherdog,https://www.sherdog.com/fighter/Oumar-Sy-310239,1
 Mike Jackson,1985-03-22,188.0,,,Welterweight,sherdog,M,United States,Main Street Boxing & Muay Thai,0,0,sherdog,https://www.sherdog.com/fighter/Mike-Jackson-63272,1
@@ -2692,7 +2692,7 @@ Anthony Ivy,1990-01-23,188.0,,,Middleweight,sherdog,M,United States,W4R Training
 Nicholas Gay,1995-04-12,182.9,,,Middleweight,sherdog,M,United States,Sol Combat Club,0,0,sherdog,https://www.sherdog.com/fighter/Nicholas-Gay-144249,1
 Hayward Charles,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Hayward-Charles-79260,
 Andrew Perez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andrew-Perez-49244,
-Evan Cutts,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Evan-Cutts-59738,
+Evan Cutts,1990-11-24,185.4,,,Welterweight,sherdog,M,United States,BQuick Jiu Jitsu,0,0,sherdog,https://www.sherdog.com/fighter/Evan-Cutts-59738,1
 Keyon Mike Jackson,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Keyon-Mike-Jackson-23867,
 Andrew Parker,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andrew-Parker-113135,
 Evan Thompson,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Evan-Thompson-60431,
@@ -2813,7 +2813,7 @@ Maksim Osipov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Maksim-Osipo
 Ilya Tsegelnikov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ilya-Tsegelnikov-288727,
 Dmitriy Pustovit,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dmitriy-Pustovit-328649,
 Dmitri Bolotin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dmitri-Bolotin-390356,
-Jianping Wan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jianping-Wan-203409,
+Jianping Wan,1984-07-27,170.2,,,Bantamweight,sherdog,M,China,Shanghai BJJ,0,0,sherdog,https://www.sherdog.com/fighter/Jianping-Wan-203409,1
 Mario Sismundo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mario-Sismundo-87309,
 Haojie Li,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Haojie-Li-217329,
 Won Seok Jung,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Won-Seok-Jung-82177,
@@ -2845,7 +2845,7 @@ Yasutaka Ishigami,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Yasutaka
 Yudai Ishida,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yudai-Ishida-88461,
 Naoyuki Kato,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Naoyuki-Kato-49344,
 Yuya Kodama,1990-05-31,157.5,,,Strawweight,sherdog,F,Japan,Toikatsu Dojo,0,0,sherdog,https://www.sherdog.com/fighter/Yuya-Kodama-116729,1
-Kota Ishibashi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kota-Ishibashi-22910,
+Kota Ishibashi,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Kota-Ishibashi-22910,
 Yoshitsugu Hidaka,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yoshitsugu-Hidaka-136857,
 James King,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/James-King-20888,
 Warren Stewart,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Warren-Stewart-22491,
@@ -2955,7 +2955,7 @@ Josh Medina,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Josh-Medina-20
 Mike Lee,1977-11-30,180.3,,,Welterweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Mike-Lee-351,1
 Issei Kitano,1999-09-15,,,,Flyweight,sherdog,F,Japan,Sonic Squad,0,0,sherdog,https://www.sherdog.com/fighter/Issei-Kitano-374809,1
 Dansheel Moodley,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dansheel-Moodley-226199,
-Scotty Eclavea,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Scotty-Eclavea-73898,
+Scotty Eclavea,,,,,,,,,,0,0,sherdog,https://www.sherdog.com/fighter/Scotty-Eclavea-73898,
 Peter Benavente,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Peter-Benavente-276901,
 Jamie Renouf,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jamie-Renouf-94021,
 Mitchell Birkett,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mitchell-Birkett-222759,
@@ -5576,7 +5576,7 @@ Anthony Jones,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Anthony-Jone
 Jeremy Wallace,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jeremy-Wallace-41636,
 Rafik Avdoyan,2000-07-23,170.2,,,Featherweight,sherdog,M,Russia,Fight Club Samson,0,0,sherdog,https://www.sherdog.com/fighter/Rafik-Avdoyan-339737,1
 Marufjon Mamarazikov,,165.1,,,Bantamweight,sherdog,M,Uzbekistan,,0,0,sherdog,https://www.sherdog.com/fighter/Marufjon-Mamarazikov-242541,1
-Tamerlan Medjidov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tamerlan-Medjidov-440129,
+Tamerlan Medjidov,,175.3,,,Lightweight,sherdog,M,Russia,Evolve Gym,0,0,sherdog,https://www.sherdog.com/fighter/Tamerlan-Medjidov-440129,1
 Arihito Yamamoto,1993-04-04,170.2,,,Bantamweight,sherdog,M,Japan,Reversal Gym Tokyo Standout,0,0,sherdog,https://www.sherdog.com/fighter/Arihito-Yamamoto-392867,1
 Alexander Lunev,2001-04-19,167.6,,,Bantamweight,sherdog,M,Russia,Neuderzhimye,0,0,sherdog,https://www.sherdog.com/fighter/Alexander-Lunev-295299,1
 Ren Ozaki,2001-12-15,170.2,,,Bantamweight,sherdog,F,Japan,Reversal Gym Kuki Wings,0,0,sherdog,https://www.sherdog.com/fighter/Ren-Ozaki-398391,1
@@ -6253,7 +6253,7 @@ Toki Matsui,1999-09-08,167.6,,,Bantamweight,sherdog,F,Japan,The Blackbelt Japan,
 Kalybek Arzykul Uulu,2001-11-01,175.3,,,Featherweight,sherdog,M,Kyrgyzstan,Olympia Gym,0,0,sherdog,https://www.sherdog.com/fighter/Kalybek-Arzykul-Uulu-377373,1
 Ryo Yazawa,1998-10-12,167.6,,,Bantamweight,sherdog,M,Japan,Freelance,0,0,sherdog,https://www.sherdog.com/fighter/Ryo-Yazawa-373441,1
 Yasuhiro Kawamura,1991-03-22,177.8,,,Bantamweight,sherdog,M,Japan,Wajutsu Keishukai AKZA,0,0,sherdog,https://www.sherdog.com/fighter/Yasuhiro-Kawamura-173723,1
-Hayato Ishii,1995-05-30,170.2,,,Featherweight,sherdog,M,Japan,Tribe Tokyo MMA,0,0,sherdog,https://www.sherdog.com/fighter/Hayato-Ishii-158151,1
+Hayato Ishii,1995-05-30,170.2,,,Featherweight,sherdog,F,Japan,Tribe Tokyo MMA,0,0,sherdog,https://www.sherdog.com/fighter/Hayato-Ishii-158151,1
 Kenta Sakuma,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kenta-Sakuma-74272,
 Joji Hirata,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Joji-Hirata-174249,
 Toshinori Tsunemura,1985-10-05,170.2,,,Bantamweight,sherdog,M,Japan,"Reversal Gym Shinjuku Me, We",0,0,sherdog,https://www.sherdog.com/fighter/Toshinori-Tsunemura-74281,1
@@ -7224,7 +7224,7 @@ Jukka Kuitunen,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jukka-Kuitu
 Raymond Jarman,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Raymond-Jarman-15490,
 Jaroslav Poborsky,1979-06-11,170.2,,,Lightweight,sherdog,M,Czech Republic,GCF Team,0,0,sherdog,https://www.sherdog.com/fighter/Jaroslav-Poborsky-11841,1
 Daniel Soto,1993-12-11,167.6,,,Featherweight,sherdog,M,Mexico,Gladiator Alpha Fight Club,0,0,sherdog,https://www.sherdog.com/fighter/Daniel-Soto-178765,1
-Austin Wourms,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Austin-Wourms-99135,
+Austin Wourms,,180.3,,,Lightweight,sherdog,M,United States,Bluestarr Grappling,0,0,sherdog,https://www.sherdog.com/fighter/Austin-Wourms-99135,1
 Charles Cheeks III,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Charles-Cheeks-III-68506,
 Jacob Kilburn,1995-06-28,175.3,,,Middleweight,sherdog,M,United States,Harris Holt Combat Sports,0,0,sherdog,https://www.sherdog.com/fighter/Jacob-Kilburn-238233,1
 Jonathan Jackson,1988-01-13,,,,Lightweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Jonathan-Jackson-42968,1
@@ -7236,7 +7236,7 @@ Pedro Velasco,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Pedro-Velasc
 Drew Morais,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Drew-Morais-152589,
 Julian Collins,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Julian-Collins-145397,
 Adrian Luna Martinetti,1995-08-20,172.7,,,Bantamweight,ufc-roster,M,Ecuador,Entram Gym,0,0,sherdog,https://www.sherdog.com/fighter/Adrian-Luna-Martinetti-254547,1
-Grigory Popov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Grigory-Popov-131039,
+Grigory Popov,1984-04-18,167.6,,,Bantamweight,sherdog,M,Russia,Tiger Muay Thai,0,0,sherdog,https://www.sherdog.com/fighter/Grigory-Popov-131039,1
 Chris Holdsworth,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Chris-Holdsworth-51225,
 Danny Welsh,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Danny-Welsh-49756,
 James Pennington,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/James-Pennington-72170,
@@ -8784,7 +8784,7 @@ Dez Parker,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dez-Parker-8583
 Matthias Freyschuss,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Matthias-Freyschuss-241961,
 Chay Ingram,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Chay-Ingram-105379,
 Philipp Henze,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Philipp-Henze-145517,
-Carlos Espinosa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Carlos-Espinosa-251991,
+Carlos Espinosa,1987-07-25,,,,Featherweight,sherdog,M,United States,Spartan Gym Fight Team,0,0,sherdog,https://www.sherdog.com/fighter/Carlos-Espinosa-251991,1
 Rob Fuller,1980-07-30,170.2,,,Featherweight,sherdog,M,United States,Colorado Combative Sports Academy,0,0,sherdog,https://www.sherdog.com/fighter/Rob-Fuller-198943,1
 Chris Thorne,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Chris-Thorne-28789,
 Kenny Lewis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kenny-Lewis-284061,
@@ -8883,7 +8883,7 @@ Gabe Lara,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gabe-Lara-4533,
 Fortino Sanchez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Fortino-Sanchez-21046,
 Napoleon Lechuga,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Napoleon-Lechuga-22256,
 Robert Doucet,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Robert-Doucet-22804,
-Rodney Mondala,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rodney-Mondala-154681,
+Rodney Mondala,1992-03-02,165.1,,,Bantamweight,sherdog,M,United States,UFC Gym BJ Penn,0,0,sherdog,https://www.sherdog.com/fighter/Rodney-Mondala-154681,1
 Jackson Santa Cruz Filho,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jackson-Santa-Cruz-Filho-215329,
 Roger Severson,1986-05-29,175.3,,,Featherweight,sherdog,M,United States,Torres MMA Sport,0,0,sherdog,https://www.sherdog.com/fighter/Roger-Severson-171309,1
 Ronny Davila,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ronny-Davila-141693,
@@ -9268,7 +9268,7 @@ Sijin Kurian,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sijin-Kurian-
 Albert Tapia,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Albert-Tapia-75717,
 Mike Hidrogo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mike-Hidrogo-111241,
 Raffael Cerqueira,1990-03-15,190.5,193.0,,Light Heavyweight,sherdog,M,Brazil,CTJ Judo & Jiu-Jitsu,0,0,sherdog,https://www.sherdog.com/fighter/Raffael-Cerqueira-344561,1
-Alik Lorenz,1997-01-25,188.0,,,Light Heavyweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Alik-Lorenz-347505,1
+Alik Lorenz,1997-01-25,188.0,,,Light Heavyweight,ufc-roster,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Alik-Lorenz-347505,1
 Jacky Jeanne,,188.0,,,Light Heavyweight,sherdog,M,France,MMA Factory,0,0,sherdog,https://www.sherdog.com/fighter/Jacky-Jeanne-400010,1
 Paulin Begai,,195.6,,,Light Heavyweight,sherdog,M,France,MMA Factory,0,0,sherdog,https://www.sherdog.com/fighter/Paulin-Begai-334051,1
 Nikolay Kovalenko,,190.5,,,Heavyweight,sherdog,M,Russia,Judo Ural Western Siberia,0,0,sherdog,https://www.sherdog.com/fighter/Nikolay-Kovalenko-338377,1
@@ -10071,7 +10071,7 @@ Reo Hitomi,2000-11-12,170.2,,,Bantamweight,sherdog,M,Japan,Shooto Gym Tokyo,0,0,
 Daisuke Matsumoto,1988-12-07,172.7,,,Featherweight,sherdog,M,Japan,IMN Grappling,0,0,sherdog,https://www.sherdog.com/fighter/Daisuke-Matsumoto-177007,1
 Van Minh Quang,,175.3,,,Featherweight,sherdog,M,Vietnam,Kickfit Sports MMA,0,0,sherdog,https://www.sherdog.com/fighter/Van-Minh-Quang-438733,1
 Major Overall,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Major-Overall-88091,
-Hae Won Lee,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Hae-Won-Lee-395575,
+Hae Won Lee,,170.2,,,Bantamweight,sherdog,M,South Korea,Korean Top Team,0,0,sherdog,https://www.sherdog.com/fighter/Hae-Won-Lee-395575,1
 Jun Doi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jun-Doi-72331,
 Takaya Takemoto,1990-07-25,165.1,,,Featherweight,sherdog,M,Japan,Alive,0,0,sherdog,https://www.sherdog.com/fighter/Takaya-Takemoto-124043,1
 Takuya Ishibashi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Takuya-Ishibashi-108285,
@@ -10366,7 +10366,7 @@ Taron Grigoryan,1994-11-18,172.7,,,Featherweight,sherdog,M,Armenia,Fight Club Li
 Rodrigo Sarafian,1993-01-24,165.1,,,Bantamweight,sherdog,M,Brazil,Jackson Pontes Studio,0,0,sherdog,https://www.sherdog.com/fighter/Rodrigo-Sarafian-198111,1
 Francisco Aspirilla,1989-11-02,172.7,,,Featherweight,sherdog,M,Venezuela,Peposo Team,0,0,sherdog,https://www.sherdog.com/fighter/Francisco-Aspirilla-173725,1
 Augusto Cesar Saraiva da Costa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Augusto-Cesar-Saraiva-da-Costa-105111,
-Edilceu Silva Alves,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Edilceu-Silva-Alves-146485,
+Edilceu Silva Alves,1983-01-25,162.6,,,Bantamweight,sherdog,M,Brazil,CM System,0,0,sherdog,https://www.sherdog.com/fighter/Edilceu-Silva-Alves-146485,1
 Yarlei Martins Andrade Jr.,1989-12-04,172.7,,,Flyweight,sherdog,M,Brazil,MPBJJ Nova Uniao,0,0,sherdog,https://www.sherdog.com/fighter/Yarlei-Martins-Andrade-Jr-166671,1
 Matheus Severino,1997-07-04,162.6,,,Flyweight,sherdog,M,Brazil,Chute Boxe Joao Emilio,0,0,sherdog,https://www.sherdog.com/fighter/Matheus-Severino-201107,1
 Cristiano Nogueira Vargas,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Cristiano-Nogueira-Vargas-205401,
@@ -12245,7 +12245,7 @@ Derrick Weaver,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Derrick-Wea
 Odell Pantin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Odell-Pantin-286089,
 Rustam Karimov,,172.7,,,Lightweight,sherdog,M,Russia,Hurzokov Team,0,0,sherdog,https://www.sherdog.com/fighter/Rustam-Karimov-416311,1
 Rongshuai Zhu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rongshuai-Zhu-382415,
-Nikolay Goncharov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nikolay-Goncharov-255317,
+Nikolay Goncharov,1994-07-08,175.3,,,Welterweight,sherdog,M,Russia,Sambo Piter,0,0,sherdog,https://www.sherdog.com/fighter/Nikolay-Goncharov-255317,1
 Kazibai Nuliquwake,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kazibai-Nuliquwake-305969,
 Xiaochen Xu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Xiaochen-Xu-232999,
 Matt Shaw,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Matt-Shaw-6182,
@@ -12800,7 +12800,7 @@ Tasar Malone,,175.3,,,Featherweight,sherdog,M,Australia,CMBT,0,0,sherdog,https:/
 Dimps Gillies,1993-04-21,175.3,,,Featherweight,sherdog,M,Australia,BodyShot FC,0,0,sherdog,https://www.sherdog.com/fighter/Dimps-Gillies-240783,1
 Gabriel Schlupp,,162.6,,,Featherweight,sherdog,M,Brazil,Team Tavares,0,0,sherdog,https://www.sherdog.com/fighter/Gabriel-Schlupp-161245,1
 Daniel Jones,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Daniel-Jones-141087,
-Joseph Davis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Joseph-Davis-382092,
+Joseph Davis,2001-05-26,172.7,,,Featherweight,sherdog,M,Australia,Lions Den Sydney,0,0,sherdog,https://www.sherdog.com/fighter/Joseph-Davis-382092,1
 Mizuho Matsuyama,1994-10-05,170.2,,,Bantamweight,sherdog,M,Japan,CB Impact,0,0,sherdog,https://www.sherdog.com/fighter/Mizuho-Matsuyama-384955,1
 David Kriel,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/David-Kriel-300339,
 Abdalla Biayda,,190.5,,,Welterweight,sherdog,M,Australia,Kickass MMA,0,0,sherdog,https://www.sherdog.com/fighter/Abdalla-Biayda-310035,1
@@ -13763,7 +13763,7 @@ Jeremy Holm,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jeremy-Holm-59
 Paul Barry,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Paul-Barry-27832,
 Corey Mullis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Corey-Mullis-39152,
 Kent Kauppinen,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kent-Kauppinen-63357,
-Hisaki Kato,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Hisaki-Kato-125695,
+Hisaki Kato,1982-09-17,182.9,,,Heavyweight,sherdog,M,Japan,Alive,0,0,sherdog,https://www.sherdog.com/fighter/Hisaki-Kato-125695,1
 Fabio Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Fabio-Silva-10255,
 Bernard Ackah,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bernard-Ackah-21493,
 Paul Cahoon,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Paul-Cahoon-2192,
@@ -14101,7 +14101,7 @@ Amin Kajtaz,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Amin-Kajtaz-15
 Lewis McGrillen-Evans,2000-10-24,167.6,,,Bantamweight,sherdog,M,England,Manchester Top Team,0,0,sherdog,https://www.sherdog.com/fighter/Lewis-McGrillenEvans-304875,1
 Justin Wetzell,1992-01-23,175.3,,,Bantamweight,sherdog,M,United States,Elevation Fight Team,0,0,sherdog,https://www.sherdog.com/fighter/Justin-Wetzell-160633,1
 Jimmy Meza,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jimmy-Meza-275481,
-Cameron Miller,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Cameron-Miller-226205,
+Cameron Miller,,,,,Flyweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Cameron-Miller-226205,1
 Victor Hugo Flor,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Victor-Hugo-Flor-180585,
 Joshua Ciulla,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Joshua-Ciulla-238709,
 Curtis Vert,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Curtis-Vert-230743,
@@ -14167,7 +14167,7 @@ Rene Rooze,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rene-Rooze-457,
 Matt Foki,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Matt-Foki-8708,
 Angelo Araujo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Angelo-Araujo-2990,
 Sam Kilmer,2001-04-28,180.3,,,Featherweight,sherdog,M,United States,Kaizen MMA,0,0,sherdog,https://www.sherdog.com/fighter/Sam-Kilmer-330945,1
-Logan Urban,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Logan-Urban-174025,
+Logan Urban,1994-04-22,182.9,,,Welterweight,sherdog,M,United States,Revolution Fight & Fitness,0,0,sherdog,https://www.sherdog.com/fighter/Logan-Urban-174025,1
 Dallas Jennings,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dallas-Jennings-228369,
 Peter Keepers,1997-08-14,190.5,,,Welterweight,sherdog,M,United States,Estus MMA & PHF Karate,0,0,sherdog,https://www.sherdog.com/fighter/Peter-Keepers-277415,1
 Aaron Thomson,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Aaron-Thomson-136745,
@@ -14379,7 +14379,7 @@ Abdelghani Saber,1988-03-19,167.6,,,Welterweight,sherdog,M,Egypt,,0,0,sherdog,ht
 Mostafa Alazomy,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mostafa-Alazomy-412500,
 Gasmire Diatta,,162.6,,,Featherweight,sherdog,M,Senegal,,0,0,sherdog,https://www.sherdog.com/fighter/Gasmire-Diatta-386976,1
 Saer Niane,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Saer-Niane-424517,
-Emmanuel Bernard,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Emmanuel-Bernard-398329,
+Emmanuel Bernard,,170.2,,,Bantamweight,sherdog,M,Nigeria,RF Management,0,0,sherdog,https://www.sherdog.com/fighter/Emmanuel-Bernard-398329,1
 Francis Mbayo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Francis-Mbayo-416802,
 Colton Vaughn,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Colton-Vaughn-60470,
 Benjamin Smith,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Benjamin-Smith-68404,
@@ -15335,7 +15335,7 @@ Daiki Tsubota,1988-09-10,172.7,,,Bantamweight,sherdog,M,Japan,Shooto Gym Kobe,0,
 Shuichi Kanda,1990-12-24,167.6,,,Bantamweight,sherdog,M,Japan,KTC MMA,0,0,sherdog,https://www.sherdog.com/fighter/Shuichi-Kanda-92087,1
 Takumi Arai,1995-08-25,170.2,,,Bantamweight,sherdog,M,Japan,Strapple Shinyurigaoka,0,0,sherdog,https://www.sherdog.com/fighter/Takumi-Arai-321797,1
 Satoshi Fujikawa,1988-06-24,167.6,,,Bantamweight,sherdog,M,Japan,Arms,0,0,sherdog,https://www.sherdog.com/fighter/Satoshi-Fujikawa-121853,1
-Tomohiro Ogino,1991-01-16,170.2,,,Bantamweight,sherdog,M,Japan,Shooto Gym Chokushinkai,0,0,sherdog,https://www.sherdog.com/fighter/Tomohiro-Ogino-91427,1
+Tomohiro Ogino,1991-01-16,170.2,,,Bantamweight,sherdog,F,Japan,Shooto Gym Chokushinkai,0,0,sherdog,https://www.sherdog.com/fighter/Tomohiro-Ogino-91427,1
 Tsubasa Saito,1993-07-07,165.1,,,Featherweight,sherdog,M,Japan,Fight Farm,0,0,sherdog,https://www.sherdog.com/fighter/Tsubasa-Saito-148423,1
 Tsuyoshi Okada,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Tsuyoshi-Okada-2359,
 Koji Ichimizu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Koji-Ichimizu-169671,
@@ -15452,7 +15452,7 @@ Mathias Salazar,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mathias-Sa
 Oscar Ravello,1998-09-27,177.8,,,Middleweight,sherdog,M,Peru,Capone BJJ,0,0,sherdog,https://www.sherdog.com/fighter/Oscar-Ravello-269371,1
 Leonardo Blasco,1995-10-03,177.8,,,Middleweight,sherdog,M,Venezuela,Entram Gym,0,0,sherdog,https://www.sherdog.com/fighter/Leonardo-Blasco-285817,1
 Alvaro Vacacela,1994-05-13,180.3,,,Lightweight,sherdog,M,Ecuador,Team FFC,0,0,sherdog,https://www.sherdog.com/fighter/Alvaro-Vacacela-238167,1
-Alana Cook,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Alana-Cook-348921,
+Alana Cook,,165.1,,,Bantamweight,sherdog,F,Canada,Niagara Top Team,0,0,sherdog,https://www.sherdog.com/fighter/Alana-Cook-348921,1
 Fernanda Barbosa,1990-09-21,167.6,,,Bantamweight,sherdog,F,Brazil,Fight Leste,0,0,sherdog,https://www.sherdog.com/fighter/Fernanda-Barbosa-221405,1
 Filonilda Trindade da Conceicao,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Filonilda-Trindade-da-Conceicao-246231,
 Suelen Pereira,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Suelen-Pereira-106545,
@@ -15911,7 +15911,7 @@ Kevin Wiwatowski,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kevin-Wiw
 Filip Toe,,,,,Heavyweight,sherdog,M,Poland,Gwardia Warszawa,0,0,sherdog,https://www.sherdog.com/fighter/Filip-Toe-163345,1
 Bartosz Jablonski,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bartosz-Jablonski-72318,
 Andrzej Deberny,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andrzej-Deberny-181771,
-Ryszard Raszkiewicz,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ryszard-Raszkiewicz-65160,
+Ryszard Raszkiewicz,,,,,Light Heavyweight,sherdog,M,Poland,Venganza Raciborz,0,0,sherdog,https://www.sherdog.com/fighter/Ryszard-Raszkiewicz-65160,1
 Adam Bizon,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adam-Bizon-86931,
 Kellen VanCamp,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kellen-VanCamp-228787,
 Brandon Bell,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Brandon-Bell-31956,
@@ -15968,7 +15968,7 @@ Sandro Lyon,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sandro-Lyon-10
 Daniel Akinyemi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Daniel-Akinyemi-61304,
 Mike Iannone,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mike-Iannone-12484,
 Ryan Rohovich,,177.8,,,Lightweight,sherdog,M,Canada,North Wake Martial Arts,0,0,sherdog,https://www.sherdog.com/fighter/Ryan-Rohovich-119973,1
-Chris Chapman,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Chris-Chapman-86917,
+Chris Chapman,1993-03-13,188.0,,,Middleweight,sherdog,M,Canada,Nomads MMA Sylvan Lake,0,0,sherdog,https://www.sherdog.com/fighter/Chris-Chapman-86917,1
 Sallah Dekhissi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sallah-Dekhissi-123201,
 Drayton Angus,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Drayton-Angus-79811,
 Gabriel Rossi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gabriel-Rossi-7389,
@@ -16032,7 +16032,7 @@ Liam Anderson,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Liam-Anderso
 Nikita Kondratov,,,,,Welterweight,sherdog,M,Russia,Archangel Michael,0,0,sherdog,https://www.sherdog.com/fighter/Nikita-Kondratov-417678,1
 Khuseyn Merzoev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Khuseyn-Merzoev-420216,
 Pavel Mustafin,,185.4,,,Welterweight,sherdog,M,Russia,,0,0,sherdog,https://www.sherdog.com/fighter/Pavel-Mustafin-379483,1
-Anvarbek Daniyalbekov,1995-05-27,177.8,,,Middleweight,sherdog,M,Russia,,0,0,sherdog,https://www.sherdog.com/fighter/Anvarbek-Daniyalbekov-274397,1
+Anvarbek Daniyalbekov,1995-05-27,177.8,,,Middleweight,ufc-roster,M,Russia,,0,0,sherdog,https://www.sherdog.com/fighter/Anvarbek-Daniyalbekov-274397,1
 Aslan Asukhanov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Aslan-Asukhanov-415201,
 Zhakyp Tuganbaev,,182.9,,,Welterweight,sherdog,M,Kyrgyzstan,,0,0,sherdog,https://www.sherdog.com/fighter/Zhakyp-Tuganbaev-335701,1
 Alexandr Kurshinskiy,1991-11-14,,,,Welterweight,sherdog,M,Russia,,0,0,sherdog,https://www.sherdog.com/fighter/Alexandr-Kurshinskiy-335183,1
@@ -16118,7 +16118,7 @@ Tetyana Voznyuk,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Tetyana-Vo
 Evelyn Adomulyte,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Evelyn-Adomulyte-143535,
 Conceicao Barros Oliveira,1998-12-07,157.5,,,Bantamweight,sherdog,F,Brazil,Pereira Strike Team,0,0,sherdog,https://www.sherdog.com/fighter/Conceicao-Barros-Oliveira-246101,1
 Gloria Natalia Vaz Amaral,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Gloria-Natalia-Vaz-Amaral-253581,
-Leticia Hille,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Leticia-Hille-390115,
+Leticia Hille,1998-01-20,177.8,,,Bantamweight,sherdog,F,Brazil,Life MMA,0,0,sherdog,https://www.sherdog.com/fighter/Leticia-Hille-390115,1
 Lorrany Santos,1997-06-18,167.6,,,Bantamweight,sherdog,F,Brazil,Russao Muay Thai,0,0,sherdog,https://www.sherdog.com/fighter/Lorrany-Santos-319145,1
 Daline Gomes Silvestre,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Daline-Gomes-Silvestre-359481,
 Mara Suzamaque,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Mara-Suzamaque-345767,
@@ -16156,7 +16156,7 @@ Ricardo Maciel,1980-09-03,172.7,,,Middleweight,sherdog,M,Brazil,Personal Fight M
 Bruno Marques,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bruno-Marques-73622,
 Humberto Neves,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Humberto-Neves-72626,
 Fabio Bispo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Fabio-Bispo-63501,
-Evan Woolsey,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Evan-Woolsey-145989,
+Evan Woolsey,,172.7,,,Bantamweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Evan-Woolsey-145989,1
 Justin McNally,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Justin-McNally-84668,
 Brandon Seyler,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Brandon-Seyler-75260,
 Gabriel Pimenta,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gabriel-Pimenta-200187,
@@ -17036,7 +17036,7 @@ Kurt Weinrich,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kurt-Weinric
 David Suruy,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/David-Suruy-200909,
 John Yoo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/John-Yoo-180659,
 Fabian Gonzalez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Fabian-Gonzalez-173535,
-Cyndi Alves,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Cyndi-Alves-221571,
+Cyndi Alves,1990-08-02,167.6,,,Strawweight,sherdog,F,Brazil,Thai Brasil Floripa,0,0,sherdog,https://www.sherdog.com/fighter/Cyndi-Alves-221571,1
 Natalie Schlesinger,1988-09-03,157.5,,,Atomweight,sherdog,F,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Natalie-Schlesinger-264409,1
 Katie Perez,1993-05-24,160.0,,,Strawweight,sherdog,F,United States,Team Phoenix,0,0,sherdog,https://www.sherdog.com/fighter/Katie-Perez-290949,1
 Glory Watson,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Glory-Watson-289109,
@@ -17059,7 +17059,7 @@ Scott Ferrozzo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Scott-Ferro
 Jon Hess,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jon-Hess-59,
 Won Bin Ki,1991-02-11,180.3,,,Lightweight,sherdog,M,South Korea,Team Danger,0,0,sherdog,https://www.sherdog.com/fighter/Won-Bin-Ki-166783,1
 Pawan Maan Singh,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Pawan-Maan-Singh-116081,
-Hatoropan Simbolon,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Hatoropan-Simbolon-302575,
+Hatoropan Simbolon,,170.2,,,Lightweight,sherdog,M,Indonesia,Sanshinkan MMA FitZone,0,0,sherdog,https://www.sherdog.com/fighter/Hatoropan-Simbolon-302575,1
 Rama Sabturi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rama-Sabturi-388230,
 Agung Maulana,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Agung-Maulana-279127,
 Mhar John Manahan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mhar-John-Manahan-298999,
@@ -18641,7 +18641,7 @@ Pat Crawley,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Pat-Crawley-52
 Jinwen Liu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jinwen-Liu-26367,
 Makhach Gadzhiev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Makhach-Gadzhiev-26388,
 Igor Barabanov,,188.0,,,Light Heavyweight,sherdog,M,Russia,,0,0,sherdog,https://www.sherdog.com/fighter/Igor-Barabanov-366375,1
-Ivan Gnizditskiy,1996-05-10,185.4,,,Light Heavyweight,sherdog,M,Russia,Chingi Tura,0,0,sherdog,https://www.sherdog.com/fighter/Ivan-Gnizditskiy-291329,1
+Ivan Gnizditskiy,1996-05-10,185.4,,,Light Heavyweight,ufc-roster,M,Russia,Chingi Tura,0,0,sherdog,https://www.sherdog.com/fighter/Ivan-Gnizditskiy-291329,1
 Munkh-Erdene Batjargal,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/MunkhErdene-Batjargal-403615,
 Haiming Yu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Haiming-Yu-253523,
 Steven Warby,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Steven-Warby-45116,
@@ -19520,7 +19520,7 @@ Adonis Saucedo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adonis-Sauc
 Kevin Henry,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kevin-Henry-175859,
 Magno Dias,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Magno-Dias-346541,
 Danilo Adreani,1993-06-22,167.6,,,Flyweight,sherdog,M,Brazil,Capital da Luta,0,0,sherdog,https://www.sherdog.com/fighter/Danilo-Adreani-163771,1
-Gabe Sagman,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gabe-Sagman-166841,
+Gabe Sagman,1991-12-24,167.6,,,Bantamweight,sherdog,M,Canada,House of Champions MMA,0,0,sherdog,https://www.sherdog.com/fighter/Gabe-Sagman-166841,1
 Avliyohon Hamidov,1991-04-01,167.6,,,Featherweight,sherdog,M,Uzbekistan,Fight Geek,0,0,sherdog,https://www.sherdog.com/fighter/Avliyohon-Hamidov-236855,1
 Sebastian Ruiz,1998-05-11,175.3,,,Bantamweight,sherdog,M,Peru,Maretazo Muay Thai,0,0,sherdog,https://www.sherdog.com/fighter/Sebastian-Ruiz-271885,1
 Atsushi Fujino,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Atsushi-Fujino-209589,
@@ -19773,7 +19773,7 @@ Jose Cleiton de Melo Jr.,,180.3,,,Welterweight,sherdog,M,Brazil,Pitbull Brothers
 Anderson Ferreira,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Anderson-Ferreira-129117,
 Jose Santana Bastos da Siqueira,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jose-Santana-Bastos-da-Siqueira-99555,
 Alexandre Araujo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alexandre-Araujo-286365,
-Antonio Monteiro,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Antonio-Monteiro-152885,
+Antonio Monteiro,1995-07-02,172.7,,,Lightweight,sherdog,M,Brazil,Nova Uniao,0,0,sherdog,https://www.sherdog.com/fighter/Antonio-Monteiro-152885,1
 Max Douglas,1989-05-20,165.1,,,Lightweight,sherdog,M,Brazil,SD Training System,0,0,sherdog,https://www.sherdog.com/fighter/Max-Douglas-125391,1
 Willian Santos,1994-03-24,170.2,,,Lightweight,sherdog,M,Brazil,CM Fight MMA,0,0,sherdog,https://www.sherdog.com/fighter/Willian-Santos-205519,1
 Jeconias Dias Sandes,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jeconias-Dias-Sandes-220481,
@@ -20615,7 +20615,7 @@ Eduardo Dinis do Nascimento,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighte
 Mohammad Dalvand,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mohammad-Dalvand-263509,
 Rafael Ribeiro Soares,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rafael-Ribeiro-Soares-132025,
 Vefxo Chincharauli,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Vefxo-Chincharauli-315823,
-Adem Vashaymadze,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adem-Vashaymadze-355527,
+Adem Vashaymadze,,,,,Bantamweight,sherdog,M,Georgia,,0,0,sherdog,https://www.sherdog.com/fighter/Adem-Vashaymadze-355527,1
 Ali Mohammad Reza,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ali-Mohammad-Reza-191815,
 Mehrad Mahmoudi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mehrad-Mahmoudi-299601,
 Giorgi Liparteliani,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Giorgi-Liparteliani-303135,
@@ -20755,7 +20755,7 @@ Kevin Rosas,2002-03-13,172.7,,,Featherweight,sherdog,M,United States,MMA Lab,0,0
 Armando Zuniga,,177.8,,,Bantamweight,sherdog,M,United States,Fitness Fight Factory,0,0,sherdog,https://www.sherdog.com/fighter/Armando-Zuniga-362825,1
 Nicholas Gjelaj,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nicholas-Gjelaj-398055,
 Gilberto Melara,,175.3,,,Lightweight,sherdog,M,United States,Shaolin Kickboxing Institute,0,0,sherdog,https://www.sherdog.com/fighter/Gilberto-Melara-381610,1
-Daniel Arriaga,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Daniel-Arriaga-319711,
+Daniel Arriaga,2000-02-15,170.2,,,Featherweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Daniel-Arriaga-319711,1
 Adrick Croes,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adrick-Croes-105293,
 Oktay Karatas,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Oktay-Karatas-13463,
 Lutciano Zimmerman,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Lutciano-Zimmerman-194459,
@@ -20790,7 +20790,7 @@ R'Mandel Cameron,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/RMandel-C
 Alonzo Turner,1996-08-21,172.7,,,Welterweight,sherdog,M,United States,Revolution Fight and Fitness,0,0,sherdog,https://www.sherdog.com/fighter/Alonzo-Turner-333927,1
 Omoyele Gonzalez,1991-07-25,177.8,,,Welterweight,sherdog,M,United States,Chicago Fight Team,0,0,sherdog,https://www.sherdog.com/fighter/Omoyele-Gonzalez-340861,1
 Ibrahim Kallie,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ibrahim-Kallie-270649,
-Shane WhiteEagle,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Shane-WhiteEagle-218201,
+Shane WhiteEagle,1994-03-06,180.3,,,Middleweight,sherdog,M,United States,Native Touch Fight Team,0,0,sherdog,https://www.sherdog.com/fighter/Shane-WhiteEagle-218201,1
 Alexis Patino Pinos,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alexis-Patino-Pinos-69258,
 Cesar Moreno,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Cesar-Moreno-172543,
 Romel Orosco,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Romel-Orosco-174259,
@@ -20809,7 +20809,7 @@ Umakhan Ibragimov,,172.7,,,Lightweight,sherdog,M,Russia,Manchester Top Team,0,0,
 Sam Kelly,1994-12-17,175.3,,,Bantamweight,sherdog,M,England,Rio Grappling Club Manchester,0,0,sherdog,https://www.sherdog.com/fighter/Sam-Kelly-291719,1
 Fabacary Diatta,1996-10-16,175.3,,,Featherweight,sherdog,M,France,Atch Academy,0,0,sherdog,https://www.sherdog.com/fighter/Fabacary-Diatta-224141,1
 Tom Green,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tom-Green-103835,
-Shoaib Yousaf,1995-08-07,180.3,,,Featherweight,sherdog,M,England,Predators Mixed Martial Arts,0,0,sherdog,https://www.sherdog.com/fighter/Shoaib-Yousaf-182495,1
+Shoaib Yousaf,1995-08-07,180.3,,,Lightweight,ufc-roster,M,England,Predators Mixed Martial Arts,0,0,sherdog,https://www.sherdog.com/fighter/Shoaib-Yousaf-182495,1
 Ali Huseynov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ali-Huseynov-130701,
 Oseias Junior,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Oseias-Junior-294127,
 Charles Anselmo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Charles-Anselmo-114633,
@@ -20906,7 +20906,7 @@ Clyde Ganthier,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Clyde-Ganth
 Dan Bonnell,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dan-Bonnell-16473,
 Nick Zimmerman,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nick-Zimmerman-15250,
 Chris Sanford,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Chris-Sanford-2656,
-Taiga Iwasaki,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Taiga-Iwasaki-375260,
+Taiga Iwasaki,1997-07-07,185.4,,,Middleweight,sherdog,M,Japan,Naughty House,0,0,sherdog,https://www.sherdog.com/fighter/Taiga-Iwasaki-375260,1
 Giorgi Kvelidze,1986-06-14,188.0,,,Light Heavyweight,sherdog,M,Georgia,Sports Hall,0,0,sherdog,https://www.sherdog.com/fighter/Giorgi-Kvelidze-237405,1
 Stefan Pretorius,,182.9,,,Welterweight,sherdog,M,South Africa,Rio Grappling Club,0,0,sherdog,https://www.sherdog.com/fighter/Stefan-Pretorius-197073,1
 Mohamad Osseili,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mohamad-Osseili-379863,
@@ -20972,7 +20972,7 @@ Nicleide Machado,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Nicleide-
 Komronbek Ortikov,2001-03-26,170.2,,,Bantamweight,sherdog,M,Uzbekistan,Team Alpha Male,0,0,sherdog,https://www.sherdog.com/fighter/Komronbek-Ortikov-435540,1
 Narek Avagyan,1992-04-30,162.6,,,Flyweight,sherdog,M,Armenia,Olymp Fight Club,0,0,sherdog,https://www.sherdog.com/fighter/Narek-Avagyan-151617,1
 Antonio Rodriguez,1996-02-11,170.2,,,Bantamweight,sherdog,M,Mexico,Delincuentes MMA,0,0,sherdog,https://www.sherdog.com/fighter/Antonio-Rodriguez-210039,1
-Lance Lee,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Lance-Lee-196269,
+Lance Lee,1984-02-24,170.2,,,Featherweight,sherdog,M,United States,Kings MMA,0,0,sherdog,https://www.sherdog.com/fighter/Lance-Lee-196269,1
 Danny Flores,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Danny-Flores-306391,
 Milton Arguello,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Milton-Arguello-163643,
 Daniel Lezama,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Daniel-Lezama-175823,
@@ -22308,7 +22308,7 @@ Morikazu Itagaki,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Morikazu-
 Ramzan Dzaurov,1999-02-15,172.7,,,Bantamweight,sherdog,M,Russia,GOR MMA,0,0,sherdog,https://www.sherdog.com/fighter/Ramzan-Dzaurov-310747,1
 Avazbek Kholmirzaev,2000-12-04,175.3,,,Featherweight,sherdog,M,Uzbekistan,Phuket Chalong MMA,0,0,sherdog,https://www.sherdog.com/fighter/Avazbek-Kholmirzaev-417058,1
 Sanzhar Zakirov,2003-04-11,170.2,,,Bantamweight,sherdog,F,Uzbekistan,Khaturaev Team,0,0,sherdog,https://www.sherdog.com/fighter/Sanzhar-Zakirov-393618,1
-Adilet Mamytov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adilet-Mamytov-350417,
+Adilet Mamytov,2004-04-15,177.8,,,Bantamweight,sherdog,M,Kyrgyzstan,Ihlas,0,0,sherdog,https://www.sherdog.com/fighter/Adilet-Mamytov-350417,1
 Yan Komanchukov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yan-Komanchukov-275205,
 Alkhas Abdulmedzhidov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alkhas-Abdulmedzhidov-237799,
 Grigory Dontsov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Grigory-Dontsov-308495,
@@ -22740,8 +22740,8 @@ Jovan Zeljkovic,1996-03-02,185.4,,,Heavyweight,sherdog,M,Serbia,MMA Team Zovak,0
 Jovan Zdelar,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jovan-Zdelar-317269,
 Nick Galanti,1998-06-18,185.4,,,Middleweight,ufc-roster,M,United States,Dante Rivera BJJ,0,0,sherdog,https://www.sherdog.com/fighter/Nick-Galanti-382572,1
 Mackenzie Stiller,1999-07-15,157.5,,,Flyweight,ufc-roster,F,United States,One Touch Fight Team,0,0,sherdog,https://www.sherdog.com/fighter/Mackenzie-Stiller-402395,1
-Samuel Sanches,2003-01-28,177.8,,,Lightweight,sherdog,M,Brazil,Galpao da Luta,0,0,sherdog,https://www.sherdog.com/fighter/Samuel-Sanches-389956,1
-Modestino Rodrigues,2003-10-09,188.0,,,Middleweight,sherdog,M,Brazil,Revira Black Team,0,0,sherdog,https://www.sherdog.com/fighter/Modestino-Rodrigues-397486,1
+Samuel Sanches,2003-01-28,177.8,,,Lightweight,ufc-roster,M,Brazil,Galpao da Luta,0,0,sherdog,https://www.sherdog.com/fighter/Samuel-Sanches-389956,1
+Modestino Rodrigues,2003-10-09,188.0,,,Middleweight,ufc-roster,M,Brazil,Revira Black Team,0,0,sherdog,https://www.sherdog.com/fighter/Modestino-Rodrigues-397486,1
 Carlos Petruzzella,1997-03-29,180.3,,,Middleweight,sherdog,M,Argentina,Brothers of Life MMA,0,0,sherdog,https://www.sherdog.com/fighter/Carlos-Petruzzella-391232,1
 Derek Benoit,,188.0,,,Heavyweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Derek-Benoit-392180,1
 Monte Morrison,1993-08-08,190.5,,,Light Heavyweight,sherdog,M,Nigeria,American Top Team,0,0,sherdog,https://www.sherdog.com/fighter/Monte-Morrison-315953,1
@@ -23027,7 +23027,7 @@ Alexis Kitti,,,,,Heavyweight,sherdog,M,France,,0,0,sherdog,https://www.sherdog.c
 Carlos Salazar,,188.0,,,Light Heavyweight,sherdog,M,Venezuela,,0,0,sherdog,https://www.sherdog.com/fighter/Carlos-Salazar-124989,1
 Gilberto da Silva,,193.0,,,Heavyweight,sherdog,M,Brazil,Hybrid Training Center,0,0,sherdog,https://www.sherdog.com/fighter/Gilberto-da-Silva-442696,1
 Tomohiro Adaniya,1987-04-13,162.6,,,Flyweight,sherdog,F,Japan,Shave Ice Factory,0,0,sherdog,https://www.sherdog.com/fighter/Tomohiro-Adaniya-36614,1
-Yuya Shibata,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Yuya-Shibata-78899,
+Yuya Shibata,1992-05-13,165.1,,,Flyweight,sherdog,F,Japan,Team Kizuna,0,0,sherdog,https://www.sherdog.com/fighter/Yuya-Shibata-78899,1
 Go Minamide,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Go-Minamide-157975,
 Iyori Akiba,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Iyori-Akiba-189253,
 Chikara Shimabukuro,1981-02-22,167.6,,,Flyweight,sherdog,F,Japan,Core Oji Toshima,0,0,sherdog,https://www.sherdog.com/fighter/Chikara-Shimabukuro-47392,1
@@ -23060,7 +23060,7 @@ Ben Blouin,,,,,Featherweight,sherdog,M,United States,,0,0,sherdog,https://www.sh
 Waseem Quisini,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Waseem-Quisini-430057,
 Josh Boudreaux,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Josh-Boudreaux-50053,
 Michael Peltier,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Michael-Peltier-312321,
-Akbar Abdullaev,1997-09-21,175.3,,,Lightweight,sherdog,M,Kyrgyzstan,Al Munar Team,0,0,sherdog,https://www.sherdog.com/fighter/Akbar-Abdullaev-377895,1
+Akbar Abdullaev,1997-09-21,175.3,,,Lightweight,ufc-roster,M,Kyrgyzstan,Al Munar Team,0,0,sherdog,https://www.sherdog.com/fighter/Akbar-Abdullaev-377895,1
 Javier Urrumendi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Javier-Urrumendi-242033,
 Eduardo Rufino,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eduardo-Rufino-226057,
 Luigi Silvano Gregorio,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Luigi-Silvano-Gregorio-147935,
@@ -23462,7 +23462,7 @@ Junichi Hirata,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Junichi-Hir
 Seio Yamada,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Seio-Yamada-96689,
 Chihaya Yoneyama,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Chihaya-Yoneyama-238481,
 Tatsuya Watanabe,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Tatsuya-Watanabe-36432,
-Yu Kuwabara,,,,,,,,,,0,0,sherdog,https://www.sherdog.com/fighter/Yu-Kuwabara-78900,
+Yu Kuwabara,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Yu-Kuwabara-78900,
 Naoya Takeuchi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Naoya-Takeuchi-209591,
 Shigeki Iijima,1979-07-05,167.6,,,Bantamweight,sherdog,M,Japan,Alliance-Square,0,0,sherdog,https://www.sherdog.com/fighter/Shigeki-Iijima-108485,1
 Zakhar Ryabov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zakhar-Ryabov-277837,
@@ -24101,7 +24101,7 @@ Jan Malach,,177.8,,,Welterweight,sherdog,M,Czech Republic,Reinders MMA,0,0,sherd
 Frantisek Fodor,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Frantisek-Fodor-164489,
 Jan Siroky,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jan-Siroky-138445,
 Leo Brichta,1997-10-15,182.9,,,Featherweight,sherdog,M,Czech Republic,Hanuman Thai Boxing,0,0,sherdog,https://www.sherdog.com/fighter/Leo-Brichta-212373,1
-Matus Sutka,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Matus-Sutka-239545,
+Matus Sutka,1995-12-10,172.7,,,Featherweight,sherdog,M,Slovakia,Octagon Fighting Academy,0,0,sherdog,https://www.sherdog.com/fighter/Matus-Sutka-239545,1
 Zarko Golubovic,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zarko-Golubovic-281099,
 Tomas Fiala,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tomas-Fiala-156543,
 Nakia Stokes,2004-02-03,,,,Heavyweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Nakia-Stokes-435643,1
@@ -24289,7 +24289,7 @@ Francisco de Lima Maciel,1988-01-11,162.6,,,Bantamweight,sherdog,M,Brazil,Team N
 Hayk Kazaryan,1994-01-06,170.2,,,Featherweight,sherdog,M,Russia,Team Milan,0,0,sherdog,https://www.sherdog.com/fighter/Hayk-Kazaryan-273551,1
 Mehrdod Umarov,1998-04-10,170.2,,,Bantamweight,sherdog,M,Tajikistan,Istiklol,0,0,sherdog,https://www.sherdog.com/fighter/Mehrdod-Umarov-316829,1
 Zhasur Abdimurodov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zhasur-Abdimurodov-366951,
-Abdimalik Bayzatbek,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Abdimalik-Bayzatbek-244497,
+Abdimalik Bayzatbek,,170.2,,,Featherweight,sherdog,M,Kazakhstan,Horde,0,0,sherdog,https://www.sherdog.com/fighter/Abdimalik-Bayzatbek-244497,1
 Svirka Mantes,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Svirka-Mantes-405248,
 Kobilchon Mavylanov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kobilchon-Mavylanov-330151,
 Abbos Nurhodjayev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Abbos-Nurhodjayev-274431,
@@ -24545,7 +24545,7 @@ Darlan Ferreira,1995-10-20,182.9,,,Lightweight,sherdog,M,Brazil,Galpao da Luta,0
 Erick Washington,,172.7,,,Featherweight,sherdog,M,Brazil,Thaiunit,0,0,sherdog,https://www.sherdog.com/fighter/Erick-Washington-363705,1
 Francisco Corrales,,167.6,,,Welterweight,sherdog,M,Argentina,Patagonia Gym,0,0,sherdog,https://www.sherdog.com/fighter/Francisco-Corrales-303595,1
 Abel Pastrana,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Abel-Pastrana-394410,
-Octavio Nicolas Corbalan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Octavio-Nicolas-Corbalan-357471,
+Octavio Nicolas Corbalan,,,,,Featherweight,sherdog,M,Argentina,Alfa Team,0,0,sherdog,https://www.sherdog.com/fighter/Octavio-Nicolas-Corbalan-357471,1
 Silvio Garcia,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Silvio-Garcia-213853,
 Arkadiusz Maziakowski,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Arkadiusz-Maziakowski-181433,
 Ante Rados,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ante-Rados-350777,
@@ -24576,7 +24576,7 @@ Delane Lamere,,,,,Featherweight,sherdog,M,United States,Dogpound Fight Team,0,0,
 Kolton Menzak,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kolton-Menzak-43895,
 Vusal Azerioglu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Vusal-Azerioglu-461029,
 Mihai Simion,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mihai-Simion-129725,
-Rihards Bigis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rihards-Bigis-198201,
+Rihards Bigis,1993-02-22,190.5,,,Heavyweight,sherdog,M,Latvia,Team Bigis,0,0,sherdog,https://www.sherdog.com/fighter/Rihards-Bigis-198201,1
 Alexander Binder,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alexander-Binder-439752,
 Patryk Kowoll,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Patryk-Kowoll-46074,
 Grisha Dyachkov,,185.4,,,Heavyweight,sherdog,M,Russia,GOR MMA,0,0,sherdog,https://www.sherdog.com/fighter/Grisha-Dyachkov-439572,1
@@ -24872,7 +24872,7 @@ Francisco Valles,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Francisco
 Luis Loria,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Luis-Loria-22449,
 George Burton,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/George-Burton-184491,
 Aaron Hughes,1994-08-30,175.3,,,Lightweight,sherdog,M,United States,Regiment Training Center,0,0,sherdog,https://www.sherdog.com/fighter/Aaron-Hughes-211207,1
-Saheeb Jackson,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Saheeb-Jackson-418497,
+Saheeb Jackson,1997-12-23,177.8,,,Lightweight,sherdog,M,United States,Tri-Force MMA,0,0,sherdog,https://www.sherdog.com/fighter/Saheeb-Jackson-418497,1
 Miguel Sevasin,,182.9,,,Lightweight,sherdog,M,United States,Lakeville MMA,0,0,sherdog,https://www.sherdog.com/fighter/Miguel-Sevasin-342927,1
 Eduardo Paz,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eduardo-Paz-254521,
 Klebson Santa Maria,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Klebson-Santa-Maria-306061,
@@ -24985,10 +24985,10 @@ Ryan Davis,,182.9,,,Welterweight,sherdog,M,United States,Port City Combat Sports
 Mikey England,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mikey-England-332687,
 Christopher Friddle,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Christopher-Friddle-59945,
 Drew Wallace,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Drew-Wallace-54496,
-Fernanda Guersone,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Fernanda-Guersone-450768,
+Fernanda Guersone,2001-03-24,170.2,,,Featherweight,sherdog,F,Brazil,Nova Uniao,0,0,sherdog,https://www.sherdog.com/fighter/Fernanda-Guersone-450768,1
 Thalyta Silva,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Thalyta-Silva-264439,
 Sabriye Sengul,1988-11-12,165.1,,,Bantamweight,sherdog,F,Turkey,,0,0,sherdog,https://www.sherdog.com/fighter/Sabriye-Sengul-350831,1
-Hannette Staack,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Hannette-Staack-415251,
+Hannette Staack,1979-02-07,165.1,,,Bantamweight,sherdog,F,Brazil,Nova Uniao,0,0,sherdog,https://www.sherdog.com/fighter/Hannette-Staack-415251,1
 Naiane Silva Sa,1997-04-03,167.6,,,Flyweight,sherdog,F,Brazil,Tobias MMA,0,0,sherdog,https://www.sherdog.com/fighter/Naiane-Silva-Sa-431026,1
 Paula Maia,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Paula-Maia-356995,
 Jenniffer Mendes Ibrahim,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Jenniffer-Mendes-Ibrahim-379370,
@@ -25115,7 +25115,7 @@ Martin Horsky,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Martin-Horsk
 Oleg Nagorny,1997-08-30,177.8,,,Middleweight,sherdog,M,Ukraine,Shkliaruk Fighting School MMA,0,0,sherdog,https://www.sherdog.com/fighter/Oleg-Nagorny-250791,1
 Jakub Bele,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jakub-Bele-116237,
 Michal Varchola,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Michal-Varchola-227341,
-Gabriel Torok,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gabriel-Torok-43513,
+Gabriel Torok,1990-07-29,182.9,,,Middleweight,sherdog,M,Slovakia,Mattix MMA,0,0,sherdog,https://www.sherdog.com/fighter/Gabriel-Torok-43513,1
 Branislav Zuzak,1998-01-14,185.4,,,Middleweight,sherdog,M,Slovakia,Spartakus Fight Gym,0,0,sherdog,https://www.sherdog.com/fighter/Branislav-Zuzak-246403,1
 Ivo Zrostlik,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ivo-Zrostlik-282607,
 Christopher Miles,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Christopher-Miles-289921,
@@ -25128,7 +25128,7 @@ Kevin Benson,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kevin-Benson-
 T.J. Pettigrew,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/TJ-Pettigrew-91365,
 Laquine Swift,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Laquine-Swift-40986,
 Rory Gillis,,,,,Welterweight,sherdog,M,Canada,Evolution Fight & Fitness,0,0,sherdog,https://www.sherdog.com/fighter/Rory-Gillis-392479,1
-Pat Carroll,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Pat-Carroll-100101,
+Pat Carroll,1989-07-28,182.9,,,Welterweight,sherdog,M,Canada,Tower 1 Combat Sports Team,0,0,sherdog,https://www.sherdog.com/fighter/Pat-Carroll-100101,1
 Jett Grande,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jett-Grande-213173,
 Gagan Gill,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gagan-Gill-112689,
 Josh Kwiatkowski,1993-10-01,172.7,,,Featherweight,sherdog,M,Canada,Animo Boxing & MMA,0,0,sherdog,https://www.sherdog.com/fighter/Josh-Kwiatkowski-216299,1
@@ -25814,7 +25814,7 @@ Nikabuguma Maldaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nikabug
 Igor Repsh,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Igor-Repsh-375914,
 Vakhtang Khorguani,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Vakhtang-Khorguani-211403,
 Togrul Suleymanov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Togrul-Suleymanov-264663,
-Eduardo Terencio,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eduardo-Terencio-246331,
+Eduardo Terencio,1991-02-19,180.3,,,Welterweight,sherdog,M,Brazil,Daniel Oliveira Methodology,0,0,sherdog,https://www.sherdog.com/fighter/Eduardo-Terencio-246331,1
 Luiz Henrique Araujo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Luiz-Henrique-Araujo-341809,
 Augusto Lopez,,180.3,,,Welterweight,sherdog,M,Paraguay,CM System,0,0,sherdog,https://www.sherdog.com/fighter/Augusto-Lopez-156411,1
 Romenigue Menezes,1993-01-21,172.7,,,Middleweight,sherdog,M,Brazil,Insanis MMA 013,0,0,sherdog,https://www.sherdog.com/fighter/Romenigue-Menezes-114867,1
@@ -26106,7 +26106,7 @@ Sergey Milkin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sergey-Milki
 Alexander Shingarenko,1993-01-26,182.9,,,Middleweight,sherdog,M,Russia,Sambo Mix,0,0,sherdog,https://www.sherdog.com/fighter/Alexander-Shingarenko-251625,1
 Zhumabek Ayzhigit uulu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zhumabek-Ayzhigit-uulu-260283,
 Bakhodir Tillabaev,,167.6,,,Lightweight,sherdog,M,Uzbekistan,Jash-Kuch,0,0,sherdog,https://www.sherdog.com/fighter/Bakhodir-Tillabaev-291991,1
-Sergey Shishkin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sergey-Shishkin-399812,
+Sergey Shishkin,2002-12-04,167.6,,,Bantamweight,sherdog,M,Russia,,0,0,sherdog,https://www.sherdog.com/fighter/Sergey-Shishkin-399812,1
 Guseyn Khalikov,,,,,Flyweight,sherdog,M,Russia,Top Team Siberia,0,0,sherdog,https://www.sherdog.com/fighter/Guseyn-Khalikov-229265,1
 Aktan Zhumataev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Aktan-Zhumataev-430811,
 Shavkatbek Khamraev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Shavkatbek-Khamraev-413551,
@@ -26195,7 +26195,7 @@ Teo Radnic,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Teo-Radnic-6843
 Dusty Little,1994-01-06,,,,Featherweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Dusty-Little-289457,1
 Joey Vonblankenburg,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Joey-Vonblankenburg-164039,
 Keaneo Moyer,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Keaneo-Moyer-278887,
-Danielius Grebliunas,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Danielius-Grebliunas-399666,
+Danielius Grebliunas,,185.4,,,Light Heavyweight,sherdog,M,Lithuania,Vale Tudo MMA Akademija,0,0,sherdog,https://www.sherdog.com/fighter/Danielius-Grebliunas-399666,1
 Cedric Lushima,1995-05-21,185.4,,,Light Heavyweight,sherdog,M,Belgium,Valon Team,0,0,sherdog,https://www.sherdog.com/fighter/Cedric-Lushima-314499,1
 Sang Il Ahn,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sang-Il-Ahn-24910,
 Sumit Rangi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sumit-Rangi-274663,
@@ -26267,7 +26267,7 @@ Angel Ramirez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Angel-Ramire
 Andrew Curran,1987-06-11,188.0,,,Middleweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Andrew-Curran-149085,1
 Guilherme Antunes,1994-07-06,167.6,,,Lightweight,sherdog,M,Brazil,Killerbees Mexico,0,0,sherdog,https://www.sherdog.com/fighter/Guilherme-Antunes-321619,1
 Jose Alberto Martinez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jose-Alberto-Martinez-210047,
-Maikon Gustavo Fortunato Lapa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Maikon-Gustavo-Fortunato-Lapa-200111,
+Maikon Gustavo Fortunato Lapa,1990-03-17,180.3,,,Middleweight,sherdog,M,Spain,Peposo Team,0,0,sherdog,https://www.sherdog.com/fighter/Maikon-Gustavo-Fortunato-Lapa-200111,1
 Deivid Ramos Bernardo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Deivid-Ramos-Bernardo-238907,
 Luis Enrique Guzman,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Luis-Enrique-Guzman-215085,
 Giuliano Nicolas,,172.7,,,Welterweight,sherdog,M,Brazil,One a One,0,0,sherdog,https://www.sherdog.com/fighter/Giuliano-Nicolas-405137,1
@@ -26842,7 +26842,7 @@ David Morales Lijeron,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Davi
 Nicolas Sopranzi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nicolas-Sopranzi-101125,
 Daniel Isaac Guerra,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Daniel-Isaac-Guerra-121111,
 Nicolas Vargas,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nicolas-Vargas-208503,
-Daniel Alvar,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Daniel-Alvar-70596,
+Daniel Alvar,,175.3,,,Featherweight,sherdog,M,Argentina,Team Alvar,0,0,sherdog,https://www.sherdog.com/fighter/Daniel-Alvar-70596,1
 Sergio Orozco,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sergio-Orozco-149465,
 Santiago Vega,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Santiago-Vega-214893,
 Arturo Aguaisol,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Arturo-Aguaisol-211281,
@@ -27321,7 +27321,7 @@ Ramazan Isaev,1996-01-22,190.5,,,Heavyweight,sherdog,M,Russia,Upgrade Sport Cent
 Dastan Eldiyarbek Uulu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dastan-Eldiyarbek-Uulu-338815,
 Lorenzo Trevino,1998-05-19,175.3,,,Bantamweight,sherdog,M,United States,Indy Boxing & Grappling,0,0,sherdog,https://www.sherdog.com/fighter/Lorenzo-Trevino-316523,1
 Rustam Mamedov Teyub Ogly,1997-12-16,175.3,,,Bantamweight,sherdog,M,Russia,,0,0,sherdog,https://www.sherdog.com/fighter/Rustam-Mamedov-Teyub-Ogly-304843,1
-Chase McDougal,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Chase-McDougal-93167,
+Chase McDougal,,167.6,,,Featherweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Chase-McDougal-93167,1
 Caleb Basma,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Caleb-Basma-385689,
 Ty Schrader,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ty-Schrader-321651,
 Dennis Actis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dennis-Actis-237881,
@@ -27471,7 +27471,7 @@ Daniel Ribeiro,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Daniel-Ribe
 Paulo Sokolowski,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Paulo-Sokolowski-159513,
 Mario Junior,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mario-Junior-152661,
 Jesse Hicks,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jesse-Hicks-349121,
-Fernando Alvarado,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Fernando-Alvarado-219631,
+Fernando Alvarado,,185.4,,,Light Heavyweight,sherdog,M,United States,American Top Team Portland,0,0,sherdog,https://www.sherdog.com/fighter/Fernando-Alvarado-219631,1
 Nick Mills,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nick-Mills-251013,
 Juliano Damaceno,,,,,Middleweight,sherdog,M,Brazil,Damaceno Team,0,0,sherdog,https://www.sherdog.com/fighter/Juliano-Damaceno-240389,1
 Leandro Nascimento,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Leandro-Nascimento-237419,
@@ -27913,7 +27913,7 @@ Eddie Cruz,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eddie-Cruz-4387
 Luis Enrique Bonilla,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Luis-Enrique-Bonilla-245437,
 Alejandro Castillo,1991-06-16,180.3,,,Welterweight,sherdog,M,Argentina,Team FFC,0,0,sherdog,https://www.sherdog.com/fighter/Alejandro-Castillo-340177,1
 Rodrigo Canada,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rodrigo-Canada-378931,
-Pedro Rubio,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Pedro-Rubio-391759,
+Pedro Rubio,1995-03-18,177.8,,,Lightweight,sherdog,M,Mexico,Mictlan MMA,0,0,sherdog,https://www.sherdog.com/fighter/Pedro-Rubio-391759,1
 Jose Martin Romero Garcia,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jose-Martin-Romero-Garcia-390340,
 Angelo Lomboni,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Angelo-Lomboni-338571,
 Daniel Moraleida Brito Cruz,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Daniel-Moraleida-Brito-Cruz-169743,
@@ -28241,7 +28241,7 @@ Alci Cleiton,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alci-Cleiton-
 Salvadore Bustamante,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Salvadore-Bustamante-178807,
 Antonio Suarez,1992-05-10,180.3,,,Welterweight,sherdog,M,Mexico,A.D.A.M.,0,0,sherdog,https://www.sherdog.com/fighter/Antonio-Suarez-71597,1
 Ulises Lopez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ulises-Lopez-69432,
-Samir Faiddine,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Samir-Faiddine-138991,
+Samir Faiddine,1992-11-09,162.6,,,Flyweight,sherdog,M,France,MMA Factory,0,0,sherdog,https://www.sherdog.com/fighter/Samir-Faiddine-138991,1
 Warren Richards,,170.2,,,Featherweight,sherdog,M,South Africa,Brothers of Destruction MMA,0,0,sherdog,https://www.sherdog.com/fighter/Warren-Richards-253373,1
 Devon Cronje,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Devon-Cronje-222969,
 Claude Ntumba,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Claude-Ntumba-227685,
@@ -28315,7 +28315,7 @@ Rene Catalan,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Rene-Catalan-
 Chang Bo Cai,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Chang-Bo-Cai-214845,
 Rayssa Esmeralda,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Rayssa-Esmeralda-448381,
 Sabrina Santiago,,,,,Strawweight,sherdog,F,Brazil,Company Fight,0,0,sherdog,https://www.sherdog.com/fighter/Sabrina-Santiago-415328,1
-Fernanda Servalho,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Fernanda-Servalho-319525,
+Fernanda Servalho,2001-02-02,157.5,,,Flyweight,sherdog,F,Brazil,JE Centro de Treinamento,0,0,sherdog,https://www.sherdog.com/fighter/Fernanda-Servalho-319525,1
 Mayara Thays,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Mayara-Thays-218415,
 Rafaela das Chagas Bernardo,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Rafaela-das-Chagas-Bernardo-326207,
 Natalia Alves,2000-09-28,152.4,,,Strawweight,sherdog,F,Brazil,The Fighting Nerds,0,0,sherdog,https://www.sherdog.com/fighter/Natalia-Alves-346291,1
@@ -28460,7 +28460,7 @@ David Harrison,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/David-Harri
 James Padmore,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/James-Padmore-406175,
 Damyen Gothard,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Damyen-Gothard-412039,
 Milton Tellechea Acunha,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Milton-Tellechea-Acunha-182183,
-Sandro Montegroso,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sandro-Montegroso-241909,
+Sandro Montegroso,,,,,Featherweight,sherdog,M,Argentina,,0,0,sherdog,https://www.sherdog.com/fighter/Sandro-Montegroso-241909,1
 Anthony Silva,1999-08-29,,,,Featherweight,sherdog,M,Brazil,,0,0,sherdog,https://www.sherdog.com/fighter/Anthony-Silva-366455,1
 Miguel Grijalva,2001-01-28,172.7,,,Lightweight,sherdog,M,Ecuador,Revira Black Team,0,0,sherdog,https://www.sherdog.com/fighter/Miguel-Grijalva-292179,1
 Marcelo Amada,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Marcelo-Amada-350055,
@@ -29272,11 +29272,11 @@ Lucas Vinicius Silva Miranda,1998-10-29,175.3,,,Featherweight,sherdog,M,Brazil,A
 Jeong Wook Hwang,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jeong-Wook-Hwang-494716,
 Bum Seok Jang,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bum-Seok-Jang-205295,
 In-Song Kim,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/InSong-Kim-171129,
-Delian Alishahi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Delian-Alishahi-454224,
+Delian Alishahi,1998-07-21,182.9,,,Heavyweight,sherdog,M,Bulgaria,Porrada Training Center,0,0,sherdog,https://www.sherdog.com/fighter/Delian-Alishahi-454224,1
 Nick Biron,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nick-Biron-82712,
 Robert Burgess,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Robert-Burgess-147761,
 Chris Aparicio,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Chris-Aparicio-173911,
-Deonte Moses Jr.,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Deonte-Moses-Jr-426588,
+Deonte Moses Jr.,2000-07-28,193.0,,,Heavyweight,sherdog,M,United States,Roufusport,0,0,sherdog,https://www.sherdog.com/fighter/Deonte-Moses-Jr-426588,1
 Anthony Ciampa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Anthony-Ciampa-271465,
 Cameron Kinzig,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Cameron-Kinzig-326345,
 Pero Pratljacic,2003-08-11,,,,Middleweight,sherdog,M,Croatia,,0,0,sherdog,https://www.sherdog.com/fighter/Pero-Pratljacic-473676,1
@@ -29361,10 +29361,10 @@ Martin Kozak,2002-07-09,193.0,,,Middleweight,sherdog,M,Slovakia,Mattix MMA,0,0,s
 Tomas Klabik,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tomas-Klabik-411496,
 Martin Tomsa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Martin-Tomsa-383481,
 Alex Voros,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alex-Voros-374327,
-Matyas Viszlay,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Matyas-Viszlay-401672,
+Matyas Viszlay,,182.9,,,Light Heavyweight,sherdog,M,Slovakia,MMA Top Team,0,0,sherdog,https://www.sherdog.com/fighter/Matyas-Viszlay-401672,1
 Miroslav Hornik,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Miroslav-Hornik-417939,
 Filip Grznar,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Filip-Grznar-262811,
-Mohamed Soumah,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mohamed-Soumah-401441,
+Mohamed Soumah,,188.0,,,Welterweight,sherdog,M,France,,0,0,sherdog,https://www.sherdog.com/fighter/Mohamed-Soumah-401441,1
 Bryan Felipe,1999-09-25,177.8,,,Welterweight,sherdog,M,Brazil,Chute Boxe,0,0,sherdog,https://www.sherdog.com/fighter/Bryan-Felipe-214921,1
 Bruno Ramos,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bruno-Ramos-212571,
 Vasile Sevastianu,,188.0,,,Light Heavyweight,sherdog,M,Romania,Codice MMA,0,0,sherdog,https://www.sherdog.com/fighter/Vasile-Sevastianu-285025,1
@@ -29549,7 +29549,7 @@ Brender Silva Melo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Brender
 Douglas Silva,1998-05-01,,,,Featherweight,ufc-roster,M,Brazil,Dyogo Teles MMA,0,0,sherdog,https://www.sherdog.com/fighter/Douglas-Silva-367591,1
 Marcos Guimaraes,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Marcos-Guimaraes-395923,
 Renato Barrozo da Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Renato-Barrozo-da-Silva-501150,
-Cicero Jose De Sousa Reis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Cicero-Jose-De-Sousa-Reis-353271,
+Cicero Jose De Sousa Reis,,162.6,,,Bantamweight,sherdog,M,Brazil,Escorpiao Fight Team,0,0,sherdog,https://www.sherdog.com/fighter/Cicero-Jose-De-Sousa-Reis-353271,1
 Eduardo Costa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eduardo-Costa-444829,
 Matheus Santos Lima,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Matheus-Santos-Lima-345443,
 Jefferson Meirelles,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jefferson-Meirelles-428639,
@@ -29648,7 +29648,7 @@ Alexander Fedorov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alexande
 Vladislav Kalinichenko,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Vladislav-Kalinichenko-286759,
 Nikolay Tumaykin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nikolay-Tumaykin-294465,
 Alexander Miroshnichenko,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alexander-Miroshnichenko-402139,
-Liam Brugere,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Liam-Brugere-418785,
+Liam Brugere,,193.0,,,Heavyweight,sherdog,M,France,Tactical Fight Team,0,0,sherdog,https://www.sherdog.com/fighter/Liam-Brugere-418785,1
 Mehmet Ozer,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mehmet-Ozer-208597,
 Pablo Flores,2004-02-28,177.8,,,Featherweight,sherdog,M,Argentina,Black Water MMA,0,0,sherdog,https://www.sherdog.com/fighter/Pablo-Flores-425764,1
 Matias Perez,1987-09-11,180.3,,,Lightweight,sherdog,M,Uruguay,Our Town MMA,0,0,sherdog,https://www.sherdog.com/fighter/Matias-Perez-384235,1
@@ -31299,7 +31299,7 @@ Andrey Varholyak,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andrey-Va
 Oskar Herczyk,,177.8,,,Welterweight,sherdog,M,Poland,Baltic Fighters MMA,0,0,sherdog,https://www.sherdog.com/fighter/Oskar-Herczyk-302285,1
 Arnas Valiukaitis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Arnas-Valiukaitis-438542,
 Armands Tilens,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Armands-Tilens-254423,
-Lukas Lapinskas,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Lukas-Lapinskas-346671,
+Lukas Lapinskas,,182.9,,,Heavyweight,sherdog,M,Lithuania,Dainraflas,0,0,sherdog,https://www.sherdog.com/fighter/Lukas-Lapinskas-346671,1
 Konstantin Kostin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Konstantin-Kostin-337521,
 Osvald Fedorovic,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Osvald-Fedorovic-267655,
 Ilya Ilin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ilya-Ilin-284981,
@@ -31581,11 +31581,11 @@ Yuto Uda,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Yuto-Uda-321191,
 Seigo Kameshima,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Seigo-Kameshima-126321,
 Kotaro Hagiwara,1988-04-19,165.1,,,Flyweight,sherdog,F,Japan,Paraestra Hachioji,0,0,sherdog,https://www.sherdog.com/fighter/Kotaro-Hagiwara-76951,1
 Min Je Park,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Min-Je-Park-249981,
-Kenichi Kimura,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kenichi-Kimura-86649,
+Kenichi Kimura,,,,,,,,,,0,0,sherdog,https://www.sherdog.com/fighter/Kenichi-Kimura-86649,
 Hayato Suzuki,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Hayato-Suzuki-112221,
-Shohei Nomitani,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Shohei-Nomitani-92231,
+Shohei Nomitani,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Shohei-Nomitani-92231,
 Tomoyuki Hayashi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tomoyuki-Hayashi-126193,
-Yuki Arimoto,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yuki-Arimoto-126195,
+Yuki Arimoto,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Yuki-Arimoto-126195,
 Yosuke Moriga,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yosuke-Moriga-19401,
 Tomohiko Yoshida,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Tomohiko-Yoshida-16442,
 Shoma Mizukawa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Shoma-Mizukawa-97119,
@@ -31714,7 +31714,7 @@ Juan Porto,1985-01-04,172.7,,,Featherweight,sherdog,M,Uruguay,The Goat Shed Acad
 Conrad Loucks,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Conrad-Loucks-349361,
 Kobe Woodall,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kobe-Woodall-365619,
 Kevin Walker Jr.,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kevin-Walker-Jr-318277,
-John Mitchell,1995-07-21,182.9,,,Lightweight,sherdog,M,Ireland,Pedro Bessa BJJ Cork,0,0,sherdog,https://www.sherdog.com/fighter/John-Mitchell-233553,1
+John Mitchell,1995-07-21,182.9,,,Lightweight,ufc-roster,M,Ireland,Pedro Bessa BJJ Cork,0,0,sherdog,https://www.sherdog.com/fighter/John-Mitchell-233553,1
 Clodoaldo Lima,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Clodoaldo-Lima-184887,
 Medet Zheenaliev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Medet-Zheenaliev-270189,
 Abdulbasit Kholdarov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Abdulbasit-Kholdarov-326801,
@@ -32050,7 +32050,7 @@ Yahebek Ismailov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yahebek-I
 Sano Migeev,,,,,Middleweight,sherdog,M,Russia,,0,0,sherdog,https://www.sherdog.com/fighter/Sano-Migeev-422797,1
 Mikhail Timoshenko,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mikhail-Timoshenko-421579,
 Kemmyelle Haley,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kemmyelle-Haley-97399,
-Andres Murray,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andres-Murray-122413,
+Andres Murray,1980-05-16,175.3,,,Lightweight,sherdog,M,United States,Progressive MMA C3,0,0,sherdog,https://www.sherdog.com/fighter/Andres-Murray-122413,1
 Cody Lincoln,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Cody-Lincoln-54154,
 Lemetra Griffin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Lemetra-Griffin-47269,
 Bill Mees,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bill-Mees-63244,
@@ -32271,7 +32271,7 @@ Makhir Aliev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Makhir-Aliev-
 Ualkhan Kydyrkeldi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ualkhan-Kydyrkeldi-449512,
 Mirzatilla Egamnazarov,,180.3,,,Welterweight,sherdog,M,Uzbekistan,,0,0,sherdog,https://www.sherdog.com/fighter/Mirzatilla-Egamnazarov-418391,1
 Dilshod Ysupov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dilshod-Ysupov-313423,
-Nizomiddin Istoilov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nizomiddin-Istoilov-388886,
+Nizomiddin Istoilov,,,,,Welterweight,sherdog,M,Uzbekistan,,0,0,sherdog,https://www.sherdog.com/fighter/Nizomiddin-Istoilov-388886,1
 Thiago Vinicius Sousa,2000-11-06,,,,Welterweight,sherdog,M,Brazil,Irmaos Caveira,0,0,sherdog,https://www.sherdog.com/fighter/Thiago-Vinicius-Sousa-391971,1
 Jose Luis Sanchez,1995-12-17,172.7,,,Welterweight,sherdog,M,Peru,Team Bad Boy,0,0,sherdog,https://www.sherdog.com/fighter/Jose-Luis-Sanchez-286121,1
 Yojhan Gamero,1999-05-25,167.6,,,Welterweight,sherdog,M,Peru,El Templo,0,0,sherdog,https://www.sherdog.com/fighter/Yojhan-Gamero-323153,1
@@ -32697,7 +32697,7 @@ Florian Kopiec,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Florian-Kop
 Stefano Schulze-Hagen,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Stefano-SchulzeHagen-248641,
 Mathias Martic,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mathias-Martic-173071,
 Ruth Pereira,1995-09-13,167.6,,,Flyweight,sherdog,F,Brazil,Chute Boxe Diego Lima,0,0,sherdog,https://www.sherdog.com/fighter/Ruth-Pereira-383257,1
-Beatriz Franca,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Beatriz-Franca-400579,
+Beatriz Franca,,172.7,,,Bantamweight,sherdog,F,Brazil,Guerreiros de Juda,0,0,sherdog,https://www.sherdog.com/fighter/Beatriz-Franca-400579,1
 Angela Rosa,1997-06-06,167.6,,,Flyweight,sherdog,F,Brazil,Ribas Family,0,0,sherdog,https://www.sherdog.com/fighter/Angela-Rosa-367451,1
 Maria Eduarda da Silva Oliveira,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Maria-Eduarda-da-Silva-Oliveira-401120,
 Wesley Sousa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Wesley-Sousa-395801,
@@ -33174,7 +33174,7 @@ Patrick Pedreira,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Patrick-P
 Eduardo Tourinho,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eduardo-Tourinho-81726,
 Yuri Quintela,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yuri-Quintela-33038,
 Alberto Matos de Lima,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alberto-Matos-de-Lima-38174,
-Karine Nalbandian,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Karine-Nalbandian-487062,
+Karine Nalbandian,,154.9,,,Strawweight,sherdog,F,Greece,Wild Hearts Team,0,0,sherdog,https://www.sherdog.com/fighter/Karine-Nalbandian-487062,1
 Yuxin Yan,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Yuxin-Yan-432898,
 Ana Clara dos Santos de Sousa,2004-08-11,162.6,,,Flyweight,sherdog,F,Brazil,Team Granola JJ,0,0,sherdog,https://www.sherdog.com/fighter/Ana-Clara-dos-Santos-de-Sousa-410883,1
 Sirojiddin Sarabecki,,180.3,,,Welterweight,sherdog,M,Tajikistan,Dorob Fight,0,0,sherdog,https://www.sherdog.com/fighter/Sirojiddin-Sarabecki-459023,1
@@ -34063,7 +34063,7 @@ Muhammadjon Alizoda,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Muhamm
 Sunnat Daminov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sunnat-Daminov-308923,
 Mashhurjon Jumaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mashhurjon-Jumaev-411024,
 Zayobiddin Kurnabayev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zayobiddin-Kurnabayev-406668,
-Kacper Pakeltys,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kacper-Pakeltys-428985,
+Kacper Pakeltys,2003-12-18,177.8,,,Middleweight,sherdog,M,Poland,Shooters Konin,0,0,sherdog,https://www.sherdog.com/fighter/Kacper-Pakeltys-428985,1
 Arkadiusz Mruk,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Arkadiusz-Mruk-384997,
 Lukasz Nowak,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Lukasz-Nowak-359965,
 Vincenzo Iannuzzo,1997-03-18,175.3,,,Featherweight,sherdog,M,United States,DeSimone's Martial Arts,0,0,sherdog,https://www.sherdog.com/fighter/Vincenzo-Iannuzzo-393680,1
@@ -34300,7 +34300,7 @@ Vinicius Santos,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Vinicius-S
 Rafael De Jesus Almeida,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rafael-De-Jesus-Almeida-338977,
 Higor Fernandes,,188.0,,,Welterweight,sherdog,M,Brazil,Team Brave,0,0,sherdog,https://www.sherdog.com/fighter/Higor-Fernandes-237425,1
 Marcelo Prado,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Marcelo-Prado-188833,
-Carlos Cavalcante,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Carlos-Cavalcante-273033,
+Carlos Cavalcante,2000-07-21,172.7,,,Featherweight,sherdog,M,Brazil,Higa Jiu-Jitsu Club,0,0,sherdog,https://www.sherdog.com/fighter/Carlos-Cavalcante-273033,1
 Raul Furlani,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Raul-Furlani-116929,
 Welliton Bispo de Macedo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Welliton-Bispo-de-Macedo-257165,
 Morramad Araujo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Morramad-Araujo-176763,
@@ -34481,7 +34481,7 @@ Rafael Cassio,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rafael-Cassi
 Ronaldo Periera,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ronaldo-Periera-113149,
 Jeferson Ferreira de Oliveira,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jeferson-Ferreira-de-Oliveira-193985,
 George Martinez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/George-Martinez-163171,
-Claudio Coutinho,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Claudio-Coutinho-196143,
+Claudio Coutinho,,170.2,,,Bantamweight,sherdog,M,Brazil,C88 Martial Arts,0,0,sherdog,https://www.sherdog.com/fighter/Claudio-Coutinho-196143,1
 Elves Oliveira,1991-04-15,165.1,,,Flyweight,sherdog,M,Brazil,Nova Uniao,0,0,sherdog,https://www.sherdog.com/fighter/Elves-Oliveira-197937,1
 Ronaico Marinho,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ronaico-Marinho-207843,
 Kenny Mokhonoana,1997-01-20,182.9,,,Featherweight,sherdog,M,Ireland,C-MAC,0,0,sherdog,https://www.sherdog.com/fighter/Kenny-Mokhonoana-211877,1
@@ -35636,7 +35636,7 @@ Darley Monteiro,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Darley-Mon
 Tailer Juriatti,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tailer-Juriatti-147439,
 Renato Batilieri Costa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Renato-Batilieri-Costa-245039,
 Carlos Antonio,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Carlos-Antonio-161399,
-Youssouf Ouattara,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Youssouf-Ouattara-419507,
+Youssouf Ouattara,,,,,Featherweight,sherdog,M,Switzerland,,0,0,sherdog,https://www.sherdog.com/fighter/Youssouf-Ouattara-419507,1
 Borja Garcia Heres,2000-03-09,170.2,,,Bantamweight,sherdog,M,Spain,Club Deportivo Tibet,0,0,sherdog,https://www.sherdog.com/fighter/Borja-Garcia-Heres-265599,1
 Jhonny Lopez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jhonny-Lopez-404796,
 Ismael Zamora,2000-04-19,167.6,,,Bantamweight,sherdog,M,Mexico,Bonebreakers MMA,0,0,sherdog,https://www.sherdog.com/fighter/Ismael-Zamora-314945,1
@@ -35835,7 +35835,7 @@ Facundo Paez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Facundo-Paez-
 Lucas Vallejos,,,,,Bantamweight,sherdog,M,Argentina,Team Dinamo,0,0,sherdog,https://www.sherdog.com/fighter/Lucas-Vallejos-475712,1
 Axel Lamas,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Axel-Lamas-446665,
 Fernando Villegas,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Fernando-Villegas-434109,
-Ryo Katsuno,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ryo-Katsuno-386365,
+Ryo Katsuno,1989-10-11,167.6,,,Bantamweight,sherdog,M,Japan,Arinaga Dojo Team Resolve,0,0,sherdog,https://www.sherdog.com/fighter/Ryo-Katsuno-386365,1
 Munenori Fujita,1998-10-26,172.7,,,Bantamweight,sherdog,M,Japan,Submit MMA,0,0,sherdog,https://www.sherdog.com/fighter/Munenori-Fujita-392950,1
 Yuta Namihira,1995-03-02,165.1,,,Bantamweight,sherdog,M,Japan,The Blackbelt Japan,0,0,sherdog,https://www.sherdog.com/fighter/Yuta-Namihira-384146,1
 Jyamu Enomoto,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jyamu-Enomoto-384144,
@@ -36028,7 +36028,7 @@ Valentin Grigoriev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Valenti
 Nizam Yarmagomedov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nizam-Yarmagomedov-299095,
 Derik Almeida de Freitas,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Derik-Almeida-de-Freitas-225653,
 Leandro Reis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Leandro-Reis-308783,
-Antonio Alves Bonfim Jr.,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Antonio-Alves-Bonfim-Jr-273667,
+Antonio Alves Bonfim Jr.,,172.7,,,Featherweight,sherdog,M,Brazil,Natural Kombat,0,0,sherdog,https://www.sherdog.com/fighter/Antonio-Alves-Bonfim-Jr-273667,1
 Adriano Gabriel,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adriano-Gabriel-403665,
 Fabio Batista,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Fabio-Batista-395472,
 Robert Kertesz,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Robert-Kertesz-200631,
@@ -36212,7 +36212,7 @@ Kazumasa Tsubouchi,1991-09-23,167.6,,,Flyweight,sherdog,F,Japan,Cobra Kai MMA Do
 Luiz Felipe Arcanjo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Luiz-Felipe-Arcanjo-333569,
 Islanio Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Islanio-Silva-324749,
 Frederico Pacifici,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Frederico-Pacifici-251423,
-Said Magomed Esembaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Said-Magomed-Esembaev-444939,
+Said Magomed Esembaev,2004-06-01,182.9,,,Welterweight,sherdog,M,Russia,Gamebred Training Center,0,0,sherdog,https://www.sherdog.com/fighter/Said-Magomed-Esembaev-444939,1
 Raymond Ceballos,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Raymond-Ceballos-278361,
 David Meskhoradze,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/David-Meskhoradze-302803,
 Roman Chochishvili,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Roman-Chochishvili-486579,
@@ -36863,7 +36863,7 @@ Weixiang Li,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Weixiang-Li-18
 Honggang Chen,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Honggang-Chen-125713,
 Umar Kunakbiev,,,,,Bantamweight,sherdog,M,Russia,,0,0,sherdog,https://www.sherdog.com/fighter/Umar-Kunakbiev-333173,1
 Cort Wahle,1995-01-13,175.3,,,Featherweight,sherdog,M,United States,Cahokia MMA,0,0,sherdog,https://www.sherdog.com/fighter/Cort-Wahle-206847,1
-Arturo Roman,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Arturo-Roman-162413,
+Arturo Roman,1994-04-27,170.2,,,Featherweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Arturo-Roman-162413,1
 J.R. Coughran,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/JR-Coughran-165367,
 Rob Mitchell,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rob-Mitchell-238121,
 Nikora Lee-Kingi,1995-10-01,172.7,,,Bantamweight,sherdog,M,New Zealand,City Kickboxing,0,0,sherdog,https://www.sherdog.com/fighter/Nikora-LeeKingi-408448,1
@@ -37466,7 +37466,7 @@ Thalles Lopes Nascimento,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/T
 Rodolfo Nascimento,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rodolfo-Nascimento-186739,
 Louis Brewington,1990-12-12,188.0,,,Middleweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Louis-Brewington-292971,1
 Nick Navarro,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nick-Navarro-367283,
-Ivan Arkhipov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ivan-Arkhipov-442245,
+Ivan Arkhipov,,182.9,,,Lightweight,sherdog,M,Russia,White Lotus,0,0,sherdog,https://www.sherdog.com/fighter/Ivan-Arkhipov-442245,1
 Emirhan Esenov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Emirhan-Esenov-447005,
 Andrey Korobkin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andrey-Korobkin-418339,
 Alexey Miller,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alexey-Miller-416811,
@@ -37696,7 +37696,7 @@ Sean Michael Nawash,,180.3,,,Lightweight,sherdog,M,Canada,Alavanca Calgary,0,0,s
 Kris Allard,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kris-Allard-308693,
 Tyrell Giselbrecht,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tyrell-Giselbrecht-281581,
 Gabriel Vinicius,1999-11-20,182.9,,,Welterweight,sherdog,M,Brazil,Cerrado MMA,0,0,sherdog,https://www.sherdog.com/fighter/Gabriel-Vinicius-454929,1
-Fergus Jenkins,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Fergus-Jenkins-376013,
+Fergus Jenkins,2000-12-25,188.0,,,Middleweight,sherdog,M,New Zealand,Canterbury Fight Centre,0,0,sherdog,https://www.sherdog.com/fighter/Fergus-Jenkins-376013,1
 Francisco Jonas Gomes da Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Francisco-Jonas-Gomes-da-Silva-467958,
 Jonas Bruno,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jonas-Bruno-415329,
 Julio Alves,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Julio-Alves-447688,
@@ -37718,7 +37718,7 @@ Alexander O'Sullivan,,172.7,,,Featherweight,sherdog,M,Ireland,C-MAC,0,0,sherdog,
 Andrey Tyshchenko,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andrey-Tyshchenko-316305,
 Rasul Khataev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rasul-Khataev-114709,
 Hamid Sadid,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Hamid-Sadid-281413,
-Islam Zhangorazov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Islam-Zhangorazov-337629,
+Islam Zhangorazov,1997-09-28,185.4,,,Heavyweight,sherdog,M,Russia,Elbrus,0,0,sherdog,https://www.sherdog.com/fighter/Islam-Zhangorazov-337629,1
 Petr Romankevich,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Petr-Romankevich-377177,
 Kirill Dorobov,,,,,Middleweight,sherdog,M,Belarus,,0,0,sherdog,https://www.sherdog.com/fighter/Kirill-Dorobov-435956,1
 Tigran Oganesyan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tigran-Oganesyan-276859,
@@ -37758,7 +37758,7 @@ Alan Viana dos Reis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alan-V
 Rafael Scarpelli,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rafael-Scarpelli-238929,
 Maxsuel Rocha,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Maxsuel-Rocha-172335,
 Said-Magomed Batukaev,1998-02-21,172.7,,,Lightweight,sherdog,M,Russia,Fight Club Berkut,0,0,sherdog,https://www.sherdog.com/fighter/SaidMagomed-Batukaev-267775,1
-Alex Cunuhay,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alex-Cunuhay-276421,
+Alex Cunuhay,1992-08-13,170.2,,,Featherweight,sherdog,M,Ecuador,Basurto Fighter Training Center,0,0,sherdog,https://www.sherdog.com/fighter/Alex-Cunuhay-276421,1
 Nilton Nunes da Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nilton-Nunes-da-Silva-111081,
 Clever Cordova,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Clever-Cordova-232185,
 Rolly Acurio,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rolly-Acurio-140499,
@@ -37941,7 +37941,7 @@ Rene Runge,,182.9,,,Welterweight,sherdog,M,Germany,Narong Gym Iserlohn,0,0,sherd
 Mateusz Sinski,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mateusz-Sinski-220315,
 Dylan Logan,,182.9,,,Featherweight,sherdog,M,Ireland,SBG Ireland,0,0,sherdog,https://www.sherdog.com/fighter/Dylan-Logan-171167,1
 Dawid Gajda,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dawid-Gajda-169097,
-Adam Brysz,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adam-Brysz-159177,
+Adam Brysz,1987-04-30,177.8,,,Lightweight,sherdog,M,Poland,Koral Fight Team Bytom,0,0,sherdog,https://www.sherdog.com/fighter/Adam-Brysz-159177,1
 Jan Stanovsky,1999-05-15,177.8,,,Welterweight,sherdog,M,Czech Republic,Jetsaam Gym Brno,0,0,sherdog,https://www.sherdog.com/fighter/Jan-Stanovsky-301711,1
 Diego Emanuel Dias,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Diego-Emanuel-Dias-408110,
 Alailson Sousa,2000-08-04,,,,,,M,Brazil,Boxer Tiger,0,0,sherdog,https://www.sherdog.com/fighter/Alailson-Sousa-440214,1
@@ -38302,7 +38302,7 @@ Daniel Wynn,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Daniel-Wynn-66
 Jhon Cyborg,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jhon-Cyborg-429979,
 Marwin Quirante,2002-12-09,165.1,,,Bantamweight,sherdog,F,Philippines,AJJ Sprawl,0,0,sherdog,https://www.sherdog.com/fighter/Marwin-Quirante-331245,1
 Ryota Teshigawara,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Ryota-Teshigawara-259703,
-Naoto Terajima,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Naoto-Terajima-379793,
+Naoto Terajima,1980-06-17,170.2,,,Flyweight,sherdog,F,Japan,Submit MMA,0,0,sherdog,https://www.sherdog.com/fighter/Naoto-Terajima-379793,1
 Shinpei Sugiyama,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Shinpei-Sugiyama-108283,
 Takuya Kurihara,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Takuya-Kurihara-249979,
 Francisco Plada,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Francisco-Plada-485864,
@@ -38726,7 +38726,7 @@ Theodore Bashford,,172.7,,,Featherweight,sherdog,M,Spain,Taz Jimanar,0,0,sherdog
 Juan Carlos Morales Gonzalez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Juan-Carlos-Morales-Gonzalez-266657,
 Principe Taylor,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Principe-Taylor-189097,
 Kyu Sung Kim,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kyu-Sung-Kim-171131,
-Yuta Horikawa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yuta-Horikawa-76952,
+Yuta Horikawa,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Yuta-Horikawa-76952,
 Takashige Hirukawa,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Takashige-Hirukawa-45107,
 Takahiro Yoshida,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Takahiro-Yoshida-82294,
 Hidetaka Naka,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Hidetaka-Naka-41150,
@@ -38868,7 +38868,7 @@ Ednara Silva,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Ednara-Silva-
 William Elliott,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/William-Elliott-185191,
 Nikol Aguirre,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Nikol-Aguirre-352905,
 Maxime Turcotte-Novosedlik,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Maxime-TurcotteNovosedlik-340091,
-Andrea Watson,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Andrea-Watson-239171,
+Andrea Watson,,,,,Bantamweight,sherdog,F,Canada,Darkside Muay Thai,0,0,sherdog,https://www.sherdog.com/fighter/Andrea-Watson-239171,1
 Iuri Martins Pereira,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Iuri-Martins-Pereira-359393,
 Romulo Farias,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Romulo-Farias-87393,
 Jordan David da Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jordan-David-da-Silva-216957,
@@ -39021,7 +39021,7 @@ Timur Bagljarov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Timur-Bagl
 Thorsten Jakobs,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Thorsten-Jakobs-253347,
 Jack Tucker,,180.3,,,Middleweight,sherdog,M,Wales,Tillery Combat,0,0,sherdog,https://www.sherdog.com/fighter/Jack-Tucker-190063,1
 Mush Aslani,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mush-Aslani-207247,
-Yu Chan Kim,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yu-Chan-Kim-473301,
+Yu Chan Kim,,170.2,,,Bantamweight,sherdog,M,South Korea,Team Solid,0,0,sherdog,https://www.sherdog.com/fighter/Yu-Chan-Kim-473301,1
 Bobby Seronio III,1998-05-21,170.2,,,Featherweight,sherdog,M,United States,Team Seronio,0,0,sherdog,https://www.sherdog.com/fighter/Bobby-Seronio-III-260761,1
 Chase Eastman,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Chase-Eastman-421365,
 Paul Garcia,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Paul-Garcia-404612,
@@ -39295,9 +39295,9 @@ Daniel Tita,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Daniel-Tita-45
 Mohamed Mehri,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mohamed-Mehri-435794,
 Adrian Chirita,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adrian-Chirita-188343,
 Hayato Ogawa,1988-12-12,172.7,,,Bantamweight,sherdog,M,Japan,Shooto Gym Kobe,0,0,sherdog,https://www.sherdog.com/fighter/Hayato-Ogawa-405287,1
-Takeshi Saito,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Takeshi-Saito-75043,
+Takeshi Saito,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Takeshi-Saito-75043,
 Yusei Shimokawa,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Yusei-Shimokawa-11727,
-Kazuki Nakada,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kazuki-Nakada-86831,
+Kazuki Nakada,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Kazuki-Nakada-86831,
 Garca Garca,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Garca-Garca-74207,
 Antonio Fabiano,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Antonio-Fabiano-51294,
 Bruno Pierre Dezembro de Paula,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bruno-Pierre-Dezembro-de-Paula-12513,
@@ -39590,7 +39590,7 @@ Imran Sarkhanov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Imran-Sark
 Tetsuya Kobayashi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tetsuya-Kobayashi-496646,
 Kenjiro Taira,1996-03-03,170.2,,,Flyweight,sherdog,F,Japan,Lotus Fukuoka Koga Dojo,0,0,sherdog,https://www.sherdog.com/fighter/Kenjiro-Taira-386368,1
 Oguzhan Atak,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Oguzhan-Atak-468606,
-Vahid Mohammad Nezhad,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Vahid-Mohammad-Nezhad-450580,
+Vahid Mohammad Nezhad,1998-08-18,182.9,,,Middleweight,sherdog,M,Iran,Red Dragon Pro Fighters Team,0,0,sherdog,https://www.sherdog.com/fighter/Vahid-Mohammad-Nezhad-450580,1
 Radu Dan Dorobant,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Radu-Dan-Dorobant-237145,
 Damian Zaharia,2001-02-02,182.9,,,Welterweight,sherdog,M,Romania,Miners Team,0,0,sherdog,https://www.sherdog.com/fighter/Damian-Zaharia-345183,1
 Alexandru Curcudel,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alexandru-Curcudel-160799,
@@ -39671,7 +39671,7 @@ Felipe Pontes,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Felipe-Ponte
 Leandro Lika,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Leandro-Lika-299537,
 Ike Adler,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ike-Adler-199097,
 Petru Buzdugan,2000-07-17,172.7,,,Welterweight,sherdog,M,Moldova,Thai Boxing Club,0,0,sherdog,https://www.sherdog.com/fighter/Petru-Buzdugan-289189,1
-Norbert Balasz,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Norbert-Balasz-97257,
+Norbert Balasz,,,,,Featherweight,sherdog,M,Slovakia,Idranyi Gym,0,0,sherdog,https://www.sherdog.com/fighter/Norbert-Balasz-97257,1
 Martin Cecil,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Martin-Cecil-413453,
 Jan Vins,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jan-Vins-345821,
 David Velisek,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/David-Velisek-212213,
@@ -39815,7 +39815,7 @@ Rustamjon Aliev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rustamjon-
 Christopher Bajo,,185.4,,,Welterweight,sherdog,M,Sweden,Redline Training Center,0,0,sherdog,https://www.sherdog.com/fighter/Christopher-Bajo-234677,1
 Aleksi Savolainen,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Aleksi-Savolainen-84223,
 Patrik Kapanen,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Patrik-Kapanen-77053,
-Roberto Aliaj,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Roberto-Aliaj-177281,
+Roberto Aliaj,,,,,Lightweight,sherdog,M,Greece,Agios Georgios,0,0,sherdog,https://www.sherdog.com/fighter/Roberto-Aliaj-177281,1
 Janne Sinersaari,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Janne-Sinersaari-84758,
 Zanko Eliassi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zanko-Eliassi-136849,
 Stanislav Kruchek,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Stanislav-Kruchek-435960,
@@ -39847,7 +39847,7 @@ Elias Mamadov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Elias-Mamado
 Mohamed Shhade,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mohamed-Shhade-315497,
 Afik Shmuel,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Afik-Shmuel-277429,
 Ido Cohen,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ido-Cohen-277437,
-Takahiro Furumaki,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Takahiro-Furumaki-165371,
+Takahiro Furumaki,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Takahiro-Furumaki-165371,
 Woong Hyeon Kim,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Woong-Hyeon-Kim-123135,
 Junji Ikoma,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Junji-Ikoma-2223,
 Homare Kuboyama,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Homare-Kuboyama-1342,
@@ -40253,7 +40253,7 @@ Sadashi Hamamatsu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sadashi-
 Kai Shimizu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kai-Shimizu-63430,
 Akira Shimbo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Akira-Shimbo-127979,
 Masahiro Yokoyama,,,,,,,,,,0,0,sherdog,https://www.sherdog.com/fighter/Masahiro-Yokoyama-67249,
-Susumu Kitajima,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Susumu-Kitajima-78163,
+Susumu Kitajima,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Susumu-Kitajima-78163,
 Jimmy Leon,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jimmy-Leon-101329,
 Marcio Moraes,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Marcio-Moraes-236111,
 Jackson Couto Jr.,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jackson-Couto-Jr-215999,
@@ -40659,7 +40659,7 @@ Melissa Oddessa Parker,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Mel
 Felix Okoria,,,,,Featherweight,sherdog,M,Nigeria,,0,0,sherdog,https://www.sherdog.com/fighter/Felix-Okoria-461420,1
 Philemon Britus Jeb,2003-10-09,177.8,,,Lightweight,sherdog,M,Nigeria,James Heelan Striking,0,0,sherdog,https://www.sherdog.com/fighter/Philemon-Britus-Jeb-449252,1
 Emmanuel Nworie,,157.5,,,Lightweight,sherdog,M,Nigeria,,0,0,sherdog,https://www.sherdog.com/fighter/Emmanuel-Nworie-398327,1
-Geoffrey John,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Geoffrey-John-406646,
+Geoffrey John,1999-08-08,,,,Featherweight,sherdog,M,Nigeria,,0,0,sherdog,https://www.sherdog.com/fighter/Geoffrey-John-406646,1
 Egeh Arinzechukwu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Egeh-Arinzechukwu-405811,
 Cornelius Godspower,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Cornelius-Godspower-394315,
 Denis Eremenko,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Denis-Eremenko-298547,
@@ -41106,7 +41106,7 @@ Elias Emanuel,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Elias-Emanue
 Herberth Rian,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Herberth-Rian-387415,
 Nadyr Shukhratov,,,,,Flyweight,sherdog,M,Uzbekistan,,0,0,sherdog,https://www.sherdog.com/fighter/Nadyr-Shukhratov-422133,1
 Rustam Debishev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rustam-Debishev-301273,
-Abubakar Khasiev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Abubakar-Khasiev-384749,
+Abubakar Khasiev,1997-10-18,172.7,,,Bantamweight,sherdog,M,Germany,Thor Gym International,0,0,sherdog,https://www.sherdog.com/fighter/Abubakar-Khasiev-384749,1
 Daniel Leyva,2000-04-10,162.6,,,Flyweight,sherdog,M,Paraguay,Gracie Barra Trinidad,0,0,sherdog,https://www.sherdog.com/fighter/Daniel-Leyva-385496,1
 Gizo Kagermanov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gizo-Kagermanov-383708,
 Magomed Terekbaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Magomed-Terekbaev-381336,
@@ -41264,7 +41264,7 @@ Lucas Salgado,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Lucas-Salgad
 Jawany Scott,1997-02-17,165.1,,,Flyweight,sherdog,M,England,Great Britain Top Team,0,0,sherdog,https://www.sherdog.com/fighter/Jawany-Scott-212021,1
 Ryan Hewitt,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ryan-Hewitt-208273,
 Tornike Chakvetadze,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tornike-Chakvetadze-417485,
-Bekzod Urinboev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bekzod-Urinboev-403892,
+Bekzod Urinboev,2003-11-09,,,,Bantamweight,sherdog,M,Uzbekistan,,0,0,sherdog,https://www.sherdog.com/fighter/Bekzod-Urinboev-403892,1
 Azat Nurmamatov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Azat-Nurmamatov-274243,
 Azis Usmanov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Azis-Usmanov-402951,
 Mamed Bairamov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mamed-Bairamov-399487,
@@ -41306,7 +41306,7 @@ Dauren Dakenov,,170.2,,,Featherweight,sherdog,M,Kazakhstan,,0,0,sherdog,https://
 Yodkaikaew Fairtex,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yodkaikaew-Fairtex-197751,
 Sung Hoon Jung,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sung-Hoon-Jung-308469,
 Kenshi Shimooka,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kenshi-Shimooka-361967,
-Seung Hyuk Hong,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Seung-Hyuk-Hong-189235,
+Seung Hyuk Hong,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Seung-Hyuk-Hong-189235,
 Jun Sung Park,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jun-Sung-Park-249033,
 Jinhao He,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jinhao-He-222525,
 Daiki Mine,1996-10-08,165.1,,,Flyweight,sherdog,M,Japan,Krazy Bee,0,0,sherdog,https://www.sherdog.com/fighter/Daiki-Mine-405754,1
@@ -41584,7 +41584,7 @@ Elizabeth Vanessa Rodrigues,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighte
 Kinga Jendrasik,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Kinga-Jendrasik-214669,
 Judong Yang,,167.6,,,Flyweight,sherdog,M,China,Ashura Fight Club,0,0,sherdog,https://www.sherdog.com/fighter/Judong-Yang-424383,1
 Jinbo Li,,175.3,,,Bantamweight,sherdog,M,China,Longyun MMA Gym,0,0,sherdog,https://www.sherdog.com/fighter/Jinbo-Li-417649,1
-Jinliang Zou,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jinliang-Zou-424399,
+Jinliang Zou,,180.3,,,Featherweight,sherdog,M,China,Haosheng Fight Gym,0,0,sherdog,https://www.sherdog.com/fighter/Jinliang-Zou-424399,1
 Zhonghao Shen,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zhonghao-Shen-387330,
 Nguyen Loc Tran,,170.2,,,Flyweight,sherdog,F,Vietnam,No.1 Muay Club,0,0,sherdog,https://www.sherdog.com/fighter/Nguyen-Loc-Tran-492004,1
 Se Won Kwon,,175.3,,,Flyweight,sherdog,F,South Korea,Crazy Gwang Gym,0,0,sherdog,https://www.sherdog.com/fighter/Se-Won-Kwon-432535,1
@@ -42459,7 +42459,7 @@ Diego Torres,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Diego-Torres-
 Eduardo de Jesus,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eduardo-de-Jesus-131601,
 Daniela Hernandez,1995-05-18,149.9,,,Strawweight,sherdog,F,Mexico,Lions Alpha Team,0,0,sherdog,https://www.sherdog.com/fighter/Daniela-Hernandez-347141,1
 Karen Martinez,1997-05-10,152.4,,,Strawweight,sherdog,F,Mexico,Lions Alpha Team,0,0,sherdog,https://www.sherdog.com/fighter/Karen-Martinez-402373,1
-Odeth Realyvasquez,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Odeth-Realyvasquez-438376,
+Odeth Realyvasquez,2002-01-03,147.3,,,Flyweight,sherdog,F,Mexico,Saprtacus MMA Academy,0,0,sherdog,https://www.sherdog.com/fighter/Odeth-Realyvasquez-438376,1
 Sandra Chimeyo,1983-08-29,154.9,,,Flyweight,sherdog,F,Mexico,Casa Chimeyo,0,0,sherdog,https://www.sherdog.com/fighter/Sandra-Chimeyo-142849,1
 Fernanda Larios,2001-01-20,162.6,,,Flyweight,sherdog,F,Mexico,Samurai Fight Center,0,0,sherdog,https://www.sherdog.com/fighter/Fernanda-Larios-378481,1
 Hiroto Taguchi,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Hiroto-Taguchi-382812,
@@ -42739,7 +42739,7 @@ Shakhriyor Shonazarov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Shak
 Junsong Zeng,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Junsong-Zeng-430553,
 Jiacuo Xila,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jiacuo-Xila-387324,
 Ronald Mastrana Siahaan,,172.7,,,Featherweight,sherdog,M,Indonesia,Patunggung Simalungun Siantar Club,0,0,sherdog,https://www.sherdog.com/fighter/Ronald-Mastrana-Siahaan-392766,1
-Akobir Mirzoyev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Akobir-Mirzoyev-442928,
+Akobir Mirzoyev,2002-09-01,180.3,,,Welterweight,sherdog,M,Uzbekistan,Sapsan Tim,0,0,sherdog,https://www.sherdog.com/fighter/Akobir-Mirzoyev-442928,1
 Mansur Atadjonov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mansur-Atadjonov-453556,
 Kutman Abdyrakhmanov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kutman-Abdyrakhmanov-444788,
 Timur Nurzhanov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Timur-Nurzhanov-441271,
@@ -42864,7 +42864,7 @@ Simon Wu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Simon-Wu-348467,
 Ahmedin Fajic,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ahmedin-Fajic-241579,
 Gaia Fukuzato,1998-01-02,175.3,,,Featherweight,sherdog,M,Japan,Toikatsu Dojo,0,0,sherdog,https://www.sherdog.com/fighter/Gaia-Fukuzato-451631,1
 Takeshi Kojima,1984-07-10,177.8,,,Featherweight,sherdog,M,Japan,Wajutsu Keishukai AKZA,0,0,sherdog,https://www.sherdog.com/fighter/Takeshi-Kojima-169663,1
-Risto Dimitrov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Risto-Dimitrov-153499,
+Risto Dimitrov,1985-08-31,170.2,,,Featherweight,sherdog,M,Macedonia,Igor MMA,0,0,sherdog,https://www.sherdog.com/fighter/Risto-Dimitrov-153499,1
 Tyral Louw,,170.2,,,Flyweight,sherdog,M,South Africa,,0,0,sherdog,https://www.sherdog.com/fighter/Tyral-Louw-413916,1
 Teboho Ntene,1996-12-18,,,,Flyweight,sherdog,M,South Africa,Brothers In Arms MMA Club,0,0,sherdog,https://www.sherdog.com/fighter/Teboho-Ntene-316603,1
 Musinjon Muminjonov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Musinjon-Muminjonov-399814,
@@ -42982,7 +42982,7 @@ Takaomi Hayashi,1996-10-18,160.0,,,Bantamweight,sherdog,M,Japan,Wajutsu Keishuka
 Sang Ho Kim,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sang-Ho-Kim-477094,
 Fabio Alves Ribeiro,1991-02-13,172.7,,,Bantamweight,sherdog,M,Brazil,World Strong,0,0,sherdog,https://www.sherdog.com/fighter/Fabio-Alves-Ribeiro-122777,1
 Caliel Freitas,,,,,Bantamweight,sherdog,M,Brazil,,0,0,sherdog,https://www.sherdog.com/fighter/Caliel-Freitas-427897,1
-Sidney Carlos Reginaldo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sidney-Carlos-Reginaldo-346339,
+Sidney Carlos Reginaldo,1990-04-20,170.2,,,Featherweight,sherdog,M,Brazil,BTT Mossoro,0,0,sherdog,https://www.sherdog.com/fighter/Sidney-Carlos-Reginaldo-346339,1
 Matheus Bueno,,157.5,,,Bantamweight,sherdog,M,Brazil,Team Lucas Jaguar,0,0,sherdog,https://www.sherdog.com/fighter/Matheus-Bueno-436021,1
 Demerson Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Demerson-Silva-404275,
 Caua Vitor Silva Francisco,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Caua-Vitor-Silva-Francisco-402744,
@@ -43487,7 +43487,7 @@ Irisbek Baidullaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Irisbek
 Xayotullo Tolqinov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Xayotullo-Tolqinov-412801,
 Bekzod Vakhabov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bekzod-Vakhabov-398649,
 Axel Alfandari,2001-09-12,177.8,,,Lightweight,sherdog,M,France,Montagne Noire Combat Libre,0,0,sherdog,https://www.sherdog.com/fighter/Axel-Alfandari-328169,1
-Kodjo Siwe Vaneck Bowel,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kodjo-Siwe-Vaneck-Bowel-382799,
+Kodjo Siwe Vaneck Bowel,,,,,Middleweight,sherdog,M,Greece,EFL Academy,0,0,sherdog,https://www.sherdog.com/fighter/Kodjo-Siwe-Vaneck-Bowel-382799,1
 Elias Jakobi,,,,,Lightweight,sherdog,M,Germany,Pound for Pound Munich,0,0,sherdog,https://www.sherdog.com/fighter/Elias-Jakobi-392011,1
 Shin Takenaka,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Shin-Takenaka-30045,
 Akinori Fujisawa,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Akinori-Fujisawa-62675,
@@ -43990,7 +43990,7 @@ Argen Baktybek uulu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Argen-
 Momurjon Makhmudov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Momurjon-Makhmudov-487725,
 Azimli Magomed Vagif Ogly,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Azimli-Magomed-Vagif-Ogly-485165,
 Sayat Toktarbekov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sayat-Toktarbekov-485109,
-Khabibullo Azizov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Khabibullo-Azizov-346141,
+Khabibullo Azizov,2001-01-05,172.7,,,Featherweight,sherdog,M,Tajikistan,Syndicate MMA,0,0,sherdog,https://www.sherdog.com/fighter/Khabibullo-Azizov-346141,1
 Matjaz Vicar,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Matjaz-Vicar-183847,
 David Kohout,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/David-Kohout-231043,
 Andrei Beldean,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andrei-Beldean-181785,
@@ -44459,7 +44459,7 @@ Aderbaldo Marinho,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Aderbald
 Ryuto Owada,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ryuto-Owada-481290,
 Bekzod Narzullaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bekzod-Narzullaev-487216,
 Natsuki Ii,,,,,Flyweight,sherdog,F,Japan,The Blackbelt Japan,0,0,sherdog,https://www.sherdog.com/fighter/Natsuki-Ii-471161,1
-Giada Ghizzo,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Giada-Ghizzo-453041,
+Giada Ghizzo,1999-12-10,172.7,,,Featherweight,sherdog,F,Italy,ASD The Gladiators Brixen,0,0,sherdog,https://www.sherdog.com/fighter/Giada-Ghizzo-453041,1
 Eleni Moisidou,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Eleni-Moisidou-358919,
 Antonija Sibic,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Antonija-Sibic-424286,
 Alice Maniccia,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Alice-Maniccia-387173,
@@ -44719,7 +44719,7 @@ Scurtu David,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Scurtu-David-
 Nico Ottensammer,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nico-Ottensammer-248773,
 Tibor Halasz,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tibor-Halasz-199001,
 Levente Togyenyi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Levente-Togyenyi-197031,
-Zhaode Zhang,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zhaode-Zhang-452448,
+Zhaode Zhang,,185.4,,,Welterweight,sherdog,M,China,,0,0,sherdog,https://www.sherdog.com/fighter/Zhaode-Zhang-452448,1
 Jialin Lin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jialin-Lin-436587,
 Mosewuda Mosewuda,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mosewuda-Mosewuda-456410,
 Axiyitie Axiyitie,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Axiyitie-Axiyitie-394749,
@@ -44817,7 +44817,7 @@ Abraham Racho,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Abraham-Rach
 Kevin Camargo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kevin-Camargo-451087,
 Ho Young Lee,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ho-Young-Lee-440294,
 Jong Hak Yoo,,165.1,,,Bantamweight,sherdog,M,South Korea,Team Posse,0,0,sherdog,https://www.sherdog.com/fighter/Jong-Hak-Yoo-460764,1
-Da Hyun Kyung,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Da-Hyun-Kyung-474496,
+Da Hyun Kyung,,175.3,,,Bantamweight,sherdog,M,South Korea,Team Finish,0,0,sherdog,https://www.sherdog.com/fighter/Da-Hyun-Kyung-474496,1
 David Endrew Souza Ferreira,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/David-Endrew-Souza-Ferreira-302165,
 Leonardo Fagundes,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Leonardo-Fagundes-378160,
 Deyvid Motorzinho,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Deyvid-Motorzinho-402905,
@@ -45056,7 +45056,7 @@ Fernando Sejas,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Fernando-Se
 Misael Soruco,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Misael-Soruco-268907,
 Greco Zuleta,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Greco-Zuleta-121119,
 Alexandre Khan,1993-09-12,175.3,,,Lightweight,sherdog,M,Thailand,Phuket Fight Club,0,0,sherdog,https://www.sherdog.com/fighter/Alexandre-Khan-326255,1
-Jiaqi Sun,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jiaqi-Sun-479305,
+Jiaqi Sun,,175.3,,,Lightweight,sherdog,M,China,Haosheng Fight Gym,0,0,sherdog,https://www.sherdog.com/fighter/Jiaqi-Sun-479305,1
 Suyiga Suyiga,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Suyiga-Suyiga-448322,
 Jiaran Li,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jiaran-Li-470596,
 Jiawei Qi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jiawei-Qi-446913,
@@ -45131,7 +45131,7 @@ Jonas Alves Ferreira,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jonas
 Silas Souza Da Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Silas-Souza-Da-Silva-398560,
 Wallace Pereira Sa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Wallace-Pereira-Sa-398559,
 Samuray Breves,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Samuray-Breves-421772,
-Islam Rakhmatov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Islam-Rakhmatov-397700,
+Islam Rakhmatov,,,,,Lightweight,sherdog,M,Uzbekistan,,0,0,sherdog,https://www.sherdog.com/fighter/Islam-Rakhmatov-397700,1
 Konstantin Guminov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Konstantin-Guminov-397693,
 Silvester Dukpa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Silvester-Dukpa-354229,
 Maxim Kukushkin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Maxim-Kukushkin-358593,
@@ -45142,7 +45142,7 @@ Sergey Peftiev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sergey-Peft
 Trong Vinh Mui,1998-08-01,165.1,,,Bantamweight,sherdog,M,Vietnam,No.1 Muay Club,0,0,sherdog,https://www.sherdog.com/fighter/Trong-Vinh-Mui-433589,1
 Milan Guseinov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Milan-Guseinov-430678,
 Annuerhan Yeredana,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Annuerhan-Yeredana-458261,
-Kakageldi Berdiyev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kakageldi-Berdiyev-495329,
+Kakageldi Berdiyev,,182.9,,,Featherweight,sherdog,M,Turkmenistan,,0,0,sherdog,https://www.sherdog.com/fighter/Kakageldi-Berdiyev-495329,1
 Te Hu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Te-Hu-448413,
 Cheng Tang,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Cheng-Tang-479795,
 Zhen Chen,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zhen-Chen-449132,
@@ -45691,7 +45691,7 @@ Adam Muzyka,,180.3,,,Lightweight,sherdog,M,Poland,Nowotarski Klub Sportow Walki,
 Janusz Zieba,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Janusz-Zieba-331765,
 Kacper Cholewa,2002-01-03,172.7,,,Lightweight,sherdog,M,Poland,Sportowe Pulawy,0,0,sherdog,https://www.sherdog.com/fighter/Kacper-Cholewa-404118,1
 Sebastian Olszowy,,175.3,,,Featherweight,sherdog,M,Poland,Grappling Krakow,0,0,sherdog,https://www.sherdog.com/fighter/Sebastian-Olszowy-360797,1
-Patryk Semeniuk,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Patryk-Semeniuk-359959,
+Patryk Semeniuk,,182.9,,,Lightweight,sherdog,M,Poland,WCA Fight Team,0,0,sherdog,https://www.sherdog.com/fighter/Patryk-Semeniuk-359959,1
 Dawid Rybak,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dawid-Rybak-269077,
 Piotr Galin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Piotr-Galin-366247,
 Dionnis Romero,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dionnis-Romero-493919,
@@ -45728,7 +45728,7 @@ Kuerban Bulali,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kuerban-Bul
 Kurban Khasilbiev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kurban-Khasilbiev-446301,
 Ermek Abdykalykov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ermek-Abdykalykov-435147,
 Salim Namozov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Salim-Namozov-441053,
-Michal Duba,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Michal-Duba-353781,
+Michal Duba,,175.3,,,Welterweight,sherdog,M,Slovakia,Octagon Fighting Academy,0,0,sherdog,https://www.sherdog.com/fighter/Michal-Duba-353781,1
 Igor Danis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Igor-Danis-341695,
 Edgaras Banikonis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Edgaras-Banikonis-211189,
 Michal Schoenweitz,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Michal-Schoenweitz-238737,
@@ -45745,7 +45745,7 @@ Kacper Brygola,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kacper-Bryg
 Patryk Marzec,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Patryk-Marzec-262501,
 Krzysztof Geburek,2002-12-21,175.3,,,Featherweight,sherdog,M,Poland,Czerwony Smok,0,0,sherdog,https://www.sherdog.com/fighter/Krzysztof-Geburek-411685,1
 Nodar Pathian,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nodar-Pathian-438660,
-Pawel Domin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Pawel-Domin-351095,
+Pawel Domin,2000-09-30,177.8,,,Lightweight,sherdog,M,Poland,Octagon Zory,0,0,sherdog,https://www.sherdog.com/fighter/Pawel-Domin-351095,1
 Magdi Aligadzhiev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Magdi-Aligadzhiev-394478,
 Timur Tsopboev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Timur-Tsopboev-457299,
 Dmitry Zarubin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dmitry-Zarubin-455088,
@@ -45833,7 +45833,7 @@ Evan Arredondo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Evan-Arredo
 Ayumu Ayumu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ayumu-Ayumu-500241,
 Kyota Yamaoka,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kyota-Yamaoka-492603,
 Marcel Weber-Tujakbaev,,,,,Lightweight,sherdog,M,Germany,Fightschool Hannover,0,0,sherdog,https://www.sherdog.com/fighter/Marcel-WeberTujakbaev-407188,1
-Roberto Virgulino Ferreira,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Roberto-Virgulino-Ferreira-240005,
+Roberto Virgulino Ferreira,1994-01-01,165.1,,,Flyweight,sherdog,M,Brazil,Nordeste Fight,0,0,sherdog,https://www.sherdog.com/fighter/Roberto-Virgulino-Ferreira-240005,1
 Samuel Amiguinho,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Samuel-Amiguinho-426173,
 Rinor Gashi,,,,,Lightweight,sherdog,M,Germany,MMA Rosenheim,0,0,sherdog,https://www.sherdog.com/fighter/Rinor-Gashi-214199,1
 Alexander Suzuki,,177.8,,,Welterweight,sherdog,M,South Africa,Fight Farm,0,0,sherdog,https://www.sherdog.com/fighter/Alexander-Suzuki-422549,1
@@ -46132,7 +46132,7 @@ Jadielson Mehringer Prestis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighte
 Eduardo Ribeiro,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eduardo-Ribeiro-402972,
 Wellerson Queiroz de Miranda,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Wellerson-Queiroz-de-Miranda-395408,
 Gabriel Andry,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gabriel-Andry-306821,
-Eduardo Francisco,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eduardo-Francisco-381022,
+Eduardo Francisco,,,,,Lightweight,sherdog,M,Brazil,Fight Box,0,0,sherdog,https://www.sherdog.com/fighter/Eduardo-Francisco-381022,1
 Evandro Rosa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Evandro-Rosa-381024,
 Amir Hossein Alipour,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Amir-Hossein-Alipour-383934,
 Muslim Danaev,1997-05-06,182.9,,,Welterweight,sherdog,M,Austria,Gym 23,0,0,sherdog,https://www.sherdog.com/fighter/Muslim-Danaev-226363,1
@@ -46477,7 +46477,7 @@ Hiroto Takeuchi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Hiroto-Tak
 Toru Washiyama,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Toru-Washiyama-91393,
 Kwang Jun Park,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Kwang-Jun-Park-456342,
 Lucas Gouveia,1997-06-14,167.6,,,Flyweight,sherdog,M,Brazil,Black Tiger Muay Thai,0,0,sherdog,https://www.sherdog.com/fighter/Lucas-Gouveia-239077,1
-Jonatan Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jonatan-Silva-430489,
+Jonatan Silva,1996-02-25,170.2,,,Featherweight,sherdog,M,Brazil,Team Lucas Mineiro,0,0,sherdog,https://www.sherdog.com/fighter/Jonatan-Silva-430489,1
 Luiz Miguel Oliveira,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Luiz-Miguel-Oliveira-465272,
 Rony Teixeira,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rony-Teixeira-472638,
 Pedro Henrique Chagas,,,,,Featherweight,sherdog,M,Brazil,CT Company Fight,0,0,sherdog,https://www.sherdog.com/fighter/Pedro-Henrique-Chagas-430075,1
@@ -46767,7 +46767,7 @@ Kai Friedensohn,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kai-Friede
 Phat Soda,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Phat-Soda-263851,
 Dodi Mardian,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Dodi-Mardian-269889,
 Masahiro Higuchi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Masahiro-Higuchi-484223,
-Yoichiro Kuranobu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yoichiro-Kuranobu-340687,
+Yoichiro Kuranobu,1980-03-31,175.3,,,Bantamweight,sherdog,M,Japan,Mouri Dojo,0,0,sherdog,https://www.sherdog.com/fighter/Yoichiro-Kuranobu-340687,1
 Abdul Aziz Calim,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Abdul-Aziz-Calim-279119,
 Ismael Bandiwan,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Ismael-Bandiwan-210087,
 Mohd Fouzein Mohd Fozi,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Mohd-Fouzein-Mohd-Fozi-93845,
@@ -46886,7 +46886,7 @@ Michal Gniady,1998-09-16,177.8,,,Welterweight,sherdog,M,Poland,Uniq Fight Club,0
 Adam Rybczynski,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adam-Rybczynski-346069,
 Duol Ly,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Duol-Ly-478175,
 Ata Muhammad Muhammadi,1999-07-23,170.2,,,Flyweight,sherdog,M,Afghanistan,Hotak,0,0,sherdog,https://www.sherdog.com/fighter/Ata-Muhammad-Muhammadi-403932,1
-Adrian Galindo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adrian-Galindo-392988,
+Adrian Galindo,1993-06-10,180.3,,,Welterweight,sherdog,M,United States,Fight Ready,0,0,sherdog,https://www.sherdog.com/fighter/Adrian-Galindo-392988,1
 Luis Mourdoch,1999-04-10,167.6,,,Lightweight,sherdog,M,Cuba,The Goat Shed Academy,0,0,sherdog,https://www.sherdog.com/fighter/Luis-Mourdoch-404076,1
 George Carpenter,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/George-Carpenter-406139,
 Keith Keogh,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Keith-Keogh-306285,
@@ -47608,7 +47608,7 @@ Gustavo Sedorio,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gustavo-Se
 Jackson Wauss,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jackson-Wauss-150931,
 Shahram Hotak,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Shahram-Hotak-399756,
 Tiago Monteiro Oliveira,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tiago-Monteiro-Oliveira-393514,
-Mitch Wood,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mitch-Wood-333301,
+Mitch Wood,,,,,Bantamweight,sherdog,M,England,,0,0,sherdog,https://www.sherdog.com/fighter/Mitch-Wood-333301,1
 Lukas Gabriel Ervilha,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Lukas-Gabriel-Ervilha-451666,
 Jose Augusto Aguilar,,177.8,,,Featherweight,sherdog,M,Spain,Familia Tiger Team Spain,0,0,sherdog,https://www.sherdog.com/fighter/Jose-Augusto-Aguilar-264713,1
 Mamuka Zaravadashvili,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mamuka-Zaravadashvili-387729,
@@ -47630,7 +47630,7 @@ Joao Pereira Silva Neto,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jo
 Richard Maldonado,,,,,Bantamweight,sherdog,M,Argentina,Goa Academy,0,0,sherdog,https://www.sherdog.com/fighter/Richard-Maldonado-384319,1
 David Ocampo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/David-Ocampo-436520,
 Adrian Castro,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adrian-Castro-233737,
-Braian Benitez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Braian-Benitez-461741,
+Braian Benitez,,,,,Flyweight,sherdog,M,Argentina,,0,0,sherdog,https://www.sherdog.com/fighter/Braian-Benitez-461741,1
 Alexis Guerrero,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alexis-Guerrero-447505,
 Lucas Cannon,,,,,Lightweight,sherdog,M,Australia,,0,0,sherdog,https://www.sherdog.com/fighter/Lucas-Cannon-452197,1
 Milos Bogdan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Milos-Bogdan-415763,
@@ -47819,7 +47819,7 @@ Ross Quearney,1998-01-21,,,,Bantamweight,sherdog,M,Ireland,Coolmine Martial Arts
 Wellington Bezerra,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Wellington-Bezerra-330293,
 Markissom Castro de Oliveira,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Markissom-Castro-de-Oliveira-266175,
 Yordan Hilapok,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yordan-Hilapok-324669,
-Andrian Kussubianto,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andrian-Kussubianto-323497,
+Andrian Kussubianto,,162.6,,,Lightweight,sherdog,M,Indonesia,Satria Putih Muay Thai and MMA,0,0,sherdog,https://www.sherdog.com/fighter/Andrian-Kussubianto-323497,1
 Mohammad Aziz Kurniawan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mohammad-Aziz-Kurniawan-283171,
 Martin Sulaiman,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Martin-Sulaiman-323413,
 Sukardi Wuran,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sukardi-Wuran-279117,
@@ -48740,7 +48740,7 @@ Roberson silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Roberson-si
 Marcelo Klark,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Marcelo-Klark-389778,
 Mathieu Aboya,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mathieu-Aboya-474699,
 Emmanuel Bulus,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Emmanuel-Bulus-454524,
-Osoba Pelajah,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Osoba-Pelajah-449243,
+Osoba Pelajah,,,,,Welterweight,sherdog,M,Nigeria,,0,0,sherdog,https://www.sherdog.com/fighter/Osoba-Pelajah-449243,1
 Goodluck Opara,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Goodluck-Opara-351987,
 Asan Amanov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Asan-Amanov-388750,
 Cavid Rzayev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Cavid-Rzayev-384729,
@@ -48879,7 +48879,7 @@ Arashi Motoki,1994-05-15,172.7,,,Featherweight,sherdog,M,Japan,Resurgo MMA,0,0,s
 Kakeru Ninomiya,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kakeru-Ninomiya-441985,
 Alex Medellin,1991-08-26,170.2,,,Bantamweight,sherdog,M,Mexico,Laykan MMA,0,0,sherdog,https://www.sherdog.com/fighter/Alex-Medellin-390336,1
 Damian Fernandez,2003-02-10,177.8,,,Bantamweight,sherdog,M,Mexico,Inv1ktus Durango,0,0,sherdog,https://www.sherdog.com/fighter/Damian-Fernandez-394393,1
-Kevin Morales,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kevin-Morales-383892,
+Kevin Morales,1996-08-29,172.7,,,Bantamweight,sherdog,M,Mexico,Pro Athletes Martial Arts,0,0,sherdog,https://www.sherdog.com/fighter/Kevin-Morales-383892,1
 Eiji Yoshizawa,2003-08-11,175.3,,,Featherweight,sherdog,M,Japan,Shingikan MMA,0,0,sherdog,https://www.sherdog.com/fighter/Eiji-Yoshizawa-494998,1
 Yusei Ishida,2002-08-31,177.8,,,Featherweight,sherdog,M,Japan,Lotus Setagaya,0,0,sherdog,https://www.sherdog.com/fighter/Yusei-Ishida-481931,1
 Bailey Gilbert,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bailey-Gilbert-228413,
@@ -48919,7 +48919,7 @@ Kiyam Rahmonzoda,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kiyam-Rah
 Zhengxin Liu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zhengxin-Liu-406560,
 Alexey Savin,,172.7,,,Lightweight,sherdog,M,Russia,Cherkes,0,0,sherdog,https://www.sherdog.com/fighter/Alexey-Savin-212805,1
 Hui Jie,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Hui-Jie-408509,
-Kai Holmes,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kai-Holmes-258967,
+Kai Holmes,1999-07-12,177.8,,,Featherweight,sherdog,M,England,The Lodge Fight Club,0,0,sherdog,https://www.sherdog.com/fighter/Kai-Holmes-258967,1
 Jordan Peake,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jordan-Peake-219003,
 Ian Morgan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ian-Morgan-53557,
 Paul Rogers,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Paul-Rogers-69726,
@@ -49189,7 +49189,7 @@ Jha Prashant Sushil,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Jha-Pr
 Laki Weshi,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Laki-Weshi-469795,
 Gautam Mayong,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Gautam-Mayong-423074,
 Prashant Patel,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Prashant-Patel-441453,
-Rian Goes,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rian-Goes-421213,
+Rian Goes,,,,,Flyweight,sherdog,M,Brazil,,0,0,sherdog,https://www.sherdog.com/fighter/Rian-Goes-421213,1
 Shane Thompson,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Shane-Thompson-469626,
 Jaime Ortiz Carrasco,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jaime-Ortiz-Carrasco-479725,
 Lukas Briceno Aravena,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Lukas-Briceno-Aravena-479727,
@@ -49372,7 +49372,7 @@ Bun Mang,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bun-Mang-137323,
 Ramis Garayev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ramis-Garayev-445850,
 Nodir Egemberdiev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nodir-Egemberdiev-362075,
 Shukhratbek Yanvanchinov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Shukhratbek-Yanvanchinov-402945,
-Camillo Avellan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Camillo-Avellan-314555,
+Camillo Avellan,,185.4,,,Featherweight,sherdog,M,Canada,H2O MMA,0,0,sherdog,https://www.sherdog.com/fighter/Camillo-Avellan-314555,1
 Yonathan Urbina,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yonathan-Urbina-456532,
 Wanderley Miranda,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Wanderley-Miranda-422833,
 Gonzalo Moya,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gonzalo-Moya-414647,
@@ -49836,7 +49836,7 @@ Ania Lurchenkova,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Ania-Lurc
 Alina Makarova,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Alina-Makarova-274609,
 Caleb Woodside,2000-03-04,182.9,,,Lightweight,sherdog,M,United States,Wolves' Den Training Center,0,0,sherdog,https://www.sherdog.com/fighter/Caleb-Woodside-411720,1
 Austin Conrad,1993-08-12,190.5,,,Welterweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Austin-Conrad-139549,1
-Trent Rein,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Trent-Rein-105061,
+Trent Rein,,,,,Featherweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Trent-Rein-105061,1
 Adeleibieke Hanatibieke,,175.3,,,Flyweight,sherdog,M,China,Arctic Wolf Combat Club,0,0,sherdog,https://www.sherdog.com/fighter/Adeleibieke-Hanatibieke-490201,1
 Saidila Yibireyimu,,165.1,,,Flyweight,sherdog,M,China,,0,0,sherdog,https://www.sherdog.com/fighter/Saidila-Yibireyimu-455338,1
 Vial Antoine,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Vial-Antoine-340863,
@@ -49970,7 +49970,7 @@ Dzhobir Gulmamadov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dzhobir
 Ilyoszhon Xasanov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ilyoszhon-Xasanov-387603,
 Abylai Sartai,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Abylai-Sartai-377572,
 Ivan Martynov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ivan-Martynov-439618,
-Danila Tereshchenko,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Danila-Tereshchenko-397875,
+Danila Tereshchenko,,185.4,,,Welterweight,sherdog,M,Russia,,0,0,sherdog,https://www.sherdog.com/fighter/Danila-Tereshchenko-397875,1
 Ruslan Guseinov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ruslan-Guseinov-440779,
 Quang Linh Le,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Quang-Linh-Le-484516,
 Teguh Primadian,1991-10-08,170.2,,,Lightweight,sherdog,M,Malaysia,Octagon Asia MMA,0,0,sherdog,https://www.sherdog.com/fighter/Teguh-Primadian-357055,1
@@ -50192,7 +50192,7 @@ Cody Dickershaid,1992-01-15,,,,Lightweight,sherdog,M,Vermont,,0,0,sherdog,https:
 Pedro Magalhaes,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Pedro-Magalhaes-417215,
 Bassirou Diop,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bassirou-Diop-331669,
 Steven Krt,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Steven-Krt-259167,
-Dino Suljkanovic,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dino-Suljkanovic-389705,
+Dino Suljkanovic,2000-10-17,175.3,,,Lightweight,sherdog,M,Slovenia,,0,0,sherdog,https://www.sherdog.com/fighter/Dino-Suljkanovic-389705,1
 Miguel Fernandez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Miguel-Fernandez-468303,
 Oziel Cao de Briga,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Oziel-Cao-de-Briga-477641,
 Ricardo Luenio Lima Araujo,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Ricardo-Luenio-Lima-Araujo-419608,
@@ -50623,7 +50623,7 @@ Ubiratan Batista de Sousa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/
 Jouber Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jouber-Silva-413941,
 Murad Teleev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Murad-Teleev-280987,
 Andrej Stojanovski,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andrej-Stojanovski-312925,
-Tyreece Richards,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tyreece-Richards-411555,
+Tyreece Richards,2000-12-17,172.7,,,Lightweight,sherdog,M,South Africa,4th Dimension MMA Nottingham,0,0,sherdog,https://www.sherdog.com/fighter/Tyreece-Richards-411555,1
 Francesco Fornasieri,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Francesco-Fornasieri-399779,
 Ahmed M'Barki,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ahmed-MBarki-391194,
 Cody Shelton,,,,,Featherweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Cody-Shelton-292289,1
@@ -50999,7 +50999,7 @@ Andrey Grigorycia,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andrey-G
 Ramon Drum,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ramon-Drum-412563,
 Wincenty Krawczyk,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Wincenty-Krawczyk-420949,
 Pawel Calkowski,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Pawel-Calkowski-367605,
-Kazuki Okamura,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kazuki-Okamura-470406,
+Kazuki Okamura,1999-05-01,180.3,,,Middleweight,sherdog,M,Japan,Reversal Gym Kawaguchi Redips,0,0,sherdog,https://www.sherdog.com/fighter/Kazuki-Okamura-470406,1
 Sajid Raihan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sajid-Raihan-422346,
 Melvin Rodas,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Melvin-Rodas-408309,
 Gino Flores,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gino-Flores-399258,
@@ -51039,7 +51039,7 @@ Carlos Rojas,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Carlos-Rojas-
 Eduardo Vargas,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eduardo-Vargas-390334,
 Alinson Ochoa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alinson-Ochoa-421357,
 Moraru Gheorghe,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Moraru-Gheorghe-405415,
-Noureddin Hazret,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Noureddin-Hazret-336599,
+Noureddin Hazret,1992-01-01,162.6,,,Flyweight,sherdog,M,Afghanistan,MMA Factory,0,0,sherdog,https://www.sherdog.com/fighter/Noureddin-Hazret-336599,1
 Robbie Brown,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Robbie-Brown-94181,
 Juan Eula,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Juan-Eula-348501,
 Chris Hofmann,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Chris-Hofmann-154077,
@@ -52170,7 +52170,7 @@ Terry Blackwell,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Terry-Blac
 Ben Moser,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ben-Moser-52058,
 Vincent Constantino,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Vincent-Constantino-387019,
 Ahmed Khamis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ahmed-Khamis-333749,
-Adelibayi Bahezhuli,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adelibayi-Bahezhuli-453833,
+Adelibayi Bahezhuli,,175.3,,,Featherweight,sherdog,M,China,Yanhu Fighting Club,0,0,sherdog,https://www.sherdog.com/fighter/Adelibayi-Bahezhuli-453833,1
 Estefania Rodriguez,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Estefania-Rodriguez-390253,
 Jen Schmill,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Jen-Schmill-406039,
 Marisa Messer-Belenchia,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Marisa-MesserBelenchia-231069,
@@ -52342,7 +52342,7 @@ Rocky Batolbatol,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rocky-Bat
 Cary Bullos,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Cary-Bullos-40883,
 David Meak,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/David-Meak-108787,
 Jonibek Saydaliev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jonibek-Saydaliev-432519,
-Batebolati Zanghaer,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Batebolati-Zanghaer-440438,
+Batebolati Zanghaer,,182.9,,,Featherweight,sherdog,M,China,,0,0,sherdog,https://www.sherdog.com/fighter/Batebolati-Zanghaer-440438,1
 Nabaey Ariana,,,,,Welterweight,sherdog,M,Iran,,0,0,sherdog,https://www.sherdog.com/fighter/Nabaey-Ariana-329807,1
 Shaheleibai Biekeboli,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Shaheleibai-Biekeboli-433802,
 Niranjan Singh,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Niranjan-Singh-441455,
@@ -52411,7 +52411,7 @@ Willman Junior Cuellar,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Wil
 Simone Fiore,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Simone-Fiore-282841,
 George Giannakidis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/George-Giannakidis-315349,
 Hisir Ozdoev,,,,,Lightweight,sherdog,M,Germany,,0,0,sherdog,https://www.sherdog.com/fighter/Hisir-Ozdoev-459829,1
-Jamalidin Imomerbekov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jamalidin-Imomerbekov-217341,
+Jamalidin Imomerbekov,,,,,Welterweight,sherdog,M,Tajikistan,,0,0,sherdog,https://www.sherdog.com/fighter/Jamalidin-Imomerbekov-217341,1
 Usman Bogatyrev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Usman-Bogatyrev-466522,
 Nazar Lutskiv,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nazar-Lutskiv-262119,
 Ivan Suprunenko,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ivan-Suprunenko-260461,
@@ -52468,7 +52468,7 @@ Ramston Edwin Rodrigues,,182.9,,,Welterweight,sherdog,M,India,Tristar Gym,0,0,sh
 Taylor Burley,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Taylor-Burley-383796,
 Devonte Jeffery,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Devonte-Jeffery-478338,
 Michael Vizza,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Michael-Vizza-384762,
-Souleyman Caseneuil,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Souleyman-Caseneuil-269399,
+Souleyman Caseneuil,,177.8,,,Welterweight,sherdog,M,France,MMA Factory,0,0,sherdog,https://www.sherdog.com/fighter/Souleyman-Caseneuil-269399,1
 Yury Matheus,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yury-Matheus-510344,
 Ian Lawler,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ian-Lawler-170707,
 Billy Poe,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Billy-Poe-63800,
@@ -52498,7 +52498,7 @@ Brendon Dugan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Brendon-Duga
 Erzhan Shiyrbayev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Erzhan-Shiyrbayev-344615,
 Ernur Satibaldy,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ernur-Satibaldy-399479,
 Asros Dalimov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Asros-Dalimov-392241,
-Yannis Osmani,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yannis-Osmani-411651,
+Yannis Osmani,1996-04-30,170.2,,,Flyweight,sherdog,M,Algeria,Chaos Squad,0,0,sherdog,https://www.sherdog.com/fighter/Yannis-Osmani-411651,1
 Rachid Mezouar,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rachid-Mezouar-430597,
 Fayaz Haqparast,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Fayaz-Haqparast-405038,
 Hans Kruger,1996-10-03,180.3,,,Lightweight,sherdog,M,Germany,Gladiator Fight Academy,0,0,sherdog,https://www.sherdog.com/fighter/Hans-Kruger-425328,1
@@ -52676,7 +52676,7 @@ Ewaldt Botha,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ewaldt-Botha-
 Farouk Boudissa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Farouk-Boudissa-415360,
 Andre Mukisi,,167.6,,,Featherweight,sherdog,M,Angola,Matilha BJJ,0,0,sherdog,https://www.sherdog.com/fighter/Andre-Mukisi-328877,1
 Youssef Faout,,170.2,,,Featherweight,sherdog,M,Morocco,,0,0,sherdog,https://www.sherdog.com/fighter/Youssef-Faout-410481,1
-Stanick Oteh,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Stanick-Oteh-423117,
+Stanick Oteh,1999-04-15,162.6,,,Featherweight,sherdog,M,Cameroon,Tiger JJB,0,0,sherdog,https://www.sherdog.com/fighter/Stanick-Oteh-423117,1
 Mukhammad Rasulov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mukhammad-Rasulov-412005,
 Mikhail Gavrilov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mikhail-Gavrilov-414721,
 Adam Masaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adam-Masaev-321837,
@@ -52820,7 +52820,7 @@ Cade Herod,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Cade-Herod-4265
 Ranjeet Baria,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ranjeet-Baria-62970,
 Leonardo Paixao,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Leonardo-Paixao-31051,
 Oscar Rosales,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Oscar-Rosales-451856,
-Jovan Drazic,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jovan-Drazic-412557,
+Jovan Drazic,,,,,Featherweight,sherdog,M,Serbia,,0,0,sherdog,https://www.sherdog.com/fighter/Jovan-Drazic-412557,1
 Ermad Hanic,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ermad-Hanic-479539,
 Albaraa Saga,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Albaraa-Saga-416097,
 Christofer Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Christofer-Silva-69413,
@@ -53183,7 +53183,7 @@ Cory Dea,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Cory-Dea-209273,
 Saulo Xavier,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Saulo-Xavier-457574,
 Esteban Acebes,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Esteban-Acebes-138133,
 Steven Kitzing,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Steven-Kitzing-511314,
-Andrej Goworuchin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andrej-Goworuchin-254979,
+Andrej Goworuchin,,,,,Welterweight,sherdog,M,Germany,Hilti BJJ Berlin,0,0,sherdog,https://www.sherdog.com/fighter/Andrej-Goworuchin-254979,1
 David Palokaj,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/David-Palokaj-46205,
 Yesus Moran Gironda,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yesus-Moran-Gironda-69634,
 Ole Meinert,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ole-Meinert-227983,
@@ -53699,7 +53699,7 @@ Ali Zreik,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ali-Zreik-307079
 Mohammad Ali Kaeen,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mohammad-Ali-Kaeen-428689,
 Breno Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Breno-Silva-507426,
 Erick Aliendres,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Erick-Aliendres-508454,
-Cayson Hammer,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Cayson-Hammer-428239,
+Cayson Hammer,,185.4,,,Heavyweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Cayson-Hammer-428239,1
 Josh Richmond,1997-05-28,,,,Middleweight,sherdog,M,United States,,0,0,sherdog,https://www.sherdog.com/fighter/Josh-Richmond-365789,1
 Andreu Mendoza,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andreu-Mendoza-202047,
 Xavier Pereira,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Xavier-Pereira-454478,
@@ -53901,7 +53901,7 @@ Ociel Junior,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ociel-Junior-
 Jose Roberto da Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jose-Roberto-da-Silva-159415,
 Wellington Luis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Wellington-Luis-118823,
 Valmir Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Valmir-Silva-118821,
-Claudio Tulunda,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Claudio-Tulunda-420789,
+Claudio Tulunda,2002-04-27,180.3,,,Welterweight,sherdog,M,Angola,Z1 Academy,0,0,sherdog,https://www.sherdog.com/fighter/Claudio-Tulunda-420789,1
 Tchamba Kwesseu Boris,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tchamba-Kwesseu-Boris-483601,
 Nelka Angtenda,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nelka-Angtenda-424514,
 Cledir da Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Cledir-da-Silva-267541,
@@ -54541,7 +54541,7 @@ Zach Mathieu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zach-Mathieu-
 Carl Noble,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Carl-Noble-123629,
 Ethan Schneider,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ethan-Schneider-114395,
 Andre Sellars,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andre-Sellars-359041,
-Oleg Fedkov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Oleg-Fedkov-248075,
+Oleg Fedkov,,188.0,,,Welterweight,sherdog,M,Belarus,Academy MMA Minsk,0,0,sherdog,https://www.sherdog.com/fighter/Oleg-Fedkov-248075,1
 Bogdan Kalinin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bogdan-Kalinin-377488,
 Ali Dalgatov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ali-Dalgatov-315105,
 Touli Saparmyradov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Touli-Saparmyradov-379103,
@@ -54779,7 +54779,7 @@ Pedro Duarte,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Pedro-Duarte-
 Rayyan Butt,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rayyan-Butt-329731,
 Ben Paterson,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ben-Paterson-417393,
 Marat Suendukov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Marat-Suendukov-342207,
-Suellen Jesus Brito,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Suellen-Jesus-Brito-414502,
+Suellen Jesus Brito,,,,,Strawweight,sherdog,F,Brazil,Josimar Ninja,0,0,sherdog,https://www.sherdog.com/fighter/Suellen-Jesus-Brito-414502,1
 Mateo Young,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mateo-Young-21451,
 Gantulga Galsandorj,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gantulga-Galsandorj-489905,
 In Jae Lee,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/In-Jae-Lee-395574,
@@ -54871,7 +54871,7 @@ Jess Moore,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jess-Moore-5602
 Kirk Tse,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kirk-Tse-111135,
 Joel Tiffo,,,,,Middleweight,sherdog,M,Cameroon,Energy MMA,0,0,sherdog,https://www.sherdog.com/fighter/Joel-Tiffo-474765,1
 Mardoch Dembelle,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mardoch-Dembelle-503886,
-Manga Felix,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Manga-Felix-320339,
+Manga Felix,1992-04-02,,,,Welterweight,sherdog,M,Cameroon,Academie Africaine d'Arts Martiaux,0,0,sherdog,https://www.sherdog.com/fighter/Manga-Felix-320339,1
 Emezie Ifeanyi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Emezie-Ifeanyi-500717,
 Styve Ngono Essono,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Styve-Ngono-Essono-423122,
 Codjo Agbokou,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Codjo-Agbokou-456480,
@@ -55095,7 +55095,7 @@ Won Kwak,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Won-Kwak-264921,
 Henry Benson,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Henry-Benson-73634,
 Cedric Ingargiola,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Cedric-Ingargiola-15540,
 Alkema Aguercif,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alkema-Aguercif-90257,
-Hayley Valentine,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Hayley-Valentine-215371,
+Hayley Valentine,1996-12-24,152.4,,,Atomweight,sherdog,F,England,BST MMA Academy Northampton,0,0,sherdog,https://www.sherdog.com/fighter/Hayley-Valentine-215371,1
 Maria Paz Silva,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Maria-Paz-Silva-429426,
 Emily Mota,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Emily-Mota-319121,
 Sabrina Bouttine,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Sabrina-Bouttine-375282,
@@ -55130,7 +55130,7 @@ Adriana Huff Fabris,,,,,Strawweight,sherdog,F,Brazil,Dutkevis Team,0,0,sherdog,h
 Valeria Ramirez,1999-10-15,157.5,,,Flyweight,sherdog,F,Argentina,Black Water MMA,0,0,sherdog,https://www.sherdog.com/fighter/Valeria-Ramirez-423283,1
 Sophia Haddouche,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Sophia-Haddouche-268797,
 Fatima Juarez,1993-08-05,147.3,,,Atomweight,sherdog,F,Argentina,Rogo Team,0,0,sherdog,https://www.sherdog.com/fighter/Fatima-Juarez-288179,1
-Julia Pareja,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Julia-Pareja-404778,
+Julia Pareja,,154.9,,,Atomweight,sherdog,F,Argentina,Nova Uniao Argentina,0,0,sherdog,https://www.sherdog.com/fighter/Julia-Pareja-404778,1
 Carla Arevalo,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Carla-Arevalo-392314,
 Selene Chavez,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Selene-Chavez-305567,
 Adrian Szyba,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adrian-Szyba-312967,
@@ -55197,7 +55197,7 @@ Jeff Murphy,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jeff-Murphy-19
 Shawn Hanson,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Shawn-Hanson-19550,
 Isaac Monte Chico,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Isaac-Monte-Chico-303091,
 Antonio Ntutumu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Antonio-Ntutumu-352495,
-Stefan Zuparic,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Stefan-Zuparic-459488,
+Stefan Zuparic,,,,,Lightweight,sherdog,M,Serbia,,0,0,sherdog,https://www.sherdog.com/fighter/Stefan-Zuparic-459488,1
 Alex Bigander,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alex-Bigander-440623,
 Mikail Makrushin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mikail-Makrushin-440434,
 Ronald Arthur Davis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ronald-Arthur-Davis-418150,
@@ -55509,7 +55509,7 @@ Tomas Kuczik,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tomas-Kuczik-
 Martin Gramblicka,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Martin-Gramblicka-119197,
 Martin Burkot,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Martin-Burkot-65704,
 Vojtech Prokop,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Vojtech-Prokop-85668,
-Mohammad Shah Moradi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mohammad-Shah-Moradi-477608,
+Mohammad Shah Moradi,1989-10-17,177.8,,,Lightweight,sherdog,M,Iran,Kia Team,0,0,sherdog,https://www.sherdog.com/fighter/Mohammad-Shah-Moradi-477608,1
 Ihsan Mangal,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ihsan-Mangal-478447,
 Patryk Lewandowski,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Patryk-Lewandowski-150381,
 Fryderyk Dabal,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Fryderyk-Dabal-146153,
@@ -55872,7 +55872,7 @@ Kazbek Siyukhov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kazbek-Siy
 Magomed Gayrbekov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Magomed-Gayrbekov-469764,
 Maksim Savchenko,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Maksim-Savchenko-439624,
 Tamerlan Aushev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tamerlan-Aushev-441991,
-Eziz Penjiyev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eziz-Penjiyev-431299,
+Eziz Penjiyev,,167.6,,,Bantamweight,sherdog,M,Turkmenistan,,0,0,sherdog,https://www.sherdog.com/fighter/Eziz-Penjiyev-431299,1
 Mukhammad Aliev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mukhammad-Aliev-293491,
 Timur Vlasenko,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Timur-Vlasenko-408739,
 Orif Sayfulloev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Orif-Sayfulloev-401581,
@@ -56095,7 +56095,7 @@ Tanja Angerer,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Tanja-Angere
 William Clifford,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/William-Clifford-6328,
 Antwain Wilson,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Antwain-Wilson-235623,
 John McGuin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/John-McGuin-189635,
-Juliet Ukah,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Juliet-Ukah-406076,
+Juliet Ukah,1999-05-26,167.6,,,Strawweight,sherdog,F,Nigeria,Elite Training Center,0,0,sherdog,https://www.sherdog.com/fighter/Juliet-Ukah-406076,1
 Carine Cruz,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Carine-Cruz-324737,
 Adilet Aitzhanov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adilet-Aitzhanov-425915,
 Assylkhan Tolepov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Assylkhan-Tolepov-416070,
@@ -56622,7 +56622,7 @@ Stefano Groenendaal,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Stefan
 Kai Ibe,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kai-Ibe-409119,
 Emmanuel Lamptey,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Emmanuel-Lamptey-459749,
 Jaida Harshman,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Jaida-Harshman-414915,
-Erik Rushanyan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Erik-Rushanyan-362773,
+Erik Rushanyan,2004-08-10,177.8,,,Featherweight,sherdog,M,Armenia,Czerwony Smok,0,0,sherdog,https://www.sherdog.com/fighter/Erik-Rushanyan-362773,1
 Eric Odi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eric-Odi-435066,
 Ilyosbek Kurbonaliev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ilyosbek-Kurbonaliev-504758,
 Igor Gritsenyuk,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Igor-Gritsenyuk-431256,
@@ -56763,7 +56763,7 @@ Keith Norton,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Keith-Norton-
 Zaurbek Muchaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zaurbek-Muchaev-37417,
 Tony Lozano,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tony-Lozano-22492,
 Chris Andreasson,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Chris-Andreasson-26099,
-Aline David,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Aline-David-385243,
+Aline David,1997-11-08,154.9,,,Strawweight,sherdog,F,Brazil,Astra Fight Team,0,0,sherdog,https://www.sherdog.com/fighter/Aline-David-385243,1
 Julio Mejia,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Julio-Mejia-230475,
 Oscar Argueta,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Oscar-Argueta-383454,
 Gerson Rubio,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gerson-Rubio-359619,
@@ -56789,7 +56789,7 @@ Sergiu Morozan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sergiu-Moro
 Darcy Nunan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Darcy-Nunan-363567,
 Trulin Toatoa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Trulin-Toatoa-209443,
 Jose Enrique Cerezo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jose-Enrique-Cerezo-207577,
-Alivia Bierley,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alivia-Bierley-392070,
+Alivia Bierley,1996-09-20,170.2,,,Bantamweight,sherdog,M,United States,Pete Spratt American Muay Thai,0,0,sherdog,https://www.sherdog.com/fighter/Alivia-Bierley-392070,1
 Monica Carvalho Fontes Rodrigues,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Monica-Carvalho-Fontes-Rodrigues-389669,
 Flordinice Muniz,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Flordinice-Muniz-381924,
 Zholdoshbek uulu Akzhol,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zholdoshbek-uulu-Akzhol-436183,
@@ -56829,7 +56829,7 @@ Bakbergen Ubakirov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bakberg
 Azamat Utegenov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Azamat-Utegenov-507114,
 Ozkan Ishigov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ozkan-Ishigov-358439,
 Kamoliddin Rustamboev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kamoliddin-Rustamboev-438642,
-Taisei Hata,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Taisei-Hata-482650,
+Taisei Hata,2001-09-08,175.3,,,Lightweight,sherdog,M,Japan,Lotus Setagaya,0,0,sherdog,https://www.sherdog.com/fighter/Taisei-Hata-482650,1
 Shewan Abuzabadi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Shewan-Abuzabadi-264215,
 Ryosuke Takahashi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ryosuke-Takahashi-205883,
 Shuoyu Tao,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Shuoyu-Tao-217417,
@@ -57094,7 +57094,7 @@ Layne McTaggart,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Layne-McTa
 Kevin Olson,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kevin-Olson-18902,
 Grzegorz Joniak,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Grzegorz-Joniak-315759,
 Abo Dzeitov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Abo-Dzeitov-262635,
-Arnur Kabdoldaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Arnur-Kabdoldaev-416052,
+Arnur Kabdoldaev,,,,,Lightweight,sherdog,M,Kazakhstan,,0,0,sherdog,https://www.sherdog.com/fighter/Arnur-Kabdoldaev-416052,1
 Hasan Dardmand Hosein Por,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Hasan-Dardmand-Hosein-Por-473927,
 Muntadhar Muhammad,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Muntadhar-Muhammad-377841,
 Ali Tofughi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ali-Tofughi-428009,
@@ -57298,3 +57298,312 @@ Hamid Gelietsch,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Hamid-Geli
 Mikhail Zaipoulaiev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mikhail-Zaipoulaiev-156729,
 Christian Stephan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Christian-Stephan-173313,
 Marek Trlica,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Marek-Trlica-117469,
+Atila Segedi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Atila-Segedi-477875,
+Christian Young,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Christian-Young-333161,
+Lexi Rook,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Lexi-Rook-303707,
+Monika Rychtarikova,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Monika-Rychtarikova-453042,
+Jakshylyk Temirbek,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jakshylyk-Temirbek-316787,
+Vladimir Khachatryan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Vladimir-Khachatryan-330585,
+Vitaly Skrebets,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Vitaly-Skrebets-369409,
+Alexei Gruzd,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alexei-Gruzd-115103,
+Ivan Tamkovich,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ivan-Tamkovich-248077,
+Allamurat Ishniyazov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Allamurat-Ishniyazov-361337,
+Devon McDonald,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Devon-McDonald-428940,
+Samantha Brister,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Samantha-Brister-291089,
+Nadia Chmil,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nadia-Chmil-454096,
+Abu-Mukhammad Shishkhaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/AbuMukhammad-Shishkhaev-456487,
+Mulati Mulati,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mulati-Mulati-440573,
+Ede Jakab Jr.,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ede-Jakab-Jr-406229,
+Eloito Amitaf Aicul Rodrigues dos Santos,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eloito-Amitaf-Aicul-Rodrigues-dos-Santos-488314,
+Gabriel Rocha Araujo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gabriel-Rocha-Araujo-407483,
+Sava Mihajlovic,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sava-Mihajlovic-457983,
+Savio de Souza,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Savio-de-Souza-265041,
+Ali Shams,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ali-Shams-291635,
+Michal Rogowski,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Michal-Rogowski-87152,
+Artur Reis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Artur-Reis-244979,
+Yibu Jimu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yibu-Jimu-431513,
+Zah Bi Vanie,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zah-Bi-Vanie-488695,
+Abdula Alishikhov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Abdula-Alishikhov-339701,
+Nurali Dibirov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nurali-Dibirov-456993,
+Dzhamshed Nazirov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dzhamshed-Nazirov-431982,
+Dmitriy Anufriev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dmitriy-Anufriev-431300,
+Livia Castro,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Livia-Castro-461812,
+Akhmed Matsaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Akhmed-Matsaev-367939,
+Karine Cristine,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Karine-Cristine-327685,
+Mohammad Far Soliman,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mohammad-Far-Soliman-441403,
+Seyed Abbas Mousavi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Seyed-Abbas-Mousavi-475567,
+Mehdi Partonejad,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mehdi-Partonejad-473924,
+Raul Flores-Barron,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Raul-FloresBarron-448259,
+Jhonatann Bradock,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jhonatann-Bradock-499291,
+Eric Alan Santos,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eric-Alan-Santos-415669,
+Wes Burton,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Wes-Burton-32072,
+Adrian Guerber,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adrian-Guerber-302101,
+Amir Reza Mohammadi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Amir-Reza-Mohammadi-473949,
+Sorato Takahashi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sorato-Takahashi-484429,
+Wycolt Henry,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Wycolt-Henry-495868,
+Ricard Surpris,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ricard-Surpris-379258,
+Khetag Morgoev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Khetag-Morgoev-455386,
+Basir Nabiev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Basir-Nabiev-445895,
+Jusup Toktarbay,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jusup-Toktarbay-271997,
+Georgi Petrov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Georgi-Petrov-462687,
+Dimitar Kalchev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dimitar-Kalchev-454225,
+Daniil Manannikov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Daniil-Manannikov-449357,
+Elbert Lukas Steyn,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Elbert-Lukas-Steyn-376443,
+Valdes Azebaze,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Valdes-Azebaze-423124,
+Mahamadou Traore,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mahamadou-Traore-406080,
+Fanghamon Lanan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Fanghamon-Lanan-488485,
+Amaechi Ebinum,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Amaechi-Ebinum-449244,
+Dylan Nloga Liking,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dylan-Nloga-Liking-498563,
+Ntouga Mono,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ntouga-Mono-406071,
+Lilian Raganizo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Lilian-Raganizo-474761,
+Arnaul Mbakop Frank Petnga,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Arnaul-Mbakop-Frank-Petnga-423118,
+Jane Osigwe,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Jane-Osigwe-396330,
+Maryam Gaber,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Maryam-Gaber-341013,
+Eunice Akello,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Eunice-Akello-404396,
+Claudia Vochung Shivabo,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Claudia-Vochung-Shivabo-406077,
+Crystal Van Wyk,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Crystal-Van-Wyk-292953,
+Mischka Laubscher,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Mischka-Laubscher-406617,
+Michael Peynaud,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Michael-Peynaud-415748,
+Abdoulah Mar,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Abdoulah-Mar-422642,
+Saifallah Msallmi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Saifallah-Msallmi-502310,
+Michael Kosarin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Michael-Kosarin-123767,
+Anthony Ymma,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Anthony-Ymma-430603,
+Maksymilian Krol,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Maksymilian-Krol-492611,
+Zhanbolat Ryskybai,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zhanbolat-Ryskybai-424208,
+Tolkunov Aibek,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tolkunov-Aibek-367171,
+Diyorbek Burkhanov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Diyorbek-Burkhanov-418099,
+Jafar Nabiev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jafar-Nabiev-350419,
+Mokhamad Sofii,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mokhamad-Sofii-323361,
+Yesreel Mocodaser,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yesreel-Mocodaser-283199,
+Alfred Sendjaja,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alfred-Sendjaja-302567,
+Ricky Anthony,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ricky-Anthony-323593,
+Se Young Jang,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Se-Young-Jang-463698,
+Michael Arnie Wells,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Michael-Arnie-Wells-36769,
+Dawid Wygladala,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dawid-Wygladala-441471,
+Paula Luiza,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Paula-Luiza-491704,
+Juliana Cristina,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Juliana-Cristina-263401,
+William Sifran,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/William-Sifran-443702,
+Maxime Bellamy,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Maxime-Bellamy-456337,
+Charalampos Georgiadis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Charalampos-Georgiadis-388048,
+Giannis Stavridis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Giannis-Stavridis-278589,
+Sulim Bisultanov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sulim-Bisultanov-462617,
+Ulanbek Uulu Esen,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ulanbek-Uulu-Esen-456979,
+Tsarakali Sadrudinov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tsarakali-Sadrudinov-455372,
+Asadbek Nurmatov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Asadbek-Nurmatov-407100,
+Nodar Phatian,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nodar-Phatian-301407,
+Dominik Wydra,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dominik-Wydra-243383,
+Elmirbek Imankulov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Elmirbek-Imankulov-410283,
+Timurlan Anarbaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Timurlan-Anarbaev-255129,
+Akylbek Nurgazy Uulu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Akylbek-Nurgazy-Uulu-321015,
+Syymyk Mamataliev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Syymyk-Mamataliev-388778,
+Ibragim Toromamatov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ibragim-Toromamatov-374987,
+Kazbek Apaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kazbek-Apaev-386987,
+Mamataziz uulu Nursultan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mamataziz-uulu-Nursultan-385504,
+Aslanbek Kochorov Uulu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Aslanbek-Kochorov-Uulu-364977,
+Semetey Zairbek Uulu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Semetey-Zairbek-Uulu-374849,
+Iler Umarov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Iler-Umarov-346143,
+Yaroslav Gordyushenko,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Yaroslav-Gordyushenko-369456,
+Jake Robinson,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jake-Robinson-404801,
+Xingfu Wang,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Xingfu-Wang-484798,
+Kirill Kornushko,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kirill-Kornushko-477956,
+Ezher Olchonov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ezher-Olchonov-339759,
+Alexander Gorokhov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alexander-Gorokhov-375773,
+Ruslan Sleptsov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ruslan-Sleptsov-397699,
+Magomedrasul Khakhulmagomedov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Magomedrasul-Khakhulmagomedov-335153,
+Orkhan Aliev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Orkhan-Aliev-490060,
+Shamil Abbasov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Shamil-Abbasov-484219,
+Hosein Zangibadi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Hosein-Zangibadi-404480,
+Charlotte Craig,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Charlotte-Craig-403222,
+Kelvin Cruz,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kelvin-Cruz-402572,
+Matheus Nascimento,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Matheus-Nascimento-367695,
+Jacob Tuano,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jacob-Tuano-457019,
+Joel England,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Joel-England-413119,
+Serezha Osipian,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Serezha-Osipian-441023,
+Malik Kakaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Malik-Kakaev-384574,
+Muslim Shotaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Muslim-Shotaev-408209,
+Jiaqing Wang,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jiaqing-Wang-436594,
+Zhumabieke Zhumabieke,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zhumabieke-Zhumabieke-476676,
+Sulaiman Kaiheriman,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sulaiman-Kaiheriman-453832,
+Dusan Zeljko,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dusan-Zeljko-404958,
+Robin Van Roosmalen,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Robin-Van-Roosmalen-218557,
+Amel Sabanovic,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Amel-Sabanovic-242273,
+Tsvetan Kirilov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tsvetan-Kirilov-214453,
+Aris Ntogkani,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Aris-Ntogkani-81480,
+Giorgos Vardis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Giorgos-Vardis-141701,
+Artur Matsayev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Artur-Matsayev-184237,
+Tasawar Alamgir,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tasawar-Alamgir-195527,
+Samir Lamara,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Samir-Lamara-148951,
+Binh Son Le,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Binh-Son-Le-94941,
+Mehdi Bouzemah,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mehdi-Bouzemah-138993,
+Alen Cufurovic,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alen-Cufurovic-407248,
+Joao Diego Lima,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Joao-Diego-Lima-445015,
+Luan Evaristo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Luan-Evaristo-444988,
+David Richard Pinheiro Costa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/David-Richard-Pinheiro-Costa-288829,
+Paulo Saraiva Alvim,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Paulo-Saraiva-Alvim-433627,
+Francilio Barbosa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Francilio-Barbosa-430495,
+Agit Hamadyan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Agit-Hamadyan-440833,
+Constantin Matiuc,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Constantin-Matiuc-472799,
+Jairo Villasenor,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jairo-Villasenor-382265,
+Andrew Park,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andrew-Park-441198,
+Andrew Kile,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andrew-Kile-387039,
+Jimmy Molina,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jimmy-Molina-261085,
+Michael Northup,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Michael-Northup-302073,
+Gary Sheppard,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gary-Sheppard-128575,
+Anthony Rutkowski,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Anthony-Rutkowski-446155,
+Rebecca Evans,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Rebecca-Evans-263301,
+Maria Demers,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Maria-Demers-235155,
+Kenia Enriquez,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Kenia-Enriquez-323391,
+Lisa Lingvall,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Lisa-Lingvall-335707,
+Dalia Moka,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Dalia-Moka-394725,
+Catherine Costigan,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Catherine-Costigan-57086,
+Eoin Coughlan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eoin-Coughlan-397555,
+Nick Edwards,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nick-Edwards-237579,
+Sanjarbek Kurbonov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sanjarbek-Kurbonov-375776,
+Kylymbek Duyshobaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Kylymbek-Duyshobaev-434672,
+Marsel Isabek uulu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Marsel-Isabek-uulu-428937,
+Abdyrakhman Yusupov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Abdyrakhman-Yusupov-403888,
+Nurislam Talaybekov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nurislam-Talaybekov-403893,
+Abdumannan Abdullajanov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Abdumannan-Abdullajanov-486917,
+Vyctor Verdi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Vyctor-Verdi-426233,
+Rodrigo Oriente,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rodrigo-Oriente-417242,
+Joe Horwood,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Joe-Horwood-422075,
+Bradley Couch,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bradley-Couch-459083,
+Julia Barros,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Julia-Barros-388470,
+Linicker Borges,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Linicker-Borges-391481,
+Wesley Dornelles,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Wesley-Dornelles-266687,
+Andre Oliveira,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Andre-Oliveira-137595,
+Mateus Augusto Miranda,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mateus-Augusto-Miranda-268411,
+Gleyson Barbosa Alvarenga,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gleyson-Barbosa-Alvarenga-273527,
+Rodrigo Pedro Souza,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rodrigo-Pedro-Souza-273035,
+Eisuke Kita,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eisuke-Kita-485928,
+Deyu Wang,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Deyu-Wang-224875,
+Rashad Gasanov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Rashad-Gasanov-212809,
+Sergey Kovgarenya,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sergey-Kovgarenya-210719,
+Amir Abdullaev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Amir-Abdullaev-142915,
+Elchibek Abdubaliev,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Elchibek-Abdubaliev-428104,
+Elay Temirov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Elay-Temirov-416053,
+Solomon Yakubu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Solomon-Yakubu-454521,
+Gabriel Karo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gabriel-Karo-445824,
+Joseph Katcho Essohanam,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Joseph-Katcho-Essohanam-308447,
+Samuel Nkoum,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Samuel-Nkoum-382709,
+Mitch Migneault,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mitch-Migneault-68382,
+Jeff Theriault,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jeff-Theriault-262745,
+Zack Quinlan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Zack-Quinlan-134873,
+Matt DesRoches,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Matt-DesRoches-91573,
+Frisno Tumilar,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Frisno-Tumilar-302533,
+Mangapul Sinaga,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mangapul-Sinaga-411643,
+Joan Yohanis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Joan-Yohanis-323415,
+Lorrany Maui,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Lorrany-Maui-415302,
+Tuerdi Mirezhati,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tuerdi-Mirezhati-492686,
+Junxiang Wen,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Junxiang-Wen-390412,
+Daysyanne de Jesus Lima,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Daysyanne-de-Jesus-Lima-457691,
+Rebeca Barboza,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Rebeca-Barboza-475287,
+Izabella Souza,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Izabella-Souza-390114,
+David Torres,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/David-Torres-451912,
+Eneko Crespo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eneko-Crespo-279883,
+Mateusz Pietka,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mateusz-Pietka-477860,
+Adrian Cortez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adrian-Cortez-401411,
+Sergio Galindo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sergio-Galindo-436371,
+Bektursun Abdraimov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bektursun-Abdraimov-387685,
+Bondo Meskhi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bondo-Meskhi-441897,
+Akmalzhon Sabirov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Akmalzhon-Sabirov-499306,
+Muratbek Talantbekov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Muratbek-Talantbekov-450153,
+Krasimir Kirov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Krasimir-Kirov-213615,
+Hanapiya Rehemutula,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Hanapiya-Rehemutula-495328,
+Adonis Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adonis-Silva-235013,
+Jose Nelson de Oliveira,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jose-Nelson-de-Oliveira-152831,
+Elisandro Paiakan,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Elisandro-Paiakan-120883,
+Alex Limaco,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Alex-Limaco-387954,
+Nicolas Cangahuamin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nicolas-Cangahuamin-273355,
+Akka Akka,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Akka-Akka-406562,
+Masaharu Tsuchihashi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Masaharu-Tsuchihashi-40481,
+William Sward,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/William-Sward-420884,
+Bruno Antonio da Silva Nascimento,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bruno-Antonio-da-Silva-Nascimento-218411,
+Jeyvisson Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jeyvisson-Silva-218407,
+Lincon de Oliveira,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Lincon-de-Oliveira-179267,
+Manoel Messias da Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Manoel-Messias-da-Silva-215939,
+Giorgi Bekauri,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Giorgi-Bekauri-441927,
+Mostafa Iadollahzade,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Mostafa-Iadollahzade-442743,
+Nika Gudushauri,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nika-Gudushauri-390934,
+Elmar Cvirov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Elmar-Cvirov-387769,
+Eli Memmedoblv,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eli-Memmedoblv-357343,
+Sadiq Orucov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sadiq-Orucov-333241,
+Yasutaka Himeno,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Yasutaka-Himeno-49034,
+Takashi Goto,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Takashi-Goto-53209,
+Jun Ozeki,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jun-Ozeki-386364,
+Brandon Odom,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Brandon-Odom-93303,
+Damian Montenegro,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Damian-Montenegro-371612,
+Jorge Altamirano,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jorge-Altamirano-433325,
+Yuta Nabekubo,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Yuta-Nabekubo-20572,
+Tsukasa Kawaoka,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tsukasa-Kawaoka-72899,
+Javier Quintero,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Javier-Quintero-351479,
+Victor Chueri,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Victor-Chueri-171771,
+Keanu Fleming,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Keanu-Fleming-141197,
+Marcus Sanchez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Marcus-Sanchez-119479,
+Reagan Penn,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Reagan-Penn-84012,
+Derrick San Miguel,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Derrick-San-Miguel-77981,
+Lester Batres,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Lester-Batres-64896,
+Frank Waleson Barroso Costa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Frank-Waleson-Barroso-Costa-433442,
+Wanderson Pessoa Cabral,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Wanderson-Pessoa-Cabral-395668,
+Francivaldo Sousa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Francivaldo-Sousa-435805,
+Russiel Rabelo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Russiel-Rabelo-428625,
+Aleandro Silva,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Aleandro-Silva-74539,
+Diego Boyka,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Diego-Boyka-358787,
+Tayson Souza,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tayson-Souza-353273,
+Flavian Pilgrim,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Flavian-Pilgrim-158097,
+John Long,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/John-Long-31865,
+Michal Zajac,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Michal-Zajac-159179,
+Eduard Belas,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eduard-Belas-87641,
+Fikro Bosnic,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Fikro-Bosnic-342279,
+Olexandr Savotin,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Olexandr-Savotin-235743,
+Artjom Starov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Artjom-Starov-245109,
+Vladimirs Gribuska,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Vladimirs-Gribuska-198203,
+Jan Kralik,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jan-Kralik-239457,
+Michal Benes,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Michal-Benes-244941,
+Adam Bodi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Adam-Bodi-171299,
+Moises Perez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Moises-Perez-275051,
+Chris Senff,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Chris-Senff-195471,
+Chingis Idrissov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Chingis-Idrissov-420971,
+Philipe Cavalcante,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Philipe-Cavalcante-252393,
+Aristomenis-Nikolaos Boulis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/AristomenisNikolaos-Boulis-302645,
+Ioannis Kranis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ioannis-Kranis-126573,
+Nuri Habilov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Nuri-Habilov-200391,
+Dimitri Kechagias,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dimitri-Kechagias-243609,
+Milos Dobras,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Milos-Dobras-449177,
+Tomas Spinder,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tomas-Spinder-388601,
+Arturo Marquez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Arturo-Marquez-213291,
+Jessica Gomes,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Jessica-Gomes-413492,
+Lyvia Cabral,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Lyvia-Cabral-439788,
+Maiara Morais,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Maiara-Morais-305523,
+Andressa Aleves da Silva Castelan,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Andressa-Aleves-da-Silva-Castelan-346765,
+Barbara Jade,,,,,,,F,,,0,0,sherdog,https://www.sherdog.com/fighter/Barbara-Jade-319523,
+Darius Davis,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Darius-Davis-138829,
+Joel Gonzalez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Joel-Gonzalez-211175,
+Dusan Glezgo,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Dusan-Glezgo-130147,
+Jan Kovalcik,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jan-Kovalcik-43514,
+Cosmin Dusa,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Cosmin-Dusa-251659,
+Constantin Pirtea,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Constantin-Pirtea-237151,
+Ali Charkie,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ali-Charkie-388437,
+Colton Cronkite,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Colton-Cronkite-148863,
+Sherwin Ganpatt,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Sherwin-Ganpatt-220807,
+Jemark Brady,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jemark-Brady-101039,
+Bryan Ramirez,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bryan-Ramirez-261685,
+Bill Takeuchi,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Bill-Takeuchi-68460,
+Phil Kapu,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Phil-Kapu-260315,
+Guillermo Leyton,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Guillermo-Leyton-134067,
+Henrique Ricardo de Jesus,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Henrique-Ricardo-de-Jesus-242163,
+Eduardo Villegas,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Eduardo-Villegas-433267,
+Felipe Cofre,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Felipe-Cofre-159669,
+Anderson Domingues,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Anderson-Domingues-69498,
+Martin Vicente,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Martin-Vicente-138151,
+Abraham Chaura,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Abraham-Chaura-132923,
+Jean Paul Oporto,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Jean-Paul-Oporto-132919,
+Illya Popov,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Illya-Popov-113753,
+Gustavo Roma,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gustavo-Roma-86560,
+Joshua Goins,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Joshua-Goins-150985,
+Gvido Susts,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Gvido-Susts-448981,
+Ondrej Petrasek,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Ondrej-Petrasek-116251,
+Arno Barronier,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Arno-Barronier-408427,
+Tom Wallace,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Tom-Wallace-386918,
+Pierre Whitfield,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Pierre-Whitfield-438582,
+Lonnie Thompson,,,,,,,M,,,0,0,sherdog,https://www.sherdog.com/fighter/Lonnie-Thompson-434144,
