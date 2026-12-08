@@ -1,0 +1,47 @@
+{
+ "name": "MarQuel Mederos",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "An MMA Lab lightweight (age 30), 4-0-1 in the UFC after his Contender Series win: decisions over Quinones, Hubbard and Choinski, a draw with Chris Padilla in April and a R2 knockout of Mason Jones in August.",
+ "how_they_fight": {
+  "Striking": "Very high volume (about 8 significant strikes a minute); seven knockouts.",
+  "Grappling": "Wrestles too (1.8 takedowns per 15); stops 75%.",
+  "Defense": "Never stopped.",
+  "Pace & cardio": "Pushes the pace for three rounds.",
+  "Fight IQ": "Relentless."
+ },
+ "patterns": [
+  "Volume decisions",
+  "Late finishes"
+ ],
+ "concerns": [
+  "Has not faced a submission specialist of Ferreira's level"
+ ],
+ "keys_to_beat": [
+  "Counter his volume; submission threats"
+ ],
+ "news": [
+  {
+   "date": "2026-11-23",
+   "text": "Faces Diego Ferreira at UFC Dallas.",
+   "source": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Bloody Elbow",
+   "author": "",
+   "title": "UFC Dallas update: Yair Rodriguez card complete with 13 fights confirmed",
+   "url": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/",
+   "date": "2026-11-23"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "moderate"
+}

@@ -1,0 +1,3227 @@
+{
+ "event": "UFC 335: Oliveira vs. Lopes",
+ "date": "2026-12-12",
+ "results_url": "https://en.wikipedia.org/wiki/UFC_335",
+ "odds_url": "https://www.bestfightodds.com/events/ufc-335-4393",
+ "book": "FanDuel",
+ "fetched_at": "2026-12-08T17:11:06+00:00",
+ "event_starts": "2026-12-12T22:00:00+00:00",
+ "odds_urls": [
+  "https://www.bestfightodds.com/events/ufc-335-4393",
+  "https://www.bestfightodds.com/events/ufc-335-4394"
+ ],
+ "unpriced": [],
+ "blend_weights": {
+  "model": 0.18630179873601807,
+  "market": 1.0139273862714253
+ },
+ "dec_cal": [
+  0.41885,
+  0.660058,
+  -0.339422
+ ],
+ "prop_shrink": 0.5,
+ "bouts": [
+  {
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "a": "Charles Oliveira",
+   "b": "Diego Lopes",
+   "dataset": [
+    "Charles Oliveira",
+    "Diego Lopes"
+   ],
+   "rounds": 5,
+   "title": true,
+   "p_model_a": 0.3137,
+   "p_stats_a": 0.3137,
+   "read_a": 0.0,
+   "ml": {
+    "a": -154,
+    "b": 120
+   },
+   "markets": 33
+  },
+  {
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "a": "Alex Pereira",
+   "b": "Sergei Pavlovich",
+   "dataset": [
+    "Alex Pereira",
+    "Sergei Pavlovich"
+   ],
+   "rounds": 3,
+   "title": false,
+   "p_model_a": 0.3472,
+   "p_stats_a": 0.3472,
+   "read_a": 0.0,
+   "ml": {
+    "a": 162,
+    "b": -210
+   },
+   "markets": 23
+  },
+  {
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "a": "Brandon Moreno",
+   "b": "Charles Johnson",
+   "dataset": [
+    "Brandon Moreno",
+    "Charles Johnson"
+   ],
+   "rounds": 3,
+   "title": false,
+   "p_model_a": 0.6671,
+   "p_stats_a": 0.6671,
+   "read_a": 0.0,
+   "ml": {
+    "a": -250,
+    "b": 190
+   },
+   "markets": 23
+  },
+  {
+   "bout": "Jared Gordon vs King Green",
+   "a": "Jared Gordon",
+   "b": "King Green",
+   "dataset": [
+    "Jared Gordon",
+    "King Green"
+   ],
+   "rounds": 3,
+   "title": false,
+   "p_model_a": 0.4377,
+   "p_stats_a": 0.4377,
+   "read_a": 0.0,
+   "ml": {
+    "a": 200,
+    "b": -265
+   },
+   "markets": 23
+  },
+  {
+   "bout": "Chris Ewert vs Damian Pinas",
+   "a": "Chris Ewert",
+   "b": "Damian Pinas",
+   "dataset": [
+    "Christopher Ewert",
+    "Damian Pinas"
+   ],
+   "rounds": 3,
+   "title": false,
+   "p_model_a": 0.1734,
+   "p_stats_a": 0.1734,
+   "read_a": 0.0,
+   "ml": {
+    "a": 560,
+    "b": -1000
+   },
+   "markets": 23
+  },
+  {
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "a": "Ethyn Ewing",
+   "b": "Kyler Phillips",
+   "dataset": [
+    "Ethyn Ewing",
+    "Kyler Phillips"
+   ],
+   "rounds": 3,
+   "title": false,
+   "p_model_a": 0.6461,
+   "p_stats_a": 0.6461,
+   "read_a": 0.0,
+   "ml": {
+    "a": -290,
+    "b": 215
+   },
+   "markets": 23
+  },
+  {
+   "bout": "Chase Hooper vs Chris Padilla",
+   "a": "Chase Hooper",
+   "b": "Chris Padilla",
+   "dataset": [
+    "Chase Hooper",
+    "Chris Padilla"
+   ],
+   "rounds": 3,
+   "title": false,
+   "p_model_a": 0.3188,
+   "p_stats_a": 0.3188,
+   "read_a": 0.0,
+   "ml": {
+    "a": 152,
+    "b": -200
+   },
+   "markets": 2
+  },
+  {
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "a": "Chris Gutierrez",
+   "b": "Cody Haddon",
+   "dataset": [
+    "Chris Gutierrez",
+    "Cody Haddon"
+   ],
+   "rounds": 3,
+   "title": false,
+   "p_model_a": 0.4634,
+   "p_stats_a": 0.4634,
+   "read_a": 0.0,
+   "ml": {
+    "a": 240,
+    "b": -330
+   },
+   "markets": 2
+  },
+  {
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "a": "Junior Tafa",
+   "b": "Quentin Pasley",
+   "dataset": [
+    "Junior Tafa",
+    "Quentin Pasley"
+   ],
+   "rounds": 3,
+   "title": false,
+   "p_model_a": 0.375,
+   "p_stats_a": 0.375,
+   "read_a": 0.0,
+   "ml": {
+    "a": 280,
+    "b": -390
+   },
+   "markets": 2
+  },
+  {
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "a": "Jacqueline Cavalcanti",
+   "b": "Michelle Montague",
+   "dataset": [
+    "Jacqueline Cavalcanti",
+    "Michelle Montague"
+   ],
+   "rounds": 3,
+   "title": false,
+   "p_model_a": 0.4637,
+   "p_stats_a": 0.4637,
+   "read_a": 0.0,
+   "ml": {
+    "a": 124,
+    "b": -158
+   },
+   "markets": 2
+  },
+  {
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "a": "John Yannis",
+   "b": "Malcolm Wellmaker",
+   "dataset": [
+    "John Yannis",
+    "Malcolm Wellmaker"
+   ],
+   "rounds": 3,
+   "title": false,
+   "p_model_a": 0.5593,
+   "p_stats_a": 0.5593,
+   "read_a": 0.0,
+   "ml": {
+    "a": 138,
+    "b": -178
+   },
+   "markets": 2
+  },
+  {
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "a": "Angela Hill",
+   "b": "Shanelle Dyer",
+   "dataset": [
+    "Angela Hill",
+    "Shanelle Dyer"
+   ],
+   "rounds": 3,
+   "title": false,
+   "p_model_a": 0.275,
+   "p_stats_a": 0.275,
+   "read_a": 0.0,
+   "ml": {
+    "a": 200,
+    "b": -265
+   },
+   "markets": 2
+  },
+  {
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "a": "Nilson Rojas",
+   "b": "Roque Conceicao",
+   "dataset": [
+    "Nilson Rojas",
+    "Roque Conceicao Moreira Junior"
+   ],
+   "rounds": 3,
+   "title": false,
+   "p_model_a": 0.4143,
+   "p_stats_a": 0.4143,
+   "read_a": 0.0,
+   "ml": {
+    "a": 180,
+    "b": -235
+   },
+   "markets": 2
+  }
+ ],
+ "skipped": [],
+ "card": [
+  {
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "a": "Charles Oliveira",
+   "b": "Diego Lopes",
+   "rounds": 5,
+   "title": true
+  },
+  {
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "a": "Alex Pereira",
+   "b": "Sergei Pavlovich",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "a": "Brandon Moreno",
+   "b": "Charles Johnson",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Jared Gordon vs King Green",
+   "a": "Jared Gordon",
+   "b": "King Green",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Chris Ewert vs Damian Pinas",
+   "a": "Chris Ewert",
+   "b": "Damian Pinas",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "a": "Ethyn Ewing",
+   "b": "Kyler Phillips",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Chase Hooper vs Chris Padilla",
+   "a": "Chase Hooper",
+   "b": "Chris Padilla",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "a": "Chris Gutierrez",
+   "b": "Cody Haddon",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "a": "Junior Tafa",
+   "b": "Quentin Pasley",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "a": "Jacqueline Cavalcanti",
+   "b": "Michelle Montague",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "a": "John Yannis",
+   "b": "Malcolm Wellmaker",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "a": "Angela Hill",
+   "b": "Shanelle Dyer",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "a": "Nilson Rojas",
+   "b": "Roque Conceicao",
+   "rounds": 3,
+   "title": false
+  }
+ ],
+ "markets": [
+  {
+   "id": "45180:method:a:DEC",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Charles Oliveira by decision",
+   "odds": 430,
+   "decimal": 5.3,
+   "p_model": 0.4347,
+   "p_fanduel": 0.1632,
+   "p": 0.2792,
+   "edge": 0.116,
+   "ev": 0.4796,
+   "kelly": 0.1115
+  },
+  {
+   "id": "45181:distance:True",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 430,
+   "decimal": 5.3,
+   "p_model": 0.3771,
+   "p_fanduel": 0.1782,
+   "p": 0.266,
+   "edge": 0.0878,
+   "ev": 0.4097,
+   "kelly": 0.0953
+  },
+  {
+   "id": "45181:method:b:DEC",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Sergei Pavlovich by decision",
+   "odds": 700,
+   "decimal": 8.0,
+   "p_model": 0.2729,
+   "p_fanduel": 0.108,
+   "p": 0.1757,
+   "edge": 0.0677,
+   "ev": 0.4058,
+   "kelly": 0.058
+  },
+  {
+   "id": "46040:win_round:b:3",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Damian Pinas in round 3",
+   "odds": 1500,
+   "decimal": 16.0,
+   "p_model": 0.1142,
+   "p_fanduel": 0.0558,
+   "p": 0.0803,
+   "edge": 0.0245,
+   "ev": 0.2843,
+   "kelly": 0.019
+  },
+  {
+   "id": "45180:distance:True",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 230,
+   "decimal": 3.3,
+   "p_model": 0.5008,
+   "p_fanduel": 0.2861,
+   "p": 0.388,
+   "edge": 0.1019,
+   "ev": 0.2805,
+   "kelly": 0.1219
+  },
+  {
+   "id": "46040:starts_round:3:True",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": 440,
+   "decimal": 5.4,
+   "p_model": 0.3133,
+   "p_fanduel": 0.1747,
+   "p": 0.2371,
+   "edge": 0.0624,
+   "ev": 0.2801,
+   "kelly": 0.0637
+  },
+  {
+   "id": "46040:distance:True",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 750,
+   "decimal": 8.5,
+   "p_model": 0.1911,
+   "p_fanduel": 0.1111,
+   "p": 0.1467,
+   "edge": 0.0355,
+   "ev": 0.2466,
+   "kelly": 0.0329
+  },
+  {
+   "id": "45180:starts_round:5:True",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "starts_round",
+    5,
+    true
+   ],
+   "selection": "Fight starts round 5",
+   "odds": 172,
+   "decimal": 2.72,
+   "p_model": 0.5509,
+   "p_fanduel": 0.3484,
+   "p": 0.4475,
+   "edge": 0.0991,
+   "ev": 0.2172,
+   "kelly": 0.1263
+  },
+  {
+   "id": "46040:starts_round:2:True",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": 166,
+   "decimal": 2.66,
+   "p_model": 0.5622,
+   "p_fanduel": 0.3552,
+   "p": 0.4568,
+   "edge": 0.1017,
+   "ev": 0.2152,
+   "kelly": 0.1296
+  },
+  {
+   "id": "46040:method:a:DEC",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Chris Ewert by decision",
+   "odds": 2000,
+   "decimal": 21.0,
+   "p_model": 0.0766,
+   "p_fanduel": 0.0417,
+   "p": 0.0566,
+   "edge": 0.015,
+   "ev": 0.1894,
+   "kelly": 0.0095
+  },
+  {
+   "id": "45180:starts_round:4:True",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "starts_round",
+    4,
+    true
+   ],
+   "selection": "Fight starts round 4",
+   "odds": 120,
+   "decimal": 2.2,
+   "p_model": 0.6136,
+   "p_fanduel": 0.4285,
+   "p": 0.5218,
+   "edge": 0.0933,
+   "ev": 0.148,
+   "kelly": 0.1233
+  },
+  {
+   "id": "46040:ends_round:3",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 1100,
+   "decimal": 12.0,
+   "p_model": 0.1221,
+   "p_fanduel": 0.0744,
+   "p": 0.0956,
+   "edge": 0.0212,
+   "ev": 0.1476,
+   "kelly": 0.0134
+  },
+  {
+   "id": "46040:method:b:DEC",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Damian Pinas by decision",
+   "odds": 1200,
+   "decimal": 13.0,
+   "p_model": 0.1146,
+   "p_fanduel": 0.0673,
+   "p": 0.0881,
+   "edge": 0.0208,
+   "ev": 0.1455,
+   "kelly": 0.0121
+  },
+  {
+   "id": "46040:win_round:b:2",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Damian Pinas in round 2",
+   "odds": 470,
+   "decimal": 5.7,
+   "p_model": 0.2328,
+   "p_fanduel": 0.1566,
+   "p": 0.1919,
+   "edge": 0.0352,
+   "ev": 0.0936,
+   "kelly": 0.0199
+  },
+  {
+   "id": "45180:starts_round:3:True",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -132,
+   "decimal": 1.7576,
+   "p_model": 0.6939,
+   "p_fanduel": 0.5372,
+   "p": 0.6186,
+   "edge": 0.0815,
+   "ev": 0.0873,
+   "kelly": 0.1153
+  },
+  {
+   "id": "45180:method:b:KO/TKO",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Diego Lopes by KO/TKO",
+   "odds": 340,
+   "decimal": 4.4,
+   "p_model": 0.3046,
+   "p_fanduel": 0.1966,
+   "p": 0.2466,
+   "edge": 0.0501,
+   "ev": 0.0852,
+   "kelly": 0.0251
+  },
+  {
+   "id": "45181:starts_round:3:True",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": 154,
+   "decimal": 2.54,
+   "p_model": 0.4711,
+   "p_fanduel": 0.3713,
+   "p": 0.4204,
+   "edge": 0.0491,
+   "ev": 0.0678,
+   "kelly": 0.044
+  },
+  {
+   "id": "46110:win_round:a:1",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Jared Gordon in round 1",
+   "odds": 1000,
+   "decimal": 11.0,
+   "p_model": 0.112,
+   "p_fanduel": 0.0812,
+   "p": 0.0955,
+   "edge": 0.0143,
+   "ev": 0.0502,
+   "kelly": 0.005
+  },
+  {
+   "id": "45181:method:a:DEC",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Alex Pereira by decision",
+   "odds": 1100,
+   "decimal": 12.0,
+   "p_model": 0.1043,
+   "p_fanduel": 0.072,
+   "p": 0.0868,
+   "edge": 0.0148,
+   "ev": 0.0417,
+   "kelly": 0.0038
+  },
+  {
+   "id": "46038:starts_round:2:False",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 580,
+   "decimal": 6.8,
+   "p_model": 0.1676,
+   "p_fanduel": 0.1392,
+   "p": 0.1529,
+   "edge": 0.0136,
+   "ev": 0.0395,
+   "kelly": 0.0068
+  },
+  {
+   "id": "46040:ends_round:2",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 380,
+   "decimal": 4.8,
+   "p_model": 0.249,
+   "p_fanduel": 0.186,
+   "p": 0.2158,
+   "edge": 0.0298,
+   "ev": 0.036,
+   "kelly": 0.0095
+  },
+  {
+   "id": "46038:starts_round:3:False",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 320,
+   "decimal": 4.2,
+   "p_model": 0.2681,
+   "p_fanduel": 0.2247,
+   "p": 0.2458,
+   "edge": 0.021,
+   "ev": 0.0322,
+   "kelly": 0.0101
+  },
+  {
+   "id": "46110:starts_round:2:False",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 250,
+   "decimal": 3.5,
+   "p_model": 0.3192,
+   "p_fanduel": 0.2687,
+   "p": 0.2933,
+   "edge": 0.0246,
+   "ev": 0.0266,
+   "kelly": 0.0106
+  },
+  {
+   "id": "45180:starts_round:2:True",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -320,
+   "decimal": 1.3125,
+   "p_model": 0.8297,
+   "p_fanduel": 0.7154,
+   "p": 0.7778,
+   "edge": 0.0623,
+   "ev": 0.0209,
+   "kelly": 0.0667
+  },
+  {
+   "id": "45180:ml:b",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Diego Lopes to win",
+   "odds": 120,
+   "decimal": 2.2,
+   "p_model": 0.4635,
+   "p_fanduel": 0.4285,
+   "p": 0.4635,
+   "edge": 0.035,
+   "ev": 0.0197,
+   "kelly": 0.0164
+  },
+  {
+   "id": "46110:method:a:KO/TKO",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Jared Gordon by KO/TKO",
+   "odds": 500,
+   "decimal": 6.0,
+   "p_model": 0.1956,
+   "p_fanduel": 0.1456,
+   "p": 0.1692,
+   "edge": 0.0235,
+   "ev": 0.015,
+   "kelly": 0.003
+  },
+  {
+   "id": "46038:distance:False",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": 240,
+   "decimal": 3.4,
+   "p_model": 0.3186,
+   "p_fanduel": 0.2771,
+   "p": 0.2974,
+   "edge": 0.0204,
+   "ev": 0.0112,
+   "kelly": 0.0047
+  },
+  {
+   "id": "46110:starts_round:3:False",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 108,
+   "decimal": 2.08,
+   "p_model": 0.5089,
+   "p_fanduel": 0.4548,
+   "p": 0.4818,
+   "edge": 0.027,
+   "ev": 0.0022,
+   "kelly": 0.002
+  },
+  {
+   "id": "46069:ml:b",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Shanelle Dyer to win",
+   "odds": -265,
+   "decimal": 1.3774,
+   "p_model": 0.7251,
+   "p_fanduel": 0.6853,
+   "p": 0.7251,
+   "edge": 0.0397,
+   "ev": -0.0013,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:starts_round:2:True",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -174,
+   "decimal": 1.5747,
+   "p_model": 0.6628,
+   "p_fanduel": 0.5998,
+   "p": 0.6319,
+   "edge": 0.0321,
+   "ev": -0.005,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:method:b:SUB",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Kyler Phillips by submission",
+   "odds": 2000,
+   "decimal": 21.0,
+   "p_model": 0.0537,
+   "p_fanduel": 0.0417,
+   "p": 0.0474,
+   "edge": 0.0057,
+   "ev": -0.0055,
+   "kelly": 0.0
+  },
+  {
+   "id": "46070:ml:b",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Chris Padilla to win",
+   "odds": -200,
+   "decimal": 1.5,
+   "p_model": 0.6609,
+   "p_fanduel": 0.6269,
+   "p": 0.6609,
+   "edge": 0.0341,
+   "ev": -0.0086,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:win_round:a:1",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Brandon Moreno in round 1",
+   "odds": 900,
+   "decimal": 10.0,
+   "p_model": 0.1092,
+   "p_fanduel": 0.0893,
+   "p": 0.0988,
+   "edge": 0.0095,
+   "ev": -0.0121,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:ends_round:1",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 550,
+   "decimal": 6.5,
+   "p_model": 0.1676,
+   "p_fanduel": 0.1374,
+   "p": 0.1519,
+   "edge": 0.0145,
+   "ev": -0.013,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:ml:b",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Sergei Pavlovich to win",
+   "odds": -210,
+   "decimal": 1.4762,
+   "p_model": 0.668,
+   "p_fanduel": 0.6396,
+   "p": 0.668,
+   "edge": 0.0284,
+   "ev": -0.0138,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:ml:a",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Brandon Moreno to win",
+   "odds": -250,
+   "decimal": 1.4,
+   "p_model": 0.7043,
+   "p_fanduel": 0.6744,
+   "p": 0.7043,
+   "edge": 0.0299,
+   "ev": -0.014,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:method:b:DEC",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "King Green by decision",
+   "odds": 250,
+   "decimal": 3.5,
+   "p_model": 0.3153,
+   "p_fanduel": 0.2497,
+   "p": 0.2813,
+   "edge": 0.0317,
+   "ev": -0.0153,
+   "kelly": 0.0
+  },
+  {
+   "id": "46040:ml:b",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Damian Pinas to win",
+   "odds": -1000,
+   "decimal": 1.1,
+   "p_model": 0.8916,
+   "p_fanduel": 0.8571,
+   "p": 0.8916,
+   "edge": 0.0345,
+   "ev": -0.0192,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:method:b:SUB",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "King Green by submission",
+   "odds": 600,
+   "decimal": 7.0,
+   "p_model": 0.1565,
+   "p_fanduel": 0.1248,
+   "p": 0.1399,
+   "edge": 0.0151,
+   "ev": -0.0207,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:ml:a",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Ethyn Ewing to win",
+   "odds": -290,
+   "decimal": 1.3448,
+   "p_model": 0.7261,
+   "p_fanduel": 0.7008,
+   "p": 0.7261,
+   "edge": 0.0253,
+   "ev": -0.0235,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:method:a:DEC",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Ethyn Ewing by decision",
+   "odds": 130,
+   "decimal": 2.3,
+   "p_model": 0.4656,
+   "p_fanduel": 0.3807,
+   "p": 0.4226,
+   "edge": 0.0419,
+   "ev": -0.0281,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:ends_round:1",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 230,
+   "decimal": 3.3,
+   "p_model": 0.3192,
+   "p_fanduel": 0.2706,
+   "p": 0.2943,
+   "edge": 0.0237,
+   "ev": -0.0288,
+   "kelly": 0.0
+  },
+  {
+   "id": "46056:ml:b",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Quentin Pasley to win",
+   "odds": -390,
+   "decimal": 1.2564,
+   "p_model": 0.7716,
+   "p_fanduel": 0.7515,
+   "p": 0.7716,
+   "edge": 0.0201,
+   "ev": -0.0306,
+   "kelly": 0.0
+  },
+  {
+   "id": "46068:ml:b",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Roque Conceicao to win",
+   "odds": -235,
+   "decimal": 1.4255,
+   "p_model": 0.679,
+   "p_fanduel": 0.6626,
+   "p": 0.679,
+   "edge": 0.0163,
+   "ev": -0.0321,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:distance:True",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": -178,
+   "decimal": 1.5618,
+   "p_model": 0.6337,
+   "p_fanduel": 0.6038,
+   "p": 0.6189,
+   "edge": 0.0151,
+   "ev": -0.0335,
+   "kelly": 0.0
+  },
+  {
+   "id": "46109:ml:a",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "John Yannis to win",
+   "odds": 138,
+   "decimal": 2.38,
+   "p_model": 0.4055,
+   "p_fanduel": 0.3962,
+   "p": 0.4055,
+   "edge": 0.0093,
+   "ev": -0.035,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:ml:b",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "King Green to win",
+   "odds": -265,
+   "decimal": 1.3774,
+   "p_model": 0.6976,
+   "p_fanduel": 0.6853,
+   "p": 0.6976,
+   "edge": 0.0123,
+   "ev": -0.0391,
+   "kelly": 0.0
+  },
+  {
+   "id": "46055:ml:b",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Michelle Montague to win",
+   "odds": -158,
+   "decimal": 1.6329,
+   "p_model": 0.586,
+   "p_fanduel": 0.5784,
+   "p": 0.586,
+   "edge": 0.0077,
+   "ev": -0.043,
+   "kelly": 0.0
+  },
+  {
+   "id": "46071:ml:b",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Cody Haddon to win",
+   "odds": -330,
+   "decimal": 1.303,
+   "p_model": 0.731,
+   "p_fanduel": 0.7229,
+   "p": 0.731,
+   "edge": 0.0081,
+   "ev": -0.0475,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:distance:False",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -170,
+   "decimal": 1.5882,
+   "p_model": 0.6039,
+   "p_fanduel": 0.5936,
+   "p": 0.5988,
+   "edge": 0.0051,
+   "ev": -0.049,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:ends_round:2",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 900,
+   "decimal": 10.0,
+   "p_model": 0.1005,
+   "p_fanduel": 0.0893,
+   "p": 0.0948,
+   "edge": 0.0055,
+   "ev": -0.0524,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:starts_round:2:False",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 390,
+   "decimal": 4.9,
+   "p_model": 0.1941,
+   "p_fanduel": 0.1923,
+   "p": 0.1932,
+   "edge": 0.0009,
+   "ev": -0.0534,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:starts_round:3:True",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -270,
+   "decimal": 1.3704,
+   "p_model": 0.6911,
+   "p_fanduel": 0.6864,
+   "p": 0.6888,
+   "edge": 0.0023,
+   "ev": -0.0561,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:win_round:a:2",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Brandon Moreno in round 2",
+   "odds": 1400,
+   "decimal": 15.0,
+   "p_model": 0.0664,
+   "p_fanduel": 0.0595,
+   "p": 0.0629,
+   "edge": 0.0034,
+   "ev": -0.0565,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:win_round:b:1",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Charles Johnson in round 1",
+   "odds": 1600,
+   "decimal": 17.0,
+   "p_model": 0.0584,
+   "p_fanduel": 0.0525,
+   "p": 0.0554,
+   "edge": 0.0029,
+   "ev": -0.0585,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:starts_round:2:True",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -600,
+   "decimal": 1.1667,
+   "p_model": 0.8059,
+   "p_fanduel": 0.8077,
+   "p": 0.8068,
+   "edge": -0.0009,
+   "ev": -0.0587,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:starts_round:3:False",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 200,
+   "decimal": 3.0,
+   "p_model": 0.3089,
+   "p_fanduel": 0.3136,
+   "p": 0.3112,
+   "edge": -0.0023,
+   "ev": -0.0663,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:win_round:b:2",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Diego Lopes in round 2",
+   "odds": 950,
+   "decimal": 10.5,
+   "p_model": 0.0926,
+   "p_fanduel": 0.085,
+   "p": 0.0888,
+   "edge": 0.0037,
+   "ev": -0.0681,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:starts_round:2:True",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -1000,
+   "decimal": 1.1,
+   "p_model": 0.8324,
+   "p_fanduel": 0.8608,
+   "p": 0.8471,
+   "edge": -0.0136,
+   "ev": -0.0682,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:distance:True",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 132,
+   "decimal": 2.32,
+   "p_model": 0.3961,
+   "p_fanduel": 0.4064,
+   "p": 0.4012,
+   "edge": -0.0051,
+   "ev": -0.0691,
+   "kelly": 0.0
+  },
+  {
+   "id": "46109:ml:b",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Malcolm Wellmaker to win",
+   "odds": -178,
+   "decimal": 1.5618,
+   "p_model": 0.5945,
+   "p_fanduel": 0.6038,
+   "p": 0.5945,
+   "edge": -0.0093,
+   "ev": -0.0715,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:method:b:KO/TKO",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Charles Johnson by KO/TKO",
+   "odds": 1000,
+   "decimal": 11.0,
+   "p_model": 0.0899,
+   "p_fanduel": 0.079,
+   "p": 0.0843,
+   "edge": 0.0053,
+   "ev": -0.0726,
+   "kelly": 0.0
+  },
+  {
+   "id": "46055:ml:a",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Jacqueline Cavalcanti to win",
+   "odds": 124,
+   "decimal": 2.24,
+   "p_model": 0.414,
+   "p_fanduel": 0.4216,
+   "p": 0.414,
+   "edge": -0.0077,
+   "ev": -0.0727,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:method:a:KO/TKO",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Brandon Moreno by KO/TKO",
+   "odds": 700,
+   "decimal": 8.0,
+   "p_model": 0.1232,
+   "p_fanduel": 0.1086,
+   "p": 0.1157,
+   "edge": 0.0071,
+   "ev": -0.0744,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:win_round:b:1",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "King Green in round 1",
+   "odds": 360,
+   "decimal": 4.6,
+   "p_model": 0.2072,
+   "p_fanduel": 0.1941,
+   "p": 0.2006,
+   "edge": 0.0065,
+   "ev": -0.0773,
+   "kelly": 0.0
+  },
+  {
+   "id": "46040:method:b:KO/TKO",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Damian Pinas by KO/TKO",
+   "odds": -320,
+   "decimal": 1.3125,
+   "p_model": 0.7351,
+   "p_fanduel": 0.6667,
+   "p": 0.702,
+   "edge": 0.0353,
+   "ev": -0.0786,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:win_round:b:5",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "b",
+    5
+   ],
+   "selection": "Diego Lopes in round 5",
+   "odds": 2700,
+   "decimal": 28.0,
+   "p_model": 0.0338,
+   "p_fanduel": 0.0319,
+   "p": 0.0328,
+   "edge": 0.0009,
+   "ev": -0.0812,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:starts_round:3:True",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -460,
+   "decimal": 1.2174,
+   "p_model": 0.7319,
+   "p_fanduel": 0.7753,
+   "p": 0.7542,
+   "edge": -0.021,
+   "ev": -0.0818,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:distance:True",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": -330,
+   "decimal": 1.303,
+   "p_model": 0.6814,
+   "p_fanduel": 0.7229,
+   "p": 0.7026,
+   "edge": -0.0204,
+   "ev": -0.0845,
+   "kelly": 0.0
+  },
+  {
+   "id": "46071:ml:a",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Chris Gutierrez to win",
+   "odds": 240,
+   "decimal": 3.4,
+   "p_model": 0.269,
+   "p_fanduel": 0.2771,
+   "p": 0.269,
+   "edge": -0.0081,
+   "ev": -0.0854,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:win_round:b:1",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Kyler Phillips in round 1",
+   "odds": 1600,
+   "decimal": 17.0,
+   "p_model": 0.0549,
+   "p_fanduel": 0.0525,
+   "p": 0.0537,
+   "edge": 0.0012,
+   "ev": -0.087,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:ends_round:1",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 380,
+   "decimal": 4.8,
+   "p_model": 0.1941,
+   "p_fanduel": 0.186,
+   "p": 0.19,
+   "edge": 0.004,
+   "ev": -0.088,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:starts_round:2:True",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -350,
+   "decimal": 1.2857,
+   "p_model": 0.6808,
+   "p_fanduel": 0.7313,
+   "p": 0.7067,
+   "edge": -0.0246,
+   "ev": -0.0914,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:ml:a",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Jared Gordon to win",
+   "odds": 200,
+   "decimal": 3.0,
+   "p_model": 0.3024,
+   "p_fanduel": 0.3147,
+   "p": 0.3024,
+   "edge": -0.0123,
+   "ev": -0.0928,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:distance:False",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": 138,
+   "decimal": 2.38,
+   "p_model": 0.3663,
+   "p_fanduel": 0.3962,
+   "p": 0.3811,
+   "edge": -0.0151,
+   "ev": -0.0929,
+   "kelly": 0.0
+  },
+  {
+   "id": "46040:distance:False",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -1600,
+   "decimal": 1.0625,
+   "p_model": 0.8089,
+   "p_fanduel": 0.8889,
+   "p": 0.8533,
+   "edge": -0.0355,
+   "ev": -0.0933,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:starts_round:3:True",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -136,
+   "decimal": 1.7353,
+   "p_model": 0.4911,
+   "p_fanduel": 0.5452,
+   "p": 0.5182,
+   "edge": -0.027,
+   "ev": -0.1008,
+   "kelly": 0.0
+  },
+  {
+   "id": "46068:ml:a",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Nilson Rojas to win",
+   "odds": 180,
+   "decimal": 2.8,
+   "p_model": 0.321,
+   "p_fanduel": 0.3374,
+   "p": 0.321,
+   "edge": -0.0163,
+   "ev": -0.1011,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:method:a:SUB",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Ethyn Ewing by submission",
+   "odds": 2200,
+   "decimal": 23.0,
+   "p_model": 0.0401,
+   "p_fanduel": 0.0381,
+   "p": 0.039,
+   "edge": 0.001,
+   "ev": -0.1019,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:method:a:DEC",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Brandon Moreno by decision",
+   "odds": -115,
+   "decimal": 1.8696,
+   "p_model": 0.4932,
+   "p_fanduel": 0.4648,
+   "p": 0.479,
+   "edge": 0.0142,
+   "ev": -0.1045,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:win_round:a:2",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Jared Gordon in round 2",
+   "odds": 1300,
+   "decimal": 14.0,
+   "p_model": 0.064,
+   "p_fanduel": 0.0638,
+   "p": 0.0639,
+   "edge": 0.0001,
+   "ev": -0.1057,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:win_round:b:4",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "b",
+    4
+   ],
+   "selection": "Diego Lopes in round 4",
+   "odds": 2200,
+   "decimal": 23.0,
+   "p_model": 0.0384,
+   "p_fanduel": 0.0388,
+   "p": 0.0386,
+   "edge": -0.0002,
+   "ev": -0.1116,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:ml:a",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Charles Oliveira to win",
+   "odds": -154,
+   "decimal": 1.6494,
+   "p_model": 0.5365,
+   "p_fanduel": 0.5715,
+   "p": 0.5365,
+   "edge": -0.035,
+   "ev": -0.1151,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:ends_round:2",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 360,
+   "decimal": 4.6,
+   "p_model": 0.1897,
+   "p_fanduel": 0.1941,
+   "p": 0.1919,
+   "edge": -0.0022,
+   "ev": -0.1173,
+   "kelly": 0.0
+  },
+  {
+   "id": "46040:starts_round:3:False",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -700,
+   "decimal": 1.1429,
+   "p_model": 0.6867,
+   "p_fanduel": 0.8253,
+   "p": 0.7629,
+   "edge": -0.0624,
+   "ev": -0.1281,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:ml:a",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Alex Pereira to win",
+   "odds": 162,
+   "decimal": 2.62,
+   "p_model": 0.332,
+   "p_fanduel": 0.3604,
+   "p": 0.332,
+   "edge": -0.0284,
+   "ev": -0.1303,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:starts_round:3:False",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -200,
+   "decimal": 1.5,
+   "p_model": 0.5289,
+   "p_fanduel": 0.6287,
+   "p": 0.5796,
+   "edge": -0.0491,
+   "ev": -0.1306,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:starts_round:2:False",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 136,
+   "decimal": 2.36,
+   "p_model": 0.3372,
+   "p_fanduel": 0.4002,
+   "p": 0.3681,
+   "edge": -0.0321,
+   "ev": -0.1312,
+   "kelly": 0.0
+  },
+  {
+   "id": "46056:ml:a",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Junior Tafa to win",
+   "odds": 280,
+   "decimal": 3.8,
+   "p_model": 0.2284,
+   "p_fanduel": 0.2485,
+   "p": 0.2284,
+   "edge": -0.0201,
+   "ev": -0.132,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:method:a:SUB",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Brandon Moreno by submission",
+   "odds": 900,
+   "decimal": 10.0,
+   "p_model": 0.0861,
+   "p_fanduel": 0.0869,
+   "p": 0.0865,
+   "edge": -0.0004,
+   "ev": -0.1352,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:win_round:b:1",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Diego Lopes in round 1",
+   "odds": 600,
+   "decimal": 7.0,
+   "p_model": 0.1193,
+   "p_fanduel": 0.1276,
+   "p": 0.1233,
+   "edge": -0.0042,
+   "ev": -0.1366,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:win_round:a:1",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Ethyn Ewing in round 1",
+   "odds": 500,
+   "decimal": 6.0,
+   "p_model": 0.1391,
+   "p_fanduel": 0.1488,
+   "p": 0.1439,
+   "edge": -0.0049,
+   "ev": -0.1366,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:ml:b",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Kyler Phillips to win",
+   "odds": 215,
+   "decimal": 3.15,
+   "p_model": 0.2739,
+   "p_fanduel": 0.2992,
+   "p": 0.2739,
+   "edge": -0.0253,
+   "ev": -0.1373,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:ml:b",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Charles Johnson to win",
+   "odds": 190,
+   "decimal": 2.9,
+   "p_model": 0.2957,
+   "p_fanduel": 0.3256,
+   "p": 0.2957,
+   "edge": -0.0299,
+   "ev": -0.1425,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:win_round:b:2",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "King Green in round 2",
+   "odds": 550,
+   "decimal": 6.5,
+   "p_model": 0.1257,
+   "p_fanduel": 0.1374,
+   "p": 0.1314,
+   "edge": -0.0059,
+   "ev": -0.1456,
+   "kelly": 0.0
+  },
+  {
+   "id": "46070:ml:a",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Chase Hooper to win",
+   "odds": 152,
+   "decimal": 2.52,
+   "p_model": 0.3391,
+   "p_fanduel": 0.3731,
+   "p": 0.3391,
+   "edge": -0.0341,
+   "ev": -0.1456,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:ends_round:2",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 600,
+   "decimal": 7.0,
+   "p_model": 0.1149,
+   "p_fanduel": 0.1276,
+   "p": 0.1211,
+   "edge": -0.0065,
+   "ev": -0.1526,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:ends_round:3",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 750,
+   "decimal": 8.5,
+   "p_model": 0.094,
+   "p_fanduel": 0.105,
+   "p": 0.0994,
+   "edge": -0.0057,
+   "ev": -0.1553,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:distance:False",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -670,
+   "decimal": 1.1493,
+   "p_model": 0.6229,
+   "p_fanduel": 0.8218,
+   "p": 0.734,
+   "edge": -0.0878,
+   "ev": -0.1564,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:win_round:b:3",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Sergei Pavlovich in round 3",
+   "odds": 1200,
+   "decimal": 13.0,
+   "p_model": 0.061,
+   "p_fanduel": 0.0687,
+   "p": 0.0648,
+   "edge": -0.0039,
+   "ev": -0.1582,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:win_round:b:3",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Diego Lopes in round 3",
+   "odds": 1500,
+   "decimal": 16.0,
+   "p_model": 0.0496,
+   "p_fanduel": 0.0558,
+   "p": 0.0526,
+   "edge": -0.0032,
+   "ev": -0.1583,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:win_round:b:2",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Charles Johnson in round 2",
+   "odds": 2200,
+   "decimal": 23.0,
+   "p_model": 0.0341,
+   "p_fanduel": 0.0388,
+   "p": 0.0364,
+   "edge": -0.0024,
+   "ev": -0.1634,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:win_round:b:2",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Kyler Phillips in round 2",
+   "odds": 2200,
+   "decimal": 23.0,
+   "p_model": 0.034,
+   "p_fanduel": 0.0388,
+   "p": 0.0363,
+   "edge": -0.0025,
+   "ev": -0.1644,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:win_round:b:1",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Sergei Pavlovich in round 1",
+   "odds": 250,
+   "decimal": 3.5,
+   "p_model": 0.2191,
+   "p_fanduel": 0.2551,
+   "p": 0.2366,
+   "edge": -0.0185,
+   "ev": -0.1719,
+   "kelly": 0.0
+  },
+  {
+   "id": "46069:ml:a",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Angela Hill to win",
+   "odds": 200,
+   "decimal": 3.0,
+   "p_model": 0.2749,
+   "p_fanduel": 0.3147,
+   "p": 0.2749,
+   "edge": -0.0397,
+   "ev": -0.1753,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:ends_round:1",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 125,
+   "decimal": 2.25,
+   "p_model": 0.3372,
+   "p_fanduel": 0.3968,
+   "p": 0.3665,
+   "edge": -0.0303,
+   "ev": -0.1754,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:method:b:DEC",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Kyler Phillips by decision",
+   "odds": 350,
+   "decimal": 4.5,
+   "p_model": 0.1681,
+   "p_fanduel": 0.1946,
+   "p": 0.181,
+   "edge": -0.0136,
+   "ev": -0.1856,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:win_round:a:2",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Alex Pereira in round 2",
+   "odds": 1000,
+   "decimal": 11.0,
+   "p_model": 0.0672,
+   "p_fanduel": 0.0812,
+   "p": 0.0739,
+   "edge": -0.0073,
+   "ev": -0.1875,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:distance:False",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -310,
+   "decimal": 1.3226,
+   "p_model": 0.4992,
+   "p_fanduel": 0.7139,
+   "p": 0.612,
+   "edge": -0.1019,
+   "ev": -0.1906,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:method:b:DEC",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Charles Johnson by decision",
+   "odds": 300,
+   "decimal": 4.0,
+   "p_model": 0.1882,
+   "p_fanduel": 0.2172,
+   "p": 0.2023,
+   "edge": -0.0149,
+   "ev": -0.1907,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:win_round:a:2",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Ethyn Ewing in round 2",
+   "odds": 800,
+   "decimal": 9.0,
+   "p_model": 0.0809,
+   "p_fanduel": 0.0992,
+   "p": 0.0896,
+   "edge": -0.0096,
+   "ev": -0.1935,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:starts_round:5:False",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "starts_round",
+    5,
+    false
+   ],
+   "selection": "Fight does not start round 5",
+   "odds": -220,
+   "decimal": 1.4545,
+   "p_model": 0.4491,
+   "p_fanduel": 0.6516,
+   "p": 0.5525,
+   "edge": -0.0991,
+   "ev": -0.1963,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:method:a:KO/TKO",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Ethyn Ewing by KO/TKO",
+   "odds": 230,
+   "decimal": 3.3,
+   "p_model": 0.22,
+   "p_fanduel": 0.2653,
+   "p": 0.2419,
+   "edge": -0.0234,
+   "ev": -0.2016,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:ends_round:2",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 270,
+   "decimal": 3.7,
+   "p_model": 0.1917,
+   "p_fanduel": 0.2413,
+   "p": 0.2154,
+   "edge": -0.0259,
+   "ev": -0.2028,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:win_round:a:1",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Alex Pereira in round 1",
+   "odds": 500,
+   "decimal": 6.0,
+   "p_model": 0.1181,
+   "p_fanduel": 0.1488,
+   "p": 0.1327,
+   "edge": -0.0161,
+   "ev": -0.2036,
+   "kelly": 0.0
+  },
+  {
+   "id": "46040:starts_round:2:False",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": -215,
+   "decimal": 1.4651,
+   "p_model": 0.4378,
+   "p_fanduel": 0.6448,
+   "p": 0.5432,
+   "edge": -0.1017,
+   "ev": -0.2042,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:method:b:KO/TKO",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Sergei Pavlovich by KO/TKO",
+   "odds": -120,
+   "decimal": 1.8333,
+   "p_model": 0.3933,
+   "p_fanduel": 0.4714,
+   "p": 0.4319,
+   "edge": -0.0395,
+   "ev": -0.2081,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:ends_round:5",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "ends_round",
+    5
+   ],
+   "selection": "Fight ends in round 5",
+   "odds": 1300,
+   "decimal": 14.0,
+   "p_model": 0.0501,
+   "p_fanduel": 0.0638,
+   "p": 0.0566,
+   "edge": -0.0072,
+   "ev": -0.2082,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:starts_round:4:False",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "starts_round",
+    4,
+    false
+   ],
+   "selection": "Fight does not start round 4",
+   "odds": -154,
+   "decimal": 1.6494,
+   "p_model": 0.3864,
+   "p_fanduel": 0.5715,
+   "p": 0.4782,
+   "edge": -0.0933,
+   "ev": -0.2113,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:method:b:KO/TKO",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "King Green by KO/TKO",
+   "odds": 195,
+   "decimal": 2.95,
+   "p_model": 0.24,
+   "p_fanduel": 0.2962,
+   "p": 0.2672,
+   "edge": -0.0291,
+   "ev": -0.2119,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:win_round:a:3",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Alex Pereira in round 3",
+   "odds": 2000,
+   "decimal": 21.0,
+   "p_model": 0.0329,
+   "p_fanduel": 0.0425,
+   "p": 0.0374,
+   "edge": -0.0051,
+   "ev": -0.2138,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:win_round:b:2",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Sergei Pavlovich in round 2",
+   "odds": 450,
+   "decimal": 5.5,
+   "p_model": 0.1245,
+   "p_fanduel": 0.1623,
+   "p": 0.1424,
+   "edge": -0.02,
+   "ev": -0.217,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:method:a:KO/TKO",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Alex Pereira by KO/TKO",
+   "odds": 230,
+   "decimal": 3.3,
+   "p_model": 0.2115,
+   "p_fanduel": 0.2619,
+   "p": 0.2358,
+   "edge": -0.0261,
+   "ev": -0.2219,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:starts_round:3:False",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 104,
+   "decimal": 2.04,
+   "p_model": 0.3061,
+   "p_fanduel": 0.4628,
+   "p": 0.3814,
+   "edge": -0.0815,
+   "ev": -0.222,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:win_round:a:3",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Brandon Moreno in round 3",
+   "odds": 1900,
+   "decimal": 20.0,
+   "p_model": 0.0336,
+   "p_fanduel": 0.0446,
+   "p": 0.0387,
+   "edge": -0.0059,
+   "ev": -0.2251,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:ends_round:4",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "ends_round",
+    4
+   ],
+   "selection": "Fight ends in round 4",
+   "odds": 950,
+   "decimal": 10.5,
+   "p_model": 0.0627,
+   "p_fanduel": 0.085,
+   "p": 0.0731,
+   "edge": -0.0119,
+   "ev": -0.2324,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:ends_round:3",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 1200,
+   "decimal": 13.0,
+   "p_model": 0.0505,
+   "p_fanduel": 0.0687,
+   "p": 0.0589,
+   "edge": -0.0097,
+   "ev": -0.2337,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:ends_round:2",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 380,
+   "decimal": 4.8,
+   "p_model": 0.1358,
+   "p_fanduel": 0.186,
+   "p": 0.1593,
+   "edge": -0.0267,
+   "ev": -0.2353,
+   "kelly": 0.0
+  },
+  {
+   "id": "46040:ends_round:1",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": -230,
+   "decimal": 1.4348,
+   "p_model": 0.4378,
+   "p_fanduel": 0.6223,
+   "p": 0.5311,
+   "edge": -0.0912,
+   "ev": -0.238,
+   "kelly": 0.0
+  },
+  {
+   "id": "46040:win_round:b:1",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Damian Pinas in round 1",
+   "odds": -190,
+   "decimal": 1.5263,
+   "p_model": 0.4096,
+   "p_fanduel": 0.585,
+   "p": 0.4972,
+   "edge": -0.0878,
+   "ev": -0.2411,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:ends_round:3",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 550,
+   "decimal": 6.5,
+   "p_model": 0.0949,
+   "p_fanduel": 0.1374,
+   "p": 0.1144,
+   "edge": -0.0229,
+   "ev": -0.2561,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:ends_round:3",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 650,
+   "decimal": 7.5,
+   "p_model": 0.0803,
+   "p_fanduel": 0.119,
+   "p": 0.098,
+   "edge": -0.0211,
+   "ev": -0.2651,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:starts_round:2:False",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 230,
+   "decimal": 3.3,
+   "p_model": 0.1703,
+   "p_fanduel": 0.2846,
+   "p": 0.2222,
+   "edge": -0.0623,
+   "ev": -0.2667,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:win_round:a:3",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Jared Gordon in round 3",
+   "odds": 1800,
+   "decimal": 19.0,
+   "p_model": 0.0314,
+   "p_fanduel": 0.047,
+   "p": 0.0385,
+   "edge": -0.0085,
+   "ev": -0.269,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:win_round:b:3",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "King Green in round 3",
+   "odds": 800,
+   "decimal": 9.0,
+   "p_model": 0.0635,
+   "p_fanduel": 0.0992,
+   "p": 0.0795,
+   "edge": -0.0197,
+   "ev": -0.2842,
+   "kelly": 0.0
+  },
+  {
+   "id": "46040:ml:a",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Chris Ewert to win",
+   "odds": 560,
+   "decimal": 6.6,
+   "p_model": 0.1084,
+   "p_fanduel": 0.1429,
+   "p": 0.1084,
+   "edge": -0.0345,
+   "ev": -0.2848,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:method:b:KO/TKO",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Kyler Phillips by KO/TKO",
+   "odds": 1000,
+   "decimal": 11.0,
+   "p_model": 0.0525,
+   "p_fanduel": 0.0796,
+   "p": 0.0647,
+   "edge": -0.0149,
+   "ev": -0.2879,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:ends_round:1",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 220,
+   "decimal": 3.2,
+   "p_model": 0.1703,
+   "p_fanduel": 0.279,
+   "p": 0.2199,
+   "edge": -0.0592,
+   "ev": -0.2965,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:ends_round:3",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 850,
+   "decimal": 9.5,
+   "p_model": 0.0574,
+   "p_fanduel": 0.094,
+   "p": 0.0736,
+   "edge": -0.0204,
+   "ev": -0.3007,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:win_round:b:3",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Kyler Phillips in round 3",
+   "odds": 3000,
+   "decimal": 31.0,
+   "p_model": 0.0173,
+   "p_fanduel": 0.0288,
+   "p": 0.0223,
+   "edge": -0.0065,
+   "ev": -0.3073,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:win_round:b:3",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Charles Johnson in round 3",
+   "odds": 3000,
+   "decimal": 31.0,
+   "p_model": 0.0169,
+   "p_fanduel": 0.0288,
+   "p": 0.0221,
+   "edge": -0.0067,
+   "ev": -0.3152,
+   "kelly": 0.0
+  },
+  {
+   "id": "46040:method:a:KO/TKO",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Chris Ewert by KO/TKO",
+   "odds": 950,
+   "decimal": 10.5,
+   "p_model": 0.0476,
+   "p_fanduel": 0.0833,
+   "p": 0.0631,
+   "edge": -0.0202,
+   "ev": -0.337,
+   "kelly": 0.0
+  },
+  {
+   "id": "46039:win_round:a:3",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Ethyn Ewing in round 3",
+   "odds": 1100,
+   "decimal": 12.0,
+   "p_model": 0.0401,
+   "p_fanduel": 0.0744,
+   "p": 0.0548,
+   "edge": -0.0197,
+   "ev": -0.343,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:method:a:DEC",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Jared Gordon by decision",
+   "odds": 500,
+   "decimal": 6.0,
+   "p_model": 0.0808,
+   "p_fanduel": 0.1456,
+   "p": 0.1091,
+   "edge": -0.0366,
+   "ev": -0.3456,
+   "kelly": 0.0
+  },
+  {
+   "id": "46040:win_round:a:1",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Chris Ewert in round 1",
+   "odds": 1500,
+   "decimal": 16.0,
+   "p_model": 0.0281,
+   "p_fanduel": 0.0558,
+   "p": 0.0397,
+   "edge": -0.0161,
+   "ev": -0.3645,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:method:b:DEC",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Diego Lopes by decision",
+   "odds": 600,
+   "decimal": 7.0,
+   "p_model": 0.066,
+   "p_fanduel": 0.1236,
+   "p": 0.0908,
+   "edge": -0.0328,
+   "ev": -0.3646,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:method:a:SUB",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Charles Oliveira by submission",
+   "odds": 340,
+   "decimal": 4.4,
+   "p_model": 0.0985,
+   "p_fanduel": 0.1966,
+   "p": 0.1405,
+   "edge": -0.056,
+   "ev": -0.3816,
+   "kelly": 0.0
+  },
+  {
+   "id": "46040:win_round:a:2",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Chris Ewert in round 2",
+   "odds": 2500,
+   "decimal": 26.0,
+   "p_model": 0.0162,
+   "p_fanduel": 0.0343,
+   "p": 0.0236,
+   "edge": -0.0107,
+   "ev": -0.3864,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:win_round:a:4",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "a",
+    4
+   ],
+   "selection": "Charles Oliveira in round 4",
+   "odds": 1600,
+   "decimal": 17.0,
+   "p_model": 0.0243,
+   "p_fanduel": 0.0525,
+   "p": 0.0358,
+   "edge": -0.0167,
+   "ev": -0.3909,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:win_round:a:3",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Charles Oliveira in round 3",
+   "odds": 1200,
+   "decimal": 13.0,
+   "p_model": 0.0307,
+   "p_fanduel": 0.0687,
+   "p": 0.0461,
+   "edge": -0.0226,
+   "ev": -0.4004,
+   "kelly": 0.0
+  },
+  {
+   "id": "46038:method:b:SUB",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Charles Johnson by submission",
+   "odds": 1900,
+   "decimal": 20.0,
+   "p_model": 0.0194,
+   "p_fanduel": 0.0434,
+   "p": 0.0291,
+   "edge": -0.0143,
+   "ev": -0.4174,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:win_round:a:5",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "a",
+    5
+   ],
+   "selection": "Charles Oliveira in round 5",
+   "odds": 2200,
+   "decimal": 23.0,
+   "p_model": 0.0163,
+   "p_fanduel": 0.0388,
+   "p": 0.0253,
+   "edge": -0.0136,
+   "ev": -0.4192,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:win_round:a:2",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Charles Oliveira in round 2",
+   "odds": 750,
+   "decimal": 8.5,
+   "p_model": 0.0432,
+   "p_fanduel": 0.105,
+   "p": 0.0678,
+   "edge": -0.0372,
+   "ev": -0.4234,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:win_round:a:1",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Charles Oliveira in round 1",
+   "odds": 470,
+   "decimal": 5.7,
+   "p_model": 0.051,
+   "p_fanduel": 0.1566,
+   "p": 0.0908,
+   "edge": -0.0658,
+   "ev": -0.4822,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:method:a:KO/TKO",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Charles Oliveira by KO/TKO",
+   "odds": 340,
+   "decimal": 4.4,
+   "p_model": 0.067,
+   "p_fanduel": 0.1966,
+   "p": 0.1171,
+   "edge": -0.0795,
+   "ev": -0.4849,
+   "kelly": 0.0
+  },
+  {
+   "id": "46040:win_round:a:3",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Chris Ewert in round 3",
+   "odds": 3300,
+   "decimal": 34.0,
+   "p_model": 0.008,
+   "p_fanduel": 0.0263,
+   "p": 0.0145,
+   "edge": -0.0118,
+   "ev": -0.5069,
+   "kelly": 0.0
+  },
+  {
+   "id": "46110:method:a:SUB",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Jared Gordon by submission",
+   "odds": 2200,
+   "decimal": 23.0,
+   "p_model": 0.0118,
+   "p_fanduel": 0.038,
+   "p": 0.0213,
+   "edge": -0.0167,
+   "ev": -0.5112,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:method:b:SUB",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Sergei Pavlovich by submission",
+   "odds": 1800,
+   "decimal": 19.0,
+   "p_model": 0.0113,
+   "p_fanduel": 0.0455,
+   "p": 0.0228,
+   "edge": -0.0227,
+   "ev": -0.5668,
+   "kelly": 0.0
+  },
+  {
+   "id": "45180:method:b:SUB",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Diego Lopes by submission",
+   "odds": 600,
+   "decimal": 7.0,
+   "p_model": 0.029,
+   "p_fanduel": 0.1236,
+   "p": 0.061,
+   "edge": -0.0626,
+   "ev": -0.5732,
+   "kelly": 0.0
+  },
+  {
+   "id": "46040:method:b:SUB",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Damian Pinas by submission",
+   "odds": 750,
+   "decimal": 8.5,
+   "p_model": 0.0215,
+   "p_fanduel": 0.1029,
+   "p": 0.0479,
+   "edge": -0.0551,
+   "ev": -0.5932,
+   "kelly": 0.0
+  },
+  {
+   "id": "45181:method:a:SUB",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Alex Pereira by submission",
+   "odds": 2000,
+   "decimal": 21.0,
+   "p_model": 0.0067,
+   "p_fanduel": 0.0412,
+   "p": 0.0168,
+   "edge": -0.0244,
+   "ev": -0.6482,
+   "kelly": 0.0
+  },
+  {
+   "id": "46040:method:a:SUB",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Chris Ewert by submission",
+   "odds": 2200,
+   "decimal": 23.0,
+   "p_model": 0.0047,
+   "p_fanduel": 0.038,
+   "p": 0.0134,
+   "edge": -0.0246,
+   "ev": -0.6907,
+   "kelly": 0.0
+  }
+ ]
+}

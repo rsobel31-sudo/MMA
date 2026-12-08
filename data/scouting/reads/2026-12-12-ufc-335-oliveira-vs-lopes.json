@@ -1,0 +1,237 @@
+{
+ "event": "UFC 335: Oliveira vs. Lopes",
+ "date": "2026-12-12",
+ "results_url": "https://en.wikipedia.org/wiki/UFC_335",
+ "bouts": [
+  {
+   "a": "Charles Oliveira",
+   "b": "Diego Lopes",
+   "favours": "Charles Oliveira",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "The model has Lopes at 69% on Oliveira's age and recent knockout losses; the market has Oliveira at 57%. Oliveira showed a cut above his eyebrow two weeks out. No lean until fight week.",
+   "factors": [
+    "Oliveira's submission game",
+    "Oliveira's age and knockout losses (against)",
+    "Cut above his eyebrow in camp (against)"
+   ],
+   "event": "UFC 335: Oliveira vs. Lopes",
+   "date": "2026-12-12",
+   "p_model": 0.31,
+   "p_market": 0.572,
+   "created": "2026-12-08T18:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Alex Pereira",
+   "b": "Sergei Pavlovich",
+   "favours": "Sergei Pavlovich",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Pereira at heavyweight against a natural heavyweight with heavy hands. Model and market both favour Pavlovich.",
+   "factors": [
+    "Pavlovich's size and power",
+    "Pereira's power (against)"
+   ],
+   "event": "UFC 335: Oliveira vs. Lopes",
+   "date": "2026-12-12",
+   "p_model": 0.35,
+   "p_market": 0.36,
+   "created": "2026-12-08T18:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Brandon Moreno",
+   "b": "Charles Johnson",
+   "favours": "Brandon Moreno",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Model and market agree on Moreno.",
+   "factors": [
+    "Moreno's experience"
+   ],
+   "event": "UFC 335: Oliveira vs. Lopes",
+   "date": "2026-12-12",
+   "p_model": 0.67,
+   "p_market": 0.674,
+   "created": "2026-12-08T18:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Jared Gordon",
+   "b": "King Green",
+   "favours": "King Green",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "A rematch of a 2023 no contest. The market has Green at 69%, the model a closer fight; Green, at 40, was knocked out in R1 in October. No lean.",
+   "factors": [
+    "Green's counters",
+    "Green knocked out in R1 last time (against)"
+   ],
+   "event": "UFC 335: Oliveira vs. Lopes",
+   "date": "2026-12-12",
+   "p_model": 0.44,
+   "p_market": 0.315,
+   "created": "2026-12-08T18:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Chris Ewert",
+   "b": "Damian Pinas",
+   "favours": "Damian Pinas",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Ewert, on 12 days' notice and up at light heavyweight, has been knocked out in R1 before. Model and market agree on Pinas.",
+   "factors": [
+    "Pinas's power",
+    "Ewert's short notice"
+   ],
+   "event": "UFC 335: Oliveira vs. Lopes",
+   "date": "2026-12-12",
+   "p_model": 0.17,
+   "p_market": 0.143,
+   "created": "2026-12-08T18:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Ethyn Ewing",
+   "b": "Kyler Phillips",
+   "favours": "Ethyn Ewing",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Model and market agree on Ewing.",
+   "factors": [
+    "Ewing's form"
+   ],
+   "event": "UFC 335: Oliveira vs. Lopes",
+   "date": "2026-12-12",
+   "p_model": 0.65,
+   "p_market": 0.701,
+   "created": "2026-12-08T18:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Chase Hooper",
+   "b": "Chris Padilla",
+   "favours": "Chris Padilla",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Model and market agree on Padilla; Hooper's submissions are the danger.",
+   "factors": [
+    "Padilla's pressure",
+    "Hooper's submissions (against)"
+   ],
+   "event": "UFC 335: Oliveira vs. Lopes",
+   "date": "2026-12-12",
+   "p_model": 0.32,
+   "p_market": 0.373,
+   "created": "2026-12-08T18:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Chris Gutierrez",
+   "b": "Cody Haddon",
+   "favours": "Cody Haddon",
+   "logit": 0.1,
+   "confidence": "low",
+   "reasoning": "Gutierrez is 35, out 14 months and on short notice; the model can't see the notice. A small lean to Haddon, whom the market already favours.",
+   "factors": [
+    "Gutierrez on short notice after 14 months out",
+    "Gutierrez's experience (against)"
+   ],
+   "event": "UFC 335: Oliveira vs. Lopes",
+   "date": "2026-12-12",
+   "p_model": 0.46,
+   "p_market": 0.277,
+   "created": "2026-12-08T18:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Junior Tafa",
+   "b": "Quentin Pasley",
+   "favours": "Quentin Pasley",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Model and market agree on Pasley, a prospect on our list.",
+   "factors": [
+    "Pasley's form"
+   ],
+   "event": "UFC 335: Oliveira vs. Lopes",
+   "date": "2026-12-12",
+   "p_model": 0.38,
+   "p_market": 0.248,
+   "created": "2026-12-08T18:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Jacqueline Cavalcanti",
+   "b": "Michelle Montague",
+   "favours": "Michelle Montague",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "A close fight on both numbers.",
+   "factors": [
+    "Montague's pace"
+   ],
+   "event": "UFC 335: Oliveira vs. Lopes",
+   "date": "2026-12-12",
+   "p_model": 0.46,
+   "p_market": 0.422,
+   "created": "2026-12-08T18:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "John Yannis",
+   "b": "Malcolm Wellmaker",
+   "favours": "Malcolm Wellmaker",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "The model has Yannis at 56% on Wellmaker's three straight losses; the market has Wellmaker at 60%. Wellmaker's new camp (ATT) is unpriced by the model. No lean.",
+   "factors": [
+    "Wellmaker's power",
+    "Wellmaker's three straight losses (against)",
+    "Yannis submitted twice (against)"
+   ],
+   "event": "UFC 335: Oliveira vs. Lopes",
+   "date": "2026-12-12",
+   "p_model": 0.56,
+   "p_market": 0.396,
+   "created": "2026-12-08T18:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Angela Hill",
+   "b": "Shanelle Dyer",
+   "favours": "Shanelle Dyer",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Model and market agree on Dyer.",
+   "factors": [
+    "Dyer's youth"
+   ],
+   "event": "UFC 335: Oliveira vs. Lopes",
+   "date": "2026-12-12",
+   "p_model": 0.28,
+   "p_market": 0.315,
+   "created": "2026-12-08T18:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Nilson Rojas",
+   "b": "Roque Conceicao",
+   "favours": "Roque Conceicao",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Model and market agree on Conceicao.",
+   "factors": [
+    "Conceicao's power"
+   ],
+   "event": "UFC 335: Oliveira vs. Lopes",
+   "date": "2026-12-12",
+   "p_model": 0.41,
+   "p_market": 0.337,
+   "created": "2026-12-08T18:00:00+00:00",
+   "pundits": []
+  }
+ ]
+}

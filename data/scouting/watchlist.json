@@ -80,7 +80,7 @@
    "handle": "@mma_sushi",
    "why": "Owner's pick: prospect analysis",
    "found": "nothing indexed (site:x.com search, 2026-11-10)",
-   "last_checked": "2026-12-01",
+   "last_checked": "2026-12-08",
    "seen": [],
    "note_2026-11-17": "Web search (site:x.com handle, and handle + prospect) showed no indexed posts.",
    "note_2026-11-24": "Web search (site:x.com handle, and handle + prospect) showed no indexed posts.",
@@ -89,7 +89,7 @@
   {
    "handle": "@hellowhosthat",
    "why": "Same person as the Sherdog member Hellowhosthat",
-   "last_checked": "2026-12-01",
+   "last_checked": "2026-12-08",
    "seen": [],
    "found": "nothing indexed (site:x.com search, 2026-11-10)",
    "note_2026-11-17": "Web search (site:x.com handle, and handle + prospect) showed no indexed posts.",
@@ -99,7 +99,7 @@
   {
    "handle": "@FdrNphw",
    "why": "Prospect calls (Russia)",
-   "last_checked": "2026-12-01",
+   "last_checked": "2026-12-08",
    "seen": [],
    "found": "nothing indexed (site:x.com search, 2026-11-10)",
    "note_2026-11-17": "Web search (site:x.com handle, and handle + prospect) showed no indexed posts.",
@@ -109,12 +109,19 @@
   {
    "handle": "@FlightOFfists",
    "why": "Prospect calls",
-   "last_checked": "2026-12-01",
+   "last_checked": "2026-12-08",
    "seen": [],
    "found": "nothing indexed (site:x.com search, 2026-11-10)",
    "note_2026-11-17": "Web search (site:x.com handle, and handle + prospect) showed no indexed posts.",
    "note_2026-11-24": "Web search (site:x.com handle, and handle + prospect) showed no indexed posts.",
    "note_2026-12-01": "Web search (site:x.com handle, and handle + prospect) showed no indexed posts."
+  }
+ ],
+ "last_checked": "2026-12-08",
+ "log": [
+  {
+   "date": "2026-12-08",
+   "note": "Web search found no newly indexed posts from the Sherdog members or the X accounts; no new prospect calls."
   }
  ]
 }

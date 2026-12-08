@@ -1,0 +1,73 @@
+{
+ "name": "Yair Rodriguez",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "The former interim featherweight champion (age 34), back after about 21 months out: his last fight was a decision over Patricio Freire in April 2025. 11-5 in the UFC, with losses to Holloway, Volkanovski (R3 TKO) and Ortega (R3 submission). Says the layoff was 'rough', including financially.",
+ "how_they_fight": {
+  "Striking": "Kicks from every angle, spinning attacks and a knockdown rate of about 1.4 per 15 minutes; dangerous early (knockouts of Ortega in R1, Korean Zombie in R5).",
+  "Grappling": "Active guard and triangles (submissions in R1, R2 and R3); stops 75% of takedowns.",
+  "Defense": "Hard to hit cleanly (absorbs about 2.2 a minute) but finished in three of his five losses.",
+  "Pace & cardio": "Can go five rounds; dangerous all fight.",
+  "Fight IQ": "Creative and opportunistic; can be outworked by steady pressure."
+ },
+ "patterns": [
+  "Finishes in any round, including late",
+  "Submissions off his back"
+ ],
+ "concerns": [
+  "21-month layoff",
+  "Finished in three of five losses"
+ ],
+ "keys_to_beat": [
+  "Pressure and volume; keep him on the fence",
+  "Make him wrestle"
+ ],
+ "news": [
+  {
+   "date": "2026-11-15",
+   "text": "Headlines UFC Dallas against Steve Garcia.",
+   "source": "https://www.mmafighting.com/ufc/521613/yair-rodriguez-vs-steve-garcia-set-for-ufc-dallas-main-event"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Says the 21-month layoff was 'rough', including financially.",
+   "source": "https://www.mmamania.com/latest-news/489415/ufc-dallas-yair-rodriguez-opens-up-about-rough-21-month-layoff-my-income-is-through-fighting"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Still wants a grudge match with Diego Lopes.",
+   "source": "https://www.sherdog.com/news/news/Yair-Rodriguez-insists-Diego-Lopes-fight-is-only-a-matter-of-time-203838"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "MMA Fighting",
+   "author": "",
+   "title": "Yair Rodriguez vs. Steve Garcia set for UFC Dallas main event",
+   "url": "https://www.mmafighting.com/ufc/521613/yair-rodriguez-vs-steve-garcia-set-for-ufc-dallas-main-event",
+   "date": "2026-11-15"
+  },
+  {
+   "outlet": "MMA Mania",
+   "author": "",
+   "title": "UFC Dallas' Yair Rodriguez opens up about 'rough' 21-month layoff",
+   "url": "https://www.mmamania.com/latest-news/489415/ufc-dallas-yair-rodriguez-opens-up-about-rough-21-month-layoff-my-income-is-through-fighting",
+   "date": "2026-12-02"
+  },
+  {
+   "outlet": "Sherdog",
+   "author": "",
+   "title": "Yair Rodriguez insists Diego Lopes fight is only a matter of time",
+   "url": "https://www.sherdog.com/news/news/Yair-Rodriguez-insists-Diego-Lopes-fight-is-only-a-matter-of-time-203838",
+   "date": "2026-12-03"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "moderate"
+}

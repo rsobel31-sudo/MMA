@@ -1,0 +1,47 @@
+{
+ "name": "Chris Curtis",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A Xtreme Couture veteran (age 39), 6-6 in the UFC with one no contest, now at welterweight: split win over Max Griffin (2025), then a decision loss to Myktybek Orolbai in March.",
+ "how_they_fight": {
+  "Striking": "Pressure boxer with volume (about 5.5 a minute); 17 knockouts in his career, spread across all rounds.",
+  "Grappling": "Little wrestling; stops 73% of takedowns.",
+  "Defense": "Hard to finish: stopped twice in 46 fights (Kopylov R3).",
+  "Pace & cardio": "Goes the distance often; 11 decision wins.",
+  "Fight IQ": "Veteran grinder."
+ },
+ "patterns": [
+  "Decisions and late knockouts"
+ ],
+ "concerns": [
+  "Age 39",
+  "Two losses in three"
+ ],
+ "keys_to_beat": [
+  "Outwork him early; he starts slowly"
+ ],
+ "news": [
+  {
+   "date": "2026-11-19",
+   "text": "Faces Geoff Neal at UFC Dallas.",
+   "source": "https://www.sherdog.com/news/news/UFC-adds-six-fights-to-2027-Dallas-card-including-Magomed-Zaynukov-203700"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Sherdog",
+   "author": "",
+   "title": "UFC adds six fights to 2027 Dallas card, including Magomed Zaynukov",
+   "url": "https://www.sherdog.com/news/news/UFC-adds-six-fights-to-2027-Dallas-card-including-Magomed-Zaynukov-203700",
+   "date": "2026-11-19"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "moderate"
+}

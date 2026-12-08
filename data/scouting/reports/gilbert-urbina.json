@@ -1,0 +1,46 @@
+{
+ "name": "Gilbert Urbina",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A BMF Ranch middleweight (age 30), 2-3 in the UFC: knocked out in R1 by Radtke and Medic, then a R1 knockout of Vlastislav Cepo in August.",
+ "how_they_fight": {
+  "Striking": "Limited volume (2.5 a minute); three knockouts.",
+  "Grappling": "Grappler: 1.75 submission attempts per 15 and a fifth of fight time in control.",
+  "Defense": "Knocked out twice in R1.",
+  "Pace & cardio": "Three decision wins.",
+  "Fight IQ": "Grinder."
+ },
+ "patterns": [
+  "Grappling control"
+ ],
+ "concerns": [
+  "Knocked out twice in R1"
+ ],
+ "keys_to_beat": [
+  "Strike early; keep it standing"
+ ],
+ "news": [
+  {
+   "date": "2026-11-23",
+   "text": "Faces Robert Valentin at UFC Dallas.",
+   "source": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Bloody Elbow",
+   "author": "",
+   "title": "UFC Dallas update: Yair Rodriguez card complete with 13 fights confirmed",
+   "url": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/",
+   "date": "2026-11-23"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "thin"
+}

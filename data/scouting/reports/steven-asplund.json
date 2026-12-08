@@ -1,0 +1,46 @@
+{
+ "name": "Steven Asplund",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A heavyweight (age 28) from McCune's Martial Arts, 2-1 in the UFC: a R2 knockout of Sean Sharaf, a decision loss to Vitor Petrino and a decision over Guilherme Pat in August.",
+ "how_they_fight": {
+  "Striking": "Six knockouts across R1-R3.",
+  "Grappling": "Some wrestling.",
+  "Defense": "Submitted once (R2).",
+  "Pace & cardio": "Can go three rounds.",
+  "Fight IQ": "Steady."
+ },
+ "patterns": [
+  "Knockouts in any round"
+ ],
+ "concerns": [
+  "Out-wrestled by Petrino"
+ ],
+ "keys_to_beat": [
+  "Wrestle him"
+ ],
+ "news": [
+  {
+   "date": "2026-11-23",
+   "text": "Faces Gokhan Saricam at UFC Dallas.",
+   "source": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Bloody Elbow",
+   "author": "",
+   "title": "UFC Dallas update: Yair Rodriguez card complete with 13 fights confirmed",
+   "url": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/",
+   "date": "2026-11-23"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "thin"
+}

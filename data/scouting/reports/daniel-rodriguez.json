@@ -1,0 +1,47 @@
+{
+ "name": "Daniel Rodriguez",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A 10th Planet welterweight (age 39), 10-5 in the UFC; won three straight in 2024-25 (Morono, Ponzinibbio by R3 TKO, Holland), then was knocked out in R1 by Uros Medic in August.",
+ "how_they_fight": {
+  "Striking": "Southpaw boxer with volume (about 4.9 a minute); twelve knockouts across R1-R3.",
+  "Grappling": "10th Planet black belt; occasional submissions; stops 79% of takedowns.",
+  "Defense": "Knocked out in R1 by Garry and Medic; absorbs as much as he lands.",
+  "Pace & cardio": "Strong over three rounds; five decision wins.",
+  "Fight IQ": "Experienced, durable in decisions."
+ },
+ "patterns": [
+  "Decisions on volume",
+  "Late finishes"
+ ],
+ "concerns": [
+  "Age 39; knocked out in R1 twice recently"
+ ],
+ "keys_to_beat": [
+  "Power early; he can be caught"
+ ],
+ "news": [
+  {
+   "date": "2026-11-09",
+   "text": "Booked against Roberto Soldic at UFC Dallas.",
+   "source": "https://www.mmafighting.com/ufc/520233/roberto-soldic-vs-daniel-rodriguez-targeted-for-ufc-dallas"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "MMA Fighting",
+   "author": "",
+   "title": "Roberto Soldic vs. Daniel Rodriguez targeted for UFC Dallas",
+   "url": "https://www.mmafighting.com/ufc/520233/roberto-soldic-vs-daniel-rodriguez-targeted-for-ufc-dallas",
+   "date": "2026-11-09"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "moderate"
+}

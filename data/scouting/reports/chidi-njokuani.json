@@ -1,0 +1,48 @@
+{
+ "name": "Chidi Njokuani",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A rangy welterweight kickboxer (age 37), 6-5 in the UFC, who beat Joel Alvarez by decision in August after losses to Jake Matthews (R1 submission) and Carlos Leal.",
+ "how_they_fight": {
+  "Striking": "Long kicks, knees and straight punches; nine R1 knockouts in his career.",
+  "Grappling": "Submitted four times, three in R1; wrestles little.",
+  "Defense": "Knocked out four times in R1.",
+  "Pace & cardio": "Fine over three rounds.",
+  "Fight IQ": "Range striker."
+ },
+ "patterns": [
+  "R1 knockouts at range",
+  "Decisions"
+ ],
+ "concerns": [
+  "Submitted early (Matthews)",
+  "Age 37"
+ ],
+ "keys_to_beat": [
+  "Close the distance and grapple"
+ ],
+ "news": [
+  {
+   "date": "2026-11-19",
+   "text": "Faces Ignacio Bahamondes at UFC Dallas.",
+   "source": "https://www.sherdog.com/news/news/UFC-adds-six-fights-to-2027-Dallas-card-including-Magomed-Zaynukov-203700"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Sherdog",
+   "author": "",
+   "title": "UFC adds six fights to 2027 Dallas card, including Magomed Zaynukov",
+   "url": "https://www.sherdog.com/news/news/UFC-adds-six-fights-to-2027-Dallas-card-including-Magomed-Zaynukov-203700",
+   "date": "2026-11-19"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "moderate"
+}

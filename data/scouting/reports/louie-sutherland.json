@@ -1,0 +1,47 @@
+{
+ "name": "Louie Sutherland",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A Scottish heavyweight from Great Britain Top Team (age 32), 1-3 in the UFC: a decision over Tai Tuivasa (May) between R1 submission losses to Valter Walker and Jose Luiz and a R1 knockout by Brando Pericic.",
+ "how_they_fight": {
+  "Striking": "Seven R1 knockouts on the regional scene; trades openly.",
+  "Grappling": "Submitted twice in R1 in the UFC.",
+  "Defense": "Absorbs as much as he lands (4.8 a minute).",
+  "Pace & cardio": "Can go three rounds (Tuivasa).",
+  "Fight IQ": "Brawler."
+ },
+ "patterns": [
+  "R1 knockouts regionally"
+ ],
+ "concerns": [
+  "Submitted twice in R1 in the UFC",
+  "Two losses in a row"
+ ],
+ "keys_to_beat": [
+  "Take him down; front headlock"
+ ],
+ "news": [
+  {
+   "date": "2026-11-19",
+   "text": "Faces Ryan Spann at UFC Dallas.",
+   "source": "https://www.sherdog.com/news/news/UFC-adds-six-fights-to-2027-Dallas-card-including-Magomed-Zaynukov-203700"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Sherdog",
+   "author": "",
+   "title": "UFC adds six fights to 2027 Dallas card, including Magomed Zaynukov",
+   "url": "https://www.sherdog.com/news/news/UFC-adds-six-fights-to-2027-Dallas-card-including-Magomed-Zaynukov-203700",
+   "date": "2026-11-19"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "moderate"
+}

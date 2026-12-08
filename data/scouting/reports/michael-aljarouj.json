@@ -1,0 +1,46 @@
+{
+ "name": "Michael Aljarouj",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A Swiss-based flyweight from Old School Academy (age 29), 0-1 in the UFC after a decision loss to Fabia Sintes in September; a former Hexagone MMA fighter with five-round experience.",
+ "how_they_fight": {
+  "Striking": "Seven knockouts, four in R1.",
+  "Grappling": "Three submissions; low takedown volume.",
+  "Defense": "Stopped twice in our records.",
+  "Pace & cardio": "Has gone five rounds twice.",
+  "Fight IQ": "Patient."
+ },
+ "patterns": [
+  "Early knockouts regionally"
+ ],
+ "concerns": [
+  "Out-pointed in his UFC debut"
+ ],
+ "keys_to_beat": [
+  "Volume over three rounds"
+ ],
+ "news": [
+  {
+   "date": "2026-11-23",
+   "text": "Faces Alden Coria at UFC Dallas.",
+   "source": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Bloody Elbow",
+   "author": "",
+   "title": "UFC Dallas update: Yair Rodriguez card complete with 13 fights confirmed",
+   "url": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/",
+   "date": "2026-11-23"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "thin"
+}

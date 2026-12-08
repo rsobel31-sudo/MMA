@@ -1,0 +1,47 @@
+{
+ "name": "Diego Ferreira",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A 41-year-old Fortis MMA lightweight, 11-7 in the UFC, who beat Billy Quarantillo by decision in August after losses to Grant Dawson and Alexander Hernandez (R2 knockout).",
+ "how_they_fight": {
+  "Striking": "Heavy, straight punches (about 5.2 a minute); five knockouts.",
+  "Grappling": "BJJ black belt: seven submissions; stops 76% of takedowns.",
+  "Defense": "Knocked out five times, mostly in R1-R2.",
+  "Pace & cardio": "Can go three rounds.",
+  "Fight IQ": "Veteran."
+ },
+ "patterns": [
+  "Decisions and mid-fight submissions"
+ ],
+ "concerns": [
+  "Age 41",
+  "Knocked out in R2 three times"
+ ],
+ "keys_to_beat": [
+  "Pace and volume; power early"
+ ],
+ "news": [
+  {
+   "date": "2026-11-23",
+   "text": "Faces MarQuel Mederos at UFC Dallas.",
+   "source": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Bloody Elbow",
+   "author": "",
+   "title": "UFC Dallas update: Yair Rodriguez card complete with 13 fights confirmed",
+   "url": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/",
+   "date": "2026-11-23"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "moderate"
+}

@@ -1,8 +1,8 @@
 {
  "name": "King Green",
- "updated": "2026-09-30T23:00:00+00:00",
- "event": "UFC 332",
- "summary": "A 40-year-old Philly-shell counter boxer on the best run of his career (four straight, three finishes in 2026). Hands low, chin tucked, reads patterns, leads opponents into heavy counters, and wrestles when it's the smart play.",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC 335: Oliveira vs. Lopes",
+ "summary": "A 40-year-old Philly-shell counter boxer (17-15 UFC) who won four straight in 2025-26 (three finishes), then was knocked out in R1 by Esteban Ribovics in October. Rematches Jared Gordon at UFC 335.",
  "how_they_fight": {
   "Striking": "One of the savviest boxers in the UFC (MMA Mania): pops the jab, draws the lead, counters hard. Defends with distance, the shoulder roll and pattern recognition rather than a high guard, and talks constantly to bait exchanges.",
   "Grappling": "Still an excellent wrestler when he chooses to be; catches kicks and turns them into takedowns. Submitted Jeremy Stephens in May.",
@@ -24,7 +24,18 @@
   "Double up on the same side to catch him leaning",
   "Don't lead predictably into his counters"
  ],
- "news": [],
+ "news": [
+  {
+   "date": "2026-10-27",
+   "text": "Unhurt in a car crash he caught on livestream.",
+   "source": "https://www.sherdog.com/news/news/King-Green-involved-in-car-crash-caught-on-livestream-203359"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Rematches Jared Gordon at UFC 335 (their 2023 fight ended in a no contest in R1).",
+   "source": "https://www.mmamania.com/latest-news/489918/grudge-match-ufc-335-adds-king-green-vs-jared-gordon-2-in-last-second-addition"
+  }
+ ],
  "sources": [
   {
    "outlet": "MMA Mania",

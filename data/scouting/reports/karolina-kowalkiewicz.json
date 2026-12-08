@@ -1,0 +1,48 @@
+{
+ "name": "Karolina Kowalkiewicz",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A 41-year-old former title challenger from American Top Team, 9-10 in the UFC, on three straight losses (Lucindo, Gomes, and a R3 knockout by Julia Polastri in October 2025).",
+ "how_they_fight": {
+  "Striking": "Volume boxing and clinch knees.",
+  "Grappling": "Wrestles (2.2 takedowns per 15) and holds a quarter of fight time in control.",
+  "Defense": "Hard to hit (2.3 a minute absorbed) but slowing.",
+  "Pace & cardio": "Decisions: eleven of her 16 wins.",
+  "Fight IQ": "Veteran."
+ },
+ "patterns": [
+  "Decisions"
+ ],
+ "concerns": [
+  "Age 41",
+  "Three straight losses",
+  "Out since October 2025"
+ ],
+ "keys_to_beat": [
+  "Volume and movement"
+ ],
+ "news": [
+  {
+   "date": "2026-11-23",
+   "text": "Faces Sam Hughes at UFC Dallas.",
+   "source": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Bloody Elbow",
+   "author": "",
+   "title": "UFC Dallas update: Yair Rodriguez card complete with 13 fights confirmed",
+   "url": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/",
+   "date": "2026-11-23"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "moderate"
+}

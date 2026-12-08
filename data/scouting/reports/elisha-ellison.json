@@ -1,0 +1,46 @@
+{
+ "name": "Elisha Ellison",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A heavyweight (age 29) from Combat Sport & Fitness, 0-2 in the UFC, both R1 knockout losses (Brando Pericic, Gable Steveson in July). Five regional wins, all in R1.",
+ "how_they_fight": {
+  "Striking": "Heavy puncher (all five wins in R1).",
+  "Grappling": "One R1 submission win; submitted once.",
+  "Defense": "Knocked out in R1 in both UFC fights.",
+  "Pace & cardio": "Has never fought past R1 in our records.",
+  "Fight IQ": "Raw."
+ },
+ "patterns": [
+  "R1 or nothing"
+ ],
+ "concerns": [
+  "0-2 in the UFC, both R1 knockouts"
+ ],
+ "keys_to_beat": [
+  "Survive the first two minutes"
+ ],
+ "news": [
+  {
+   "date": "2026-11-19",
+   "text": "Faces Kennedy Nzechukwu at UFC Dallas.",
+   "source": "https://www.sherdog.com/news/news/UFC-adds-six-fights-to-2027-Dallas-card-including-Magomed-Zaynukov-203700"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Sherdog",
+   "author": "",
+   "title": "UFC adds six fights to 2027 Dallas card, including Magomed Zaynukov",
+   "url": "https://www.sherdog.com/news/news/UFC-adds-six-fights-to-2027-Dallas-card-including-Magomed-Zaynukov-203700",
+   "date": "2026-11-19"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "thin"
+}

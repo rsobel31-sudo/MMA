@@ -1,0 +1,48 @@
+{
+ "name": "Toshiomi Kazama",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A Japanese bantamweight (age 29), 2-3 in the UFC: knocked out in R1 by Rinya Nakamura, Garrett Armfield and Elijah Smith (August 2025), with a R2 submission of Grigoriou in between.",
+ "how_they_fight": {
+  "Striking": "High volume (7 a minute) and power (1.2 knockdowns per 15).",
+  "Grappling": "Six submissions, five in R1; stops 85% of takedowns.",
+  "Defense": "Knocked out three times in R1 in the UFC.",
+  "Pace & cardio": "Fights end early.",
+  "Fight IQ": "Aggressive."
+ },
+ "patterns": [
+  "R1 submissions",
+  "Early exchanges"
+ ],
+ "concerns": [
+  "Chin: three R1 knockout losses",
+  "Out since August 2025"
+ ],
+ "keys_to_beat": [
+  "Land first; he gets hit"
+ ],
+ "news": [
+  {
+   "date": "2026-11-23",
+   "text": "Faces John Garza at UFC Dallas.",
+   "source": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Bloody Elbow",
+   "author": "",
+   "title": "UFC Dallas update: Yair Rodriguez card complete with 13 fights confirmed",
+   "url": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/",
+   "date": "2026-11-23"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "thin"
+}

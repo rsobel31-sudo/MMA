@@ -1,0 +1,46 @@
+{
+ "name": "John Garza",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A Texas bantamweight (age 24) from AzTex MMA, 0-1 in the UFC after a decision loss to Farid Basharat in July; five straight Fury FC wins before that. A homecoming fight in Dallas.",
+ "how_they_fight": {
+  "Striking": "Three knockouts.",
+  "Grappling": "Takedowns (1.8 per 15) and a submission.",
+  "Defense": "Hittable (38% defence).",
+  "Pace & cardio": "Two decision wins.",
+  "Fight IQ": "Developing."
+ },
+ "patterns": [
+  "Grinding decisions"
+ ],
+ "concerns": [
+  "Absorbs a lot"
+ ],
+ "keys_to_beat": [
+  "Volume and power early"
+ ],
+ "news": [
+  {
+   "date": "2026-11-15",
+   "text": "Gets a homecoming fight for his second UFC bout.",
+   "source": "https://sports.yahoo.com/articles/john-garza-gets-homecoming-second-135026056.html"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "MMA Junkie (via Yahoo)",
+   "author": "",
+   "title": "John Garza gets homecoming for second UFC bout",
+   "url": "https://sports.yahoo.com/articles/john-garza-gets-homecoming-second-135026056.html",
+   "date": "2026-11-15"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "thin"
+}

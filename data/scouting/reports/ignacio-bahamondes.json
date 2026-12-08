@@ -1,0 +1,46 @@
+{
+ "name": "Ignacio Bahamondes",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A tall Chilean lightweight-welterweight (age 29), 7-4 in the UFC: R1 finishes of Giagos, Torres and Jalin Turner, decision losses to Fiziev and Tofiq Musayev, and a decision over Muslim Salikhov in September.",
+ "how_they_fight": {
+  "Striking": "Long-range striker: spinning kicks and straight punches; eight R1 knockouts.",
+  "Grappling": "Submission threat (1.45 attempts per 15) and willing to wrestle.",
+  "Defense": "Hittable (absorbs 4.6 a minute; 45% striking defence); never knocked out.",
+  "Pace & cardio": "Three-round decisions in his losses.",
+  "Fight IQ": "Dangerous when hurt opponents open up."
+ },
+ "patterns": [
+  "R1 finishes"
+ ],
+ "concerns": [
+  "Out-pointed by pressure (Fiziev, Musayev)"
+ ],
+ "keys_to_beat": [
+  "Pressure and volume over three rounds"
+ ],
+ "news": [
+  {
+   "date": "2026-11-19",
+   "text": "Faces Chidi Njokuani at UFC Dallas.",
+   "source": "https://www.sherdog.com/news/news/UFC-adds-six-fights-to-2027-Dallas-card-including-Magomed-Zaynukov-203700"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Sherdog",
+   "author": "",
+   "title": "UFC adds six fights to 2027 Dallas card, including Magomed Zaynukov",
+   "url": "https://www.sherdog.com/news/news/UFC-adds-six-fights-to-2027-Dallas-card-including-Magomed-Zaynukov-203700",
+   "date": "2026-11-19"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "moderate"
+}

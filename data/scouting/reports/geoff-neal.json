@@ -1,0 +1,47 @@
+{
+ "name": "Geoff Neal",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A Fortis MMA welterweight (age 36), 8-6 in the UFC, on a run of three losses in four: Garry (split), then R1 knockouts by Carlos Prates (August 2025) and Uros Medic (February).",
+ "how_they_fight": {
+  "Striking": "Southpaw counter puncher; nine knockouts in R1-R2, including Luque (R3) and dos Anjos (R1).",
+  "Grappling": "Wrestles little (0.2 takedowns per 15); submitted twice in R3 (Rakhmonov).",
+  "Defense": "Knocked out in R1 in his last two fights.",
+  "Pace & cardio": "Absorbs about 5 a minute; fades in volume fights.",
+  "Fight IQ": "Patient counter-striker."
+ },
+ "patterns": [
+  "R1-R2 counter knockouts"
+ ],
+ "concerns": [
+  "Knocked out in his last two fights",
+  "Age 36"
+ ],
+ "keys_to_beat": [
+  "Pressure and volume; wrestle late"
+ ],
+ "news": [
+  {
+   "date": "2026-11-19",
+   "text": "Faces Chris Curtis at UFC Dallas.",
+   "source": "https://www.sherdog.com/news/news/UFC-adds-six-fights-to-2027-Dallas-card-including-Magomed-Zaynukov-203700"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Sherdog",
+   "author": "",
+   "title": "UFC adds six fights to 2027 Dallas card, including Magomed Zaynukov",
+   "url": "https://www.sherdog.com/news/news/UFC-adds-six-fights-to-2027-Dallas-card-including-Magomed-Zaynukov-203700",
+   "date": "2026-11-19"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "moderate"
+}

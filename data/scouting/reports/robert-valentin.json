@@ -1,0 +1,46 @@
+{
+ "name": "Robert Valentin",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A Swiss middleweight from Fight Move Academy (age 31), 2-3 in the UFC, on two straight R1 submissions (Julien Leblanc in April, Dusko Todorovic in August) after three losses.",
+ "how_they_fight": {
+  "Striking": "Some power (three knockouts); not a volume striker.",
+  "Grappling": "Submission hunter: eight of his twelve wins by submission, six in R1.",
+  "Defense": "Knocked out three times (Loder R2, Gautier R1).",
+  "Pace & cardio": "Fights end early either way.",
+  "Fight IQ": "Opportunistic on the ground."
+ },
+ "patterns": [
+  "R1 submissions"
+ ],
+ "concerns": [
+  "Knocked out by strikers"
+ ],
+ "keys_to_beat": [
+  "Keep it standing and land first"
+ ],
+ "news": [
+  {
+   "date": "2026-11-23",
+   "text": "Faces Gilbert Urbina at UFC Dallas.",
+   "source": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Bloody Elbow",
+   "author": "",
+   "title": "UFC Dallas update: Yair Rodriguez card complete with 13 fights confirmed",
+   "url": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/",
+   "date": "2026-11-23"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "thin"
+}

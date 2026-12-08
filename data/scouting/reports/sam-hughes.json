@@ -1,0 +1,46 @@
+{
+ "name": "Sam Hughes",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A Fortis MMA strawweight (age 34), 6-6 in the UFC: a R2 submission of Shauna Bannon (2025) and a decision loss to Piera Rodriguez in March.",
+ "how_they_fight": {
+  "Striking": "Volume striker (about 4.9 a minute) who absorbs as much.",
+  "Grappling": "Four submissions.",
+  "Defense": "Mostly decision losses; stopped twice.",
+  "Pace & cardio": "Goes the distance.",
+  "Fight IQ": "Gritty."
+ },
+ "patterns": [
+  "Close decisions"
+ ],
+ "concerns": [
+  "Absorbs 5.4 a minute"
+ ],
+ "keys_to_beat": [
+  "Wrestle her"
+ ],
+ "news": [
+  {
+   "date": "2026-11-23",
+   "text": "Faces Karolina Kowalkiewicz at UFC Dallas.",
+   "source": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Bloody Elbow",
+   "author": "",
+   "title": "UFC Dallas update: Yair Rodriguez card complete with 13 fights confirmed",
+   "url": "https://bloodyelbow.com/2026/11/23/ufc-dallas-update-yair-rodriguez-card-complete-with-13-fights-confirmed/",
+   "date": "2026-11-23"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "thin"
+}

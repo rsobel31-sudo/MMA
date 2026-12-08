@@ -1,0 +1,53 @@
+{
+ "name": "Magomed Zaynukov",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "An unbeaten Dagestani lightweight (9-0 in our records, age 31) from the Abdulmanap Nurmagomedov school, nicknamed 'John Pork'; Contender Series decision in 2025 and a decision over Damian Rzepecki in July. Was due at UFC Qatar but missed it and was rebooked.",
+ "how_they_fight": {
+  "Striking": "Five knockouts, four in R1.",
+  "Grappling": "Wrestling base (1.4 takedowns per 15).",
+  "Defense": "Never beaten.",
+  "Pace & cardio": "Four straight decisions.",
+  "Fight IQ": "Controlled."
+ },
+ "patterns": [
+  "Decisions on wrestling"
+ ],
+ "concerns": [
+  "Missed his UFC Qatar booking"
+ ],
+ "keys_to_beat": [
+  "Stuff takedowns and pressure"
+ ],
+ "news": [
+  {
+   "date": "2026-11-19",
+   "text": "Rebooked for UFC Dallas against Piero Guaylupo after missing UFC Qatar.",
+   "source": "https://bloodyelbow.com/2026/11/19/john-pork-magomed-zaynukov-gets-rebooked-after-missing-ufc-qatar-in-list-of-new-ufc-dallas-bouts/"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Bloody Elbow",
+   "author": "",
+   "title": "'John Pork' Magomed Zaynukov gets rebooked after missing UFC Qatar",
+   "url": "https://bloodyelbow.com/2026/11/19/john-pork-magomed-zaynukov-gets-rebooked-after-missing-ufc-qatar-in-list-of-new-ufc-dallas-bouts/",
+   "date": "2026-11-19"
+  },
+  {
+   "outlet": "Sherdog",
+   "author": "",
+   "title": "UFC adds six fights to 2027 Dallas card, including Magomed Zaynukov",
+   "url": "https://www.sherdog.com/news/news/UFC-adds-six-fights-to-2027-Dallas-card-including-Magomed-Zaynukov-203700",
+   "date": "2026-11-19"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "thin"
+}

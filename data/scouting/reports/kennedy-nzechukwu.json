@@ -1,0 +1,47 @@
+{
+ "name": "Kennedy Nzechukwu",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A Fortis MMA heavyweight (age 34), 8-8 in the UFC, winless in his last three: a submission loss to Valter Walker, a draw with Marcus Almeida and a R1 knockout by Shamil Gaziev in August.",
+ "how_they_fight": {
+  "Striking": "Long, powerful but hittable; eight knockouts in R1-R2.",
+  "Grappling": "Some wrestling (about one takedown per 15); submitted twice.",
+  "Defense": "Absorbs 6.5 strikes a minute, the most on the card; knocked out three times in R1.",
+  "Pace & cardio": "Fades when fights go long.",
+  "Fight IQ": "Inconsistent."
+ },
+ "patterns": [
+  "Early knockouts"
+ ],
+ "concerns": [
+  "Durability",
+  "Winless in three"
+ ],
+ "keys_to_beat": [
+  "Pressure him; he absorbs a lot"
+ ],
+ "news": [
+  {
+   "date": "2026-11-19",
+   "text": "Faces Elisha Ellison at UFC Dallas.",
+   "source": "https://www.sherdog.com/news/news/UFC-adds-six-fights-to-2027-Dallas-card-including-Magomed-Zaynukov-203700"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Sherdog",
+   "author": "",
+   "title": "UFC adds six fights to 2027 Dallas card, including Magomed Zaynukov",
+   "url": "https://www.sherdog.com/news/news/UFC-adds-six-fights-to-2027-Dallas-card-including-Magomed-Zaynukov-203700",
+   "date": "2026-11-19"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "moderate"
+}

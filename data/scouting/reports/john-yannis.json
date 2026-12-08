@@ -1,0 +1,33 @@
+{
+ "name": "John Yannis",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC 335: Oliveira vs. Lopes",
+ "summary": "A bantamweight from Ambush Muay Thai (age 32), 1-2 in the UFC: submitted by Austin Bashi in R1 (2025), a R1 knockout of Jamie Siraj in April and a decision loss to Marcus McGhee in June. Former Fury FC fighter.",
+ "how_they_fight": {
+  "Striking": "Muay Thai striker; six knockouts, three in R2 and one in a fourth round.",
+  "Grappling": "Submitted twice (R1, R2).",
+  "Defense": "Never knocked out.",
+  "Pace & cardio": "Goes the distance often.",
+  "Fight IQ": "Patient."
+ },
+ "patterns": [
+  "Mid-fight knockouts"
+ ],
+ "concerns": [
+  "Submitted early by grapplers"
+ ],
+ "keys_to_beat": [
+  "Take him down early"
+ ],
+ "news": [],
+ "sources": [
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "thin"
+}

@@ -1,0 +1,61 @@
+{
+ "name": "Steve Garcia",
+ "updated": "2026-12-08T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "A Jackson-Wink featherweight knockout artist (age 34), 8-3 in the UFC, whose five-fight run (Costa, Choi, Nelson, Kattar, Onama: four knockouts) ended with a R2 knockout loss to Diego Lopes in June. His second UFC main event.",
+ "how_they_fight": {
+  "Striking": "High-volume pressure puncher (about 6.4 significant strikes a minute) with 16 knockouts, nine in R1.",
+  "Grappling": "Rarely wrestles; submitted twice in R1 earlier in his career.",
+  "Defense": "Absorbs a lot (4.8 a minute) and was stopped by Lopes.",
+  "Pace & cardio": "Most fights end early; went 15 minutes once in the UFC (Kattar).",
+  "Fight IQ": "Aggressive; trades to land."
+ },
+ "patterns": [
+  "R1-R2 knockouts",
+  "Overwhelming volume"
+ ],
+ "concerns": [
+  "Absorbs heavy volume",
+  "Knocked out by Lopes in his last fight"
+ ],
+ "keys_to_beat": [
+  "Counter him as he comes in",
+  "Take him down"
+ ],
+ "news": [
+  {
+   "date": "2026-11-15",
+   "text": "Faces Yair Rodriguez in the UFC Dallas main event.",
+   "source": "https://www.mmafighting.com/ufc/521613/yair-rodriguez-vs-steve-garcia-set-for-ufc-dallas-main-event"
+  },
+  {
+   "date": "2026-11-20",
+   "text": "Says he has no B-side mentality for his second main event.",
+   "source": "https://sports.yahoo.com/articles/steve-garcia-no-room-b-185024696.html"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "MMA Fighting",
+   "author": "",
+   "title": "Yair Rodriguez vs. Steve Garcia set for UFC Dallas main event",
+   "url": "https://www.mmafighting.com/ufc/521613/yair-rodriguez-vs-steve-garcia-set-for-ufc-dallas-main-event",
+   "date": "2026-11-15"
+  },
+  {
+   "outlet": "MMA Junkie (via Yahoo)",
+   "author": "",
+   "title": "Steve Garcia has no room for B-side mentality before second UFC main event",
+   "url": "https://sports.yahoo.com/articles/steve-garcia-no-room-b-185024696.html",
+   "date": "2026-11-20"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-08"
+  }
+ ],
+ "depth": "moderate"
+}
