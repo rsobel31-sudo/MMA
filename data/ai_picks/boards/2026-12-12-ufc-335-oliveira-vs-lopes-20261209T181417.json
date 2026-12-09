@@ -1,0 +1,3719 @@
+{
+ "event": "UFC 335: Oliveira vs. Lopes",
+ "date": "2026-12-12",
+ "locks_at": "2026-12-12T22:00:00+00:00",
+ "fetched_at": "2026-12-09T18:14:17+00:00",
+ "book": "FanDuel",
+ "odds_url": "https://www.bestfightodds.com/events/ufc-335-4393",
+ "results_url": "https://en.wikipedia.org/wiki/UFC_335",
+ "bouts": [
+  {
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "a": "Charles Oliveira",
+   "b": "Diego Lopes",
+   "rounds": 5,
+   "title": true
+  },
+  {
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "a": "Alex Pereira",
+   "b": "Sergei Pavlovich",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "a": "Brandon Moreno",
+   "b": "Charles Johnson",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Jared Gordon vs King Green",
+   "a": "Jared Gordon",
+   "b": "King Green",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Chris Ewert vs Damian Pinas",
+   "a": "Chris Ewert",
+   "b": "Damian Pinas",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "a": "Ethyn Ewing",
+   "b": "Kyler Phillips",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Chase Hooper vs Chris Padilla",
+   "a": "Chase Hooper",
+   "b": "Chris Padilla",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "a": "Chris Gutierrez",
+   "b": "Cody Haddon",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "a": "Junior Tafa",
+   "b": "Quentin Pasley",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "a": "Jacqueline Cavalcanti",
+   "b": "Michelle Montague",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "a": "John Yannis",
+   "b": "Malcolm Wellmaker",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "a": "Angela Hill",
+   "b": "Shanelle Dyer",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "a": "Nilson Rojas",
+   "b": "Roque Conceicao",
+   "rounds": 3,
+   "title": false
+  }
+ ],
+ "markets": [
+  {
+   "id": "45180:ml:a",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Charles Oliveira to win",
+   "odds": -154,
+   "p_fanduel": 0.5715
+  },
+  {
+   "id": "45180:ml:b",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Diego Lopes to win",
+   "odds": 120,
+   "p_fanduel": 0.4285
+  },
+  {
+   "id": "45180:distance:False",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -290,
+   "p_fanduel": 0.7008
+  },
+  {
+   "id": "45180:distance:True",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 215,
+   "p_fanduel": 0.2992
+  },
+  {
+   "id": "45180:ends_round:1",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 220,
+   "p_fanduel": 0.279
+  },
+  {
+   "id": "45180:ends_round:2",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 390,
+   "p_fanduel": 0.1822
+  },
+  {
+   "id": "45180:ends_round:3",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 650,
+   "p_fanduel": 0.119
+  },
+  {
+   "id": "45180:ends_round:4",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "ends_round",
+    4
+   ],
+   "selection": "Fight ends in round 4",
+   "odds": 1000,
+   "p_fanduel": 0.0812
+  },
+  {
+   "id": "45180:ends_round:5",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "ends_round",
+    5
+   ],
+   "selection": "Fight ends in round 5",
+   "odds": 1200,
+   "p_fanduel": 0.0687
+  },
+  {
+   "id": "45180:method:a:DEC",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Charles Oliveira by decision",
+   "odds": 400,
+   "p_fanduel": 0.1728
+  },
+  {
+   "id": "45180:method:a:KO/TKO",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Charles Oliveira by KO/TKO",
+   "odds": 350,
+   "p_fanduel": 0.192
+  },
+  {
+   "id": "45180:method:a:SUB",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Charles Oliveira by submission",
+   "odds": 350,
+   "p_fanduel": 0.192
+  },
+  {
+   "id": "45180:method:b:DEC",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Diego Lopes by decision",
+   "odds": 600,
+   "p_fanduel": 0.1234
+  },
+  {
+   "id": "45180:method:b:KO/TKO",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Diego Lopes by KO/TKO",
+   "odds": 340,
+   "p_fanduel": 0.1964
+  },
+  {
+   "id": "45180:method:b:SUB",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Diego Lopes by submission",
+   "odds": 600,
+   "p_fanduel": 0.1234
+  },
+  {
+   "id": "45180:starts_round:2:False",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 240,
+   "p_fanduel": 0.2757
+  },
+  {
+   "id": "45180:starts_round:2:True",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -340,
+   "p_fanduel": 0.7243
+  },
+  {
+   "id": "45180:starts_round:3:False",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 108,
+   "p_fanduel": 0.4533
+  },
+  {
+   "id": "45180:starts_round:3:True",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -138,
+   "p_fanduel": 0.5467
+  },
+  {
+   "id": "45180:starts_round:4:False",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "starts_round",
+    4,
+    false
+   ],
+   "selection": "Fight does not start round 4",
+   "odds": -148,
+   "p_fanduel": 0.5631
+  },
+  {
+   "id": "45180:starts_round:4:True",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "starts_round",
+    4,
+    true
+   ],
+   "selection": "Fight starts round 4",
+   "odds": 116,
+   "p_fanduel": 0.4369
+  },
+  {
+   "id": "45180:starts_round:5:False",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "starts_round",
+    5,
+    false
+   ],
+   "selection": "Fight does not start round 5",
+   "odds": -205,
+   "p_fanduel": 0.6342
+  },
+  {
+   "id": "45180:starts_round:5:True",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "starts_round",
+    5,
+    true
+   ],
+   "selection": "Fight starts round 5",
+   "odds": 158,
+   "p_fanduel": 0.3658
+  },
+  {
+   "id": "45180:win_round:a:1",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Charles Oliveira in round 1",
+   "odds": 500,
+   "p_fanduel": 0.1488
+  },
+  {
+   "id": "45180:win_round:a:2",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Charles Oliveira in round 2",
+   "odds": 750,
+   "p_fanduel": 0.105
+  },
+  {
+   "id": "45180:win_round:a:3",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Charles Oliveira in round 3",
+   "odds": 1200,
+   "p_fanduel": 0.0687
+  },
+  {
+   "id": "45180:win_round:a:4",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "a",
+    4
+   ],
+   "selection": "Charles Oliveira in round 4",
+   "odds": 1900,
+   "p_fanduel": 0.0446
+  },
+  {
+   "id": "45180:win_round:a:5",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "a",
+    5
+   ],
+   "selection": "Charles Oliveira in round 5",
+   "odds": 2000,
+   "p_fanduel": 0.0425
+  },
+  {
+   "id": "45180:win_round:b:1",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Diego Lopes in round 1",
+   "odds": 600,
+   "p_fanduel": 0.1276
+  },
+  {
+   "id": "45180:win_round:b:2",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Diego Lopes in round 2",
+   "odds": 950,
+   "p_fanduel": 0.085
+  },
+  {
+   "id": "45180:win_round:b:3",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Diego Lopes in round 3",
+   "odds": 1500,
+   "p_fanduel": 0.0558
+  },
+  {
+   "id": "45180:win_round:b:4",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "b",
+    4
+   ],
+   "selection": "Diego Lopes in round 4",
+   "odds": 2200,
+   "p_fanduel": 0.0388
+  },
+  {
+   "id": "45180:win_round:b:5",
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "market": [
+    "win_round",
+    "b",
+    5
+   ],
+   "selection": "Diego Lopes in round 5",
+   "odds": 2700,
+   "p_fanduel": 0.0319
+  },
+  {
+   "id": "45181:ml:a",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Alex Pereira to win",
+   "odds": 150,
+   "p_fanduel": 0.3774
+  },
+  {
+   "id": "45181:ml:b",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Sergei Pavlovich to win",
+   "odds": -194,
+   "p_fanduel": 0.6226
+  },
+  {
+   "id": "45181:distance:False",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -650,
+   "p_fanduel": 0.8184
+  },
+  {
+   "id": "45181:distance:True",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 420,
+   "p_fanduel": 0.1816
+  },
+  {
+   "id": "45181:ends_round:1",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 120,
+   "p_fanduel": 0.4058
+  },
+  {
+   "id": "45181:ends_round:2",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 290,
+   "p_fanduel": 0.2289
+  },
+  {
+   "id": "45181:ends_round:3",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 750,
+   "p_fanduel": 0.105
+  },
+  {
+   "id": "45181:method:a:DEC",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Alex Pereira by decision",
+   "odds": 1100,
+   "p_fanduel": 0.0724
+  },
+  {
+   "id": "45181:method:a:KO/TKO",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Alex Pereira by KO/TKO",
+   "odds": 220,
+   "p_fanduel": 0.2715
+  },
+  {
+   "id": "45181:method:a:SUB",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Alex Pereira by submission",
+   "odds": 2000,
+   "p_fanduel": 0.0414
+  },
+  {
+   "id": "45181:method:b:DEC",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Sergei Pavlovich by decision",
+   "odds": 700,
+   "p_fanduel": 0.1086
+  },
+  {
+   "id": "45181:method:b:KO/TKO",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Sergei Pavlovich by KO/TKO",
+   "odds": -115,
+   "p_fanduel": 0.4647
+  },
+  {
+   "id": "45181:method:b:SUB",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Sergei Pavlovich by submission",
+   "odds": 2000,
+   "p_fanduel": 0.0414
+  },
+  {
+   "id": "45181:starts_round:2:False",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 134,
+   "p_fanduel": 0.4033
+  },
+  {
+   "id": "45181:starts_round:2:True",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -172,
+   "p_fanduel": 0.5967
+  },
+  {
+   "id": "45181:starts_round:3:False",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -196,
+   "p_fanduel": 0.6253
+  },
+  {
+   "id": "45181:starts_round:3:True",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": 152,
+   "p_fanduel": 0.3747
+  },
+  {
+   "id": "45181:win_round:a:1",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Alex Pereira in round 1",
+   "odds": 470,
+   "p_fanduel": 0.1566
+  },
+  {
+   "id": "45181:win_round:a:2",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Alex Pereira in round 2",
+   "odds": 1000,
+   "p_fanduel": 0.0812
+  },
+  {
+   "id": "45181:win_round:a:3",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Alex Pereira in round 3",
+   "odds": 2000,
+   "p_fanduel": 0.0425
+  },
+  {
+   "id": "45181:win_round:b:1",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Sergei Pavlovich in round 1",
+   "odds": 250,
+   "p_fanduel": 0.2551
+  },
+  {
+   "id": "45181:win_round:b:2",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Sergei Pavlovich in round 2",
+   "odds": 480,
+   "p_fanduel": 0.1539
+  },
+  {
+   "id": "45181:win_round:b:3",
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Sergei Pavlovich in round 3",
+   "odds": 1200,
+   "p_fanduel": 0.0687
+  },
+  {
+   "id": "46038:ml:a",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Brandon Moreno to win",
+   "odds": -250,
+   "p_fanduel": 0.6744
+  },
+  {
+   "id": "46038:ml:b",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Charles Johnson to win",
+   "odds": 190,
+   "p_fanduel": 0.3256
+  },
+  {
+   "id": "46038:distance:False",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": 240,
+   "p_fanduel": 0.2771
+  },
+  {
+   "id": "46038:distance:True",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": -330,
+   "p_fanduel": 0.7229
+  },
+  {
+   "id": "46038:ends_round:1",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 550,
+   "p_fanduel": 0.1374
+  },
+  {
+   "id": "46038:ends_round:2",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 900,
+   "p_fanduel": 0.0893
+  },
+  {
+   "id": "46038:ends_round:3",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 1200,
+   "p_fanduel": 0.0687
+  },
+  {
+   "id": "46038:method:a:DEC",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Brandon Moreno by decision",
+   "odds": -115,
+   "p_fanduel": 0.4648
+  },
+  {
+   "id": "46038:method:a:KO/TKO",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Brandon Moreno by KO/TKO",
+   "odds": 700,
+   "p_fanduel": 0.1086
+  },
+  {
+   "id": "46038:method:a:SUB",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Brandon Moreno by submission",
+   "odds": 900,
+   "p_fanduel": 0.0869
+  },
+  {
+   "id": "46038:method:b:DEC",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Charles Johnson by decision",
+   "odds": 300,
+   "p_fanduel": 0.2172
+  },
+  {
+   "id": "46038:method:b:KO/TKO",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Charles Johnson by KO/TKO",
+   "odds": 1000,
+   "p_fanduel": 0.079
+  },
+  {
+   "id": "46038:method:b:SUB",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Charles Johnson by submission",
+   "odds": 1900,
+   "p_fanduel": 0.0434
+  },
+  {
+   "id": "46038:starts_round:2:False",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 580,
+   "p_fanduel": 0.1392
+  },
+  {
+   "id": "46038:starts_round:2:True",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -1000,
+   "p_fanduel": 0.8608
+  },
+  {
+   "id": "46038:starts_round:3:False",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 320,
+   "p_fanduel": 0.2247
+  },
+  {
+   "id": "46038:starts_round:3:True",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -460,
+   "p_fanduel": 0.7753
+  },
+  {
+   "id": "46038:win_round:a:1",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Brandon Moreno in round 1",
+   "odds": 900,
+   "p_fanduel": 0.0893
+  },
+  {
+   "id": "46038:win_round:a:2",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Brandon Moreno in round 2",
+   "odds": 1400,
+   "p_fanduel": 0.0595
+  },
+  {
+   "id": "46038:win_round:a:3",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Brandon Moreno in round 3",
+   "odds": 1900,
+   "p_fanduel": 0.0446
+  },
+  {
+   "id": "46038:win_round:b:1",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Charles Johnson in round 1",
+   "odds": 1600,
+   "p_fanduel": 0.0525
+  },
+  {
+   "id": "46038:win_round:b:2",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Charles Johnson in round 2",
+   "odds": 2200,
+   "p_fanduel": 0.0388
+  },
+  {
+   "id": "46038:win_round:b:3",
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Charles Johnson in round 3",
+   "odds": 3000,
+   "p_fanduel": 0.0288
+  },
+  {
+   "id": "46110:ml:a",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Jared Gordon to win",
+   "odds": 200,
+   "p_fanduel": 0.3147
+  },
+  {
+   "id": "46110:ml:b",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "King Green to win",
+   "odds": -265,
+   "p_fanduel": 0.6853
+  },
+  {
+   "id": "46110:distance:False",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -170,
+   "p_fanduel": 0.5936
+  },
+  {
+   "id": "46110:distance:True",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 132,
+   "p_fanduel": 0.4064
+  },
+  {
+   "id": "46110:ends_round:1",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 230,
+   "p_fanduel": 0.2706
+  },
+  {
+   "id": "46110:ends_round:2",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 360,
+   "p_fanduel": 0.1941
+  },
+  {
+   "id": "46110:ends_round:3",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 550,
+   "p_fanduel": 0.1374
+  },
+  {
+   "id": "46110:method:a:DEC",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Jared Gordon by decision",
+   "odds": 500,
+   "p_fanduel": 0.1456
+  },
+  {
+   "id": "46110:method:a:KO/TKO",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Jared Gordon by KO/TKO",
+   "odds": 500,
+   "p_fanduel": 0.1456
+  },
+  {
+   "id": "46110:method:a:SUB",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Jared Gordon by submission",
+   "odds": 2200,
+   "p_fanduel": 0.038
+  },
+  {
+   "id": "46110:method:b:DEC",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "King Green by decision",
+   "odds": 250,
+   "p_fanduel": 0.2497
+  },
+  {
+   "id": "46110:method:b:KO/TKO",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "King Green by KO/TKO",
+   "odds": 195,
+   "p_fanduel": 0.2962
+  },
+  {
+   "id": "46110:method:b:SUB",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "King Green by submission",
+   "odds": 600,
+   "p_fanduel": 0.1248
+  },
+  {
+   "id": "46110:starts_round:2:False",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 250,
+   "p_fanduel": 0.2687
+  },
+  {
+   "id": "46110:starts_round:2:True",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -350,
+   "p_fanduel": 0.7313
+  },
+  {
+   "id": "46110:starts_round:3:False",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 108,
+   "p_fanduel": 0.4548
+  },
+  {
+   "id": "46110:starts_round:3:True",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -136,
+   "p_fanduel": 0.5452
+  },
+  {
+   "id": "46110:win_round:a:1",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Jared Gordon in round 1",
+   "odds": 1000,
+   "p_fanduel": 0.0812
+  },
+  {
+   "id": "46110:win_round:a:2",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Jared Gordon in round 2",
+   "odds": 1300,
+   "p_fanduel": 0.0638
+  },
+  {
+   "id": "46110:win_round:a:3",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Jared Gordon in round 3",
+   "odds": 1800,
+   "p_fanduel": 0.047
+  },
+  {
+   "id": "46110:win_round:b:1",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "King Green in round 1",
+   "odds": 360,
+   "p_fanduel": 0.1941
+  },
+  {
+   "id": "46110:win_round:b:2",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "King Green in round 2",
+   "odds": 550,
+   "p_fanduel": 0.1374
+  },
+  {
+   "id": "46110:win_round:b:3",
+   "bout": "Jared Gordon vs King Green",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "King Green in round 3",
+   "odds": 800,
+   "p_fanduel": 0.0992
+  },
+  {
+   "id": "46040:ml:a",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Chris Ewert to win",
+   "odds": 560,
+   "p_fanduel": 0.1429
+  },
+  {
+   "id": "46040:ml:b",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Damian Pinas to win",
+   "odds": -1000,
+   "p_fanduel": 0.8571
+  },
+  {
+   "id": "46040:distance:False",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -1450,
+   "p_fanduel": 0.8821
+  },
+  {
+   "id": "46040:distance:True",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 700,
+   "p_fanduel": 0.1179
+  },
+  {
+   "id": "46040:ends_round:1",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": -260,
+   "p_fanduel": 0.6448
+  },
+  {
+   "id": "46040:ends_round:2",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 450,
+   "p_fanduel": 0.1623
+  },
+  {
+   "id": "46040:ends_round:3",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 1200,
+   "p_fanduel": 0.0687
+  },
+  {
+   "id": "46040:method:a:DEC",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Chris Ewert by decision",
+   "odds": 1900,
+   "p_fanduel": 0.0436
+  },
+  {
+   "id": "46040:method:a:KO/TKO",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Chris Ewert by KO/TKO",
+   "odds": 1000,
+   "p_fanduel": 0.0793
+  },
+  {
+   "id": "46040:method:a:SUB",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Chris Ewert by submission",
+   "odds": 2500,
+   "p_fanduel": 0.0335
+  },
+  {
+   "id": "46040:method:b:DEC",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Damian Pinas by decision",
+   "odds": 1100,
+   "p_fanduel": 0.0727
+  },
+  {
+   "id": "46040:method:b:KO/TKO",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Damian Pinas by KO/TKO",
+   "odds": -340,
+   "p_fanduel": 0.674
+  },
+  {
+   "id": "46040:method:b:SUB",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Damian Pinas by submission",
+   "odds": 800,
+   "p_fanduel": 0.0969
+  },
+  {
+   "id": "46040:starts_round:2:False",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": -240,
+   "p_fanduel": 0.6656
+  },
+  {
+   "id": "46040:starts_round:2:True",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": 182,
+   "p_fanduel": 0.3344
+  },
+  {
+   "id": "46040:starts_round:3:False",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -700,
+   "p_fanduel": 0.8226
+  },
+  {
+   "id": "46040:starts_round:3:True",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": 430,
+   "p_fanduel": 0.1774
+  },
+  {
+   "id": "46040:win_round:a:1",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Chris Ewert in round 1",
+   "odds": 1700,
+   "p_fanduel": 0.0496
+  },
+  {
+   "id": "46040:win_round:a:2",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Chris Ewert in round 2",
+   "odds": 2700,
+   "p_fanduel": 0.0319
+  },
+  {
+   "id": "46040:win_round:a:3",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Chris Ewert in round 3",
+   "odds": 3300,
+   "p_fanduel": 0.0263
+  },
+  {
+   "id": "46040:win_round:b:1",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Damian Pinas in round 1",
+   "odds": -210,
+   "p_fanduel": 0.6048
+  },
+  {
+   "id": "46040:win_round:b:2",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Damian Pinas in round 2",
+   "odds": 550,
+   "p_fanduel": 0.1374
+  },
+  {
+   "id": "46040:win_round:b:3",
+   "bout": "Chris Ewert vs Damian Pinas",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Damian Pinas in round 3",
+   "odds": 1600,
+   "p_fanduel": 0.0525
+  },
+  {
+   "id": "46039:ml:a",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Ethyn Ewing to win",
+   "odds": -290,
+   "p_fanduel": 0.7008
+  },
+  {
+   "id": "46039:ml:b",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Kyler Phillips to win",
+   "odds": 215,
+   "p_fanduel": 0.2992
+  },
+  {
+   "id": "46039:distance:False",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": 138,
+   "p_fanduel": 0.3962
+  },
+  {
+   "id": "46039:distance:True",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": -178,
+   "p_fanduel": 0.6038
+  },
+  {
+   "id": "46039:ends_round:1",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 380,
+   "p_fanduel": 0.186
+  },
+  {
+   "id": "46039:ends_round:2",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 600,
+   "p_fanduel": 0.1276
+  },
+  {
+   "id": "46039:ends_round:3",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 850,
+   "p_fanduel": 0.094
+  },
+  {
+   "id": "46039:method:a:DEC",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Ethyn Ewing by decision",
+   "odds": 130,
+   "p_fanduel": 0.3807
+  },
+  {
+   "id": "46039:method:a:KO/TKO",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Ethyn Ewing by KO/TKO",
+   "odds": 230,
+   "p_fanduel": 0.2653
+  },
+  {
+   "id": "46039:method:a:SUB",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Ethyn Ewing by submission",
+   "odds": 2200,
+   "p_fanduel": 0.0381
+  },
+  {
+   "id": "46039:method:b:DEC",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Kyler Phillips by decision",
+   "odds": 350,
+   "p_fanduel": 0.1946
+  },
+  {
+   "id": "46039:method:b:KO/TKO",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Kyler Phillips by KO/TKO",
+   "odds": 1000,
+   "p_fanduel": 0.0796
+  },
+  {
+   "id": "46039:method:b:SUB",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Kyler Phillips by submission",
+   "odds": 2000,
+   "p_fanduel": 0.0417
+  },
+  {
+   "id": "46039:starts_round:2:False",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 390,
+   "p_fanduel": 0.1923
+  },
+  {
+   "id": "46039:starts_round:2:True",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -600,
+   "p_fanduel": 0.8077
+  },
+  {
+   "id": "46039:starts_round:3:False",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 200,
+   "p_fanduel": 0.3136
+  },
+  {
+   "id": "46039:starts_round:3:True",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -270,
+   "p_fanduel": 0.6864
+  },
+  {
+   "id": "46039:win_round:a:1",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Ethyn Ewing in round 1",
+   "odds": 500,
+   "p_fanduel": 0.1488
+  },
+  {
+   "id": "46039:win_round:a:2",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Ethyn Ewing in round 2",
+   "odds": 800,
+   "p_fanduel": 0.0992
+  },
+  {
+   "id": "46039:win_round:a:3",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Ethyn Ewing in round 3",
+   "odds": 1100,
+   "p_fanduel": 0.0744
+  },
+  {
+   "id": "46039:win_round:b:1",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Kyler Phillips in round 1",
+   "odds": 1600,
+   "p_fanduel": 0.0525
+  },
+  {
+   "id": "46039:win_round:b:2",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Kyler Phillips in round 2",
+   "odds": 2200,
+   "p_fanduel": 0.0388
+  },
+  {
+   "id": "46039:win_round:b:3",
+   "bout": "Ethyn Ewing vs Kyler Phillips",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Kyler Phillips in round 3",
+   "odds": 3000,
+   "p_fanduel": 0.0288
+  },
+  {
+   "id": "46070:ml:a",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Chase Hooper to win",
+   "odds": 154,
+   "p_fanduel": 0.3713
+  },
+  {
+   "id": "46070:ml:b",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Chris Padilla to win",
+   "odds": -200,
+   "p_fanduel": 0.6287
+  },
+  {
+   "id": "46070:distance:False",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -230,
+   "p_fanduel": 0.658
+  },
+  {
+   "id": "46070:distance:True",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 176,
+   "p_fanduel": 0.342
+  },
+  {
+   "id": "46070:ends_round:1",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 170,
+   "p_fanduel": 0.3307
+  },
+  {
+   "id": "46070:ends_round:2",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 350,
+   "p_fanduel": 0.1984
+  },
+  {
+   "id": "46070:ends_round:3",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 550,
+   "p_fanduel": 0.1374
+  },
+  {
+   "id": "46070:method:a:DEC",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Chase Hooper by decision",
+   "odds": 550,
+   "p_fanduel": 0.1324
+  },
+  {
+   "id": "46070:method:a:KO/TKO",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Chase Hooper by KO/TKO",
+   "odds": 1200,
+   "p_fanduel": 0.0662
+  },
+  {
+   "id": "46070:method:a:SUB",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Chase Hooper by submission",
+   "odds": 360,
+   "p_fanduel": 0.1871
+  },
+  {
+   "id": "46070:method:b:DEC",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Chris Padilla by decision",
+   "odds": 330,
+   "p_fanduel": 0.2001
+  },
+  {
+   "id": "46070:method:b:KO/TKO",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Chris Padilla by KO/TKO",
+   "odds": 175,
+   "p_fanduel": 0.3129
+  },
+  {
+   "id": "46070:method:b:SUB",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Chris Padilla by submission",
+   "odds": 750,
+   "p_fanduel": 0.1012
+  },
+  {
+   "id": "46070:starts_round:2:False",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 180,
+   "p_fanduel": 0.3374
+  },
+  {
+   "id": "46070:starts_round:2:True",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -235,
+   "p_fanduel": 0.6626
+  },
+  {
+   "id": "46070:starts_round:3:False",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -128,
+   "p_fanduel": 0.5289
+  },
+  {
+   "id": "46070:starts_round:3:True",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": 100,
+   "p_fanduel": 0.4711
+  },
+  {
+   "id": "46070:win_round:a:1",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Chase Hooper in round 1",
+   "odds": 600,
+   "p_fanduel": 0.1276
+  },
+  {
+   "id": "46070:win_round:a:2",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Chase Hooper in round 2",
+   "odds": 1000,
+   "p_fanduel": 0.0812
+  },
+  {
+   "id": "46070:win_round:a:3",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Chase Hooper in round 3",
+   "odds": 1600,
+   "p_fanduel": 0.0525
+  },
+  {
+   "id": "46070:win_round:b:1",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Chris Padilla in round 1",
+   "odds": 320,
+   "p_fanduel": 0.2126
+  },
+  {
+   "id": "46070:win_round:b:2",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Chris Padilla in round 2",
+   "odds": 600,
+   "p_fanduel": 0.1276
+  },
+  {
+   "id": "46070:win_round:b:3",
+   "bout": "Chase Hooper vs Chris Padilla",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Chris Padilla in round 3",
+   "odds": 900,
+   "p_fanduel": 0.0893
+  },
+  {
+   "id": "46071:ml:a",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Chris Gutierrez to win",
+   "odds": 260,
+   "p_fanduel": 0.262
+  },
+  {
+   "id": "46071:ml:b",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Cody Haddon to win",
+   "odds": -360,
+   "p_fanduel": 0.738
+  },
+  {
+   "id": "46071:distance:False",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": 116,
+   "p_fanduel": 0.4369
+  },
+  {
+   "id": "46071:distance:True",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": -148,
+   "p_fanduel": 0.5631
+  },
+  {
+   "id": "46071:ends_round:1",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 350,
+   "p_fanduel": 0.1984
+  },
+  {
+   "id": "46071:ends_round:2",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 500,
+   "p_fanduel": 0.1488
+  },
+  {
+   "id": "46071:ends_round:3",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 750,
+   "p_fanduel": 0.105
+  },
+  {
+   "id": "46071:method:a:DEC",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Chris Gutierrez by decision",
+   "odds": 500,
+   "p_fanduel": 0.1464
+  },
+  {
+   "id": "46071:method:a:KO/TKO",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Chris Gutierrez by KO/TKO",
+   "odds": 800,
+   "p_fanduel": 0.0976
+  },
+  {
+   "id": "46071:method:a:SUB",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Chris Gutierrez by submission",
+   "odds": 2700,
+   "p_fanduel": 0.0314
+  },
+  {
+   "id": "46071:method:b:DEC",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Cody Haddon by decision",
+   "odds": 125,
+   "p_fanduel": 0.3903
+  },
+  {
+   "id": "46071:method:b:KO/TKO",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Cody Haddon by KO/TKO",
+   "odds": 280,
+   "p_fanduel": 0.2311
+  },
+  {
+   "id": "46071:method:b:SUB",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Cody Haddon by submission",
+   "odds": 750,
+   "p_fanduel": 0.1033
+  },
+  {
+   "id": "46071:starts_round:2:False",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 360,
+   "p_fanduel": 0.2044
+  },
+  {
+   "id": "46071:starts_round:2:True",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -550,
+   "p_fanduel": 0.7956
+  },
+  {
+   "id": "46071:starts_round:3:False",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 180,
+   "p_fanduel": 0.3374
+  },
+  {
+   "id": "46071:starts_round:3:True",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -235,
+   "p_fanduel": 0.6626
+  },
+  {
+   "id": "46071:win_round:a:1",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Chris Gutierrez in round 1",
+   "odds": 1600,
+   "p_fanduel": 0.0525
+  },
+  {
+   "id": "46071:win_round:a:2",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Chris Gutierrez in round 2",
+   "odds": 2000,
+   "p_fanduel": 0.0425
+  },
+  {
+   "id": "46071:win_round:a:3",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Chris Gutierrez in round 3",
+   "odds": 2500,
+   "p_fanduel": 0.0343
+  },
+  {
+   "id": "46071:win_round:b:1",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Cody Haddon in round 1",
+   "odds": 490,
+   "p_fanduel": 0.1513
+  },
+  {
+   "id": "46071:win_round:b:2",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Cody Haddon in round 2",
+   "odds": 700,
+   "p_fanduel": 0.1116
+  },
+  {
+   "id": "46071:win_round:b:3",
+   "bout": "Chris Gutierrez vs Cody Haddon",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Cody Haddon in round 3",
+   "odds": 1000,
+   "p_fanduel": 0.0812
+  },
+  {
+   "id": "46056:ml:a",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Junior Tafa to win",
+   "odds": 265,
+   "p_fanduel": 0.2582
+  },
+  {
+   "id": "46056:ml:b",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Quentin Pasley to win",
+   "odds": -370,
+   "p_fanduel": 0.7418
+  },
+  {
+   "id": "46056:distance:False",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -1800,
+   "p_fanduel": 0.8981
+  },
+  {
+   "id": "46056:distance:True",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 830,
+   "p_fanduel": 0.1019
+  },
+  {
+   "id": "46056:ends_round:1",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": -190,
+   "p_fanduel": 0.585
+  },
+  {
+   "id": "46056:ends_round:2",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 280,
+   "p_fanduel": 0.235
+  },
+  {
+   "id": "46056:ends_round:3",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 950,
+   "p_fanduel": 0.085
+  },
+  {
+   "id": "46056:method:a:DEC",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Junior Tafa by decision",
+   "odds": 3300,
+   "p_fanduel": 0.0259
+  },
+  {
+   "id": "46056:method:a:KO/TKO",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Junior Tafa by KO/TKO",
+   "odds": 320,
+   "p_fanduel": 0.2094
+  },
+  {
+   "id": "46056:method:a:SUB",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Junior Tafa by submission",
+   "odds": 3300,
+   "p_fanduel": 0.0259
+  },
+  {
+   "id": "46056:method:b:DEC",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Quentin Pasley by decision",
+   "odds": 1100,
+   "p_fanduel": 0.0733
+  },
+  {
+   "id": "46056:method:b:KO/TKO",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Quentin Pasley by KO/TKO",
+   "odds": 125,
+   "p_fanduel": 0.3908
+  },
+  {
+   "id": "46056:method:b:SUB",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Quentin Pasley by submission",
+   "odds": 220,
+   "p_fanduel": 0.2748
+  },
+  {
+   "id": "46056:starts_round:2:False",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": -172,
+   "p_fanduel": 0.5967
+  },
+  {
+   "id": "46056:starts_round:2:True",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": 134,
+   "p_fanduel": 0.4033
+  },
+  {
+   "id": "46056:starts_round:3:False",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -650,
+   "p_fanduel": 0.8184
+  },
+  {
+   "id": "46056:starts_round:3:True",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": 420,
+   "p_fanduel": 0.1816
+  },
+  {
+   "id": "46056:win_round:a:1",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Junior Tafa in round 1",
+   "odds": 440,
+   "p_fanduel": 0.1653
+  },
+  {
+   "id": "46056:win_round:a:2",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Junior Tafa in round 2",
+   "odds": 1600,
+   "p_fanduel": 0.0525
+  },
+  {
+   "id": "46056:win_round:a:3",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Junior Tafa in round 3",
+   "odds": 3300,
+   "p_fanduel": 0.0263
+  },
+  {
+   "id": "46056:win_round:b:1",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Quentin Pasley in round 1",
+   "odds": 105,
+   "p_fanduel": 0.4355
+  },
+  {
+   "id": "46056:win_round:b:2",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Quentin Pasley in round 2",
+   "odds": 380,
+   "p_fanduel": 0.186
+  },
+  {
+   "id": "46056:win_round:b:3",
+   "bout": "Junior Tafa vs Quentin Pasley",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Quentin Pasley in round 3",
+   "odds": 1200,
+   "p_fanduel": 0.0687
+  },
+  {
+   "id": "46055:ml:a",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Jacqueline Cavalcanti to win",
+   "odds": 132,
+   "p_fanduel": 0.4064
+  },
+  {
+   "id": "46055:ml:b",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Michelle Montague to win",
+   "odds": -170,
+   "p_fanduel": 0.5936
+  },
+  {
+   "id": "46055:distance:False",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": 154,
+   "p_fanduel": 0.3713
+  },
+  {
+   "id": "46055:distance:True",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": -200,
+   "p_fanduel": 0.6287
+  },
+  {
+   "id": "46055:ends_round:1",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 440,
+   "p_fanduel": 0.1653
+  },
+  {
+   "id": "46055:ends_round:2",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 600,
+   "p_fanduel": 0.1276
+  },
+  {
+   "id": "46055:ends_round:3",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 850,
+   "p_fanduel": 0.094
+  },
+  {
+   "id": "46055:method:a:DEC",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Jacqueline Cavalcanti by decision",
+   "odds": 190,
+   "p_fanduel": 0.3015
+  },
+  {
+   "id": "46055:method:a:KO/TKO",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Jacqueline Cavalcanti by KO/TKO",
+   "odds": 1000,
+   "p_fanduel": 0.0795
+  },
+  {
+   "id": "46055:method:a:SUB",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Jacqueline Cavalcanti by submission",
+   "odds": 2700,
+   "p_fanduel": 0.0312
+  },
+  {
+   "id": "46055:method:b:DEC",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Michelle Montague by decision",
+   "odds": 195,
+   "p_fanduel": 0.2964
+  },
+  {
+   "id": "46055:method:b:KO/TKO",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Michelle Montague by KO/TKO",
+   "odds": 2000,
+   "p_fanduel": 0.0416
+  },
+  {
+   "id": "46055:method:b:SUB",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Michelle Montague by submission",
+   "odds": 250,
+   "p_fanduel": 0.2498
+  },
+  {
+   "id": "46055:starts_round:2:False",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 450,
+   "p_fanduel": 0.1709
+  },
+  {
+   "id": "46055:starts_round:2:True",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -750,
+   "p_fanduel": 0.8291
+  },
+  {
+   "id": "46055:starts_round:3:False",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 225,
+   "p_fanduel": 0.2877
+  },
+  {
+   "id": "46055:starts_round:3:True",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -320,
+   "p_fanduel": 0.7123
+  },
+  {
+   "id": "46055:win_round:a:1",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Jacqueline Cavalcanti in round 1",
+   "odds": 1900,
+   "p_fanduel": 0.0446
+  },
+  {
+   "id": "46055:win_round:a:2",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Jacqueline Cavalcanti in round 2",
+   "odds": 2500,
+   "p_fanduel": 0.0343
+  },
+  {
+   "id": "46055:win_round:a:3",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Jacqueline Cavalcanti in round 3",
+   "odds": 3000,
+   "p_fanduel": 0.0288
+  },
+  {
+   "id": "46055:win_round:b:1",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Michelle Montague in round 1",
+   "odds": 600,
+   "p_fanduel": 0.1276
+  },
+  {
+   "id": "46055:win_round:b:2",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Michelle Montague in round 2",
+   "odds": 850,
+   "p_fanduel": 0.094
+  },
+  {
+   "id": "46055:win_round:b:3",
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Michelle Montague in round 3",
+   "odds": 1100,
+   "p_fanduel": 0.0744
+  },
+  {
+   "id": "46109:ml:a",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "John Yannis to win",
+   "odds": 132,
+   "p_fanduel": 0.4064
+  },
+  {
+   "id": "46109:ml:b",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Malcolm Wellmaker to win",
+   "odds": -170,
+   "p_fanduel": 0.5936
+  },
+  {
+   "id": "46109:distance:False",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -166,
+   "p_fanduel": 0.5894
+  },
+  {
+   "id": "46109:distance:True",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 130,
+   "p_fanduel": 0.4106
+  },
+  {
+   "id": "46109:ends_round:1",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 210,
+   "p_fanduel": 0.288
+  },
+  {
+   "id": "46109:ends_round:2",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 370,
+   "p_fanduel": 0.19
+  },
+  {
+   "id": "46109:ends_round:3",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 600,
+   "p_fanduel": 0.1276
+  },
+  {
+   "id": "46109:method:a:DEC",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "John Yannis by decision",
+   "odds": 370,
+   "p_fanduel": 0.1856
+  },
+  {
+   "id": "46109:method:a:KO/TKO",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "John Yannis by KO/TKO",
+   "odds": 380,
+   "p_fanduel": 0.1817
+  },
+  {
+   "id": "46109:method:a:SUB",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "John Yannis by submission",
+   "odds": 1700,
+   "p_fanduel": 0.0485
+  },
+  {
+   "id": "46109:method:b:DEC",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Malcolm Wellmaker by decision",
+   "odds": 310,
+   "p_fanduel": 0.2127
+  },
+  {
+   "id": "46109:method:b:KO/TKO",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Malcolm Wellmaker by KO/TKO",
+   "odds": 170,
+   "p_fanduel": 0.323
+  },
+  {
+   "id": "46109:method:b:SUB",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Malcolm Wellmaker by submission",
+   "odds": 1700,
+   "p_fanduel": 0.0485
+  },
+  {
+   "id": "46109:starts_round:2:False",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 230,
+   "p_fanduel": 0.2846
+  },
+  {
+   "id": "46109:starts_round:2:True",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -320,
+   "p_fanduel": 0.7154
+  },
+  {
+   "id": "46109:starts_round:3:False",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 102,
+   "p_fanduel": 0.4686
+  },
+  {
+   "id": "46109:starts_round:3:True",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -128,
+   "p_fanduel": 0.5314
+  },
+  {
+   "id": "46109:win_round:a:1",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "John Yannis in round 1",
+   "odds": 750,
+   "p_fanduel": 0.105
+  },
+  {
+   "id": "46109:win_round:a:2",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "John Yannis in round 2",
+   "odds": 1100,
+   "p_fanduel": 0.0744
+  },
+  {
+   "id": "46109:win_round:a:3",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "John Yannis in round 3",
+   "odds": 1500,
+   "p_fanduel": 0.0558
+  },
+  {
+   "id": "46109:win_round:b:1",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Malcolm Wellmaker in round 1",
+   "odds": 380,
+   "p_fanduel": 0.186
+  },
+  {
+   "id": "46109:win_round:b:2",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Malcolm Wellmaker in round 2",
+   "odds": 650,
+   "p_fanduel": 0.119
+  },
+  {
+   "id": "46109:win_round:b:3",
+   "bout": "John Yannis vs Malcolm Wellmaker",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Malcolm Wellmaker in round 3",
+   "odds": 1000,
+   "p_fanduel": 0.0812
+  },
+  {
+   "id": "46069:ml:a",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Angela Hill to win",
+   "odds": 210,
+   "p_fanduel": 0.3045
+  },
+  {
+   "id": "46069:ml:b",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Shanelle Dyer to win",
+   "odds": -280,
+   "p_fanduel": 0.6955
+  },
+  {
+   "id": "46069:distance:False",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": 220,
+   "p_fanduel": 0.295
+  },
+  {
+   "id": "46069:distance:True",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": -295,
+   "p_fanduel": 0.705
+  },
+  {
+   "id": "46069:ends_round:1",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 550,
+   "p_fanduel": 0.1374
+  },
+  {
+   "id": "46069:ends_round:2",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 750,
+   "p_fanduel": 0.105
+  },
+  {
+   "id": "46069:ends_round:3",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 1100,
+   "p_fanduel": 0.0744
+  },
+  {
+   "id": "46069:method:a:DEC",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Angela Hill by decision",
+   "odds": 270,
+   "p_fanduel": 0.2402
+  },
+  {
+   "id": "46069:method:a:KO/TKO",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Angela Hill by KO/TKO",
+   "odds": 1600,
+   "p_fanduel": 0.0523
+  },
+  {
+   "id": "46069:method:a:SUB",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Angela Hill by submission",
+   "odds": 3000,
+   "p_fanduel": 0.0287
+  },
+  {
+   "id": "46069:method:b:DEC",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Shanelle Dyer by decision",
+   "odds": 105,
+   "p_fanduel": 0.4335
+  },
+  {
+   "id": "46069:method:b:KO/TKO",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Shanelle Dyer by KO/TKO",
+   "odds": 330,
+   "p_fanduel": 0.2067
+  },
+  {
+   "id": "46069:method:b:SUB",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Shanelle Dyer by submission",
+   "odds": 2200,
+   "p_fanduel": 0.0386
+  },
+  {
+   "id": "46069:starts_round:2:False",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 580,
+   "p_fanduel": 0.1392
+  },
+  {
+   "id": "46069:starts_round:2:True",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -1000,
+   "p_fanduel": 0.8608
+  },
+  {
+   "id": "46069:starts_round:3:False",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": 300,
+   "p_fanduel": 0.2356
+  },
+  {
+   "id": "46069:starts_round:3:True",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -430,
+   "p_fanduel": 0.7644
+  },
+  {
+   "id": "46069:win_round:a:1",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Angela Hill in round 1",
+   "odds": 2500,
+   "p_fanduel": 0.0343
+  },
+  {
+   "id": "46069:win_round:a:2",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Angela Hill in round 2",
+   "odds": 3300,
+   "p_fanduel": 0.0263
+  },
+  {
+   "id": "46069:win_round:a:3",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Angela Hill in round 3",
+   "odds": 4500,
+   "p_fanduel": 0.0194
+  },
+  {
+   "id": "46069:win_round:b:1",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Shanelle Dyer in round 1",
+   "odds": 700,
+   "p_fanduel": 0.1116
+  },
+  {
+   "id": "46069:win_round:b:2",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Shanelle Dyer in round 2",
+   "odds": 1000,
+   "p_fanduel": 0.0812
+  },
+  {
+   "id": "46069:win_round:b:3",
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Shanelle Dyer in round 3",
+   "odds": 1400,
+   "p_fanduel": 0.0595
+  },
+  {
+   "id": "46068:ml:a",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Nilson Rojas to win",
+   "odds": 176,
+   "p_fanduel": 0.342
+  },
+  {
+   "id": "46068:ml:b",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Roque Conceicao to win",
+   "odds": -230,
+   "p_fanduel": 0.658
+  },
+  {
+   "id": "46068:distance:False",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "distance",
+    false
+   ],
+   "selection": "Doesn't go to decision",
+   "odds": -205,
+   "p_fanduel": 0.6342
+  },
+  {
+   "id": "46068:distance:True",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "distance",
+    true
+   ],
+   "selection": "Goes to decision",
+   "odds": 158,
+   "p_fanduel": 0.3658
+  },
+  {
+   "id": "46068:ends_round:1",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "ends_round",
+    1
+   ],
+   "selection": "Fight ends in round 1",
+   "odds": 210,
+   "p_fanduel": 0.288
+  },
+  {
+   "id": "46068:ends_round:2",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "ends_round",
+    2
+   ],
+   "selection": "Fight ends in round 2",
+   "odds": 320,
+   "p_fanduel": 0.2126
+  },
+  {
+   "id": "46068:ends_round:3",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "ends_round",
+    3
+   ],
+   "selection": "Fight ends in round 3",
+   "odds": 500,
+   "p_fanduel": 0.1488
+  },
+  {
+   "id": "46068:method:a:DEC",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "method",
+    "a",
+    "DEC"
+   ],
+   "selection": "Nilson Rojas by decision",
+   "odds": 550,
+   "p_fanduel": 0.1331
+  },
+  {
+   "id": "46068:method:a:KO/TKO",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "method",
+    "a",
+    "KO/TKO"
+   ],
+   "selection": "Nilson Rojas by KO/TKO",
+   "odds": 370,
+   "p_fanduel": 0.1841
+  },
+  {
+   "id": "46068:method:a:SUB",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "method",
+    "a",
+    "SUB"
+   ],
+   "selection": "Nilson Rojas by submission",
+   "odds": 2000,
+   "p_fanduel": 0.0412
+  },
+  {
+   "id": "46068:method:b:DEC",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "method",
+    "b",
+    "DEC"
+   ],
+   "selection": "Roque Conceicao by decision",
+   "odds": 280,
+   "p_fanduel": 0.2276
+  },
+  {
+   "id": "46068:method:b:KO/TKO",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "method",
+    "b",
+    "KO/TKO"
+   ],
+   "selection": "Roque Conceicao by KO/TKO",
+   "odds": 270,
+   "p_fanduel": 0.2338
+  },
+  {
+   "id": "46068:method:b:SUB",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "method",
+    "b",
+    "SUB"
+   ],
+   "selection": "Roque Conceicao by submission",
+   "odds": 380,
+   "p_fanduel": 0.1802
+  },
+  {
+   "id": "46068:starts_round:2:False",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "starts_round",
+    2,
+    false
+   ],
+   "selection": "Fight does not start round 2",
+   "odds": 230,
+   "p_fanduel": 0.2846
+  },
+  {
+   "id": "46068:starts_round:2:True",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "starts_round",
+    2,
+    true
+   ],
+   "selection": "Fight starts round 2",
+   "odds": -320,
+   "p_fanduel": 0.7154
+  },
+  {
+   "id": "46068:starts_round:3:False",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "starts_round",
+    3,
+    false
+   ],
+   "selection": "Fight does not start round 3",
+   "odds": -108,
+   "p_fanduel": 0.4896
+  },
+  {
+   "id": "46068:starts_round:3:True",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "starts_round",
+    3,
+    true
+   ],
+   "selection": "Fight starts round 3",
+   "odds": -118,
+   "p_fanduel": 0.5104
+  },
+  {
+   "id": "46068:win_round:a:1",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "win_round",
+    "a",
+    1
+   ],
+   "selection": "Nilson Rojas in round 1",
+   "odds": 800,
+   "p_fanduel": 0.0992
+  },
+  {
+   "id": "46068:win_round:a:2",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "win_round",
+    "a",
+    2
+   ],
+   "selection": "Nilson Rojas in round 2",
+   "odds": 1000,
+   "p_fanduel": 0.0812
+  },
+  {
+   "id": "46068:win_round:a:3",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "win_round",
+    "a",
+    3
+   ],
+   "selection": "Nilson Rojas in round 3",
+   "odds": 1500,
+   "p_fanduel": 0.0558
+  },
+  {
+   "id": "46068:win_round:b:1",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "win_round",
+    "b",
+    1
+   ],
+   "selection": "Roque Conceicao in round 1",
+   "odds": 380,
+   "p_fanduel": 0.186
+  },
+  {
+   "id": "46068:win_round:b:2",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "win_round",
+    "b",
+    2
+   ],
+   "selection": "Roque Conceicao in round 2",
+   "odds": 500,
+   "p_fanduel": 0.1488
+  },
+  {
+   "id": "46068:win_round:b:3",
+   "bout": "Nilson Rojas vs Roque Conceicao",
+   "market": [
+    "win_round",
+    "b",
+    3
+   ],
+   "selection": "Roque Conceicao in round 3",
+   "odds": 800,
+   "p_fanduel": 0.0992
+  }
+ ]
+}
