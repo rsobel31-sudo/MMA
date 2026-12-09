@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-08T12:13:45+00:00",
+ "fetched": "2026-12-09T12:21:34+00:00",
  "source": "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
  "signings": [
   {
@@ -99,9 +99,9 @@
    "date": "2026-08-18",
    "division": "Featherweight",
    "refs": [
-    "https://www.mmafighting.com/ufc/505789/dwcs-season-10-week-2-results-kaik-brito-starches-namo-fazil-with-brutal-knockout-punch"
+    "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/08/ufc-cleveland-taner-trembley-vs-manolo-zecchini-booked/93149171007/"
    ],
-   "info": "",
+   "info": "UFC Fight Night 299 (Cleveland) – Manolo Zecchini",
    "confirmed_by": {
     "source": "mmafighting.com",
     "url": "https://www.mmafighting.com/ufc/505789/dwcs-season-10-week-2-results-kaik-brito-starches-namo-fazil-with-brutal-knockout-punch"
@@ -1191,6 +1191,17 @@
     "url": "https://cagesidepress.com/2026/11/21/dan-hooker-defeats-brian-ortega-who-announces-retirement-after-fight/"
    },
    "first_seen": "2026-11-22"
+  },
+  {
+   "name": "Macy Chiasson",
+   "date": "2026-12-07",
+   "division": "Women's Bantamweight",
+   "refs": [
+    "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/08/tuf-28-winner-macy-chiasson-announces-mma-retirement/93151759007/"
+   ],
+   "reason": "Retired",
+   "confirmed_by": null,
+   "first_seen": "2026-12-09"
   },
   {
    "name": "Julian Erosa",

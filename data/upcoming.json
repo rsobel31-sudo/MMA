@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-08",
+ "fetched": "2026-12-09",
  "source": "https://en.wikipedia.org/wiki/List_of_UFC_events",
  "events": [
   {
@@ -865,6 +865,17 @@
      "weight_class": "Flyweight",
      "a": "Alex Perez",
      "b": "Mitch Raposo",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 2,
+     "segment": "Announced",
+     "weight_class": "Featherweight",
+     "a": "Taner Trembley",
+     "b": "Manolo Zecchini",
      "title": false,
      "result": "",
      "rounds": 3,

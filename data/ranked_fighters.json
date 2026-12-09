@@ -479,15 +479,15 @@
    "system": "meta",
    "division": "Middleweight",
    "rank": "10",
-   "name": "Abusupiyan Magomedov",
-   "wiki": "https://en.wikipedia.org/wiki/Abusupiyan_Magomedov"
+   "name": "Roman Kopylov",
+   "wiki": "https://en.wikipedia.org/wiki/Roman_Kopylov"
   },
   {
    "system": "meta",
    "division": "Middleweight",
    "rank": "11",
-   "name": "Israel Adesanya",
-   "wiki": "https://en.wikipedia.org/wiki/Israel_Adesanya"
+   "name": "Abusupiyan Magomedov",
+   "wiki": "https://en.wikipedia.org/wiki/Abusupiyan_Magomedov"
   },
   {
    "system": "meta",
@@ -507,15 +507,15 @@
    "system": "meta",
    "division": "Middleweight",
    "rank": "14",
-   "name": "Roman Kopylov",
-   "wiki": "https://en.wikipedia.org/wiki/Roman_Kopylov"
+   "name": "Israel Adesanya",
+   "wiki": "https://en.wikipedia.org/wiki/Israel_Adesanya"
   },
   {
    "system": "meta",
    "division": "Middleweight",
    "rank": "15",
-   "name": "Edmen Shahbazyan",
-   "wiki": "https://en.wikipedia.org/wiki/Edmen_Shahbazyan"
+   "name": "Sharabutdin Magomedov",
+   "wiki": "https://en.wikipedia.org/wiki/Sharabutdin_Magomedov"
   },
   {
    "system": "meta",
@@ -618,7 +618,7 @@
   {
    "system": "meta",
    "division": "Welterweight",
-   "rank": "14",
+   "rank": "15",
    "name": "Yaroslav Amosov",
    "wiki": "https://en.wikipedia.org/wiki/Yaroslav_Amosov"
   },
@@ -953,13 +953,6 @@
   },
   {
    "system": "meta",
-   "division": "Bantamweight",
-   "rank": "15",
-   "name": "Raoni Barcelos",
-   "wiki": "https://en.wikipedia.org/wiki/Raoni_Barcelos"
-  },
-  {
-   "system": "meta",
    "division": "Flyweight",
    "rank": "C",
    "name": "Joshua Van",
@@ -1048,13 +1041,6 @@
    "rank": "13",
    "name": "Imanol Rodríguez",
    "wiki": "https://en.wikipedia.org/wiki/Imanol_Rodríguez"
-  },
-  {
-   "system": "meta",
-   "division": "Flyweight",
-   "rank": "15",
-   "name": "Charles Johnson",
-   "wiki": "https://en.wikipedia.org/wiki/Charles_Johnson_(fighter)"
   },
   {
    "system": "meta",
@@ -1305,15 +1291,15 @@
    "system": "meta",
    "division": "Women's Strawweight",
    "rank": "10",
-   "name": "Yan Xiaonan",
-   "wiki": "https://en.wikipedia.org/wiki/Yan_Xiaonan"
+   "name": "Mizuki Inoue",
+   "wiki": "https://en.wikipedia.org/wiki/Mizuki_Inoue"
   },
   {
    "system": "meta",
    "division": "Women's Strawweight",
    "rank": "11",
-   "name": "Mizuki Inoue",
-   "wiki": "https://en.wikipedia.org/wiki/Mizuki_Inoue"
+   "name": "Yan Xiaonan",
+   "wiki": "https://en.wikipedia.org/wiki/Yan_Xiaonan"
   },
   {
    "system": "meta",
@@ -1634,15 +1620,15 @@
    "system": "media",
    "division": "Middleweight",
    "rank": "9",
-   "name": "Israel Adesanya",
-   "wiki": "https://en.wikipedia.org/wiki/Israel_Adesanya"
+   "name": "Christian Leroy Duncan",
+   "wiki": "https://en.wikipedia.org/wiki/Christian_Leroy_Duncan"
   },
   {
    "system": "media",
    "division": "Middleweight",
    "rank": "10",
-   "name": "Christian Leroy Duncan",
-   "wiki": "https://en.wikipedia.org/wiki/Christian_Leroy_Duncan"
+   "name": "Roman Kopylov",
+   "wiki": "https://en.wikipedia.org/wiki/Roman_Kopylov"
   },
   {
    "system": "media",
@@ -1662,22 +1648,22 @@
    "system": "media",
    "division": "Middleweight",
    "rank": "13",
+   "name": "Israel Adesanya",
+   "wiki": "https://en.wikipedia.org/wiki/Israel_Adesanya"
+  },
+  {
+   "system": "media",
+   "division": "Middleweight",
+   "rank": "14",
    "name": "Bo Nickal",
    "wiki": "https://en.wikipedia.org/wiki/Bo_Nickal"
   },
   {
    "system": "media",
    "division": "Middleweight",
-   "rank": "14",
+   "rank": "15",
    "name": "Sharabutdin Magomedov",
    "wiki": "https://en.wikipedia.org/wiki/Sharabutdin_Magomedov"
-  },
-  {
-   "system": "media",
-   "division": "Middleweight",
-   "rank": "15",
-   "name": "Jared Cannonier",
-   "wiki": "https://en.wikipedia.org/wiki/Jared_Cannonier"
   },
   {
    "system": "media",
@@ -2250,20 +2236,13 @@
    "system": "media",
    "division": "Women's Bantamweight",
    "rank": "12",
-   "name": "Macy Chiasson",
-   "wiki": "https://en.wikipedia.org/wiki/Macy_Chiasson"
-  },
-  {
-   "system": "media",
-   "division": "Women's Bantamweight",
-   "rank": "13",
    "name": "Nora Cornolle",
    "wiki": "https://en.wikipedia.org/wiki/Nora_Cornolle"
   },
   {
    "system": "media",
    "division": "Women's Bantamweight",
-   "rank": "15",
+   "rank": "14",
    "name": "Chelsea Chandler",
    "wiki": "https://en.wikipedia.org/wiki/Chelsea_Chandler"
   },
@@ -2464,6 +2443,6 @@
    "wiki": "https://en.wikipedia.org/wiki/Mizuki_Inoue"
   }
  ],
- "fetched": "2026-12-08",
+ "fetched": "2026-12-09",
  "source": "https://en.wikipedia.org/wiki/UFC_rankings"
 }
