@@ -2,12 +2,12 @@
  "results": {
   "no second source": 846,
   "method": 21,
-  "agree": 10751,
+  "agree": 10765,
   "round": 13,
   "winner": 3
  },
  "stats": {
-  "official only": 9566,
+  "official only": 9580,
   "verified": 1179,
   "disputed": 40
  },
@@ -978,12 +978,12 @@
   }
  ],
  "dob": {
-  "agree": 2539,
+  "agree": 2545,
   "differ, unresolved (Sherdog kept)": 109,
-  "differ, Fight Matrix sides with Sherdog": 66
+  "differ, Fight Matrix sides with Sherdog": 67
  },
  "height": {
-  "agree": 2532,
+  "agree": 2535,
   "differ": 187
  },
  "reach": {

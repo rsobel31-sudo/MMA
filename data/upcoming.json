@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10",
+ "fetched": "2026-12-11",
  "source": "https://en.wikipedia.org/wiki/List_of_UFC_events",
  "events": [
   {
@@ -520,20 +520,6 @@
     {
      "order": 9,
      "segment": "Fight card",
-     "weight_class": "Welterweight",
-     "a": "Ty Miller",
-     "b": "Christopher Alvidrez",
-     "title": false,
-     "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 10,
-     "segment": "Fight card",
      "weight_class": "Women's Bantamweight",
      "a": "Smilla Sundell",
      "b": "Melissa Mullins",
@@ -546,7 +532,7 @@
      "main_event": false
     },
     {
-     "order": 11,
+     "order": 10,
      "segment": "Announced",
      "weight_class": "Middleweight",
      "a": "Tre'ston Vines",
@@ -557,11 +543,22 @@
      "main_event": false
     },
     {
-     "order": 12,
+     "order": 11,
      "segment": "Announced",
      "weight_class": "Light Heavyweight",
      "a": "Damian Piwowarczyk",
      "b": "Felipe Franco",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 12,
+     "segment": "Announced",
+     "weight_class": "Welterweight",
+     "a": "Ty Miller",
+     "b": "TBD",
      "title": false,
      "result": "",
      "rounds": 3,
@@ -708,6 +705,17 @@
      "weight_class": "Heavyweight",
      "a": "RJ Harris",
      "b": "Javad Mahjoub",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 10,
+     "segment": "Announced",
+     "weight_class": "Women's Strawweight",
+     "a": "Alice Ardelean",
+     "b": "Delphine Benouaich",
      "title": false,
      "result": "",
      "rounds": 3,

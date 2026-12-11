@@ -95,6 +95,12 @@ def merge_rows(fighters: List[Dict[str, str]], fights: List[Dict[str, str]],
             continue
         if normalise_name(old["fighter_a"]) != normalise_name(nb["fighter_a"]):  # same bout, other corner first
             nb["fighter_a"], nb["fighter_b"] = nb["fighter_b"], nb["fighter_a"]
+        # A page can spell a name differently (e.g. "de" vs "De"); keep the dataset's spelling for the winner
+        # so it still matches one of the bout's fighters.
+        won = normalise_name(nb.get("winner") or "")
+        for side in ("fighter_a", "fighter_b"):
+            if won and won == normalise_name(old[side]):
+                nb["winner"] = old[side]
         diff = [k for k in RESULT if nb.get(k) and nb[k] != old.get(k) and k != "event"]
         if any(k in diff for k in ("winner", "method")):
             changed.append({"date": old["date"], "bout": f"{old['fighter_a']} vs {old['fighter_b']}",

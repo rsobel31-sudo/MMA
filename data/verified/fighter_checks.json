@@ -14,6 +14,8 @@
 "stats_verified": "3"
 },
 "A.J. Fletcher": {
+"dob": "Sherdog + UFCStats agree",
+"height": "Sherdog + UFCStats agree",
 "reach": "UFCStats only (170 cm), not used until a second source confirms it",
 "stats_official": "3",
 "stats_verified": "2"
@@ -90,7 +92,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "disputed: Sherdog 165 cm, UFCStats 170 cm",
 "reach": "UFCStats only (170 cm), not used until a second source confirms it",
-"stats_official": "1"
+"stats_official": "2"
 },
 "Abdul Razak Alhassan": {
 "dob": "Sherdog + UFCStats agree",
@@ -288,6 +290,10 @@
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats only (163 cm), not used until a second source confirms it",
 "stats_official": "3"
+},
+"Akbar Abdullaev": {
+"dob": "Sherdog + Fight Matrix agree (UFCStats differs)",
+"stats_official": "1"
 },
 "Akbarh Arreola": {
 "dob": "Sherdog + UFCStats agree",
@@ -1449,6 +1455,10 @@
 "height": "Sherdog + UFCStats agree",
 "stats_official": "1"
 },
+"Anvarbek Daniyalbekov": {
+"dob": "Sherdog + UFCStats agree",
+"stats_official": "1"
+},
 "Anying Wang": {
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
@@ -2571,7 +2581,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats + StatsFight agree",
-"stats_official": "15",
+"stats_official": "16",
 "stats_verified": "8"
 },
 "Bruno Souza": {
@@ -5766,7 +5776,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats only (183 cm), not used until a second source confirms it",
-"stats_official": "4",
+"stats_official": "5",
 "stats_verified": "3"
 },
 "Elvis Mutapcic": {
@@ -6467,7 +6477,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "disputed: UFCStats 178 cm, StatsFight 182 cm (not used)",
-"stats_official": "1",
+"stats_official": "2",
 "stats_verified": "2"
 },
 "Gabriel Silva": {
@@ -7107,7 +7117,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats only (178 cm), not used until a second source confirms it",
-"stats_official": "2"
+"stats_official": "3"
 },
 "Hector Aldana": {
 "dob": "Sherdog + UFCStats agree",
@@ -7359,7 +7369,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats + StatsFight agree",
-"stats_official": "6",
+"stats_official": "7",
 "stats_verified": "5"
 },
 "Ian Heinisch": {
@@ -7516,7 +7526,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats + StatsFight agree",
-"stats_official": "15",
+"stats_official": "16",
 "stats_verified": "6"
 },
 "Irene Aldana": {
@@ -7575,7 +7585,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats only (190 cm), not used until a second source confirms it",
-"stats_official": "2"
+"stats_official": "3"
 },
 "Islam Makhachev": {
 "dob": "Sherdog + UFCStats agree",
@@ -7608,7 +7618,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats + StatsFight agree",
-"stats_official": "17",
+"stats_official": "18",
 "stats_verified": "1"
 },
 "Israel Albuquerque": {
@@ -7645,6 +7655,10 @@
 "reach": "UFCStats + StatsFight agree",
 "stats_official": "1",
 "stats_verified": "3"
+},
+"Ivan Gnizditskiy": {
+"dob": "Sherdog + UFCStats agree",
+"stats_official": "1"
 },
 "Ivan Jorge": {
 "dob": "Sherdog + UFCStats agree",
@@ -7854,7 +7868,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats + StatsFight agree",
-"stats_official": "3",
+"stats_official": "4",
 "stats_verified": "4"
 },
 "Jai Herbert": {
@@ -10130,7 +10144,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "disputed: Sherdog 183 cm, UFCStats 178 cm",
 "reach": "UFCStats + StatsFight agree",
-"stats_official": "11",
+"stats_official": "12",
 "stats_verified": "2"
 },
 "Jun Young Hong": {
@@ -11528,7 +11542,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "disputed: Sherdog 185 cm, UFCStats 180 cm",
 "reach": "UFCStats only (183 cm), not used until a second source confirms it",
-"stats_official": "1"
+"stats_official": "2"
 },
 "Levan Makashvili": {
 "dob": "Sherdog + UFCStats agree",
@@ -11914,6 +11928,8 @@
 "stats_official": "9"
 },
 "Luiz Eduardo Garagorri": {
+"dob": "Sherdog + UFCStats agree",
+"height": "Sherdog + UFCStats agree",
 "reach": "UFCStats only (178 cm), not used until a second source confirms it",
 "stats_official": "3"
 },
@@ -11976,7 +11992,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats + StatsFight agree",
-"stats_official": "1",
+"stats_official": "2",
 "stats_verified": "2"
 },
 "Luke Rockhold": {
@@ -12132,6 +12148,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "disputed: Sherdog 196 cm, UFCStats 190 cm",
 "reach": "UFCStats only (198 cm), not used until a second source confirms it",
+"stats_official": "1",
 "stats_verified": "1"
 },
 "Magomed Zaynukov": {
@@ -12172,7 +12189,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "disputed: Sherdog 175 cm, UFCStats 170 cm",
 "reach": "UFCStats + StatsFight agree",
-"stats_official": "3",
+"stats_official": "4",
 "stats_verified": "1"
 },
 "Maka Watson": {
@@ -12458,7 +12475,7 @@
 "dob": "Sherdog + Fight Matrix agree (UFCStats differs)",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats + StatsFight agree",
-"stats_official": "3",
+"stats_official": "4",
 "stats_verified": "3"
 },
 "Marcos Brigagao": {
@@ -12908,7 +12925,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats + StatsFight agree",
-"stats_official": "2",
+"stats_official": "3",
 "stats_verified": "7"
 },
 "Matheus Camilo": {
@@ -13084,7 +13101,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats + StatsFight agree",
-"stats_official": "1",
+"stats_official": "2",
 "stats_verified": "1"
 },
 "Maurice Eazel": {
@@ -13191,6 +13208,9 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "stats_official": "2"
+},
+"Mehemmedali Osmanli": {
+"stats_official": "1"
 },
 "Melchor Manibusan": {
 "stats_official": "1"
@@ -13853,6 +13873,10 @@
 "reach": "disputed: UFCStats 193 cm, StatsFight 198 cm (not used)",
 "stats_official": "7",
 "stats_verified": "6"
+},
+"Modestino Rodrigues": {
+"dob": "Sherdog + UFCStats agree",
+"stats_official": "1"
 },
 "Mohamed Ado": {
 "dob": "Sherdog + UFCStats agree",
@@ -14991,7 +15015,7 @@
 },
 "Pavel Andrusca": {
 "dob": "Sherdog + UFCStats agree",
-"stats_official": "1"
+"stats_official": "2"
 },
 "Pawan Maan Singh": {
 "reach": "UFCStats only (178 cm), not used until a second source confirms it",
@@ -15489,6 +15513,8 @@
 "stats_official": "10"
 },
 "Rana Rudra Pratap Singh": {
+"dob": "Sherdog + UFCStats agree",
+"height": "Sherdog + UFCStats agree",
 "reach": "UFCStats only (175 cm), not used until a second source confirms it",
 "stats_official": "1"
 },
@@ -16048,7 +16074,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats + StatsFight agree",
-"stats_official": "2",
+"stats_official": "3",
 "stats_verified": "1"
 },
 "Robert Densley": {
@@ -16276,7 +16302,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats + StatsFight agree",
-"stats_official": "8",
+"stats_official": "9",
 "stats_verified": "5"
 },
 "Roman Mitichyan": {
@@ -18806,6 +18832,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats + StatsFight agree",
+"stats_official": "1",
 "stats_verified": "2"
 },
 "Uriah Hall": {
@@ -19482,7 +19509,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats only (190 cm), not used until a second source confirms it",
-"stats_official": "2"
+"stats_official": "3"
 },
 "Yasuhiro Urushitani": {
 "stats_official": "2"

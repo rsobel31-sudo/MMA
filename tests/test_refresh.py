@@ -27,6 +27,17 @@ def test_merge_adds_new_bouts_updates_results_and_keeps_names():
     assert out["changed"] and out["changed"][0]["now"] == "nc (NC)"
 
 
+def test_merge_keeps_dataset_spelling_of_winner():
+    # An opponent's page spells the winner "de" instead of "De": the result is unchanged and the winner must
+    # still match one of the bout's fighters (verify rejects a winner who isn't in the bout).
+    fighters = [{"name": "Cicero Jose De Sousa Reis", "url": "u1"}, {"name": "Hugo Teixeira", "url": "u2"}]
+    fights = [fight("2024-04-27", "Cicero Jose De Sousa Reis", "Hugo Teixeira", "Cicero Jose De Sousa Reis", m="SUB")]
+    new_b = [fight("2024-04-27", "Hugo Teixeira", "Cicero Jose de Sousa Reis", "Cicero Jose de Sousa Reis", m="SUB")]
+    out = merge_rows(fighters, fights, [{"name": "Hugo Teixeira", "url": "u2", "profile": "1"}], new_b)
+    assert fights[0]["winner"] == "Cicero Jose De Sousa Reis"
+    assert out["changed"] == []
+
+
 def test_upsert_jsonl_replaces_in_place(tmp_path):
     p = tmp_path / "x.jsonl"
     p.write_text("\n".join(json.dumps(r) for r in [{"url": "a", "v": 1}, {"url": "b", "v": 1}]) + "\n")
