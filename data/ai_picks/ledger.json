@@ -1150,6 +1150,39 @@
     "https://www.bestfightodds.com/events/ufc-saudi-arabia-4453"
    ],
    "sheet_fetched_at": "2026-12-04T17:07:31+00:00"
+  },
+  {
+   "id": "w10",
+   "event": "UFC 335: Oliveira vs. Lopes",
+   "event_date": "2026-12-12",
+   "odds_url": "https://www.bestfightodds.com/events/ufc-335-4393",
+   "results_url": "https://en.wikipedia.org/wiki/UFC_335",
+   "book": "FanDuel",
+   "placed_at": "2026-12-11T17:03:46+00:00",
+   "bankroll_before": 87.34,
+   "available_before": 87.34,
+   "note": "Pass. The top of the sheet is again decision, 'goes the distance' and later-round props (Oliveira by decision +400, Pereira-Pavlovich to the cards +420, Tafa by decision +2700), which all lean the same way because the finish model under-predicts knockouts; the pick'em record is still re-weighting KO/TKO upward, so these are the model's bias, not edges. Roque Conceicao by KO/TKO +270 rests on no records of ours for him, and he is a submission grappler who won his contract with a triangle. The moneylines the model disagrees with (Lopes over Oliveira, Yannis over Wellmaker) are spots where the line is usually right when the two disagree. Nothing I can name a reason for; bankroll $87.34 stays put.",
+   "bets": [],
+   "staked": 0.0,
+   "settled": true,
+   "settled_at": "2026-12-11T17:03:46+00:00",
+   "placements": [
+    {
+     "placed_at": "2026-12-11T17:03:46+00:00",
+     "note": "Pass. The top of the sheet is again decision, 'goes the distance' and later-round props (Oliveira by decision +400, Pereira-Pavlovich to the cards +420, Tafa by decision +2700), which all lean the same way because the finish model under-predicts knockouts; the pick'em record is still re-weighting KO/TKO upward, so these are the model's bias, not edges. Roque Conceicao by KO/TKO +270 rests on no records of ours for him, and he is a submission grappler who won his contract with a triangle. The moneylines the model disagrees with (Lopes over Oliveira, Yannis over Wellmaker) are spots where the line is usually right when the two disagree. Nothing I can name a reason for; bankroll $87.34 stays put.",
+     "bets": [],
+     "staked": 0.0,
+     "sheet": "data/ai_picks/sheets/2026-12-12-ufc-335-oliveira-vs-lopes.json",
+     "sheet_fetched_at": "2026-12-11T17:03:31+00:00"
+    }
+   ],
+   "last_placed_at": "2026-12-11T17:03:46+00:00",
+   "sheet": "data/ai_picks/sheets/2026-12-12-ufc-335-oliveira-vs-lopes.json",
+   "odds_urls": [
+    "https://www.bestfightodds.com/events/ufc-335-4393",
+    "https://www.bestfightodds.com/events/ufc-335-4394"
+   ],
+   "sheet_fetched_at": "2026-12-11T17:03:31+00:00"
   }
  ]
 }
