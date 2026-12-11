@@ -1,8 +1,8 @@
 """Draft scouting reads for UFC 335: Oliveira vs. Lopes (2026-12-12), Tuesday 2026-12-08.
 
 logit: how far (log-odds, 0..0.8) the read moves the model toward `favours`, for what the model can't see. The model's
-number (stats only) and FanDuel's no-vig number toward a are from the picks sheet of 2026-12-08 ~17:10 UTC. No pundit
-picks are published yet; Friday's run finalizes the reads with weigh-ins and pundit picks.
+number (stats only) and FanDuel's no-vig number toward a are from the picks sheet of 2026-12-08 ~17:10 UTC. Finalized Friday
+2026-12-11: no lean changed; Jesse Holland's (SB Nation) main-card picks recorded. Weigh-in results were not yet readable.
 """
 
 import json
@@ -74,7 +74,14 @@ READS = [
          reasoning='Model and market agree on Conceicao.',
          factors=["Conceicao's power"]),
 ]
-PUNDIT_PICKS = []
+HOL = "https://sports.yahoo.com/mma/articles/ufc-335-predictions-preview-analysis-150500073.html"
+PUNDIT_PICKS = [
+    ("Charles Oliveira", "Diego Lopes", "SB Nation (via Yahoo)", "Jesse Holland", "Charles Oliveira", "DEC", HOL),
+    ("Alex Pereira", "Sergei Pavlovich", "SB Nation (via Yahoo)", "Jesse Holland", "Alex Pereira", "KO/TKO", HOL),
+    ("Brandon Moreno", "Charles Johnson", "SB Nation (via Yahoo)", "Jesse Holland", "Brandon Moreno", "DEC", HOL),
+    ("Jared Gordon", "King Green", "SB Nation (via Yahoo)", "Jesse Holland", "King Green", "SUB", HOL),
+    ("Chris Ewert", "Damian Pinas", "SB Nation (via Yahoo)", "Jesse Holland", "Damian Pinas", "KO/TKO", HOL),
+]
 
 
 bouts = []
@@ -87,4 +94,12 @@ for r in READS:
     bouts.append(r)
 (ROOT / "reads" / "2026-12-12-ufc-335-oliveira-vs-lopes.json").write_text(
     json.dumps({"event": EVENT, "date": DATE, "results_url": RESULTS, "bouts": bouts}, indent=1, ensure_ascii=False) + "\n")
-print(len(bouts), "reads")
+if PUNDIT_PICKS:
+    pun = Pundits(ROOT / "pundits.jsonl")
+    for a, b, o, au, pk, m, u in PUNDIT_PICKS:
+        pm, pf = P[(a, b)]
+        p_pick = None if pf is None else (pf if pk == a else 1 - pf)
+        pun.add({"event": EVENT, "date": DATE, "a": a, "b": b, "outlet": o, "author": au, "pick": pk, "method": m,
+                 "url": u, "p_market_pick": p_pick})
+    pun.save()
+print(len(bouts), "reads;", len(PUNDIT_PICKS), "pundit picks")

@@ -1,0 +1,836 @@
+{
+ "event": "UFC 335: Oliveira vs. Lopes",
+ "date": "2026-12-12",
+ "results_url": "https://en.wikipedia.org/wiki/UFC_335",
+ "locks_at": "2026-12-12T22:00:00+00:00",
+ "locked_at": "2026-12-11T17:02:45+00:00",
+ "note": "No changes in fight week that I could confirm (weigh-in results were not yet readable). I follow the model on every winner, including two it has against the market (Lopes and Yannis), and override one method (Conceição by submission). Round picks lean on each pair's records: R1 where the winner finishes early and the loser has been stopped early, R2 for Yannis whose knockouts come in R2.",
+ "dec_cal": [
+  0.41885,
+  0.660058,
+  -0.339422
+ ],
+ "method_adjust": {
+  "KO/TKO": 1.137,
+  "SUB": 1.0,
+  "DEC": 1.0
+ },
+ "rounds_picked": true,
+ "bouts": [
+  {
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "a": "Charles Oliveira",
+   "b": "Diego Lopes",
+   "segment": "Main card",
+   "weight_class": "Lightweight",
+   "rounds": 5,
+   "title": true,
+   "pick": {
+    "winner": "Diego Lopes",
+    "side": "b",
+    "method": "KO/TKO",
+    "round": 1,
+    "confidence": 0.5,
+    "why": "Following the model (Lopes 69%) against the market (Oliveira 57%). Oliveira has been finished 13 times, seven of them in R1, and Lopes's finishes come early (15 in R1). If Lopes wins, it is most likely early, before Oliveira's grappling settles in."
+   },
+   "model": {
+    "p_a": 0.3143,
+    "winner": "Diego Lopes",
+    "method": "KO/TKO",
+    "p_win": 0.6857,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.0346,
+      "SUB": 0.0447,
+      "DEC": 0.2351
+     },
+     "b": {
+      "KO/TKO": 0.5229,
+      "SUB": 0.0438,
+      "DEC": 0.119
+     }
+    },
+    "round": 1,
+    "p_exact": 0.2489,
+    "round_chances": {
+     "KO/TKO": [
+      0.476,
+      0.302,
+      0.113,
+      0.057,
+      0.053
+     ],
+     "SUB": [
+      0.425,
+      0.284,
+      0.151,
+      0.089,
+      0.05
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      15,
+      7,
+      2,
+      0,
+      0
+     ],
+     "losses": [
+      7,
+      5,
+      1,
+      0,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.5715
+  },
+  {
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "a": "Alex Pereira",
+   "b": "Sergei Pavlovich",
+   "segment": "Main card",
+   "weight_class": "Heavyweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Sergei Pavlovich",
+    "side": "b",
+    "method": "KO/TKO",
+    "round": 1,
+    "confidence": 0.6,
+    "why": "Model and market agree on Pavlovich. All 16 of his finishes came in R1, and Pereira's three stoppage losses came after R1, but at heavyweight against Pavlovich's size the first exchanges are the danger."
+   },
+   "model": {
+    "p_a": 0.3456,
+    "winner": "Sergei Pavlovich",
+    "method": "KO/TKO",
+    "p_win": 0.6544,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.2346,
+      "SUB": 0.0066,
+      "DEC": 0.1044
+     },
+     "b": {
+      "KO/TKO": 0.3962,
+      "SUB": 0.01,
+      "DEC": 0.2482
+     }
+    },
+    "round": 1,
+    "p_exact": 0.2532,
+    "round_chances": {
+     "KO/TKO": [
+      0.639,
+      0.242,
+      0.119
+     ],
+     "SUB": [
+      0.605,
+      0.26,
+      0.136
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      16,
+      0,
+      0
+     ],
+     "losses": [
+      0,
+      2,
+      1
+     ]
+    }
+   },
+   "market_p_a": 0.3774
+  },
+  {
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "a": "Brandon Moreno",
+   "b": "Charles Johnson",
+   "segment": "Main card",
+   "weight_class": "Flyweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Brandon Moreno",
+    "side": "a",
+    "method": "DEC",
+    "round": 3,
+    "confidence": 0.66,
+    "why": "Model and market agree; Moreno's volume and grappling over three rounds, and Johnson has only been stopped twice."
+   },
+   "model": {
+    "p_a": 0.6655,
+    "winner": "Brandon Moreno",
+    "method": "DEC",
+    "p_win": 0.6655,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.1292,
+      "SUB": 0.0794,
+      "DEC": 0.4569
+     },
+     "b": {
+      "KO/TKO": 0.1101,
+      "SUB": 0.0209,
+      "DEC": 0.2035
+     }
+    },
+    "round": 3,
+    "p_exact": 0.4569,
+    "round_chances": {
+     "KO/TKO": [
+      0.539,
+      0.251,
+      0.211
+     ],
+     "SUB": [
+      0.503,
+      0.269,
+      0.228
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      8,
+      2,
+      5
+     ],
+     "losses": [
+      1,
+      0,
+      1
+     ]
+    }
+   },
+   "market_p_a": 0.6744
+  },
+  {
+   "bout": "King Green vs Jared Gordon",
+   "a": "King Green",
+   "b": "Jared Gordon",
+   "segment": "Main card",
+   "weight_class": "Catchweight (165 lbs)",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "King Green",
+    "side": "a",
+    "method": "DEC",
+    "round": 3,
+    "confidence": 0.6,
+    "why": "Green on both numbers; Gordon is durable over three rounds and Green's counters win rounds more often than they finish."
+   },
+   "model": {
+    "p_a": 0.5636,
+    "winner": "King Green",
+    "method": "DEC",
+    "p_win": 0.5636,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.2038,
+      "SUB": 0.1169,
+      "DEC": 0.2429
+     },
+     "b": {
+      "KO/TKO": 0.3057,
+      "SUB": 0.0162,
+      "DEC": 0.1145
+     }
+    },
+    "round": 3,
+    "p_exact": 0.2429,
+    "round_chances": {
+     "KO/TKO": [
+      0.539,
+      0.247,
+      0.214
+     ],
+     "SUB": [
+      0.51,
+      0.262,
+      0.229
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      13,
+      5,
+      5
+     ],
+     "losses": [
+      3,
+      0,
+      4
+     ]
+    }
+   },
+   "market_p_a": 0.6853
+  },
+  {
+   "bout": "Damian Pinas vs Christopher Ewert",
+   "a": "Damian Pinas",
+   "b": "Christopher Ewert",
+   "segment": "Main card",
+   "weight_class": "Light Heavyweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Damian Pinas",
+    "side": "a",
+    "method": "KO/TKO",
+    "round": 1,
+    "confidence": 0.83,
+    "why": "Pinas's power (nine R1 finishes) against a short-notice replacement who was knocked out in R1 in March."
+   },
+   "model": {
+    "p_a": 0.8255,
+    "winner": "Damian Pinas",
+    "method": "KO/TKO",
+    "p_win": 0.8255,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.7157,
+      "SUB": 0.0184,
+      "DEC": 0.0913
+     },
+     "b": {
+      "KO/TKO": 0.0726,
+      "SUB": 0.0063,
+      "DEC": 0.0956
+     }
+    },
+    "round": 1,
+    "p_exact": 0.4366,
+    "round_chances": {
+     "KO/TKO": [
+      0.61,
+      0.275,
+      0.116
+     ],
+     "SUB": [
+      0.571,
+      0.294,
+      0.135
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      9,
+      2,
+      0
+     ],
+     "losses": [
+      1,
+      0,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.8571
+  },
+  {
+   "bout": "Kyler Phillips vs Ethyn Ewing",
+   "a": "Kyler Phillips",
+   "b": "Ethyn Ewing",
+   "segment": "Preliminary card",
+   "weight_class": "Bantamweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Ethyn Ewing",
+    "side": "b",
+    "method": "DEC",
+    "round": 3,
+    "confidence": 0.66,
+    "why": "Model and market agree on Ewing; Phillips has never been stopped, so over three rounds."
+   },
+   "model": {
+    "p_a": 0.3518,
+    "winner": "Ethyn Ewing",
+    "method": "DEC",
+    "p_win": 0.6482,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.0744,
+      "SUB": 0.067,
+      "DEC": 0.2103
+     },
+     "b": {
+      "KO/TKO": 0.2141,
+      "SUB": 0.0343,
+      "DEC": 0.3998
+     }
+    },
+    "round": 3,
+    "p_exact": 0.3998,
+    "round_chances": {
+     "KO/TKO": [
+      0.515,
+      0.318,
+      0.167
+     ],
+     "SUB": [
+      0.472,
+      0.34,
+      0.188
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      3,
+      3,
+      2
+     ],
+     "losses": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.2992
+  },
+  {
+   "bout": "Chase Hooper vs Chris Padilla",
+   "a": "Chase Hooper",
+   "b": "Chris Padilla",
+   "segment": "Preliminary card",
+   "weight_class": "Lightweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Chris Padilla",
+    "side": "b",
+    "method": "KO/TKO",
+    "round": 1,
+    "confidence": 0.62,
+    "why": "Padilla's pressure and ten R1 finishes; Hooper's three stoppage losses all came in R1. Hooper's submissions are the danger if it hits the mat."
+   },
+   "model": {
+    "p_a": 0.3218,
+    "winner": "Chris Padilla",
+    "method": "KO/TKO",
+    "p_win": 0.6782,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.0245,
+      "SUB": 0.1323,
+      "DEC": 0.165
+     },
+     "b": {
+      "KO/TKO": 0.496,
+      "SUB": 0.0419,
+      "DEC": 0.1403
+     }
+    },
+    "round": 1,
+    "p_exact": 0.2971,
+    "round_chances": {
+     "KO/TKO": [
+      0.599,
+      0.263,
+      0.138
+     ],
+     "SUB": [
+      0.563,
+      0.281,
+      0.156
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      10,
+      3,
+      2
+     ],
+     "losses": [
+      3,
+      0,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.3774
+  },
+  {
+   "bout": "Chris Gutiérrez vs Cody Haddon",
+   "a": "Chris Gutiérrez",
+   "b": "Cody Haddon",
+   "segment": "Preliminary card",
+   "weight_class": "Bantamweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Cody Haddon",
+    "side": "b",
+    "method": "DEC",
+    "round": 3,
+    "confidence": 0.62,
+    "why": "Gutierrez is 35, off 14 months and on short notice; Haddon's pace over three rounds. Gutierrez has been finished only once."
+   },
+   "model": {
+    "p_a": 0.4638,
+    "winner": "Cody Haddon",
+    "method": "DEC",
+    "p_win": 0.5362,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.1107,
+      "SUB": 0.0316,
+      "DEC": 0.3215
+     },
+     "b": {
+      "KO/TKO": 0.1616,
+      "SUB": 0.101,
+      "DEC": 0.2736
+     }
+    },
+    "round": 3,
+    "p_exact": 0.2736,
+    "round_chances": {
+     "KO/TKO": [
+      0.525,
+      0.332,
+      0.143
+     ],
+     "SUB": [
+      0.483,
+      0.353,
+      0.164
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      4,
+      3,
+      1
+     ],
+     "losses": [
+      0,
+      1,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.2659
+  },
+  {
+   "bout": "Quentin Pasley vs Junior Tafa",
+   "a": "Quentin Pasley",
+   "b": "Junior Tafa",
+   "segment": "Preliminary card",
+   "weight_class": "Light Heavyweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Quentin Pasley",
+    "side": "a",
+    "method": "KO/TKO",
+    "round": 1,
+    "confidence": 0.66,
+    "why": "Pasley's four finishes are all R1, and Tafa has been stopped five times, two in R1 and three in R2."
+   },
+   "model": {
+    "p_a": 0.6253,
+    "winner": "Quentin Pasley",
+    "method": "KO/TKO",
+    "p_win": 0.6253,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.413,
+      "SUB": 0.1176,
+      "DEC": 0.0947
+     },
+     "b": {
+      "KO/TKO": 0.2277,
+      "SUB": 0.0182,
+      "DEC": 0.1289
+     }
+    },
+    "round": 1,
+    "p_exact": 0.2338,
+    "round_chances": {
+     "KO/TKO": [
+      0.566,
+      0.312,
+      0.123
+     ],
+     "SUB": [
+      0.524,
+      0.333,
+      0.143
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      4,
+      0,
+      0
+     ],
+     "losses": [
+      2,
+      3,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.7418
+  },
+  {
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "a": "Jacqueline Cavalcanti",
+   "b": "Michelle Montague",
+   "segment": "Early preliminary card",
+   "weight_class": "Women's Bantamweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Michelle Montague",
+    "side": "b",
+    "method": "DEC",
+    "round": 3,
+    "confidence": 0.53,
+    "why": "A close fight on both numbers; Cavalcanti has never been stopped, so over three rounds."
+   },
+   "model": {
+    "p_a": 0.4687,
+    "winner": "Michelle Montague",
+    "method": "DEC",
+    "p_win": 0.5313,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.0875,
+      "SUB": 0.0241,
+      "DEC": 0.3571
+     },
+     "b": {
+      "KO/TKO": 0.0419,
+      "SUB": 0.1433,
+      "DEC": 0.3461
+     }
+    },
+    "round": 3,
+    "p_exact": 0.3461,
+    "round_chances": {
+     "KO/TKO": [
+      0.537,
+      0.31,
+      0.152
+     ],
+     "SUB": [
+      0.493,
+      0.333,
+      0.174
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      3,
+      2,
+      1
+     ],
+     "losses": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.4064
+  },
+  {
+   "bout": "Malcolm Wellmaker vs John Yannis",
+   "a": "Malcolm Wellmaker",
+   "b": "John Yannis",
+   "segment": "Early preliminary card",
+   "weight_class": "Featherweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "John Yannis",
+    "side": "b",
+    "method": "KO/TKO",
+    "round": 2,
+    "confidence": 0.5,
+    "why": "Following the model (Yannis 56%) against the market (Wellmaker 59%). Wellmaker has lost three straight, stopped in R2 twice; Yannis's knockouts mostly come in R2."
+   },
+   "model": {
+    "p_a": 0.4447,
+    "winner": "John Yannis",
+    "method": "KO/TKO",
+    "p_win": 0.5553,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.128,
+      "SUB": 0.0923,
+      "DEC": 0.2245
+     },
+     "b": {
+      "KO/TKO": 0.317,
+      "SUB": 0.0244,
+      "DEC": 0.2138
+     }
+    },
+    "round": 1,
+    "p_exact": 0.1531,
+    "round_chances": {
+     "KO/TKO": [
+      0.483,
+      0.368,
+      0.149
+     ],
+     "SUB": [
+      0.44,
+      0.39,
+      0.171
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      1,
+      3,
+      1
+     ],
+     "losses": [
+      0,
+      2,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.5936
+  },
+  {
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "a": "Angela Hill",
+   "b": "Shanelle Dyer",
+   "segment": "Early preliminary card",
+   "weight_class": "Women's Strawweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Shanelle Dyer",
+    "side": "b",
+    "method": "DEC",
+    "round": 3,
+    "confidence": 0.68,
+    "why": "Model and market agree on Dyer; Hill goes the distance."
+   },
+   "model": {
+    "p_a": 0.2806,
+    "winner": "Shanelle Dyer",
+    "method": "DEC",
+    "p_win": 0.7194,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.0338,
+      "SUB": 0.0277,
+      "DEC": 0.2191
+     },
+     "b": {
+      "KO/TKO": 0.2149,
+      "SUB": 0.0263,
+      "DEC": 0.4782
+     }
+    },
+    "round": 3,
+    "p_exact": 0.4782,
+    "round_chances": {
+     "KO/TKO": [
+      0.557,
+      0.277,
+      0.167
+     ],
+     "SUB": [
+      0.514,
+      0.298,
+      0.188
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      3,
+      1,
+      2
+     ],
+     "losses": [
+      2,
+      0,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.3045
+  },
+  {
+   "bout": "Roque Conceição Jr. vs Nilson Rojas",
+   "a": "Roque Conceição Jr.",
+   "b": "Nilson Rojas",
+   "segment": "Early preliminary card",
+   "weight_class": "Flyweight",
+   "rounds": 3,
+   "title": false,
+   "pick": {
+    "winner": "Roque Conceição Jr.",
+    "side": "a",
+    "method": "SUB",
+    "round": 1,
+    "confidence": 0.6,
+    "why": "Method override (the model has a knockout). Conceição is a grappler who won his contract with a R1 triangle choke; Rojas was finished on the feet by Bilal Hasan but has not been tested on the mat in the UFC."
+   },
+   "model": {
+    "p_a": 0.5851,
+    "winner": "Roque Conceição Jr.",
+    "method": "KO/TKO",
+    "p_win": 0.5851,
+    "joint": {
+     "a": {
+      "KO/TKO": 0.4249,
+      "SUB": 0.0496,
+      "DEC": 0.1105
+     },
+     "b": {
+      "KO/TKO": 0.255,
+      "SUB": 0.0073,
+      "DEC": 0.1526
+     }
+    },
+    "round": 1,
+    "p_exact": 0.2184,
+    "round_chances": {
+     "KO/TKO": [
+      0.514,
+      0.371,
+      0.116
+     ],
+     "SUB": [
+      0.474,
+      0.391,
+      0.135
+     ]
+    },
+    "finish_rounds": {
+     "wins": [
+      5,
+      6,
+      0
+     ],
+     "losses": [
+      0,
+      1,
+      0
+     ]
+    }
+   },
+   "market_p_a": 0.658
+  }
+ ],
+ "graded": false
+}

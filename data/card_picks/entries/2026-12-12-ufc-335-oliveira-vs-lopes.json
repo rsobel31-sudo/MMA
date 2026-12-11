@@ -1,0 +1,103 @@
+{
+ "note": "No changes in fight week that I could confirm (weigh-in results were not yet readable). I follow the model on every winner, including two it has against the market (Lopes and Yannis), and override one method (Conceição by submission). Round picks lean on each pair's records: R1 where the winner finishes early and the loser has been stopped early, R2 for Yannis whose knockouts come in R2.",
+ "picks": [
+  {
+   "bout": "Charles Oliveira vs Diego Lopes",
+   "winner": "Diego Lopes",
+   "method": "KO/TKO",
+   "confidence": 0.5,
+   "why": "Following the model (Lopes 69%) against the market (Oliveira 57%). Oliveira has been finished 13 times, seven of them in R1, and Lopes's finishes come early (15 in R1). If Lopes wins, it is most likely early, before Oliveira's grappling settles in.",
+   "round": 1
+  },
+  {
+   "bout": "Alex Pereira vs Sergei Pavlovich",
+   "winner": "Sergei Pavlovich",
+   "method": "KO/TKO",
+   "confidence": 0.6,
+   "why": "Model and market agree on Pavlovich. All 16 of his finishes came in R1, and Pereira's three stoppage losses came after R1, but at heavyweight against Pavlovich's size the first exchanges are the danger.",
+   "round": 1
+  },
+  {
+   "bout": "Brandon Moreno vs Charles Johnson",
+   "winner": "Brandon Moreno",
+   "method": "DEC",
+   "confidence": 0.66,
+   "why": "Model and market agree; Moreno's volume and grappling over three rounds, and Johnson has only been stopped twice."
+  },
+  {
+   "bout": "King Green vs Jared Gordon",
+   "winner": "King Green",
+   "method": "DEC",
+   "confidence": 0.6,
+   "why": "Green on both numbers; Gordon is durable over three rounds and Green's counters win rounds more often than they finish."
+  },
+  {
+   "bout": "Damian Pinas vs Christopher Ewert",
+   "winner": "Damian Pinas",
+   "method": "KO/TKO",
+   "confidence": 0.83,
+   "why": "Pinas's power (nine R1 finishes) against a short-notice replacement who was knocked out in R1 in March.",
+   "round": 1
+  },
+  {
+   "bout": "Kyler Phillips vs Ethyn Ewing",
+   "winner": "Ethyn Ewing",
+   "method": "DEC",
+   "confidence": 0.66,
+   "why": "Model and market agree on Ewing; Phillips has never been stopped, so over three rounds."
+  },
+  {
+   "bout": "Chase Hooper vs Chris Padilla",
+   "winner": "Chris Padilla",
+   "method": "KO/TKO",
+   "confidence": 0.62,
+   "why": "Padilla's pressure and ten R1 finishes; Hooper's three stoppage losses all came in R1. Hooper's submissions are the danger if it hits the mat.",
+   "round": 1
+  },
+  {
+   "bout": "Chris Gutiérrez vs Cody Haddon",
+   "winner": "Cody Haddon",
+   "method": "DEC",
+   "confidence": 0.62,
+   "why": "Gutierrez is 35, off 14 months and on short notice; Haddon's pace over three rounds. Gutierrez has been finished only once."
+  },
+  {
+   "bout": "Quentin Pasley vs Junior Tafa",
+   "winner": "Quentin Pasley",
+   "method": "KO/TKO",
+   "confidence": 0.66,
+   "why": "Pasley's four finishes are all R1, and Tafa has been stopped five times, two in R1 and three in R2.",
+   "round": 1
+  },
+  {
+   "bout": "Jacqueline Cavalcanti vs Michelle Montague",
+   "winner": "Michelle Montague",
+   "method": "DEC",
+   "confidence": 0.53,
+   "why": "A close fight on both numbers; Cavalcanti has never been stopped, so over three rounds."
+  },
+  {
+   "bout": "Malcolm Wellmaker vs John Yannis",
+   "winner": "John Yannis",
+   "method": "KO/TKO",
+   "confidence": 0.5,
+   "why": "Following the model (Yannis 56%) against the market (Wellmaker 59%). Wellmaker has lost three straight, stopped in R2 twice; Yannis's knockouts mostly come in R2.",
+   "round": 2
+  },
+  {
+   "bout": "Angela Hill vs Shanelle Dyer",
+   "winner": "Shanelle Dyer",
+   "method": "DEC",
+   "confidence": 0.68,
+   "why": "Model and market agree on Dyer; Hill goes the distance."
+  },
+  {
+   "bout": "Roque Conceição Jr. vs Nilson Rojas",
+   "winner": "Roque Conceição Jr.",
+   "method": "SUB",
+   "confidence": 0.6,
+   "why": "Method override (the model has a knockout). Conceição is a grappler who won his contract with a R1 triangle choke; Rojas was finished on the feet by Bilal Hasan but has not been tested on the mat in the UFC.",
+   "round": 1
+  }
+ ]
+}

@@ -20,7 +20,15 @@
    "p_model": 0.31,
    "p_market": 0.572,
    "created": "2026-12-08T18:00:00+00:00",
-   "pundits": []
+   "pundits": [
+    {
+     "outlet": "SB Nation (via Yahoo)",
+     "author": "Jesse Holland",
+     "pick": "Charles Oliveira",
+     "method": "DEC",
+     "url": "https://sports.yahoo.com/mma/articles/ufc-335-predictions-preview-analysis-150500073.html"
+    }
+   ]
   },
   {
    "a": "Alex Pereira",
@@ -38,7 +46,15 @@
    "p_model": 0.35,
    "p_market": 0.36,
    "created": "2026-12-08T18:00:00+00:00",
-   "pundits": []
+   "pundits": [
+    {
+     "outlet": "SB Nation (via Yahoo)",
+     "author": "Jesse Holland",
+     "pick": "Alex Pereira",
+     "method": "KO/TKO",
+     "url": "https://sports.yahoo.com/mma/articles/ufc-335-predictions-preview-analysis-150500073.html"
+    }
+   ]
   },
   {
    "a": "Brandon Moreno",
@@ -55,7 +71,15 @@
    "p_model": 0.67,
    "p_market": 0.674,
    "created": "2026-12-08T18:00:00+00:00",
-   "pundits": []
+   "pundits": [
+    {
+     "outlet": "SB Nation (via Yahoo)",
+     "author": "Jesse Holland",
+     "pick": "Brandon Moreno",
+     "method": "DEC",
+     "url": "https://sports.yahoo.com/mma/articles/ufc-335-predictions-preview-analysis-150500073.html"
+    }
+   ]
   },
   {
    "a": "Jared Gordon",
@@ -73,7 +97,15 @@
    "p_model": 0.44,
    "p_market": 0.315,
    "created": "2026-12-08T18:00:00+00:00",
-   "pundits": []
+   "pundits": [
+    {
+     "outlet": "SB Nation (via Yahoo)",
+     "author": "Jesse Holland",
+     "pick": "King Green",
+     "method": "SUB",
+     "url": "https://sports.yahoo.com/mma/articles/ufc-335-predictions-preview-analysis-150500073.html"
+    }
+   ]
   },
   {
    "a": "Chris Ewert",
@@ -91,7 +123,15 @@
    "p_model": 0.17,
    "p_market": 0.143,
    "created": "2026-12-08T18:00:00+00:00",
-   "pundits": []
+   "pundits": [
+    {
+     "outlet": "SB Nation (via Yahoo)",
+     "author": "Jesse Holland",
+     "pick": "Damian Pinas",
+     "method": "KO/TKO",
+     "url": "https://sports.yahoo.com/mma/articles/ufc-335-predictions-preview-analysis-150500073.html"
+    }
+   ]
   },
   {
    "a": "Ethyn Ewing",
