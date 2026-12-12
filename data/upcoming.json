@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "source": "https://en.wikipedia.org/wiki/List_of_UFC_events",
  "events": [
   {
@@ -54,7 +54,7 @@
     {
      "order": 3,
      "segment": "Main card",
-     "weight_class": "Catchweight (165 lbs)",
+     "weight_class": "Catchweight (165 lb)",
      "a": "King Green",
      "b": "Jared Gordon",
      "title": false,
@@ -124,7 +124,7 @@
     {
      "order": 8,
      "segment": "Preliminary card",
-     "weight_class": "Light Heavyweight",
+     "weight_class": "Catchweight (222 lb)",
      "a": "Quentin Pasley",
      "b": "Junior Tafa",
      "title": false,
@@ -181,7 +181,7 @@
      "order": 12,
      "segment": "Early preliminary card",
      "weight_class": "Flyweight",
-     "a": "Roque Concei\u00e7\u00e3o Jr.",
+     "a": "Roque Concei\u00e7\u00e3o",
      "b": "Nilson Rojas",
      "title": false,
      "result": "",
@@ -985,6 +985,17 @@
     {
      "order": 2,
      "segment": "Announced",
+     "weight_class": "Middleweight",
+     "a": "Caio Borralho",
+     "b": "Gregory Rodrigues",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 3,
+     "segment": "Announced",
      "weight_class": "Lightweight",
      "a": "Billy Quarantillo",
      "b": "Adam Livingston",
@@ -994,7 +1005,7 @@
      "main_event": false
     },
     {
-     "order": 3,
+     "order": 4,
      "segment": "Announced",
      "weight_class": "Middleweight",
      "a": "Brunno Ferreira",
@@ -1005,7 +1016,7 @@
      "main_event": false
     },
     {
-     "order": 4,
+     "order": 5,
      "segment": "Announced",
      "weight_class": "Women's Strawweight",
      "a": "J\u00e9ssica Andrade",

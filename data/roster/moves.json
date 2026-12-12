@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-11T17:09:25+00:00",
+ "fetched": "2026-12-12T12:19:13+00:00",
  "source": "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
  "signings": [
   {
@@ -277,20 +277,6 @@
    "first_seen": "2026-10-10"
   },
   {
-   "name": "Quentin Pasley",
-   "date": "2026-09-08",
-   "division": "Light Heavyweight",
-   "refs": [
-    "https://heavy.com/sports/ufc/two-more-fights-added-ufc-335/"
-   ],
-   "info": "UFC 335 (Las Vegas) – Junior Tafa",
-   "confirmed_by": {
-    "source": "Cageside Press",
-    "url": "https://cagesidepress.com/2026/09/08/dana-whites-contender-series-season-10-week-5-results/"
-   },
-   "first_seen": "2026-10-10"
-  },
-  {
    "name": "Igor Cavalcanti",
    "date": "2026-09-15",
    "division": "Middleweight",
@@ -449,20 +435,6 @@
    "confirmed_by": {
     "source": "Cageside Press",
     "url": "https://cagesidepress.com/2026/10/07/dwcs-mateus-soares-pedro-rizzo-joy/"
-   },
-   "first_seen": "2026-10-10"
-  },
-  {
-   "name": "Roque Conceição Moreira Jr.",
-   "date": "2026-10-06",
-   "division": "Flyweight",
-   "refs": [
-    "https://mmajunkie.usatoday.com/story/sports/ufc/2026/10/23/ufc-335-roque-conceicao-vs-nilson-rojas/92397251007/"
-   ],
-   "info": "UFC 335 (Las Vegas) – Nilson Rojas",
-   "confirmed_by": {
-    "source": "Cageside Press",
-    "url": "https://cagesidepress.com/2026/10/06/dana-whites-contender-series-season-10-week-9-results/"
    },
    "first_seen": "2026-10-10"
   },
@@ -647,20 +619,6 @@
    "first_seen": "2026-11-14"
   },
   {
-   "name": "Christopher Ewert",
-   "date": "2026-11-30",
-   "division": "Light Heavyweight",
-   "refs": [
-    "https://www.mmafighting.com/ufc/523986/damian-pinas-gets-replacement-opponent-for-ufc-335"
-   ],
-   "info": "UFC 335 (Las Vegas) – Damian Pinas",
-   "confirmed_by": {
-    "source": "mmafighting.com",
-    "url": "https://www.mmafighting.com/ufc/523986/damian-pinas-gets-replacement-opponent-for-ufc-335"
-   },
-   "first_seen": "2026-12-01"
-  },
-  {
    "name": "Jorge Masvidal",
    "date": "2026-12-05",
    "division": "Welterweight",
@@ -673,6 +631,51 @@
     "url": "https://www.si.com/fannation/mma/news/ufc-leaks-next-fights-sean-strickland-jorge-masvidal"
    },
    "first_seen": "2026-12-06"
+  },
+  {
+   "name": "Quentin Pasley",
+   "date": "2026-09-08",
+   "division": "Light Heavyweight",
+   "refs": [
+    "https://heavy.com/sports/ufc/two-more-fights-added-ufc-335/"
+   ],
+   "info": "UFC 335 (Las Vegas) – Junior Tafa",
+   "confirmed_by": {
+    "source": "Cageside Press",
+    "url": "https://cagesidepress.com/2026/09/08/dana-whites-contender-series-season-10-week-5-results/"
+   },
+   "first_seen": "2026-10-10",
+   "left_table": "2026-12-12"
+  },
+  {
+   "name": "Roque Conceição Moreira Jr.",
+   "date": "2026-10-06",
+   "division": "Flyweight",
+   "refs": [
+    "https://mmajunkie.usatoday.com/story/sports/ufc/2026/10/23/ufc-335-roque-conceicao-vs-nilson-rojas/92397251007/"
+   ],
+   "info": "UFC 335 (Las Vegas) – Nilson Rojas",
+   "confirmed_by": {
+    "source": "Cageside Press",
+    "url": "https://cagesidepress.com/2026/10/06/dana-whites-contender-series-season-10-week-9-results/"
+   },
+   "first_seen": "2026-10-10",
+   "left_table": "2026-12-12"
+  },
+  {
+   "name": "Christopher Ewert",
+   "date": "2026-11-30",
+   "division": "Light Heavyweight",
+   "refs": [
+    "https://www.mmafighting.com/ufc/523986/damian-pinas-gets-replacement-opponent-for-ufc-335"
+   ],
+   "info": "UFC 335 (Las Vegas) – Damian Pinas",
+   "confirmed_by": {
+    "source": "mmafighting.com",
+    "url": "https://www.mmafighting.com/ufc/523986/damian-pinas-gets-replacement-opponent-for-ufc-335"
+   },
+   "first_seen": "2026-12-01",
+   "left_table": "2026-12-12"
   },
   {
    "name": "Modestino Rodrigues",
