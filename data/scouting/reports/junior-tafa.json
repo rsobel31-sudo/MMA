@@ -1,6 +1,6 @@
 {
  "name": "Junior Tafa",
- "updated": "2026-11-24T21:00:00+00:00",
+ "updated": "2026-12-13T19:00:00+00:00",
  "event": "UFC 335: Oliveira vs. Lopes",
  "summary": "A New Zealand heavyweight/light heavyweight from NTG (7-6, age 30), 3-6 in the UFC. He knocked out Kevin Christian (R1) in May, then was knocked out by Iwo Baraniewski (R1) in June.",
  "how_they_fight": {
@@ -12,16 +12,24 @@
  },
  "patterns": [
   "R1 knockouts",
-  "Submitted when taken down (three times)"
+  "Submitted when taken down (three times)",
+  "Overhand right to left hook combination"
  ],
  "concerns": [
   "Lost five of his last seven",
-  "No ground defence"
+  "No ground defence",
+  "Missed weight for a light heavyweight bout (fought at a 222-lb catchweight)"
  ],
  "keys_to_beat": [
   "Take him down: three submission losses"
  ],
- "news": [],
+ "news": [
+  {
+   "date": "2026-12-12",
+   "text": "Missed weight, then knocked out the unbeaten Quentin Pasley with a left hook and ground strikes at 3:54 of R1.",
+   "source": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+  }
+ ],
  "sources": [
   {
    "outlet": "Fight Lab verified records",

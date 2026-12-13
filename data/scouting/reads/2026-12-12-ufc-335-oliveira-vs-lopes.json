@@ -28,7 +28,15 @@
      "method": "DEC",
      "url": "https://sports.yahoo.com/mma/articles/ufc-335-predictions-preview-analysis-150500073.html"
     }
-   ]
+   ],
+   "y": 0,
+   "signed_logit": 0.0,
+   "winner": "Diego Lopes",
+   "result": {
+    "method": "KO/TKO",
+    "round": 1,
+    "seconds": 58
+   }
   },
   {
    "a": "Alex Pereira",
@@ -54,7 +62,15 @@
      "method": "KO/TKO",
      "url": "https://sports.yahoo.com/mma/articles/ufc-335-predictions-preview-analysis-150500073.html"
     }
-   ]
+   ],
+   "y": 1,
+   "signed_logit": -0.0,
+   "winner": "Alex Pereira",
+   "result": {
+    "method": "KO/TKO",
+    "round": 2,
+    "seconds": 148
+   }
   },
   {
    "a": "Brandon Moreno",
@@ -79,7 +95,15 @@
      "method": "DEC",
      "url": "https://sports.yahoo.com/mma/articles/ufc-335-predictions-preview-analysis-150500073.html"
     }
-   ]
+   ],
+   "y": 1,
+   "signed_logit": 0.0,
+   "winner": "Brandon Moreno",
+   "result": {
+    "method": "DEC",
+    "round": 3,
+    "seconds": 300
+   }
   },
   {
    "a": "Jared Gordon",
@@ -105,7 +129,15 @@
      "method": "SUB",
      "url": "https://sports.yahoo.com/mma/articles/ufc-335-predictions-preview-analysis-150500073.html"
     }
-   ]
+   ],
+   "y": 1,
+   "signed_logit": -0.0,
+   "winner": "Jared Gordon",
+   "result": {
+    "method": "DEC",
+    "round": 3,
+    "seconds": 300
+   }
   },
   {
    "a": "Chris Ewert",
@@ -131,7 +163,15 @@
      "method": "KO/TKO",
      "url": "https://sports.yahoo.com/mma/articles/ufc-335-predictions-preview-analysis-150500073.html"
     }
-   ]
+   ],
+   "y": 0,
+   "signed_logit": -0.0,
+   "winner": "Damian Pinas",
+   "result": {
+    "method": "KO/TKO",
+    "round": 1,
+    "seconds": 151
+   }
   },
   {
    "a": "Ethyn Ewing",
@@ -166,7 +206,9 @@
    "p_model": 0.32,
    "p_market": 0.373,
    "created": "2026-12-08T18:00:00+00:00",
-   "pundits": []
+   "pundits": [],
+   "y": null,
+   "outcome": "NC"
   },
   {
    "a": "Chris Gutierrez",
@@ -184,7 +226,15 @@
    "p_model": 0.46,
    "p_market": 0.277,
    "created": "2026-12-08T18:00:00+00:00",
-   "pundits": []
+   "pundits": [],
+   "y": 0,
+   "signed_logit": -0.1,
+   "winner": "Cody Haddon",
+   "result": {
+    "method": "SUB",
+    "round": 2,
+    "seconds": 96
+   }
   },
   {
    "a": "Junior Tafa",
@@ -201,7 +251,15 @@
    "p_model": 0.38,
    "p_market": 0.248,
    "created": "2026-12-08T18:00:00+00:00",
-   "pundits": []
+   "pundits": [],
+   "y": 1,
+   "signed_logit": -0.0,
+   "winner": "Junior Tafa",
+   "result": {
+    "method": "KO/TKO",
+    "round": 1,
+    "seconds": 234
+   }
   },
   {
    "a": "Jacqueline Cavalcanti",
@@ -218,7 +276,15 @@
    "p_model": 0.46,
    "p_market": 0.422,
    "created": "2026-12-08T18:00:00+00:00",
-   "pundits": []
+   "pundits": [],
+   "y": 0,
+   "signed_logit": -0.0,
+   "winner": "Michelle Montague",
+   "result": {
+    "method": "SUB",
+    "round": 2,
+    "seconds": 140
+   }
   },
   {
    "a": "John Yannis",
@@ -237,7 +303,15 @@
    "p_model": 0.56,
    "p_market": 0.396,
    "created": "2026-12-08T18:00:00+00:00",
-   "pundits": []
+   "pundits": [],
+   "y": 1,
+   "signed_logit": -0.0,
+   "winner": "John Yannis",
+   "result": {
+    "method": "DEC",
+    "round": 3,
+    "seconds": 300
+   }
   },
   {
    "a": "Angela Hill",
@@ -254,7 +328,15 @@
    "p_model": 0.28,
    "p_market": 0.315,
    "created": "2026-12-08T18:00:00+00:00",
-   "pundits": []
+   "pundits": [],
+   "y": 1,
+   "signed_logit": -0.0,
+   "winner": "Angela Hill",
+   "result": {
+    "method": "DEC",
+    "round": 3,
+    "seconds": 300
+   }
   },
   {
    "a": "Nilson Rojas",
@@ -271,7 +353,15 @@
    "p_model": 0.41,
    "p_market": 0.337,
    "created": "2026-12-08T18:00:00+00:00",
-   "pundits": []
+   "pundits": [],
+   "y": 0,
+   "signed_logit": -0.0,
+   "winner": "Roque Conceicao",
+   "result": {
+    "method": "DEC",
+    "round": 3,
+    "seconds": 300
+   }
   }
  ]
 }

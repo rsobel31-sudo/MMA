@@ -1,6 +1,6 @@
 {
  "name": "Charles Johnson",
- "updated": "2026-11-24T21:00:00+00:00",
+ "updated": "2026-12-13T19:00:00+00:00",
  "event": "UFC 335: Oliveira vs. Lopes",
  "summary": "An American flyweight (20-9, age 35), 5-4 in his last nine UFC fights. He was knocked out by Alex Perez (R1) and submitted by Asu Almabayev (R3) this year, but beat Bruno Silva (split) and submitted Eduardo Henrique (R3) in August.",
  "how_they_fight": {
@@ -12,11 +12,13 @@
  },
  "patterns": [
   "Late finishes (R3 and later)",
-  "Wins close decisions on volume"
+  "Wins close decisions on volume",
+  "Hyperactive get-ups and upkicks/elbows from his back"
  ],
  "concerns": [
   "Stopped twice in 2026",
-  "Age 35"
+  "Age 35",
+  "Outpaced and dropped on the feet in R3"
  ],
  "keys_to_beat": [
   "Wrestle and control him; take his back"
@@ -26,6 +28,11 @@
    "date": "2026-10-13",
    "text": "Booked against Brandon Moreno at UFC 335.",
    "source": "https://cagesidepress.com/2026/10/13/brandon-moreno-lands-charles-johnson-at-ufc-335/"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "Lost 29-28 x3 to Brandon Moreno; won R1 by getting up from every takedown and scoring off his back, then was outstruck and dropped in R2-R3.",
+   "source": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
   }
  ],
  "sources": [

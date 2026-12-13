@@ -367,7 +367,7 @@
      "segment": "Announced",
      "weight_class": "Welterweight",
      "a": "Ty Miller",
-     "b": "TBD",
+     "b": "Chris Alvidrez",
      "title": false,
      "result": "",
      "rounds": 3,
@@ -759,11 +759,25 @@
      "time": "",
      "rounds": 3,
      "main_event": false
+    },
+    {
+     "order": 7,
+     "segment": "Fight card",
+     "weight_class": "Women's Flyweight",
+     "a": "Miranda Maverick",
+     "b": "Eduarda Moura",
+     "title": false,
+     "result": "",
+     "decided": false,
+     "round": "",
+     "time": "",
+     "rounds": 3,
+     "main_event": false
     }
    ]
   },
   {
-   "name": "UFC 337",
+   "name": "UFC 337: Strickland vs. Imavov 2",
    "date": "2027-02-20",
    "venue": "Kia Center",
    "location": "Orlando, Florida, U.S.",
@@ -840,7 +854,7 @@
   {
    "name": "UFC Fight Night 300",
    "date": "2027-02-27",
-   "venue": "[ 14 ]",
+   "venue": "[ 15 ]",
    "location": "",
    "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night_300",
    "bouts": [
@@ -865,6 +879,28 @@
      "result": "",
      "rounds": 3,
      "main_event": false
+    },
+    {
+     "order": 2,
+     "segment": "Announced",
+     "weight_class": "Featherweight",
+     "a": "Damien Anderson",
+     "b": "Ryan Kuse",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 3,
+     "segment": "Announced",
+     "weight_class": "Women's Strawweight",
+     "a": "Alexia Thainara",
+     "b": "Loopy Godinez",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
     }
    ]
   },
@@ -874,6 +910,14 @@
    "venue": "Meta Apex",
    "location": "Las Vegas, Nevada, U.S.",
    "url": "",
+   "bouts": []
+  },
+  {
+   "name": "UFC Fight Night 302",
+   "date": "2027-03-27",
+   "venue": "IG Arena",
+   "location": "Nagoya, Japan",
+   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night_302",
    "bouts": []
   }
  ]

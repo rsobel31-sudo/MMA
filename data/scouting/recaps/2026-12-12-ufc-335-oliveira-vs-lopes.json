@@ -2,7 +2,901 @@
  "id": "2026-12-12-ufc-335-oliveira-vs-lopes",
  "event": "UFC 335 - Oliveira vs. Lopes",
  "date": "2026-12-12",
- "stories": {},
+ "stories": {
+  "diego-lopes-charles-oliveira": {
+   "summary": "Oliveira came forward with kicks to the body and calf and stood square in front of Lopes. Lopes answered with his first real combination and a left hook that dropped Oliveira flat; two hammerfists followed and it was over at 0:58 of round 1. Lopes takes the BMF title.",
+   "turning_point": "The left hook as Oliveira walked forward into range.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+    },
+    {
+     "outlet": "MMA Mania",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    },
+    {
+     "outlet": "MMA Mania",
+     "url": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492106/ufc-335-results-biggest-winners-loser-from-oliveira-vs-lopes"
+    },
+    {
+     "outlet": "MMA Mania",
+     "url": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/491979/ufc-335-results-sooo-about-last-night-oliveira-vs-lopes"
+    },
+    {
+     "outlet": "MMA Mania",
+     "url": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/491856/bonuses-pereira-lopes-each-bank-100k-for-show-stopping-knockout-finishes-ufc-335-results-paramount-post-fight"
+    }
+   ],
+   "written": "2026-12-13",
+   "verdict": "right, for our reasons",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Oliveira finished 13 times, seven in R1; Lopes finishes early",
+     "tag": "durability",
+     "favoured": "Diego Lopes",
+     "verdict": "held",
+     "note": "Knocked out inside a minute."
+    },
+    {
+     "by": "read",
+     "claim": "Oliveira's submission game",
+     "tag": "grappling",
+     "favoured": "Charles Oliveira",
+     "verdict": "untested",
+     "note": "Never got near a takedown."
+    },
+    {
+     "by": "read",
+     "claim": "Oliveira's age and knockout losses (against)",
+     "tag": "durability",
+     "favoured": "Diego Lopes",
+     "verdict": "held",
+     "note": "Same pattern as the Topuria loss: walked forward and was flattened."
+    },
+    {
+     "by": "read",
+     "claim": "Cut above his eyebrow in camp (against)",
+     "tag": "injury",
+     "favoured": "Diego Lopes",
+     "verdict": "untested",
+     "note": "Over before it mattered."
+    },
+    {
+     "by": "model",
+     "claim": "Fresher body",
+     "tag": "wear_and_tear",
+     "favoured": "Diego Lopes",
+     "verdict": "held",
+     "note": "The older, more worn fighter went out from one shot."
+    },
+    {
+     "by": "model",
+     "claim": "Power vs chin",
+     "tag": "power_vs_chin",
+     "favoured": "Diego Lopes",
+     "verdict": "held",
+     "note": "One clean hook."
+    },
+    {
+     "by": "model",
+     "claim": "Fight Matrix rating",
+     "tag": "outside_rating",
+     "favoured": "Charles Oliveira",
+     "verdict": "failed",
+     "note": "The higher-rated fighter lost in 58 seconds."
+    },
+    {
+     "by": "model",
+     "claim": "Striking rating",
+     "tag": "striking_rating",
+     "favoured": "Diego Lopes",
+     "verdict": "held",
+     "note": "Landed first and cleanest."
+    },
+    {
+     "by": "model",
+     "claim": "Age",
+     "tag": "age_curve",
+     "favoured": "Diego Lopes",
+     "verdict": "held",
+     "note": "The 37-year-old's chin went."
+    }
+   ]
+  },
+  "alex-pereira-sergei-pavlovich": {
+   "summary": "Pereira won round 1 on all three Sherdog cards with calf kicks and jabs from range. In round 2 Pavlovich landed an overhand right that left Pereira on wobbly legs and pinned him on the fence, but when they separated Pereira froze him with a right hand and knocked him out cold with a left hook at 2:28.",
+   "turning_point": "Pereira surviving the overhand right and landing the counter left hook on the separation.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971",
+     "round_scores": [
+      [
+       1,
+       "10-9 Pereira",
+       "10-9 Pereira",
+       "10-9 Pereira"
+      ]
+     ]
+    },
+    {
+     "outlet": "MMA Mania",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    },
+    {
+     "outlet": "MMA Mania",
+     "url": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/491856/bonuses-pereira-lopes-each-bank-100k-for-show-stopping-knockout-finishes-ufc-335-results-paramount-post-fight"
+    },
+    {
+     "outlet": "MMA Fighting",
+     "url": "https://www.mmafighting.com/ufc/526307/ufc-335-post-fight-show-reaction-to-alex-pereira-diego-lopes-eye-opening-knockouts"
+    },
+    {
+     "outlet": "MMA Fighting",
+     "url": "https://www.mmafighting.com/ufc/526268/josh-hokit-reacts-to-alex-pereiras-ufc-335-knockout-win-calls-for-bmf-title-fight"
+    }
+   ],
+   "written": "2026-12-13",
+   "verdict": "wrong, claim failed",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Pavlovich's size; his finishes all come in R1",
+     "tag": "size",
+     "favoured": "Sergei Pavlovich",
+     "verdict": "failed",
+     "note": "Pavlovich never hurt him in R1 and was knocked out in R2."
+    },
+    {
+     "by": "read",
+     "claim": "Pavlovich's size and power",
+     "tag": "power",
+     "favoured": "Sergei Pavlovich",
+     "verdict": "mixed",
+     "note": "Hurt Pereira badly in R2 but could not finish."
+    },
+    {
+     "by": "read",
+     "claim": "Pereira's power (against)",
+     "tag": "power",
+     "favoured": "Alex Pereira",
+     "verdict": "held",
+     "note": "Two punches ended it."
+    },
+    {
+     "by": "model",
+     "claim": "Size gap",
+     "tag": "size_gap",
+     "favoured": "Sergei Pavlovich",
+     "verdict": "failed",
+     "note": "The bigger man gained nothing from his size."
+    },
+    {
+     "by": "model",
+     "claim": "Age",
+     "tag": "age_curve",
+     "favoured": "Sergei Pavlovich",
+     "verdict": "failed",
+     "note": "The 39-year-old won."
+    },
+    {
+     "by": "model",
+     "claim": "Fresher body",
+     "tag": "wear_and_tear",
+     "favoured": "Sergei Pavlovich",
+     "verdict": "mixed",
+     "note": "Pereira's chin wobbled but held."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling rating",
+     "tag": "wrestling_rating",
+     "favoured": "Alex Pereira",
+     "verdict": "untested",
+     "note": "No takedowns."
+    },
+    {
+     "by": "model",
+     "claim": "Overall rating",
+     "tag": "overall",
+     "favoured": "Alex Pereira",
+     "verdict": "held",
+     "note": "The better fighter won."
+    }
+   ]
+  },
+  "brandon-moreno-charles-johnson": {
+   "summary": "Johnson won round 1 on Sherdog's cards by scrambling up from two Moreno takedowns and scoring from his back. Moreno then took over on the feet with speed and combinations, won round 2 and dropped and wobbled Johnson several times in round 3 for a 29-28 x3 decision.",
+   "turning_point": "Moreno switching from takedowns to boxing in round 2.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971",
+     "round_scores": [
+      [
+       1,
+       "10-9 Johnson",
+       "10-9 Johnson",
+       "10-9 Johnson"
+      ],
+      [
+       2,
+       "10-9 Moreno",
+       "10-9 Moreno",
+       "10-9 Moreno"
+      ],
+      [
+       3,
+       "10-9 Moreno",
+       "10-9 Moreno",
+       "10-9 Moreno"
+      ]
+     ]
+    },
+    {
+     "outlet": "MMA Mania",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    },
+    {
+     "outlet": "LowKick MMA",
+     "url": "https://www.lowkickmma.com/brandon-moreno-looks-like-his-prime-self-in-dominant-ufc-335-win-over-charles-johnson/"
+    },
+    {
+     "outlet": "Cageside Press",
+     "url": "https://cagesidepress.com/2026/12/12/brandon-moreno-overwhelms-charles-johnson-in-dominant-statement-victory/"
+    }
+   ],
+   "written": "2026-12-13",
+   "verdict": "right, partly for our reasons",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Moreno's volume and grappling over three rounds; Johnson only stopped twice",
+     "tag": "durability",
+     "favoured": "Brandon Moreno",
+     "verdict": "mixed",
+     "note": "Volume won it; the grappling did not (Johnson scrambled up every time). Johnson survived."
+    },
+    {
+     "by": "read",
+     "claim": "Moreno's experience",
+     "tag": "experience",
+     "favoured": "Brandon Moreno",
+     "verdict": "held",
+     "note": "Adjusted after losing R1."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling rating",
+     "tag": "wrestling_rating",
+     "favoured": "Brandon Moreno",
+     "verdict": "mixed",
+     "note": "Took him down but couldn't keep him there."
+    },
+    {
+     "by": "model",
+     "claim": "Overall rating",
+     "tag": "overall",
+     "favoured": "Brandon Moreno",
+     "verdict": "held",
+     "note": "Clearly the better fighter over 15 minutes."
+    }
+   ]
+  },
+  "jared-gordon-king-green": {
+   "summary": "Green was docked a point for an eye poke that stopped the fight for close to five minutes in round 1, which Sherdog's scorers then had 9-9 after Green's takedown and knees. Gordon took the next two rounds with a sweep, back takes and a long top-control spell in round 3, and won 29-27 on all three cards.",
+   "turning_point": "The point deduction for the eye poke, which turned a level round 1 into a deficit for Green.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971",
+     "round_scores": [
+      [
+       1,
+       "9-9 Tyler",
+       "9-9 Mike"
+      ],
+      [
+       2,
+       "10-9 Gordon",
+       "10-9 Gordon",
+       "10-9 Gordon"
+      ],
+      [
+       3,
+       "10-9 Gordon",
+       "10-9 Gordon",
+       "10-9 Gordon"
+      ]
+     ]
+    },
+    {
+     "outlet": "MMA Mania",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    }
+   ],
+   "written": "2026-12-13",
+   "verdict": "wrong, claim failed",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Green's counters win rounds; Gordon durable over three",
+     "tag": "style",
+     "favoured": "King Green",
+     "verdict": "failed",
+     "note": "Gordon took the fight to the mat and Green's counters barely showed."
+    },
+    {
+     "by": "read",
+     "claim": "Green's counters",
+     "tag": "striking",
+     "favoured": "King Green",
+     "verdict": "failed",
+     "note": "Little landed after R1."
+    },
+    {
+     "by": "read",
+     "claim": "Green knocked out in R1 last time (against)",
+     "tag": "durability",
+     "favoured": "Jared Gordon",
+     "verdict": "untested",
+     "note": "Not hurt."
+    },
+    {
+     "by": "model",
+     "claim": "Fresher body",
+     "tag": "wear_and_tear",
+     "favoured": "Jared Gordon",
+     "verdict": "held",
+     "note": "The 40-year-old had nothing late; Gordon controlled R3."
+    },
+    {
+     "by": "model",
+     "claim": "Overall rating",
+     "tag": "overall",
+     "favoured": "King Green",
+     "verdict": "failed",
+     "note": "Lost every scored round after R1."
+    },
+    {
+     "by": "model",
+     "claim": "Striking exchange",
+     "tag": "striking_exchange",
+     "favoured": "King Green",
+     "verdict": "mixed",
+     "note": "Even on the feet; the fight was won on the mat."
+    },
+    {
+     "by": "model",
+     "claim": "Fight Matrix rating",
+     "tag": "outside_rating",
+     "favoured": "King Green",
+     "verdict": "failed",
+     "note": "Lost clearly."
+    },
+    {
+     "by": "model",
+     "claim": "Age",
+     "tag": "age_curve",
+     "favoured": "Jared Gordon",
+     "verdict": "held",
+     "note": "The younger man won the later rounds."
+    }
+   ]
+  },
+  "damian-pinas-christopher-ewert": {
+   "summary": "Ewert, on 12 days' notice, came forward and landed leg kicks and jabs early. Pinas warmed up with body work and knees from the collar tie, then landed a right hand that dropped Ewert, who crumpled backward and took one more shot before the stoppage at 2:31 of round 1.",
+   "turning_point": "The right hand over the top after two knees to the body.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+    },
+    {
+     "outlet": "MMA Mania",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    }
+   ],
+   "written": "2026-12-13",
+   "verdict": "right, for our reasons",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Pinas's power (nine R1 finishes) against a short-notice fighter knocked out in R1 before",
+     "tag": "power",
+     "favoured": "Damian Pinas",
+     "verdict": "held",
+     "note": "R1 knockout."
+    },
+    {
+     "by": "read",
+     "claim": "Pinas's power",
+     "tag": "power",
+     "favoured": "Damian Pinas",
+     "verdict": "held",
+     "note": "One right hand."
+    },
+    {
+     "by": "read",
+     "claim": "Ewert's short notice",
+     "tag": "short_notice",
+     "favoured": "Damian Pinas",
+     "verdict": "mixed",
+     "note": "Ewert was competitive until the punch."
+    },
+    {
+     "by": "model",
+     "claim": "Overall rating",
+     "tag": "overall",
+     "favoured": "Damian Pinas",
+     "verdict": "held",
+     "note": "Clear winner."
+    },
+    {
+     "by": "model",
+     "claim": "Power vs chin",
+     "tag": "power_vs_chin",
+     "favoured": "Damian Pinas",
+     "verdict": "held",
+     "note": "R1 knockout."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling rating",
+     "tag": "wrestling_rating",
+     "favoured": "Damian Pinas",
+     "verdict": "untested",
+     "note": "Stayed standing."
+    },
+    {
+     "by": "model",
+     "claim": "Striking rating",
+     "tag": "striking_rating",
+     "favoured": "Damian Pinas",
+     "verdict": "held",
+     "note": "The cleaner, heavier strikes."
+    }
+   ]
+  },
+  "cody-haddon-chris-gutierrez": {
+   "summary": "Haddon took Gutierrez down repeatedly in round 1, shed a guillotine, and finished the round on his back with hooks in (10-9 on all three Sherdog cards). Early in round 2 he took him down again, hurt him with punches and elbows from behind and finished with a rear-naked choke at 1:36.",
+   "turning_point": "The round 2 takedown that led straight to the back.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971",
+     "round_scores": [
+      [
+       1,
+       "10-9 Haddon",
+       "10-9 Haddon",
+       "10-9 Haddon"
+      ]
+     ]
+    },
+    {
+     "outlet": "MMA Mania",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    },
+    {
+     "outlet": "MMA Junkie",
+     "url": "https://sports.yahoo.com/mma/articles/ufc-335-video-cody-haddon-010440750.html"
+    }
+   ],
+   "written": "2026-12-13",
+   "verdict": "right, partly for our reasons",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Gutierrez 35, off 14 months and on short notice; Haddon's pace; Gutierrez finished only once",
+     "tag": "short_notice",
+     "favoured": "Cody Haddon",
+     "verdict": "mixed",
+     "note": "Haddon's pace and wrestling won it, but he finished a man finished only once before."
+    },
+    {
+     "by": "read",
+     "claim": "Gutierrez on short notice after 14 months out",
+     "tag": "short_notice",
+     "favoured": "Cody Haddon",
+     "verdict": "held",
+     "note": "Never solved the takedowns."
+    },
+    {
+     "by": "read",
+     "claim": "Gutierrez's experience (against)",
+     "tag": "experience",
+     "favoured": "Chris Gutierrez",
+     "verdict": "failed",
+     "note": "No answer to the wrestling."
+    },
+    {
+     "by": "model",
+     "claim": "Fresher body",
+     "tag": "wear_and_tear",
+     "favoured": "Cody Haddon",
+     "verdict": "held",
+     "note": "Gutierrez faded under control."
+    },
+    {
+     "by": "model",
+     "claim": "Experience",
+     "tag": "experience",
+     "favoured": "Chris Gutierrez",
+     "verdict": "failed",
+     "note": "Didn't show."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling edge",
+     "tag": "wrestling_edge",
+     "favoured": "Cody Haddon",
+     "verdict": "held",
+     "note": "Took him down at will."
+    },
+    {
+     "by": "model",
+     "claim": "Striking exchange",
+     "tag": "striking_exchange",
+     "favoured": "Cody Haddon",
+     "verdict": "untested",
+     "note": "Decided on the mat."
+    }
+   ]
+  },
+  "junior-tafa-quentin-pasley": {
+   "summary": "The unbeaten Pasley took Tafa down twice early and hurt his lead leg with kicks, but couldn't keep him down. Tafa, who had missed weight, came over the top with a right, followed with a left hook that floored Pasley and finished him with punches at 3:54 of round 1.",
+   "turning_point": "The left hook behind the missed overhand right.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+    },
+    {
+     "outlet": "MMA Mania",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    }
+   ],
+   "written": "2026-12-13",
+   "verdict": "wrong, claim failed",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Pasley's finishes are all R1; Tafa stopped five times",
+     "tag": "durability",
+     "favoured": "Quentin Pasley",
+     "verdict": "failed",
+     "note": "Tafa took Pasley's best and finished him."
+    },
+    {
+     "by": "read",
+     "claim": "Pasley's form",
+     "tag": "form",
+     "favoured": "Quentin Pasley",
+     "verdict": "failed",
+     "note": "First loss, in his UFC debut."
+    },
+    {
+     "by": "model",
+     "claim": "Submission threat",
+     "tag": "submission_threat",
+     "favoured": "Quentin Pasley",
+     "verdict": "untested",
+     "note": "Never held Tafa down."
+    },
+    {
+     "by": "model",
+     "claim": "Experience",
+     "tag": "experience",
+     "favoured": "Junior Tafa",
+     "verdict": "held",
+     "note": "The UFC veteran handled the debut nerves better."
+    },
+    {
+     "by": "model",
+     "claim": "Fresher body",
+     "tag": "wear_and_tear",
+     "favoured": "Quentin Pasley",
+     "verdict": "untested",
+     "note": "Ended in R1."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling rating",
+     "tag": "wrestling_rating",
+     "favoured": "Quentin Pasley",
+     "verdict": "mixed",
+     "note": "Got takedowns, couldn't keep them."
+    }
+   ]
+  },
+  "michelle-montague-jacqueline-cavalcanti": {
+   "summary": "Cavalcanti outstruck Montague at range through round 1 (10-9 on all three Sherdog cards) and into round 2. When Cavalcanti slipped, Montague closed into the clinch, isolated an arm and rolled through a kimura that broke Cavalcanti's arm at 2:20 of round 2.",
+   "turning_point": "Cavalcanti's slip, which let Montague into the clinch.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971",
+     "round_scores": [
+      [
+       1,
+       "10-9 Cavalcanti",
+       "10-9 Cavalcanti",
+       "10-9 Cavalcanti"
+      ]
+     ]
+    },
+    {
+     "outlet": "MMA Mania",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    }
+   ],
+   "written": "2026-12-13",
+   "verdict": "right, other reasons",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Close fight; Cavalcanti never stopped, so a decision",
+     "tag": "durability",
+     "favoured": "Michelle Montague",
+     "verdict": "failed",
+     "note": "Finished by kimura in R2."
+    },
+    {
+     "by": "read",
+     "claim": "Montague's pace",
+     "tag": "pace",
+     "favoured": "Michelle Montague",
+     "verdict": "failed",
+     "note": "Losing the striking until the slip."
+    },
+    {
+     "by": "model",
+     "claim": "Striking exchange",
+     "tag": "striking_exchange",
+     "favoured": "Jacqueline Cavalcanti",
+     "verdict": "held",
+     "note": "Cavalcanti won the stand-up clearly."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling rating",
+     "tag": "wrestling_rating",
+     "favoured": "Michelle Montague",
+     "verdict": "held",
+     "note": "The clinch won it."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling edge",
+     "tag": "wrestling_edge",
+     "favoured": "Michelle Montague",
+     "verdict": "held",
+     "note": "Once in the clinch she finished it."
+    },
+    {
+     "by": "model",
+     "claim": "Striking rating",
+     "tag": "striking_rating",
+     "favoured": "Jacqueline Cavalcanti",
+     "verdict": "held",
+     "note": "Better on the feet."
+    }
+   ]
+  },
+  "john-yannis-malcolm-wellmaker": {
+   "summary": "Wellmaker won a slow first round on kicks and feints. In round 2 Yannis dropped him twice with left hands over the top and won the round despite a late right hook that rocked him; in round 3 Wellmaker tired and Yannis kept swinging. Split decision for Yannis, though all three Sherdog scorers had him 29-28. Fight of the Night.",
+   "turning_point": "The two knockdowns in round 2.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971",
+     "round_scores": [
+      [
+       1,
+       "10-9 Wellmaker",
+       "10-9 Wellmaker",
+       "10-9 Wellmaker"
+      ],
+      [
+       2,
+       "10-9 Yannis",
+       "10-9 Yannis",
+       "10-9 Yannis"
+      ],
+      [
+       3,
+       "10-9 Yannis",
+       "10-9 Yannis",
+       "10-9 Yannis"
+      ]
+     ]
+    },
+    {
+     "outlet": "MMA Mania",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    }
+   ],
+   "written": "2026-12-13",
+   "verdict": "right, partly for our reasons",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Wellmaker has lost three straight, stopped in R2 twice; Yannis's knockouts come in R2",
+     "tag": "durability",
+     "favoured": "John Yannis",
+     "verdict": "mixed",
+     "note": "Two R2 knockdowns, but Wellmaker survived and rallied."
+    },
+    {
+     "by": "read",
+     "claim": "Wellmaker's power",
+     "tag": "power",
+     "favoured": "Malcolm Wellmaker",
+     "verdict": "mixed",
+     "note": "Rocked Yannis late in R2, nothing more."
+    },
+    {
+     "by": "read",
+     "claim": "Wellmaker's three straight losses (against)",
+     "tag": "form",
+     "favoured": "John Yannis",
+     "verdict": "held",
+     "note": "Now four."
+    },
+    {
+     "by": "read",
+     "claim": "Yannis submitted twice (against)",
+     "tag": "grappling",
+     "favoured": "Malcolm Wellmaker",
+     "verdict": "untested",
+     "note": "Stayed standing."
+    }
+   ]
+  },
+  "angela-hill-shanelle-dyer": {
+   "summary": "Dyer landed more from range, but Hill walked through it and won the first two rounds with right hands over the top and work in the clinch, dropping Dyer in round 2. Dyer took round 3 with front kicks and combinations, not enough: 29-28 Hill on all three official cards and all three of Sherdog's.",
+   "turning_point": "Hill's right hands that dropped Dyer in round 2.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971",
+     "round_scores": [
+      [
+       1,
+       "10-9 Hill",
+       "10-9 Hill",
+       "10-9 Hill"
+      ],
+      [
+       2,
+       "10-9 Hill",
+       "10-9 Hill",
+       "10-9 Hill"
+      ],
+      [
+       3,
+       "10-9 Dyer",
+       "10-9 Dyer",
+       "10-9 Dyer"
+      ]
+     ]
+    },
+    {
+     "outlet": "MMA Mania",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    }
+   ],
+   "written": "2026-12-13",
+   "verdict": "wrong, claim failed",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Model and market agree on Dyer; Hill goes the distance",
+     "tag": "youth",
+     "favoured": "Shanelle Dyer",
+     "verdict": "failed",
+     "note": "Went the distance, but the 41-year-old won it."
+    },
+    {
+     "by": "read",
+     "claim": "Dyer's youth",
+     "tag": "age",
+     "favoured": "Shanelle Dyer",
+     "verdict": "failed",
+     "note": "Hill had the better first two rounds."
+    },
+    {
+     "by": "model",
+     "claim": "Fresher body",
+     "tag": "wear_and_tear",
+     "favoured": "Shanelle Dyer",
+     "verdict": "failed",
+     "note": "Hill outlasted her in the exchanges that mattered."
+    },
+    {
+     "by": "model",
+     "claim": "Age",
+     "tag": "age_curve",
+     "favoured": "Shanelle Dyer",
+     "verdict": "failed",
+     "note": "Hill, 41, won."
+    },
+    {
+     "by": "model",
+     "claim": "Experience",
+     "tag": "experience",
+     "favoured": "Angela Hill",
+     "verdict": "held",
+     "note": "Clinch craft and the counter right won rounds."
+    }
+   ]
+  },
+  "roque-conceicao-moreira-junior-nilson-rojas": {
+   "summary": "Rojas dropped Conceicao with a left hook in round 1 and outworked him for the round, though Conceicao dropped him back with a knee late. Conceicao decked him with a left hook early in round 2 and controlled the rest of the fight from top position with ground and pound, winning 30-27, 29-27, 29-27.",
+   "turning_point": "The round 2 knockdown that put Conceicao on top for good.",
+   "sources": [
+    {
+     "outlet": "Sherdog",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971",
+     "round_scores": [
+      [
+       1,
+       "10-9 Rojas",
+       "10-9 Rojas",
+       "10-9 Rojas"
+      ],
+      [
+       2,
+       "10-9 Moreira",
+       "10-9 Moreira",
+       "10-9 Moreira"
+      ],
+      [
+       3,
+       "10-9 Moreira",
+       "10-9 Moreira",
+       "10-9 Moreira"
+      ]
+     ]
+    },
+    {
+     "outlet": "LowKick MMA",
+     "url": "https://www.lowkickmma.com/ufc-335-prelim-results-highlights/"
+    }
+   ],
+   "written": "2026-12-13",
+   "verdict": "right, other reasons",
+   "checks": [
+    {
+     "by": "pick",
+     "claim": "Conceicao's submissions (a method override; the model had a knockout)",
+     "tag": "grappling",
+     "favoured": "Roque Conceicao Moreira Junior",
+     "verdict": "mixed",
+     "note": "Won on top position and ground and pound, not a submission."
+    },
+    {
+     "by": "model",
+     "claim": "Overall rating",
+     "tag": "overall",
+     "favoured": "Roque Conceicao Moreira Junior",
+     "verdict": "held",
+     "note": "Won rounds 2 and 3 clearly."
+    },
+    {
+     "by": "model",
+     "claim": "Wrestling rating",
+     "tag": "wrestling_rating",
+     "favoured": "Roque Conceicao Moreira Junior",
+     "verdict": "held",
+     "note": "Took and held top position in R2-R3."
+    }
+   ]
+  }
+ },
  "coverage": {
   "diego-lopes-charles-oliveira": {
    "a": "Diego Lopes",
@@ -22,14 +916,19 @@
      "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
     },
     {
-     "outlet": "MMA Fighting",
+     "outlet": "MMA Mania",
      "kind": "recap",
-     "url": "https://www.mmafighting.com/ufc/525699/ufc-335-results-oliveira-vs-lopes"
+     "url": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/492106/ufc-335-results-biggest-winners-loser-from-oliveira-vs-lopes"
     },
     {
-     "outlet": "LowKick MMA",
+     "outlet": "MMA Mania",
      "kind": "recap",
-     "url": "https://www.lowkickmma.com/charles-oliveira-critics-max-holloway-bmf-win/"
+     "url": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/491979/ufc-335-results-sooo-about-last-night-oliveira-vs-lopes"
+    },
+    {
+     "outlet": "MMA Mania",
+     "kind": "recap",
+     "url": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/491856/bonuses-pereira-lopes-each-bank-100k-for-show-stopping-knockout-finishes-ufc-335-results-paramount-post-fight"
     }
    ],
    "round_scores": null,
@@ -53,14 +952,19 @@
      "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
     },
     {
-     "outlet": "LowKick MMA",
+     "outlet": "MMA Mania",
      "kind": "recap",
-     "url": "https://www.lowkickmma.com/israel-adesanya-predicts-late-finish-in-ufc-335-alex-pereira-vs-sergei-pavlovich-showdown/"
+     "url": "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/491856/bonuses-pereira-lopes-each-bank-100k-for-show-stopping-knockout-finishes-ufc-335-results-paramount-post-fight"
     },
     {
-     "outlet": "MMA Junkie",
+     "outlet": "MMA Fighting",
      "kind": "recap",
-     "url": "https://sports.yahoo.com/mma/articles/ufc-legend-breaks-down-keys-221019858.html"
+     "url": "https://www.mmafighting.com/ufc/526307/ufc-335-post-fight-show-reaction-to-alex-pereira-diego-lopes-eye-opening-knockouts"
+    },
+    {
+     "outlet": "MMA Fighting",
+     "kind": "recap",
+     "url": "https://www.mmafighting.com/ufc/526268/josh-hokit-reacts-to-alex-pereiras-ufc-335-knockout-win-calls-for-bmf-title-fight"
     }
    ],
    "round_scores": [
@@ -89,6 +993,16 @@
      "outlet": "MMA Mania",
      "kind": "play-by-play",
      "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    },
+    {
+     "outlet": "LowKick MMA",
+     "kind": "recap",
+     "url": "https://www.lowkickmma.com/brandon-moreno-looks-like-his-prime-self-in-dominant-ufc-335-win-over-charles-johnson/"
+    },
+    {
+     "outlet": "Cageside Press",
+     "kind": "recap",
+     "url": "https://cagesidepress.com/2026/12/12/brandon-moreno-overwhelms-charles-johnson-in-dominant-statement-victory/"
     }
    ],
    "round_scores": [
@@ -189,6 +1103,11 @@
      "outlet": "MMA Mania",
      "kind": "play-by-play",
      "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    },
+    {
+     "outlet": "MMA Junkie",
+     "kind": "recap",
+     "url": "https://sports.yahoo.com/mma/articles/ufc-335-video-cody-haddon-010440750.html"
     }
    ],
    "round_scores": [

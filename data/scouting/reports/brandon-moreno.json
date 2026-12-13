@@ -1,6 +1,6 @@
 {
  "name": "Brandon Moreno",
- "updated": "2026-11-24T21:00:00+00:00",
+ "updated": "2026-12-13T19:00:00+00:00",
  "event": "UFC 335: Oliveira vs. Lopes",
  "summary": "The former flyweight champion from Mexico (24-12, age 32). Since 2025 he has lost to Tatsuro Taira (R2 TKO) and Lone'er Kavanagh (five-round decision), then won a split decision over Joseph Morales at Noche UFC in September.",
  "how_they_fight": {
@@ -12,7 +12,8 @@
  },
  "patterns": [
   "Close decisions; stronger as the fight goes on",
-  "Late stoppages (R3 knockouts of Kara-France and Figueiredo)"
+  "Late stoppages (R3 knockouts of Kara-France and Figueiredo)",
+  "Switches to boxing when takedowns don't stick; hand speed and pace late"
  ],
  "concerns": [
   "Two losses in his last three; a split win over Morales",
@@ -26,6 +27,11 @@
    "date": "2026-10-13",
    "text": "Booked against Charles Johnson at UFC 335.",
    "source": "https://www.mmamania.com/ufc-news/478748/brandon-moreno-vs-charles-johnson-set-for-ufc-335"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "Beat Charles Johnson 29-28 x3: lost R1 when Johnson scrambled out of his takedowns, then won R2-R3 on speed and combinations, dropping him in R3.",
+   "source": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
   }
  ],
  "sources": [

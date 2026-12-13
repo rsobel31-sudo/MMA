@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T11:54:11+00:00",
+ "checked": "2026-12-13T16:59:55+00:00",
  "ok": false,
  "failed": [
   "Search: Cageside Press",
@@ -11,7 +11,7 @@
    "used_by": "fight records, prospects, refresh",
    "ok": true,
    "detail": "18 bouts on a known fighter page",
-   "seconds": 0.7,
+   "seconds": 1.0,
    "last_ok": "2026-12-13"
   },
   {
@@ -19,7 +19,7 @@
    "used_by": "prospect fights this week",
    "ok": true,
    "detail": "180 upcoming events listed",
-   "seconds": 1.9,
+   "seconds": 1.8,
    "last_ok": "2026-12-13"
   },
   {
@@ -50,7 +50,7 @@
    "source": "BestFightOdds events",
    "used_by": "betting sheet (FanDuel)",
    "ok": true,
-   "detail": "7 events; UFC 335: 4 bouts, 4 with FanDuel moneylines",
+   "detail": "8 events; UFC 335: 4 bouts, 4 with FanDuel moneylines",
    "seconds": 2.2,
    "last_ok": "2026-12-13"
   },
@@ -59,14 +59,14 @@
    "used_by": "closing lines, signings",
    "ok": true,
    "detail": "18 bouts with lines",
-   "seconds": 2.8,
+   "seconds": 2.6,
    "last_ok": "2026-12-13"
   },
   {
    "source": "Wikipedia UFC events",
    "used_by": "upcoming cards, results",
    "ok": true,
-   "detail": "8 scheduled UFC events",
+   "detail": "9 scheduled UFC events",
    "seconds": 0.7,
    "last_ok": "2026-12-13"
   },
@@ -75,7 +75,7 @@
    "used_by": "divisions and gender",
    "ok": true,
    "detail": "654 fighters on the UFC roster",
-   "seconds": 1.4,
+   "seconds": 1.5,
    "last_ok": "2026-12-13"
   },
   {
@@ -107,7 +107,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "50 items, 50 from the last 14 days",
-   "seconds": 0.2,
+   "seconds": 0.4,
    "last_ok": "2026-12-13"
   },
   {
@@ -115,7 +115,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "20 items, 20 from the last 14 days",
-   "seconds": 0.4,
+   "seconds": 0.5,
    "last_ok": "2026-12-13"
   },
   {
@@ -123,7 +123,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "10 items, 10 from the last 14 days",
-   "seconds": 1.1,
+   "seconds": 0.8,
    "last_ok": "2026-12-13"
   },
   {
@@ -139,15 +139,15 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "25 items, 25 from the last 14 days",
-   "seconds": 1.4,
+   "seconds": 1.5,
    "last_ok": "2026-12-13"
   },
   {
    "source": "News: MMA Weekly",
    "used_by": "scouting",
    "ok": true,
-   "detail": "50 items, 39 from the last 14 days",
-   "seconds": 1.1,
+   "detail": "50 items, 41 from the last 14 days",
+   "seconds": 1.2,
    "last_ok": "2026-12-13"
   },
   {
@@ -155,7 +155,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "10 items, 10 from the last 14 days",
-   "seconds": 0.4,
+   "seconds": 0.3,
    "last_ok": "2026-12-13"
   },
   {
@@ -170,8 +170,8 @@
    "source": "News: Yahoo Sports",
    "used_by": "scouting",
    "ok": true,
-   "detail": "33 items, 33 from the last 14 days",
-   "seconds": 3.5,
+   "detail": "35 items, 35 from the last 14 days",
+   "seconds": 0.7,
    "last_ok": "2026-12-13"
   },
   {
@@ -179,7 +179,7 @@
    "used_by": "scouting",
    "ok": false,
    "detail": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.4,
+   "seconds": 0.3,
    "last_ok": "2026-12-12"
   },
   {
@@ -195,7 +195,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "20 search results",
-   "seconds": 3.3,
+   "seconds": 3.8,
    "last_ok": "2026-12-13"
   }
  ]

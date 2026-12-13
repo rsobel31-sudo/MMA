@@ -1,6 +1,6 @@
 {
  "name": "Nilson Rojas",
- "updated": "2026-11-24T21:00:00+00:00",
+ "updated": "2026-12-13T19:00:00+00:00",
  "event": "UFC 335: Oliveira vs. Lopes",
  "summary": "A Peruvian flyweight from Pitbull MAC (9-1, age 27). He lost his UFC debut to Bilal Hasan by R2 TKO in August.",
  "how_they_fight": {
@@ -11,16 +11,24 @@
   "Fight IQ": "Striker."
  },
  "patterns": [
-  "R1 knockouts on the regional scene"
+  "R1 knockouts on the regional scene",
+  "Body-head punching combinations and left hook"
  ],
  "concerns": [
   "Stopped in his UFC debut",
-  "No submission game"
+  "No submission game",
+  "Held down for two rounds after a knockdown"
  ],
  "keys_to_beat": [
   "Take him down"
  ],
- "news": [],
+ "news": [
+  {
+   "date": "2026-12-12",
+   "text": "Lost 30-27, 29-27, 29-27 to Roque Conceicao; won R1 with a knockdown and body-head punching, then was dropped and held down for two rounds. 0-2 in the UFC.",
+   "source": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+  }
+ ],
  "sources": [
   {
    "outlet": "Fight Lab verified records",

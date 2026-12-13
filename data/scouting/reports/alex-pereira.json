@@ -1,6 +1,6 @@
 {
  "name": "Alex Pereira",
- "updated": "2026-11-24T21:00:00+00:00",
+ "updated": "2026-12-13T19:00:00+00:00",
  "event": "UFC 335: Oliveira vs. Lopes",
  "summary": "The former two-division champion (age 39), a kickboxer who won the middleweight and light heavyweight titles. He moved to heavyweight in 2026 and was knocked out by Ciryl Gane in R2 in June. Bloody Elbow reported he considered leaving heavyweight before this booking.",
  "how_they_fight": {
@@ -12,11 +12,13 @@
  },
  "patterns": [
   "Left hook counters; knockouts in R1-R2",
-  "Late knockouts in title fights (R4, R5)"
+  "Late knockouts in title fights (R4, R5)",
+  "Calf kicks and jab from range at heavyweight; counter left hook off the break"
  ],
  "concerns": [
   "Age 39; second heavyweight fight after being knocked out by Gane",
-  "Smaller than most heavyweights"
+  "Smaller than most heavyweights",
+  "Badly hurt by Pavlovich's overhand right in R2"
  ],
  "keys_to_beat": [
   "Pressure him and test him early with power",
@@ -27,6 +29,11 @@
    "date": "2026-10-20",
    "text": "Reportedly considered leaving heavyweight before this fight was booked.",
    "source": "https://bloodyelbow.com/2026/10/20/alex-pereira-allegedly-considered-leaving-heavyweight-before-booking-ufc-335-matchup/"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "Knocked out Sergei Pavlovich at 2:28 of R2 with a right hand and left hook after being hurt by an overhand right; won R1 with calf kicks. First heavyweight win.",
+   "source": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
   }
  ],
  "sources": [

@@ -1,6 +1,6 @@
 {
  "name": "John Yannis",
- "updated": "2026-12-08T20:00:00+00:00",
+ "updated": "2026-12-13T19:00:00+00:00",
  "event": "UFC 335: Oliveira vs. Lopes",
  "summary": "A bantamweight from Ambush Muay Thai (age 32), 1-2 in the UFC: submitted by Austin Bashi in R1 (2025), a R1 knockout of Jamie Siraj in April and a decision loss to Marcus McGhee in June. Former Fury FC fighter.",
  "how_they_fight": {
@@ -11,15 +11,23 @@
   "Fight IQ": "Patient."
  },
  "patterns": [
-  "Mid-fight knockouts"
+  "Mid-fight knockouts",
+  "Left hand over the top; keeps swinging in R3"
  ],
  "concerns": [
-  "Submitted early by grapplers"
+  "Submitted early by grapplers",
+  "Rocked by a right hook late in R2; cut by his left eye"
  ],
  "keys_to_beat": [
   "Take him down early"
  ],
- "news": [],
+ "news": [
+  {
+   "date": "2026-12-12",
+   "text": "Beat Malcolm Wellmaker by split decision (all three Sherdog scorers 29-28 Yannis), dropping him twice in R2. Fight of the Night.",
+   "source": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+  }
+ ],
  "sources": [
   {
    "outlet": "Fight Lab verified records",

@@ -85,7 +85,25 @@
      ]
     }
    },
-   "market_p_a": 0.5715
+   "market_p_a": 0.5715,
+   "result": {
+    "winner": "Diego Lopes",
+    "side": "b",
+    "method": "KO/TKO",
+    "round": 1
+   },
+   "claude": {
+    "winner": true,
+    "method": true,
+    "round": true,
+    "points": 4
+   },
+   "model_score": {
+    "winner": true,
+    "method": true,
+    "round": true,
+    "points": 4
+   }
   },
   {
    "bout": "Alex Pereira vs Sergei Pavlovich",
@@ -147,7 +165,25 @@
      ]
     }
    },
-   "market_p_a": 0.3774
+   "market_p_a": 0.3774,
+   "result": {
+    "winner": "Alex Pereira",
+    "side": "a",
+    "method": "KO/TKO",
+    "round": 2
+   },
+   "claude": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   },
+   "model_score": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   }
   },
   {
    "bout": "Brandon Moreno vs Charles Johnson",
@@ -209,7 +245,25 @@
      ]
     }
    },
-   "market_p_a": 0.6744
+   "market_p_a": 0.6744,
+   "result": {
+    "winner": "Brandon Moreno",
+    "side": "a",
+    "method": "DEC",
+    "round": 3
+   },
+   "claude": {
+    "winner": true,
+    "method": true,
+    "round": true,
+    "points": 4
+   },
+   "model_score": {
+    "winner": true,
+    "method": true,
+    "round": true,
+    "points": 4
+   }
   },
   {
    "bout": "King Green vs Jared Gordon",
@@ -271,7 +325,25 @@
      ]
     }
    },
-   "market_p_a": 0.6853
+   "market_p_a": 0.6853,
+   "result": {
+    "winner": "Jared Gordon",
+    "side": "b",
+    "method": "DEC",
+    "round": 3
+   },
+   "claude": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   },
+   "model_score": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   }
   },
   {
    "bout": "Damian Pinas vs Christopher Ewert",
@@ -333,7 +405,25 @@
      ]
     }
    },
-   "market_p_a": 0.8571
+   "market_p_a": 0.8571,
+   "result": {
+    "winner": "Damian Pinas",
+    "side": "a",
+    "method": "KO/TKO",
+    "round": 1
+   },
+   "claude": {
+    "winner": true,
+    "method": true,
+    "round": true,
+    "points": 4
+   },
+   "model_score": {
+    "winner": true,
+    "method": true,
+    "round": true,
+    "points": 4
+   }
   },
   {
    "bout": "Kyler Phillips vs Ethyn Ewing",
@@ -457,7 +547,10 @@
      ]
     }
    },
-   "market_p_a": 0.3774
+   "market_p_a": 0.3774,
+   "result": {
+    "void": "nc"
+   }
   },
   {
    "bout": "Chris Gutiérrez vs Cody Haddon",
@@ -519,7 +612,25 @@
      ]
     }
    },
-   "market_p_a": 0.2659
+   "market_p_a": 0.2659,
+   "result": {
+    "winner": "Cody Haddon",
+    "side": "b",
+    "method": "SUB",
+    "round": 2
+   },
+   "claude": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   },
+   "model_score": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   }
   },
   {
    "bout": "Quentin Pasley vs Junior Tafa",
@@ -581,7 +692,25 @@
      ]
     }
    },
-   "market_p_a": 0.7418
+   "market_p_a": 0.7418,
+   "result": {
+    "winner": "Junior Tafa",
+    "side": "b",
+    "method": "KO/TKO",
+    "round": 1
+   },
+   "claude": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   },
+   "model_score": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   }
   },
   {
    "bout": "Jacqueline Cavalcanti vs Michelle Montague",
@@ -643,7 +772,25 @@
      ]
     }
    },
-   "market_p_a": 0.4064
+   "market_p_a": 0.4064,
+   "result": {
+    "winner": "Michelle Montague",
+    "side": "b",
+    "method": "SUB",
+    "round": 2
+   },
+   "claude": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   },
+   "model_score": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   }
   },
   {
    "bout": "Malcolm Wellmaker vs John Yannis",
@@ -705,7 +852,25 @@
      ]
     }
    },
-   "market_p_a": 0.5936
+   "market_p_a": 0.5936,
+   "result": {
+    "winner": "John Yannis",
+    "side": "b",
+    "method": "DEC",
+    "round": 3
+   },
+   "claude": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   },
+   "model_score": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   }
   },
   {
    "bout": "Angela Hill vs Shanelle Dyer",
@@ -767,7 +932,25 @@
      ]
     }
    },
-   "market_p_a": 0.3045
+   "market_p_a": 0.3045,
+   "result": {
+    "winner": "Angela Hill",
+    "side": "a",
+    "method": "DEC",
+    "round": 3
+   },
+   "claude": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   },
+   "model_score": {
+    "winner": false,
+    "method": false,
+    "round": false,
+    "points": 0
+   }
   },
   {
    "bout": "Roque Conceição Jr. vs Nilson Rojas",
@@ -829,8 +1012,27 @@
      ]
     }
    },
-   "market_p_a": 0.658
+   "market_p_a": 0.658,
+   "result": {
+    "winner": "Roque Conceição Jr.",
+    "side": "a",
+    "method": "DEC",
+    "round": 3
+   },
+   "claude": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   },
+   "model_score": {
+    "winner": true,
+    "method": false,
+    "round": false,
+    "points": 2
+   }
   }
  ],
- "graded": false
+ "graded": false,
+ "graded_at": "2026-12-13T17:00:53+00:00"
 }

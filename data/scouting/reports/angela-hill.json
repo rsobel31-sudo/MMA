@@ -1,6 +1,6 @@
 {
  "name": "Angela Hill",
- "updated": "2026-11-24T21:00:00+00:00",
+ "updated": "2026-12-13T19:00:00+00:00",
  "event": "UFC 335: Oliveira vs. Lopes",
  "summary": "A 30-fight UFC strawweight veteran (19-16, age 41) who beat Jingnan Xiong by decision in May after two decision losses. Twelve of her last fourteen fights went the distance.",
  "how_they_fight": {
@@ -11,7 +11,8 @@
   "Fight IQ": "Veteran, technical."
  },
  "patterns": [
-  "Decisions both ways"
+  "Decisions both ways",
+  "Walks through range strikers and wins the clinch exchanges"
  ],
  "concerns": [
   "Age 41"
@@ -24,6 +25,11 @@
    "date": "2026-10-29",
    "text": "Added to UFC 335 against Shanelle Dyer.",
    "source": "https://bloodyelbow.com/2026/10/29/30-fight-ufc-veteran-added-to-charles-oliveira-and-alex-pereiras-ufc-335-undercard/"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "Beat Shanelle Dyer 29-28 x3, winning R1-R2 with overhand rights and clinch work and dropping her in R2.",
+   "source": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
   }
  ],
  "sources": [

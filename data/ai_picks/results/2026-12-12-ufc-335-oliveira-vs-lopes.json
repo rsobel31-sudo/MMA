@@ -1,0 +1,94 @@
+{
+ "event": "UFC 335: Oliveira vs. Lopes",
+ "date": "2026-12-12",
+ "sources": [
+  "Wikipedia event page",
+  "Sherdog fighter records"
+ ],
+ "bouts": {
+  "Alex Pereira vs Sergei Pavlovich": {
+   "winner": "a",
+   "method": "KO/TKO",
+   "round": 2,
+   "seconds": 148,
+   "round_agreed": true
+  },
+  "Angela Hill vs Shanelle Dyer": {
+   "winner": "a",
+   "method": "DEC",
+   "round": 3,
+   "seconds": 300,
+   "round_agreed": true
+  },
+  "Brandon Moreno vs Charles Johnson": {
+   "winner": "a",
+   "method": "DEC",
+   "round": 3,
+   "seconds": 300,
+   "round_agreed": true
+  },
+  "Charles Oliveira vs Diego Lopes": {
+   "winner": "b",
+   "method": "KO/TKO",
+   "round": 1,
+   "seconds": 58,
+   "round_agreed": true
+  },
+  "Chase Hooper vs Chris Padilla": {
+   "winner": null,
+   "method": "NC",
+   "round": 2,
+   "seconds": 88,
+   "round_agreed": true
+  },
+  "Chris Ewert vs Damian Pinas": {
+   "winner": "b",
+   "method": "KO/TKO",
+   "round": 1,
+   "seconds": 151,
+   "round_agreed": true
+  },
+  "Chris Gutierrez vs Cody Haddon": {
+   "winner": "b",
+   "method": "SUB",
+   "round": 2,
+   "seconds": 96,
+   "round_agreed": true
+  },
+  "Jacqueline Cavalcanti vs Michelle Montague": {
+   "winner": "b",
+   "method": "SUB",
+   "round": 2,
+   "seconds": 140,
+   "round_agreed": true
+  },
+  "Jared Gordon vs King Green": {
+   "winner": "a",
+   "method": "DEC",
+   "round": 3,
+   "seconds": 300,
+   "round_agreed": true
+  },
+  "John Yannis vs Malcolm Wellmaker": {
+   "winner": "a",
+   "method": "DEC",
+   "round": 3,
+   "seconds": 300,
+   "round_agreed": true
+  },
+  "Junior Tafa vs Quentin Pasley": {
+   "winner": "a",
+   "method": "KO/TKO",
+   "round": 1,
+   "seconds": 234,
+   "round_agreed": true
+  },
+  "Nilson Rojas vs Roque Conceicao": {
+   "winner": "b",
+   "method": "DEC",
+   "round": 3,
+   "seconds": 300,
+   "round_agreed": true
+  }
+ }
+}

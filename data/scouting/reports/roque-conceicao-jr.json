@@ -1,6 +1,6 @@
 {
  "name": "Roque Conceição Jr.",
- "updated": "2026-12-01T21:00:00+00:00",
+ "updated": "2026-12-13T19:00:00+00:00",
  "event": "UFC 335: Oliveira vs. Lopes",
  "summary": "A Brazilian flyweight (12-3 after his Contender Series win), a former Demo Fight and Thunder Fight champion. He was knocked out on his first Contender Series appearance, then won his contract in October with a R1 triangle choke of Alexander Chavez. UFC debut. Our data has no record for him yet.",
  "how_they_fight": {
@@ -11,10 +11,12 @@
   "Fight IQ": "Grappling-first."
  },
  "patterns": [
-  "R1 submissions"
+  "R1 submissions",
+  "Top control and ground and pound after a knockdown"
  ],
  "concerns": [
-  "Knocked out by a boxer on his first Contender Series appearance"
+  "Knocked out by a boxer on his first Contender Series appearance",
+  "Dropped by a left hook in R1"
  ],
  "keys_to_beat": [
   "Box him at range"
@@ -24,6 +26,11 @@
    "date": "2026-10-06",
    "text": "Won a UFC contract with a R1 triangle choke of Alexander Chavez.",
    "source": "https://cagesidepress.com/2026/10/06/dana-whites-contender-series-season-10-week-9-results/"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "Beat Nilson Rojas 30-27, 29-27, 29-27 in his UFC debut: dropped in R1, dropped Rojas twice (a knee late in R1, a left hook in R2) and controlled R2-R3 from top.",
+   "source": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
   }
  ],
  "sources": [

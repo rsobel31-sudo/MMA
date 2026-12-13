@@ -1,6 +1,6 @@
 {
  "name": "Michelle Montague",
- "updated": "2026-11-24T21:00:00+00:00",
+ "updated": "2026-12-13T19:00:00+00:00",
  "event": "UFC 335: Oliveira vs. Lopes",
  "summary": "An unbeaten New Zealand bantamweight from ATT (8-0, age 33), 2-0 in the UFC with decisions over Luana Carolina and Mayra Bueno Silva. Six of her eight wins are submissions.",
  "how_they_fight": {
@@ -11,10 +11,12 @@
   "Fight IQ": "Grappler."
  },
  "patterns": [
-  "Submissions; decisions in the UFC"
+  "Submissions; decisions in the UFC",
+  "Kimura from the clinch; dangerous the moment the fight closes up"
  ],
  "concerns": [
-  "UFC opponents have survived her grappling"
+  "UFC opponents have survived her grappling",
+  "Outstruck at range for a round and a half"
  ],
  "keys_to_beat": [
   "Stuff her takedowns and win at range"
@@ -24,6 +26,11 @@
    "date": "2026-10-30",
    "text": "Booked against Jacqueline Cavalcanti.",
    "source": "https://www.sherdog.com/news/news/Undefeated-Michelle-Montague-to-face-Jacqueline-Cavalcanti-at-UFC-Qatar-203418"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "Broke Jacqueline Cavalcanti's arm with a kimura from the clinch at 2:20 of R2 after losing R1 on the feet. 9-0.",
+   "source": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
   }
  ],
  "sources": [
