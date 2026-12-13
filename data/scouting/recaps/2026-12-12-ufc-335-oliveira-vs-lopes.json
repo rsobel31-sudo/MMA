@@ -1,0 +1,374 @@
+{
+ "id": "2026-12-12-ufc-335-oliveira-vs-lopes",
+ "event": "UFC 335 - Oliveira vs. Lopes",
+ "date": "2026-12-12",
+ "stories": {},
+ "coverage": {
+  "diego-lopes-charles-oliveira": {
+   "a": "Diego Lopes",
+   "b": "Charles Oliveira",
+   "winner": "Diego Lopes",
+   "method": "KO/TKO",
+   "round": 1,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+    },
+    {
+     "outlet": "MMA Mania",
+     "kind": "play-by-play",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    },
+    {
+     "outlet": "MMA Fighting",
+     "kind": "recap",
+     "url": "https://www.mmafighting.com/ufc/525699/ufc-335-results-oliveira-vs-lopes"
+    },
+    {
+     "outlet": "LowKick MMA",
+     "kind": "recap",
+     "url": "https://www.lowkickmma.com/charles-oliveira-critics-max-holloway-bmf-win/"
+    }
+   ],
+   "round_scores": null,
+   "closeness": null
+  },
+  "alex-pereira-sergei-pavlovich": {
+   "a": "Alex Pereira",
+   "b": "Sergei Pavlovich",
+   "winner": "Alex Pereira",
+   "method": "KO/TKO",
+   "round": 2,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+    },
+    {
+     "outlet": "MMA Mania",
+     "kind": "play-by-play",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    },
+    {
+     "outlet": "LowKick MMA",
+     "kind": "recap",
+     "url": "https://www.lowkickmma.com/israel-adesanya-predicts-late-finish-in-ufc-335-alex-pereira-vs-sergei-pavlovich-showdown/"
+    },
+    {
+     "outlet": "MMA Junkie",
+     "kind": "recap",
+     "url": "https://sports.yahoo.com/mma/articles/ufc-legend-breaks-down-keys-221019858.html"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Pereira",
+     "10-9 Pereira",
+     "10-9 Pereira"
+    ]
+   ],
+   "closeness": null
+  },
+  "brandon-moreno-charles-johnson": {
+   "a": "Brandon Moreno",
+   "b": "Charles Johnson",
+   "winner": "Brandon Moreno",
+   "method": "DEC",
+   "round": 3,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+    },
+    {
+     "outlet": "MMA Mania",
+     "kind": "play-by-play",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Johnson",
+     "10-9 Johnson",
+     "10-9 Johnson"
+    ],
+    [
+     2,
+     "10-9 Moreno",
+     "10-9 Moreno",
+     "10-9 Moreno"
+    ],
+    [
+     3,
+     "10-9 Moreno",
+     "10-9 Moreno",
+     "10-9 Moreno"
+    ]
+   ],
+   "closeness": "close"
+  },
+  "jared-gordon-king-green": {
+   "a": "Jared Gordon",
+   "b": "King Green",
+   "winner": "Jared Gordon",
+   "method": "DEC",
+   "round": 3,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+    },
+    {
+     "outlet": "MMA Mania",
+     "kind": "play-by-play",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "9-9 Tyler",
+     "9-9 Mike"
+    ],
+    [
+     2,
+     "10-9 Gordon",
+     "10-9 Gordon",
+     "10-9 Gordon"
+    ],
+    [
+     3,
+     "10-9 Gordon",
+     "10-9 Gordon",
+     "10-9 Gordon"
+    ]
+   ],
+   "closeness": "close"
+  },
+  "damian-pinas-christopher-ewert": {
+   "a": "Damian Pinas",
+   "b": "Christopher Ewert",
+   "winner": "Damian Pinas",
+   "method": "KO/TKO",
+   "round": 1,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+    },
+    {
+     "outlet": "MMA Mania",
+     "kind": "play-by-play",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    }
+   ],
+   "round_scores": null,
+   "closeness": null
+  },
+  "cody-haddon-chris-gutierrez": {
+   "a": "Cody Haddon",
+   "b": "Chris Gutierrez",
+   "winner": "Cody Haddon",
+   "method": "SUB",
+   "round": 2,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+    },
+    {
+     "outlet": "MMA Mania",
+     "kind": "play-by-play",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Haddon",
+     "10-9 Haddon",
+     "10-9 Haddon"
+    ]
+   ],
+   "closeness": null
+  },
+  "junior-tafa-quentin-pasley": {
+   "a": "Junior Tafa",
+   "b": "Quentin Pasley",
+   "winner": "Junior Tafa",
+   "method": "KO/TKO",
+   "round": 1,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+    },
+    {
+     "outlet": "MMA Mania",
+     "kind": "play-by-play",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    }
+   ],
+   "round_scores": null,
+   "closeness": null
+  },
+  "michelle-montague-jacqueline-cavalcanti": {
+   "a": "Michelle Montague",
+   "b": "Jacqueline Cavalcanti",
+   "winner": "Michelle Montague",
+   "method": "SUB",
+   "round": 2,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+    },
+    {
+     "outlet": "MMA Mania",
+     "kind": "play-by-play",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Cavalcanti",
+     "10-9 Cavalcanti",
+     "10-9 Cavalcanti"
+    ]
+   ],
+   "closeness": "from behind"
+  },
+  "john-yannis-malcolm-wellmaker": {
+   "a": "John Yannis",
+   "b": "Malcolm Wellmaker",
+   "winner": "John Yannis",
+   "method": "S-DEC",
+   "round": 3,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+    },
+    {
+     "outlet": "MMA Mania",
+     "kind": "play-by-play",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Wellmaker",
+     "10-9 Wellmaker",
+     "10-9 Wellmaker"
+    ],
+    [
+     2,
+     "10-9 Yannis",
+     "10-9 Yannis",
+     "10-9 Yannis"
+    ],
+    [
+     3,
+     "10-9 Yannis",
+     "10-9 Yannis",
+     "10-9 Yannis"
+    ]
+   ],
+   "closeness": "close"
+  },
+  "angela-hill-shanelle-dyer": {
+   "a": "Angela Hill",
+   "b": "Shanelle Dyer",
+   "winner": "Angela Hill",
+   "method": "DEC",
+   "round": 3,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+    },
+    {
+     "outlet": "MMA Mania",
+     "kind": "play-by-play",
+     "url": "https://www.mmamania.com/ufc-results/490034/ufc-335-live-results-highlights-play-by-play-oliveira-vs-lopes"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Hill",
+     "10-9 Hill",
+     "10-9 Hill"
+    ],
+    [
+     2,
+     "10-9 Hill",
+     "10-9 Hill",
+     "10-9 Hill"
+    ],
+    [
+     3,
+     "10-9 Dyer",
+     "10-9 Dyer",
+     "10-9 Dyer"
+    ]
+   ],
+   "closeness": "close"
+  },
+  "roque-conceicao-moreira-junior-nilson-rojas": {
+   "a": "Roque Conceicao Moreira Junior",
+   "b": "Nilson Rojas",
+   "winner": "Roque Conceicao Moreira Junior",
+   "method": "DEC",
+   "round": 3,
+   "outlets": [
+    {
+     "outlet": "Sherdog",
+     "kind": "play-by-play",
+     "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+    },
+    {
+     "outlet": "LowKick MMA",
+     "kind": "recap",
+     "url": "https://www.lowkickmma.com/ufc-335-prelim-results-highlights/"
+    }
+   ],
+   "round_scores": [
+    [
+     1,
+     "10-9 Rojas",
+     "10-9 Rojas",
+     "10-9 Rojas"
+    ],
+    [
+     2,
+     "10-9 Moreira",
+     "10-9 Moreira",
+     "10-9 Moreira"
+    ],
+    [
+     3,
+     "10-9 Moreira",
+     "10-9 Moreira",
+     "10-9 Moreira"
+    ]
+   ],
+   "closeness": "disputed"
+  }
+ }
+}

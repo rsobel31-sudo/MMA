@@ -1,287 +1,287 @@
 {
- "run": "2026-12-06T12:14:34+00:00",
- "bouts": 4326,
- "through": "2026-12-05",
+ "run": "2026-12-13T12:16:05+00:00",
+ "bouts": 4293,
+ "through": "2026-12-12",
  "decision": {
   "candidates": {
    "raw (no correction)": {
-    "log_loss": 0.67511,
-    "n": 3196,
+    "log_loss": 0.67508,
+    "n": 3211,
     "by_year": {
      "2021": {
-      "n": 495,
-      "log_loss": 0.7082,
+      "n": 496,
+      "log_loss": 0.7084,
       "predicted": 0.4346,
-      "actual": 0.5071
+      "actual": 0.5081
      },
      "2022": {
-      "n": 530,
-      "log_loss": 0.6656,
-      "predicted": 0.4403,
-      "actual": 0.466
+      "n": 532,
+      "log_loss": 0.6643,
+      "predicted": 0.4397,
+      "actual": 0.4643
      },
      "2023": {
-      "n": 529,
-      "log_loss": 0.6567,
-      "predicted": 0.4312,
-      "actual": 0.4858
+      "n": 530,
+      "log_loss": 0.6573,
+      "predicted": 0.4313,
+      "actual": 0.4849
      },
      "2024": {
       "n": 544,
-      "log_loss": 0.6935,
-      "predicted": 0.4349,
+      "log_loss": 0.6928,
+      "predicted": 0.4351,
       "actual": 0.5607
      },
      "2025": {
       "n": 544,
-      "log_loss": 0.6668,
+      "log_loss": 0.6667,
       "predicted": 0.4352,
       "actual": 0.4908
      },
      "2026": {
-      "n": 554,
-      "log_loss": 0.6623,
+      "n": 565,
+      "log_loss": 0.6637,
       "predicted": 0.4153,
-      "actual": 0.4332
+      "actual": 0.4336
      }
     }
    },
    "refit, all years equal": {
-    "log_loss": 0.66173,
-    "n": 3196,
+    "log_loss": 0.66199,
+    "n": 3211,
     "by_year": {
      "2021": {
-      "n": 495,
+      "n": 496,
       "log_loss": 0.68,
-      "predicted": 0.5142,
-      "actual": 0.5071
+      "predicted": 0.5202,
+      "actual": 0.5081
      },
      "2022": {
-      "n": 530,
-      "log_loss": 0.6643,
-      "predicted": 0.5158,
-      "actual": 0.466
+      "n": 532,
+      "log_loss": 0.6649,
+      "predicted": 0.5197,
+      "actual": 0.4643
      },
      "2023": {
-      "n": 529,
-      "log_loss": 0.6506,
-      "predicted": 0.4975,
-      "actual": 0.4858
+      "n": 530,
+      "log_loss": 0.6515,
+      "predicted": 0.5002,
+      "actual": 0.4849
      },
      "2024": {
       "n": 544,
-      "log_loss": 0.6598,
-      "predicted": 0.4972,
+      "log_loss": 0.6589,
+      "predicted": 0.4992,
       "actual": 0.5607
      },
      "2025": {
       "n": 544,
-      "log_loss": 0.6561,
-      "predicted": 0.5086,
+      "log_loss": 0.656,
+      "predicted": 0.5102,
       "actual": 0.4908
      },
      "2026": {
-      "n": 554,
-      "log_loss": 0.661,
-      "predicted": 0.491,
-      "actual": 0.4332
+      "n": 565,
+      "log_loss": 0.6619,
+      "predicted": 0.4923,
+      "actual": 0.4336
      }
     }
    },
    "refit, recent years weighted": {
-    "log_loss": 0.66229,
-    "n": 3196,
+    "log_loss": 0.66242,
+    "n": 3211,
     "by_year": {
      "2021": {
-      "n": 495,
+      "n": 496,
       "log_loss": 0.6804,
-      "predicted": 0.5163,
-      "actual": 0.5071
+      "predicted": 0.5198,
+      "actual": 0.5081
      },
      "2022": {
-      "n": 530,
-      "log_loss": 0.6646,
-      "predicted": 0.5158,
-      "actual": 0.466
+      "n": 532,
+      "log_loss": 0.6647,
+      "predicted": 0.5177,
+      "actual": 0.4643
      },
      "2023": {
-      "n": 529,
-      "log_loss": 0.6505,
-      "predicted": 0.49,
-      "actual": 0.4858
+      "n": 530,
+      "log_loss": 0.6511,
+      "predicted": 0.4907,
+      "actual": 0.4849
      },
      "2024": {
       "n": 544,
-      "log_loss": 0.6617,
-      "predicted": 0.4905,
+      "log_loss": 0.6613,
+      "predicted": 0.4907,
       "actual": 0.5607
      },
      "2025": {
       "n": 544,
-      "log_loss": 0.6565,
+      "log_loss": 0.6563,
       "predicted": 0.5153,
       "actual": 0.4908
      },
      "2026": {
-      "n": 554,
-      "log_loss": 0.6613,
-      "predicted": 0.4918,
-      "actual": 0.4332
+      "n": 565,
+      "log_loss": 0.662,
+      "predicted": 0.4917,
+      "actual": 0.4336
      }
     }
    },
    "refit + matchup mismatch (model)": {
-    "log_loss": 0.66126,
-    "n": 3196,
+    "log_loss": 0.66151,
+    "n": 3211,
     "by_year": {
      "2021": {
-      "n": 495,
-      "log_loss": 0.6798,
-      "predicted": 0.5129,
-      "actual": 0.5071
+      "n": 496,
+      "log_loss": 0.6796,
+      "predicted": 0.5188,
+      "actual": 0.5081
      },
      "2022": {
-      "n": 530,
-      "log_loss": 0.6646,
-      "predicted": 0.5156,
-      "actual": 0.466
+      "n": 532,
+      "log_loss": 0.6649,
+      "predicted": 0.5192,
+      "actual": 0.4643
      },
      "2023": {
-      "n": 529,
-      "log_loss": 0.6491,
-      "predicted": 0.4967,
-      "actual": 0.4858
+      "n": 530,
+      "log_loss": 0.65,
+      "predicted": 0.4993,
+      "actual": 0.4849
      },
      "2024": {
       "n": 544,
-      "log_loss": 0.6605,
-      "predicted": 0.4971,
+      "log_loss": 0.66,
+      "predicted": 0.4989,
       "actual": 0.5607
      },
      "2025": {
       "n": 544,
       "log_loss": 0.6535,
-      "predicted": 0.5075,
+      "predicted": 0.5089,
       "actual": 0.4908
      },
      "2026": {
-      "n": 554,
-      "log_loss": 0.6615,
-      "predicted": 0.4884,
-      "actual": 0.4332
+      "n": 565,
+      "log_loss": 0.6623,
+      "predicted": 0.4896,
+      "actual": 0.4336
      }
     }
    },
    "refit + matchup mismatch (line, else model)": {
-    "log_loss": 0.65949,
-    "n": 3196,
+    "log_loss": 0.65954,
+    "n": 3211,
     "by_year": {
      "2021": {
-      "n": 495,
-      "log_loss": 0.6747,
-      "predicted": 0.5192,
-      "actual": 0.5071
+      "n": 496,
+      "log_loss": 0.6746,
+      "predicted": 0.5245,
+      "actual": 0.5081
      },
      "2022": {
-      "n": 530,
-      "log_loss": 0.6675,
-      "predicted": 0.5109,
-      "actual": 0.466
+      "n": 532,
+      "log_loss": 0.6668,
+      "predicted": 0.5137,
+      "actual": 0.4643
      },
      "2023": {
-      "n": 529,
-      "log_loss": 0.6453,
-      "predicted": 0.4933,
-      "actual": 0.4858
+      "n": 530,
+      "log_loss": 0.6462,
+      "predicted": 0.4957,
+      "actual": 0.4849
      },
      "2024": {
       "n": 544,
-      "log_loss": 0.6622,
-      "predicted": 0.4902,
+      "log_loss": 0.6617,
+      "predicted": 0.4917,
       "actual": 0.5607
      },
      "2025": {
       "n": 544,
       "log_loss": 0.6509,
-      "predicted": 0.5022,
+      "predicted": 0.5038,
       "actual": 0.4908
      },
      "2026": {
-      "n": 554,
-      "log_loss": 0.6575,
-      "predicted": 0.4858,
-      "actual": 0.4332
+      "n": 565,
+      "log_loss": 0.6582,
+      "predicted": 0.4869,
+      "actual": 0.4336
      }
     }
    },
    "current": {
-    "log_loss": 0.6582,
-    "n": 3196,
+    "log_loss": 0.65807,
+    "n": 3211,
     "by_year": {
      "2021": {
-      "n": 495,
-      "log_loss": 0.6747,
-      "predicted": 0.5055,
-      "actual": 0.5071
+      "n": 496,
+      "log_loss": 0.674,
+      "predicted": 0.5053,
+      "actual": 0.5081
      },
      "2022": {
-      "n": 530,
-      "log_loss": 0.6641,
-      "predicted": 0.5036,
-      "actual": 0.466
+      "n": 532,
+      "log_loss": 0.6627,
+      "predicted": 0.5024,
+      "actual": 0.4643
      },
      "2023": {
-      "n": 529,
-      "log_loss": 0.6445,
-      "predicted": 0.4958,
-      "actual": 0.4858
+      "n": 530,
+      "log_loss": 0.6456,
+      "predicted": 0.4956,
+      "actual": 0.4849
      },
      "2024": {
       "n": 544,
-      "log_loss": 0.6606,
-      "predicted": 0.4947,
+      "log_loss": 0.6604,
+      "predicted": 0.4944,
       "actual": 0.5607
      },
      "2025": {
       "n": 544,
       "log_loss": 0.6504,
-      "predicted": 0.494,
+      "predicted": 0.4937,
       "actual": 0.4908
      },
      "2026": {
-      "n": 554,
-      "log_loss": 0.6563,
-      "predicted": 0.4793,
-      "actual": 0.4332
+      "n": 565,
+      "log_loss": 0.6565,
+      "predicted": 0.4791,
+      "actual": 0.4336
      }
     }
    }
   },
   "best": "refit + matchup mismatch (line, else model)",
   "method": "refit + matchup mismatch (line, else model)",
-  "current_log_loss": 0.65949,
-  "best_log_loss": 0.65949,
+  "current_log_loss": 0.65954,
+  "best_log_loss": 0.65954,
   "years_won": "0/6",
   "improves": false,
   "chosen": "refit + matchup mismatch (line, else model)",
   "chosen_params": [
-   0.4188504387824408,
-   0.660058271133287,
-   -0.3394216962952735
+   0.42440216009997556,
+   0.6570163286278285,
+   -0.34319476459848713
   ],
   "by_year_mismatch": {
    "2018": {
-    "bouts": 178,
-    "mismatch_share": 0.326,
+    "bouts": 131,
+    "mismatch_share": 0.305,
     "decision_rate": {
-     "mismatch (fav over 73%)": 0.345,
-     "close (fav under ~60%)": 0.509,
-     "clear fav (60-73%)": 0.463
+     "mismatch (fav over 73%)": 0.35,
+     "clear fav (60-73%)": 0.519,
+     "close (fav under ~60%)": 0.487
     },
     "n": {
-     "mismatch (fav over 73%)": 58,
-     "close (fav under ~60%)": 53,
-     "clear fav (60-73%)": 67
+     "mismatch (fav over 73%)": 40,
+     "clear fav (60-73%)": 52,
+     "close (fav under ~60%)": 39
     }
    },
    "2019": {
@@ -299,29 +299,29 @@
     }
    },
    "2020": {
-    "bouts": 434,
-    "mismatch_share": 0.187,
+    "bouts": 435,
+    "mismatch_share": 0.189,
     "decision_rate": {
      "close (fav under ~60%)": 0.557,
      "clear fav (60-73%)": 0.503,
-     "mismatch (fav over 73%)": 0.395
+     "mismatch (fav over 73%)": 0.39
     },
     "n": {
      "close (fav under ~60%)": 158,
      "clear fav (60-73%)": 195,
-     "mismatch (fav over 73%)": 81
+     "mismatch (fav over 73%)": 82
     }
    },
    "2021": {
-    "bouts": 486,
+    "bouts": 487,
     "mismatch_share": 0.156,
     "decision_rate": {
-     "close (fav under ~60%)": 0.557,
+     "close (fav under ~60%)": 0.559,
      "clear fav (60-73%)": 0.519,
      "mismatch (fav over 73%)": 0.342
     },
     "n": {
-     "close (fav under ~60%)": 194,
+     "close (fav under ~60%)": 195,
      "clear fav (60-73%)": 216,
      "mismatch (fav over 73%)": 76
     }
@@ -383,131 +383,131 @@
     }
    },
    "2026": {
-    "bouts": 492,
-    "mismatch_share": 0.313,
+    "bouts": 503,
+    "mismatch_share": 0.312,
     "decision_rate": {
-     "clear fav (60-73%)": 0.483,
-     "mismatch (fav over 73%)": 0.344,
-     "close (fav under ~60%)": 0.431
+     "clear fav (60-73%)": 0.49,
+     "mismatch (fav over 73%)": 0.338,
+     "close (fav under ~60%)": 0.429
     },
     "n": {
-     "clear fav (60-73%)": 201,
-     "mismatch (fav over 73%)": 154,
-     "close (fav under ~60%)": 137
+     "clear fav (60-73%)": 206,
+     "mismatch (fav over 73%)": 157,
+     "close (fav under ~60%)": 140
     }
    }
   }
  },
  "veterans": {
   "age": 35.0,
-  "n": 1160,
-  "veteran_won": 0.359,
-  "model_gave": 0.383,
-  "market_gave": 0.391,
+  "n": 1162,
+  "veteran_won": 0.357,
+  "model_gave": 0.387,
+  "market_gave": 0.392,
   "by_era": {
    "2016-2019": {
-    "n": 134,
-    "won": 0.381,
-    "model": 0.402
+    "n": 130,
+    "won": 0.362,
+    "model": 0.407
    },
    "2020-2022": {
-    "n": 358,
-    "won": 0.363,
-    "model": 0.381
+    "n": 359,
+    "won": 0.365,
+    "model": 0.386
    },
    "2023-2026": {
-    "n": 668,
+    "n": 673,
     "won": 0.352,
-    "model": 0.381
+    "model": 0.383
    }
   },
-  "shift": -0.1159,
-  "with_shift": 0.63285,
-  "without": 0.63328,
+  "shift": -0.1375,
+  "with_shift": 0.63376,
+  "without": 0.63439,
   "years_won": "5/6",
-  "improves": false,
+  "improves": true,
   "rolling": {
    "with": {
-    "log_loss": 0.63285,
-    "n": 3132,
+    "log_loss": 0.63376,
+    "n": 3154,
     "by_year": {
      "2021": {
-      "n": 476,
-      "log_loss": 0.6513,
-      "predicted": 0.4944,
-      "actual": 0.4769
+      "n": 477,
+      "log_loss": 0.6512,
+      "predicted": 0.4939,
+      "actual": 0.4759
      },
      "2022": {
-      "n": 511,
-      "log_loss": 0.6283,
-      "predicted": 0.5068,
-      "actual": 0.5166
+      "n": 515,
+      "log_loss": 0.6293,
+      "predicted": 0.505,
+      "actual": 0.5204
      },
      "2023": {
-      "n": 516,
-      "log_loss": 0.6446,
-      "predicted": 0.5065,
-      "actual": 0.5523
+      "n": 521,
+      "log_loss": 0.645,
+      "predicted": 0.5067,
+      "actual": 0.5547
      },
      "2024": {
       "n": 537,
-      "log_loss": 0.6158,
-      "predicted": 0.5076,
+      "log_loss": 0.6165,
+      "predicted": 0.5071,
       "actual": 0.5009
      },
      "2025": {
-      "n": 541,
-      "log_loss": 0.6162,
-      "predicted": 0.5052,
-      "actual": 0.4991
+      "n": 542,
+      "log_loss": 0.618,
+      "predicted": 0.5047,
+      "actual": 0.5
      },
      "2026": {
-      "n": 551,
-      "log_loss": 0.6431,
-      "predicted": 0.5264,
-      "actual": 0.6788
+      "n": 562,
+      "log_loss": 0.6443,
+      "predicted": 0.526,
+      "actual": 0.6851
      }
     }
    },
    "without": {
-    "log_loss": 0.63328,
-    "n": 3132,
+    "log_loss": 0.63439,
+    "n": 3154,
     "by_year": {
      "2021": {
-      "n": 476,
-      "log_loss": 0.6514,
-      "predicted": 0.4945,
-      "actual": 0.4769
+      "n": 477,
+      "log_loss": 0.6516,
+      "predicted": 0.4944,
+      "actual": 0.4759
      },
      "2022": {
-      "n": 511,
-      "log_loss": 0.6288,
-      "predicted": 0.5078,
-      "actual": 0.5166
+      "n": 515,
+      "log_loss": 0.6302,
+      "predicted": 0.5068,
+      "actual": 0.5204
      },
      "2023": {
-      "n": 516,
-      "log_loss": 0.6458,
-      "predicted": 0.5071,
-      "actual": 0.5523
+      "n": 521,
+      "log_loss": 0.6467,
+      "predicted": 0.5074,
+      "actual": 0.5547
      },
      "2024": {
       "n": 537,
-      "log_loss": 0.6157,
-      "predicted": 0.5073,
+      "log_loss": 0.6164,
+      "predicted": 0.5068,
       "actual": 0.5009
      },
      "2025": {
-      "n": 541,
-      "log_loss": 0.6164,
-      "predicted": 0.5052,
-      "actual": 0.4991
+      "n": 542,
+      "log_loss": 0.6182,
+      "predicted": 0.5048,
+      "actual": 0.5
      },
      "2026": {
-      "n": 551,
-      "log_loss": 0.6437,
-      "predicted": 0.5259,
-      "actual": 0.6788
+      "n": 562,
+      "log_loss": 0.645,
+      "predicted": 0.5253,
+      "actual": 0.6851
      }
     }
    }
@@ -515,19 +515,19 @@
  },
  "underdogs": {
   "all": {
-   "n": 3752,
-   "won": 0.312,
-   "line": 0.329,
-   "edge": -0.017,
-   "return": -0.117
+   "n": 3724,
+   "won": 0.313,
+   "line": 0.33,
+   "edge": -0.016,
+   "return": -0.113
   },
   "by_year": {
    "2018": {
-    "n": 162,
-    "won": 0.315,
-    "line": 0.317,
-    "edge": -0.002,
-    "return": -0.128
+    "n": 121,
+    "won": 0.339,
+    "line": 0.324,
+    "edge": 0.015,
+    "return": -0.052
    },
    "2019": {
     "n": 441,
@@ -537,18 +537,18 @@
     "return": -0.054
    },
    "2020": {
-    "n": 393,
-    "won": 0.323,
-    "line": 0.339,
+    "n": 394,
+    "won": 0.322,
+    "line": 0.338,
     "edge": -0.016,
-    "return": -0.094
+    "return": -0.096
    },
    "2021": {
-    "n": 432,
-    "won": 0.336,
-    "line": 0.347,
-    "edge": -0.012,
-    "return": -0.102
+    "n": 433,
+    "won": 0.335,
+    "line": 0.348,
+    "edge": -0.013,
+    "return": -0.104
    },
    "2022": {
     "n": 469,
@@ -579,62 +579,62 @@
     "return": -0.093
    },
    "2026": {
-    "n": 450,
-    "won": 0.28,
+    "n": 461,
+    "won": 0.286,
     "line": 0.311,
-    "edge": -0.031,
-    "return": -0.132
+    "edge": -0.025,
+    "return": -0.116
    }
   },
   "traits": {
    "younger": {
-    "n": 408,
-    "won": 0.324,
+    "n": 413,
+    "won": 0.322,
     "line": 0.353,
-    "edge": -0.029,
-    "return": -0.144,
+    "edge": -0.031,
+    "return": -0.148,
     "desc": "dog is 4+ years younger",
     "eras": {
      "2016-2019": {
       "n": 70,
-      "won": 0.329,
+      "won": 0.314,
       "line": 0.353,
-      "edge": -0.024,
-      "return": -0.151
+      "edge": -0.039,
+      "return": -0.186
      },
      "2020-2022": {
-      "n": 154,
-      "won": 0.351,
+      "n": 158,
+      "won": 0.348,
       "line": 0.36,
-      "edge": -0.009,
-      "return": -0.093
+      "edge": -0.012,
+      "return": -0.1
      },
      "2023-2026": {
-      "n": 184,
-      "won": 0.299,
-      "line": 0.347,
-      "edge": -0.048,
-      "return": -0.183
+      "n": 185,
+      "won": 0.303,
+      "line": 0.348,
+      "edge": -0.045,
+      "return": -0.175
      }
     },
     "consistent": true,
-    "coef": -0.1,
-    "z": -0.86
+    "coef": -0.113,
+    "z": -0.99
    },
    "older": {
-    "n": 1262,
+    "n": 1258,
     "won": 0.275,
-    "line": 0.31,
-    "edge": -0.035,
-    "return": -0.158,
+    "line": 0.309,
+    "edge": -0.034,
+    "return": -0.157,
     "desc": "dog is 4+ years older",
     "eras": {
      "2016-2019": {
-      "n": 183,
-      "won": 0.284,
-      "line": 0.328,
-      "edge": -0.044,
-      "return": -0.165
+      "n": 173,
+      "won": 0.277,
+      "line": 0.33,
+      "edge": -0.052,
+      "return": -0.181
      },
      "2020-2022": {
       "n": 398,
@@ -644,31 +644,31 @@
       "return": -0.093
      },
      "2023-2026": {
-      "n": 681,
-      "won": 0.253,
+      "n": 687,
+      "won": 0.255,
       "line": 0.297,
-      "edge": -0.045,
-      "return": -0.194
+      "edge": -0.042,
+      "return": -0.187
      }
     },
     "consistent": true,
-    "coef": -0.119,
-    "z": -1.5
+    "coef": -0.123,
+    "z": -1.55
    },
    "fav_35plus": {
-    "n": 393,
-    "won": 0.351,
+    "n": 392,
+    "won": 0.36,
     "line": 0.361,
-    "edge": -0.01,
-    "return": -0.081,
+    "edge": -0.001,
+    "return": -0.059,
     "desc": "favourite is 35+",
     "eras": {
      "2016-2019": {
-      "n": 52,
-      "won": 0.423,
+      "n": 49,
+      "won": 0.469,
       "line": 0.362,
-      "edge": 0.061,
-      "return": 0.151
+      "edge": 0.108,
+      "return": 0.268
      },
      "2020-2022": {
       "n": 129,
@@ -678,31 +678,31 @@
       "return": -0.044
      },
      "2023-2026": {
-      "n": 212,
-      "won": 0.321,
+      "n": 214,
+      "won": 0.327,
       "line": 0.355,
-      "edge": -0.034,
-      "return": -0.16
+      "edge": -0.028,
+      "return": -0.144
      }
     },
     "consistent": false,
-    "coef": 0.02,
-    "z": 0.17
+    "coef": 0.06,
+    "z": 0.52
    },
    "reach_edge": {
-    "n": 492,
-    "won": 0.317,
+    "n": 490,
+    "won": 0.316,
     "line": 0.331,
-    "edge": -0.014,
-    "return": -0.1,
+    "edge": -0.015,
+    "return": -0.101,
     "desc": "dog has 5+ cm more reach",
     "eras": {
      "2016-2019": {
-      "n": 32,
-      "won": 0.344,
-      "line": 0.344,
-      "edge": -0.0,
-      "return": -0.141
+      "n": 30,
+      "won": 0.333,
+      "line": 0.345,
+      "edge": -0.012,
+      "return": -0.156
      },
      "2020-2022": {
       "n": 127,
@@ -720,23 +720,23 @@
      }
     },
     "consistent": false,
-    "coef": 0.019,
-    "z": 0.16
+    "coef": 0.003,
+    "z": 0.03
    },
    "fav_long_layoff": {
-    "n": 286,
-    "won": 0.367,
-    "line": 0.351,
-    "edge": 0.017,
-    "return": 0.005,
+    "n": 284,
+    "won": 0.37,
+    "line": 0.35,
+    "edge": 0.02,
+    "return": 0.012,
     "desc": "favourite out 400+ days",
     "eras": {
      "2016-2019": {
-      "n": 42,
-      "won": 0.429,
-      "line": 0.356,
-      "edge": 0.072,
-      "return": 0.131
+      "n": 40,
+      "won": 0.45,
+      "line": 0.354,
+      "edge": 0.096,
+      "return": 0.188
      },
      "2020-2022": {
       "n": 122,
@@ -754,30 +754,30 @@
      }
     },
     "consistent": true,
-    "coef": 0.151,
-    "z": 1.15
+    "coef": 0.162,
+    "z": 1.23
    },
    "dog_long_layoff": {
-    "n": 434,
-    "won": 0.283,
+    "n": 433,
+    "won": 0.282,
     "line": 0.315,
-    "edge": -0.032,
-    "return": -0.189,
+    "edge": -0.034,
+    "return": -0.196,
     "desc": "dog out 400+ days",
     "eras": {
      "2016-2019": {
-      "n": 58,
+      "n": 55,
       "won": 0.345,
-      "line": 0.346,
+      "line": 0.347,
       "edge": -0.001,
-      "return": -0.037
+      "return": -0.054
      },
      "2020-2022": {
-      "n": 172,
-      "won": 0.279,
+      "n": 174,
+      "won": 0.276,
       "line": 0.321,
-      "edge": -0.042,
-      "return": -0.194
+      "edge": -0.045,
+      "return": -0.204
      },
      "2023-2026": {
       "n": 204,
@@ -788,57 +788,57 @@
      }
     },
     "consistent": true,
-    "coef": -0.069,
-    "z": -0.59
+    "coef": -0.085,
+    "z": -0.73
    },
    "fav_recent_ko_loss": {
-    "n": 796,
-    "won": 0.317,
+    "n": 789,
+    "won": 0.321,
     "line": 0.346,
-    "edge": -0.029,
-    "return": -0.153,
+    "edge": -0.025,
+    "return": -0.142,
     "desc": "favourite was KO'd in the last 2 fights",
     "eras": {
      "2016-2019": {
-      "n": 121,
-      "won": 0.372,
-      "line": 0.356,
-      "edge": 0.015,
-      "return": -0.023
+      "n": 110,
+      "won": 0.4,
+      "line": 0.357,
+      "edge": 0.043,
+      "return": 0.05
      },
      "2020-2022": {
-      "n": 284,
-      "won": 0.32,
+      "n": 285,
+      "won": 0.319,
       "line": 0.35,
-      "edge": -0.029,
-      "return": -0.164
+      "edge": -0.031,
+      "return": -0.167
      },
      "2023-2026": {
-      "n": 391,
-      "won": 0.297,
+      "n": 394,
+      "won": 0.299,
       "line": 0.34,
-      "edge": -0.043,
-      "return": -0.185
+      "edge": -0.04,
+      "return": -0.178
      }
     },
     "consistent": false,
-    "coef": -0.09,
-    "z": -1.02
+    "coef": -0.069,
+    "z": -0.78
    },
    "dog_wrestling_edge": {
-    "n": 464,
-    "won": 0.345,
+    "n": 463,
+    "won": 0.346,
     "line": 0.356,
-    "edge": -0.011,
-    "return": -0.087,
+    "edge": -0.01,
+    "return": -0.085,
     "desc": "dog takes down 1+ more per 15 min",
     "eras": {
      "2016-2019": {
-      "n": 70,
-      "won": 0.371,
+      "n": 69,
+      "won": 0.377,
       "line": 0.359,
-      "edge": 0.012,
-      "return": -0.116
+      "edge": 0.018,
+      "return": -0.103
      },
      "2020-2022": {
       "n": 161,
@@ -857,22 +857,22 @@
     },
     "consistent": false,
     "coef": 0.01,
-    "z": 0.09
+    "z": 0.1
    },
    "dog_power_edge": {
-    "n": 776,
-    "won": 0.325,
-    "line": 0.342,
-    "edge": -0.017,
-    "return": -0.097,
+    "n": 773,
+    "won": 0.327,
+    "line": 0.343,
+    "edge": -0.015,
+    "return": -0.089,
     "desc": "dog lands more knockdowns per 15",
     "eras": {
      "2016-2019": {
-      "n": 125,
-      "won": 0.368,
-      "line": 0.357,
-      "edge": 0.011,
-      "return": -0.051
+      "n": 120,
+      "won": 0.375,
+      "line": 0.36,
+      "edge": 0.015,
+      "return": -0.032
      },
      "2020-2022": {
       "n": 245,
@@ -882,113 +882,113 @@
       "return": -0.134
      },
      "2023-2026": {
-      "n": 406,
-      "won": 0.315,
+      "n": 408,
+      "won": 0.319,
       "line": 0.335,
-      "edge": -0.019,
-      "return": -0.089
+      "edge": -0.016,
+      "return": -0.078
      }
     },
     "consistent": false,
-    "coef": -0.014,
-    "z": -0.15
+    "coef": -0.006,
+    "z": -0.06
    },
    "dog_on_streak": {
-    "n": 828,
-    "won": 0.331,
-    "line": 0.334,
-    "edge": -0.003,
-    "return": -0.073,
+    "n": 819,
+    "won": 0.326,
+    "line": 0.335,
+    "edge": -0.009,
+    "return": -0.086,
     "desc": "dog on a 3+ win streak",
     "eras": {
      "2016-2019": {
-      "n": 146,
-      "won": 0.342,
-      "line": 0.328,
-      "edge": 0.014,
-      "return": -0.079
+      "n": 139,
+      "won": 0.331,
+      "line": 0.331,
+      "edge": -0.0,
+      "return": -0.11
      },
      "2020-2022": {
-      "n": 282,
-      "won": 0.34,
-      "line": 0.338,
-      "edge": 0.002,
-      "return": -0.08
+      "n": 283,
+      "won": 0.339,
+      "line": 0.339,
+      "edge": 0.001,
+      "return": -0.083
      },
      "2023-2026": {
-      "n": 400,
-      "won": 0.32,
+      "n": 397,
+      "won": 0.315,
       "line": 0.333,
-      "edge": -0.013,
-      "return": -0.066
+      "edge": -0.018,
+      "return": -0.08
      }
     },
     "consistent": false,
-    "coef": 0.082,
-    "z": 0.94
+    "coef": 0.041,
+    "z": 0.47
    },
    "fav_on_skid": {
-    "n": 1278,
-    "won": 0.327,
-    "line": 0.344,
-    "edge": -0.017,
-    "return": -0.127,
+    "n": 1266,
+    "won": 0.329,
+    "line": 0.345,
+    "edge": -0.015,
+    "return": -0.121,
     "desc": "favourite lost last fight",
     "eras": {
      "2016-2019": {
-      "n": 198,
-      "won": 0.364,
-      "line": 0.348,
-      "edge": 0.016,
-      "return": -0.023
+      "n": 182,
+      "won": 0.379,
+      "line": 0.352,
+      "edge": 0.027,
+      "return": 0.019
      },
      "2020-2022": {
-      "n": 474,
-      "won": 0.323,
+      "n": 475,
+      "won": 0.322,
       "line": 0.354,
-      "edge": -0.031,
-      "return": -0.164
+      "edge": -0.032,
+      "return": -0.166
      },
      "2023-2026": {
-      "n": 606,
-      "won": 0.318,
-      "line": 0.334,
-      "edge": -0.016,
-      "return": -0.131
+      "n": 609,
+      "won": 0.32,
+      "line": 0.335,
+      "edge": -0.015,
+      "return": -0.127
      }
     },
     "consistent": false,
-    "coef": -0.012,
-    "z": -0.16
+    "coef": -0.008,
+    "z": -0.1
    },
    "dog_more_experienced": {
-    "n": 1516,
-    "won": 0.309,
+    "n": 1498,
+    "won": 0.31,
     "line": 0.321,
-    "edge": -0.013,
-    "return": -0.091,
+    "edge": -0.012,
+    "return": -0.086,
     "desc": "dog has 5+ more pro fights",
     "eras": {
      "2016-2019": {
-      "n": 236,
-      "won": 0.305,
-      "line": 0.326,
-      "edge": -0.021,
-      "return": -0.125
+      "n": 216,
+      "won": 0.31,
+      "line": 0.328,
+      "edge": -0.018,
+      "return": -0.106
      },
      "2020-2022": {
-      "n": 497,
-      "won": 0.352,
-      "line": 0.335,
-      "edge": 0.018,
-      "return": 0.019
+      "n": 496,
+      "won": 0.351,
+      "line": 0.334,
+      "edge": 0.016,
+      "return": 0.016
      },
      "2023-2026": {
-      "n": 783,
-      "won": 0.282,
+      "n": 786,
+      "won": 0.284,
       "line": 0.311,
-      "edge": -0.029,
-      "return": -0.152
+      "edge": -0.027,
+      "return": -0.145
      }
     },
     "consistent": false,
@@ -996,223 +996,223 @@
     "z": 0.71
    },
    "fav_chin_flags": {
-    "n": 829,
-    "won": 0.337,
-    "line": 0.351,
-    "edge": -0.014,
-    "return": -0.106,
+    "n": 824,
+    "won": 0.34,
+    "line": 0.352,
+    "edge": -0.012,
+    "return": -0.098,
     "desc": "favourite has 2+ career KO losses",
     "eras": {
      "2016-2019": {
-      "n": 111,
-      "won": 0.36,
-      "line": 0.359,
-      "edge": 0.001,
-      "return": -0.054
+      "n": 102,
+      "won": 0.373,
+      "line": 0.363,
+      "edge": 0.01,
+      "return": -0.023
      },
      "2020-2022": {
-      "n": 289,
-      "won": 0.336,
+      "n": 290,
+      "won": 0.334,
       "line": 0.357,
-      "edge": -0.021,
-      "return": -0.104
+      "edge": -0.023,
+      "return": -0.107
      },
      "2023-2026": {
-      "n": 429,
-      "won": 0.331,
+      "n": 432,
+      "won": 0.336,
       "line": 0.345,
-      "edge": -0.014,
-      "return": -0.122
+      "edge": -0.01,
+      "return": -0.11
      }
     },
     "consistent": false,
-    "coef": -0.003,
-    "z": -0.03
+    "coef": 0.008,
+    "z": 0.1
    },
    "dog_better_sos": {
-    "n": 1169,
-    "won": 0.322,
+    "n": 1144,
+    "won": 0.324,
     "line": 0.335,
-    "edge": -0.014,
-    "return": -0.096,
+    "edge": -0.01,
+    "return": -0.084,
     "desc": "dog has faced tougher opposition",
     "eras": {
      "2016-2019": {
-      "n": 216,
-      "won": 0.343,
-      "line": 0.346,
-      "edge": -0.004,
-      "return": -0.081
+      "n": 198,
+      "won": 0.338,
+      "line": 0.349,
+      "edge": -0.011,
+      "return": -0.096
      },
      "2020-2022": {
-      "n": 368,
-      "won": 0.321,
-      "line": 0.352,
-      "edge": -0.031,
-      "return": -0.104
+      "n": 366,
+      "won": 0.322,
+      "line": 0.351,
+      "edge": -0.029,
+      "return": -0.107
      },
      "2023-2026": {
-      "n": 585,
-      "won": 0.315,
-      "line": 0.321,
-      "edge": -0.006,
-      "return": -0.096
+      "n": 580,
+      "won": 0.321,
+      "line": 0.319,
+      "edge": 0.002,
+      "return": -0.064
      }
     },
-    "consistent": true,
-    "coef": 0.022,
-    "z": 0.28
+    "consistent": false,
+    "coef": 0.039,
+    "z": 0.5
    },
    "model_likes_dog": {
-    "n": 1902,
-    "won": 0.31,
-    "line": 0.317,
-    "edge": -0.007,
-    "return": -0.091,
+    "n": 1910,
+    "won": 0.312,
+    "line": 0.318,
+    "edge": -0.005,
+    "return": -0.084,
     "desc": "our model gives the dog 5+ pts more than the line",
     "eras": {
      "2016-2019": {
-      "n": 307,
-      "won": 0.313,
-      "line": 0.324,
-      "edge": -0.011,
-      "return": -0.127
+      "n": 286,
+      "won": 0.318,
+      "line": 0.326,
+      "edge": -0.008,
+      "return": -0.103
      },
      "2020-2022": {
-      "n": 631,
-      "won": 0.345,
-      "line": 0.331,
-      "edge": 0.015,
-      "return": -0.018
+      "n": 640,
+      "won": 0.344,
+      "line": 0.33,
+      "edge": 0.014,
+      "return": -0.027
      },
      "2023-2026": {
-      "n": 964,
-      "won": 0.286,
+      "n": 984,
+      "won": 0.29,
       "line": 0.307,
-      "edge": -0.02,
-      "return": -0.127
+      "edge": -0.017,
+      "return": -0.116
      }
     },
     "consistent": false,
-    "coef": 0.125,
-    "z": 1.71
+    "coef": 0.134,
+    "z": 1.83
    },
    "model_hates_dog": {
-    "n": 613,
-    "won": 0.328,
-    "line": 0.367,
-    "edge": -0.039,
-    "return": -0.152,
+    "n": 588,
+    "won": 0.337,
+    "line": 0.368,
+    "edge": -0.031,
+    "return": -0.128,
     "desc": "our model gives the dog 5+ pts less than the line",
     "eras": {
      "2016-2019": {
-      "n": 96,
-      "won": 0.354,
-      "line": 0.377,
-      "edge": -0.023,
-      "return": -0.133
+      "n": 92,
+      "won": 0.37,
+      "line": 0.38,
+      "edge": -0.01,
+      "return": -0.101
      },
      "2020-2022": {
-      "n": 245,
-      "won": 0.335,
-      "line": 0.367,
+      "n": 229,
+      "won": 0.336,
+      "line": 0.368,
       "edge": -0.032,
-      "return": -0.135
+      "return": -0.133
      },
      "2023-2026": {
-      "n": 272,
-      "won": 0.312,
-      "line": 0.363,
-      "edge": -0.05,
-      "return": -0.174
+      "n": 267,
+      "won": 0.326,
+      "line": 0.364,
+      "edge": -0.038,
+      "return": -0.133
      }
     },
     "consistent": true,
-    "coef": -0.161,
-    "z": -1.65
+    "coef": -0.122,
+    "z": -1.24
    },
    "grappler_dog_vs_striker": {
-    "n": 390,
-    "won": 0.349,
+    "n": 380,
+    "won": 0.345,
     "line": 0.36,
-    "edge": -0.011,
-    "return": -0.094,
+    "edge": -0.016,
+    "return": -0.106,
     "desc": "dog is the better wrestler, favourite the better striker",
     "eras": {
      "2016-2019": {
-      "n": 71,
-      "won": 0.338,
-      "line": 0.372,
-      "edge": -0.034,
-      "return": -0.179
+      "n": 63,
+      "won": 0.349,
+      "line": 0.38,
+      "edge": -0.03,
+      "return": -0.17
      },
      "2020-2022": {
-      "n": 138,
-      "won": 0.384,
+      "n": 139,
+      "won": 0.374,
       "line": 0.36,
-      "edge": 0.024,
-      "return": 0.035
+      "edge": 0.014,
+      "return": 0.007
      },
      "2023-2026": {
-      "n": 181,
-      "won": 0.326,
-      "line": 0.355,
-      "edge": -0.029,
-      "return": -0.158
+      "n": 178,
+      "won": 0.32,
+      "line": 0.354,
+      "edge": -0.034,
+      "return": -0.172
      }
     },
     "consistent": false,
-    "coef": 0.007,
-    "z": 0.06
+    "coef": -0.021,
+    "z": -0.18
    },
    "striker_dog_vs_grappler": {
-    "n": 573,
-    "won": 0.305,
-    "line": 0.333,
-    "edge": -0.027,
-    "return": -0.152,
+    "n": 566,
+    "won": 0.302,
+    "line": 0.334,
+    "edge": -0.032,
+    "return": -0.168,
     "desc": "dog is the better striker, favourite the better wrestler",
     "eras": {
      "2016-2019": {
-      "n": 87,
-      "won": 0.356,
-      "line": 0.335,
-      "edge": 0.021,
-      "return": -0.049
+      "n": 75,
+      "won": 0.36,
+      "line": 0.338,
+      "edge": 0.022,
+      "return": -0.039
      },
      "2020-2022": {
-      "n": 182,
-      "won": 0.28,
+      "n": 184,
+      "won": 0.283,
       "line": 0.34,
-      "edge": -0.059,
-      "return": -0.223
+      "edge": -0.058,
+      "return": -0.22
      },
      "2023-2026": {
-      "n": 304,
-      "won": 0.306,
-      "line": 0.328,
-      "edge": -0.022,
-      "return": -0.14
+      "n": 307,
+      "won": 0.3,
+      "line": 0.33,
+      "edge": -0.03,
+      "return": -0.168
      }
     },
     "consistent": false,
-    "coef": -0.058,
-    "z": -0.58
+    "coef": -0.093,
+    "z": -0.92
    },
    "dog_better_td_defense": {
-    "n": 414,
-    "won": 0.319,
+    "n": 411,
+    "won": 0.321,
     "line": 0.354,
-    "edge": -0.035,
-    "return": -0.153,
+    "edge": -0.032,
+    "return": -0.146,
     "desc": "dog stops 15+ pts more takedowns",
     "eras": {
      "2016-2019": {
-      "n": 61,
-      "won": 0.344,
-      "line": 0.379,
-      "edge": -0.034,
-      "return": -0.115
+      "n": 55,
+      "won": 0.345,
+      "line": 0.378,
+      "edge": -0.033,
+      "return": -0.098
      },
      "2020-2022": {
       "n": 156,
@@ -1222,31 +1222,31 @@
       "return": -0.121
      },
      "2023-2026": {
-      "n": 197,
-      "won": 0.299,
-      "line": 0.347,
-      "edge": -0.048,
-      "return": -0.19
+      "n": 200,
+      "won": 0.305,
+      "line": 0.348,
+      "edge": -0.043,
+      "return": -0.179
      }
     },
     "consistent": true,
-    "coef": -0.116,
-    "z": -1.01
+    "coef": -0.107,
+    "z": -0.93
    },
    "dog_more_volume": {
-    "n": 610,
+    "n": 604,
     "won": 0.328,
     "line": 0.346,
     "edge": -0.018,
-    "return": -0.109,
+    "return": -0.11,
     "desc": "dog lands 1+ more sig. strikes a minute",
     "eras": {
      "2016-2019": {
-      "n": 80,
-      "won": 0.438,
-      "line": 0.354,
-      "edge": 0.084,
-      "return": 0.188
+      "n": 73,
+      "won": 0.452,
+      "line": 0.356,
+      "edge": 0.096,
+      "return": 0.222
      },
      "2020-2022": {
       "n": 200,
@@ -1256,16 +1256,16 @@
       "return": -0.188
      },
      "2023-2026": {
-      "n": 330,
-      "won": 0.312,
+      "n": 331,
+      "won": 0.311,
       "line": 0.338,
-      "edge": -0.026,
-      "return": -0.134
+      "edge": -0.027,
+      "return": -0.137
      }
     },
     "consistent": false,
-    "coef": -0.017,
-    "z": -0.18
+    "coef": -0.024,
+    "z": -0.24
    },
    "five_round_streak_dog": {
     "n": 119,
@@ -1298,23 +1298,23 @@
      }
     },
     "consistent": false,
-    "coef": 0.325,
-    "z": 1.65
+    "coef": 0.32,
+    "z": 1.63
    },
    "five_rounds": {
-    "n": 334,
-    "won": 0.356,
+    "n": 333,
+    "won": 0.357,
     "line": 0.334,
-    "edge": 0.022,
-    "return": 0.013,
+    "edge": 0.023,
+    "return": 0.016,
     "desc": "five-round bout",
     "eras": {
      "2016-2019": {
-      "n": 49,
-      "won": 0.408,
-      "line": 0.334,
-      "edge": 0.074,
-      "return": 0.138
+      "n": 47,
+      "won": 0.404,
+      "line": 0.331,
+      "edge": 0.073,
+      "return": 0.14
      },
      "2020-2022": {
       "n": 127,
@@ -1324,31 +1324,31 @@
       "return": -0.033
      },
      "2023-2026": {
-      "n": 158,
-      "won": 0.348,
-      "line": 0.335,
-      "edge": 0.013,
-      "return": 0.01
+      "n": 159,
+      "won": 0.352,
+      "line": 0.336,
+      "edge": 0.016,
+      "return": 0.018
      }
     },
     "consistent": true,
-    "coef": 0.202,
-    "z": 1.64
+    "coef": 0.204,
+    "z": 1.65
    },
    "small_dog": {
-    "n": 1469,
-    "won": 0.393,
+    "n": 1457,
+    "won": 0.394,
     "line": 0.399,
-    "edge": -0.006,
-    "return": -0.057,
+    "edge": -0.005,
+    "return": -0.054,
     "desc": "line has the dog at 35-45%",
     "eras": {
      "2016-2019": {
-      "n": 261,
-      "won": 0.421,
+      "n": 245,
+      "won": 0.424,
       "line": 0.402,
-      "edge": 0.02,
-      "return": 0.003
+      "edge": 0.023,
+      "return": 0.011
      },
      "2020-2022": {
       "n": 556,
@@ -1358,45 +1358,45 @@
       "return": -0.06
      },
      "2023-2026": {
-      "n": 652,
-      "won": 0.383,
+      "n": 656,
+      "won": 0.386,
       "line": 0.399,
-      "edge": -0.015,
-      "return": -0.078
+      "edge": -0.013,
+      "return": -0.073
      }
     },
     "consistent": false,
-    "coef": -0.018,
-    "z": -0.2
+    "coef": -0.007,
+    "z": -0.07
    },
    "big_dog": {
-    "n": 788,
-    "won": 0.141,
-    "line": 0.193,
-    "edge": -0.052,
-    "return": -0.311,
+    "n": 776,
+    "won": 0.143,
+    "line": 0.194,
+    "edge": -0.05,
+    "return": -0.3,
     "desc": "line has the dog under 25%",
     "eras": {
      "2016-2019": {
-      "n": 120,
-      "won": 0.15,
-      "line": 0.199,
-      "edge": -0.049,
-      "return": -0.325
+      "n": 104,
+      "won": 0.163,
+      "line": 0.203,
+      "edge": -0.04,
+      "return": -0.258
      },
      "2020-2022": {
-      "n": 204,
-      "won": 0.123,
+      "n": 205,
+      "won": 0.122,
       "line": 0.196,
       "edge": -0.074,
-      "return": -0.403
+      "return": -0.406
      },
      "2023-2026": {
-      "n": 464,
-      "won": 0.147,
+      "n": 467,
+      "won": 0.148,
       "line": 0.19,
-      "edge": -0.044,
-      "return": -0.266
+      "edge": -0.042,
+      "return": -0.262
      }
     },
     "consistent": true,
@@ -1404,19 +1404,19 @@
     "z": -1.73
    },
    "heavyweight": {
-    "n": 263,
-    "won": 0.293,
-    "line": 0.333,
-    "edge": -0.04,
-    "return": -0.18,
+    "n": 261,
+    "won": 0.295,
+    "line": 0.332,
+    "edge": -0.037,
+    "return": -0.174,
     "desc": "heavyweight bout",
     "eras": {
      "2016-2019": {
-      "n": 41,
-      "won": 0.366,
-      "line": 0.353,
-      "edge": 0.013,
-      "return": -0.046
+      "n": 39,
+      "won": 0.385,
+      "line": 0.351,
+      "edge": 0.034,
+      "return": 0.003
      },
      "2020-2022": {
       "n": 98,
@@ -1434,30 +1434,30 @@
      }
     },
     "consistent": false,
-    "coef": -0.123,
-    "z": -0.85
+    "coef": -0.113,
+    "z": -0.78
    },
    "women": {
-    "n": 623,
-    "won": 0.305,
+    "n": 618,
+    "won": 0.304,
     "line": 0.326,
-    "edge": -0.021,
+    "edge": -0.022,
     "return": -0.124,
     "desc": "women's bout",
     "eras": {
      "2016-2019": {
-      "n": 101,
+      "n": 95,
       "won": 0.347,
-      "line": 0.326,
-      "edge": 0.021,
-      "return": -0.039
+      "line": 0.328,
+      "edge": 0.02,
+      "return": -0.024
      },
      "2020-2022": {
-      "n": 227,
-      "won": 0.335,
+      "n": 228,
+      "won": 0.333,
       "line": 0.335,
-      "edge": 0.0,
-      "return": -0.057
+      "edge": -0.002,
+      "return": -0.061
      },
      "2023-2026": {
       "n": 295,
@@ -1468,163 +1468,193 @@
      }
     },
     "consistent": false,
-    "coef": -0.016,
-    "z": -0.17
+    "coef": -0.029,
+    "z": -0.3
    }
   }
  },
  "checks": {
-  "cards": 7,
-  "bouts": 88,
+  "cards": 8,
+  "bouts": 102,
   "verdicts": {
    "wrong, close fight": 6,
-   "right, for our reasons": 28,
-   "right on the cards, wrong on the fight": 6,
-   "wrong, claim failed": 24,
-   "right, partly for our reasons": 17,
-   "right, other reasons": 7
+   "right, for our reasons": 31,
+   "right on the cards, wrong on the fight": 7,
+   "wrong, claim failed": 29,
+   "right, partly for our reasons": 20,
+   "right, other reasons": 9
   },
   "watch": [
    "experience"
   ],
   "by_source": {
    "pick": {
-    "failed": 34,
-    "held": 29,
-    "mixed": 27,
-    "tested": 90,
-    "held_rate": 0.472
+    "failed": 41,
+    "held": 31,
+    "mixed": 32,
+    "tested": 104,
+    "held_rate": 0.452
    },
    "model": {
-    "failed": 93,
-    "held": 161,
-    "untested": 28,
-    "mixed": 45,
-    "tested": 299,
-    "held_rate": 0.614
+    "failed": 104,
+    "held": 188,
+    "untested": 30,
+    "mixed": 52,
+    "tested": 344,
+    "held_rate": 0.622
    },
    "read": {
-    "mixed": 44,
-    "failed": 58,
-    "held": 77,
-    "untested": 33,
-    "tested": 179,
-    "held_rate": 0.553
+    "mixed": 50,
+    "failed": 64,
+    "held": 89,
+    "untested": 34,
+    "tested": 203,
+    "held_rate": 0.562
    }
   },
   "by_tag": {
-   "wear_and_tear": {
-    "failed": 22,
-    "held": 19,
-    "untested": 6,
-    "mixed": 9,
-    "tested": 50,
-    "held_rate": 0.47
-   },
    "overall": {
-    "held": 30,
-    "failed": 15,
+    "held": 37,
+    "failed": 17,
     "mixed": 3,
-    "tested": 48,
-    "held_rate": 0.656
+    "tested": 57,
+    "held_rate": 0.675
+   },
+   "wear_and_tear": {
+    "failed": 23,
+    "held": 23,
+    "untested": 6,
+    "mixed": 10,
+    "tested": 56,
+    "held_rate": 0.5
    },
    "durability": {
     "failed": 19,
     "held": 18,
     "untested": 4,
-    "mixed": 2,
-    "tested": 39,
-    "held_rate": 0.487
+    "mixed": 4,
+    "tested": 41,
+    "held_rate": 0.488
    },
    "striking_rating": {
-    "held": 21,
-    "failed": 4,
+    "held": 23,
+    "failed": 6,
     "untested": 1,
-    "mixed": 9,
-    "tested": 34,
-    "held_rate": 0.75
-   },
-   "wrestling_edge": {
-    "mixed": 9,
-    "held": 15,
-    "failed": 8,
-    "untested": 5,
-    "tested": 32,
-    "held_rate": 0.609
-   },
-   "outside_rating": {
-    "failed": 9,
-    "held": 18,
-    "mixed": 4,
-    "tested": 31,
-    "held_rate": 0.645
+    "mixed": 10,
+    "tested": 39,
+    "held_rate": 0.718
    },
    "wrestling_rating": {
     "failed": 7,
-    "held": 17,
-    "mixed": 6,
+    "held": 21,
+    "mixed": 8,
     "untested": 3,
-    "tested": 30,
-    "held_rate": 0.667
+    "tested": 36,
+    "held_rate": 0.694
+   },
+   "wrestling_edge": {
+    "mixed": 10,
+    "held": 17,
+    "failed": 8,
+    "untested": 5,
+    "tested": 35,
+    "held_rate": 0.629
+   },
+   "outside_rating": {
+    "failed": 10,
+    "held": 19,
+    "mixed": 5,
+    "tested": 34,
+    "held_rate": 0.632
    },
    "wrestling": {
     "held": 17,
-    "mixed": 6,
+    "mixed": 8,
     "failed": 5,
-    "tested": 28,
-    "held_rate": 0.714
+    "tested": 30,
+    "held_rate": 0.7
    },
    "inactivity": {
-    "failed": 11,
+    "failed": 13,
     "mixed": 6,
-    "held": 9,
+    "held": 10,
     "untested": 1,
-    "tested": 26,
-    "held_rate": 0.462
+    "tested": 29,
+    "held_rate": 0.448
    },
    "age_curve": {
     "failed": 9,
-    "held": 14,
+    "held": 16,
+    "tested": 25,
+    "held_rate": 0.64
+   },
+   "grappling": {
+    "failed": 2,
+    "mixed": 9,
+    "untested": 5,
+    "held": 12,
     "tested": 23,
-    "held_rate": 0.609
+    "held_rate": 0.717
+   },
+   "power": {
+    "failed": 12,
+    "held": 2,
+    "mixed": 8,
+    "tested": 22,
+    "held_rate": 0.273
    },
    "cardio": {
     "held": 7,
     "untested": 10,
     "mixed": 4,
-    "failed": 6,
-    "tested": 17,
-    "held_rate": 0.529
-   },
-   "grappling": {
-    "failed": 1,
-    "mixed": 7,
-    "untested": 5,
-    "held": 9,
-    "tested": 17,
-    "held_rate": 0.735
-   },
-   "power": {
-    "failed": 7,
-    "held": 2,
-    "mixed": 7,
-    "tested": 16,
-    "held_rate": 0.344
+    "failed": 9,
+    "tested": 20,
+    "held_rate": 0.45
    },
    "style": {
     "failed": 8,
-    "mixed": 4,
+    "mixed": 5,
     "held": 2,
-    "tested": 14,
-    "held_rate": 0.286
+    "tested": 15,
+    "held_rate": 0.3
    },
    "power_vs_chin": {
-    "held": 6,
-    "failed": 4,
+    "held": 7,
+    "failed": 6,
     "untested": 2,
     "mixed": 2,
+    "tested": 15,
+    "held_rate": 0.533
+   },
+   "form": {
+    "failed": 4,
+    "mixed": 2,
+    "held": 7,
+    "tested": 13,
+    "held_rate": 0.615
+   },
+   "height": {
+    "held": 8,
+    "failed": 3,
+    "untested": 1,
+    "mixed": 1,
     "tested": 12,
-    "held_rate": 0.583
+    "held_rate": 0.708
+   },
+   "experience": {
+    "held": 4,
+    "failed": 7,
+    "mixed": 1,
+    "tested": 12,
+    "held_rate": 0.375
+   },
+   "reach": {
+    "held": 7,
+    "failed": 3,
+    "untested": 2,
+    "mixed": 1,
+    "tested": 11,
+    "held_rate": 0.682
    },
    "age": {
     "held": 8,
@@ -1634,54 +1664,26 @@
     "tested": 11,
     "held_rate": 0.773
    },
-   "reach": {
-    "held": 7,
-    "failed": 2,
-    "untested": 2,
-    "mixed": 1,
-    "tested": 10,
-    "held_rate": 0.75
-   },
-   "experience": {
-    "held": 3,
-    "failed": 6,
-    "mixed": 1,
-    "tested": 10,
-    "held_rate": 0.35
-   },
    "short_notice": {
-    "held": 4,
-    "failed": 4,
-    "untested": 4,
-    "tested": 8,
+    "held": 5,
+    "failed": 5,
+    "untested": 5,
+    "tested": 10,
     "held_rate": 0.5
    },
    "submission_threat": {
-    "untested": 4,
+    "untested": 5,
     "failed": 3,
-    "held": 4,
+    "held": 5,
     "mixed": 1,
-    "tested": 8,
-    "held_rate": 0.562
-   },
-   "height": {
-    "held": 6,
-    "failed": 2,
-    "untested": 1,
-    "tested": 8,
-    "held_rate": 0.75
-   },
-   "form": {
-    "failed": 4,
-    "mixed": 2,
-    "held": 2,
-    "tested": 8,
-    "held_rate": 0.375
+    "tested": 9,
+    "held_rate": 0.611
    },
    "striking_exchange": {
     "mixed": 2,
     "held": 3,
     "failed": 2,
+    "untested": 1,
     "tested": 7,
     "held_rate": 0.571
    },
@@ -1697,10 +1699,10 @@
     "held_rate": 1.0
    },
    "debut": {
-    "mixed": 1,
+    "mixed": 2,
     "failed": 2,
     "held": 2,
-    "tested": 5,
+    "tested": 6,
     "held_rate": 0.5
    },
    "striking_defense": {
@@ -1716,6 +1718,12 @@
     "tested": 4,
     "held_rate": 0.375
    },
+   "pressure": {
+    "mixed": 3,
+    "held": 1,
+    "tested": 4,
+    "held_rate": 0.625
+   },
    "control": {
     "held": 3,
     "mixed": 1,
@@ -1729,6 +1737,12 @@
     "tested": 4,
     "held_rate": 0.25
    },
+   "finishing": {
+    "failed": 2,
+    "mixed": 2,
+    "tested": 4,
+    "held_rate": 0.25
+   },
    "weight_cut": {
     "untested": 3,
     "failed": 1,
@@ -1737,23 +1751,17 @@
     "tested": 3,
     "held_rate": 0.5
    },
-   "pressure": {
-    "mixed": 2,
-    "held": 1,
-    "tested": 3,
-    "held_rate": 0.667
-   },
    "body_work": {
     "mixed": 2,
     "held": 1,
     "tested": 3,
     "held_rate": 0.667
    },
-   "finishing": {
-    "failed": 2,
-    "mixed": 1,
+   "thin_data": {
+    "held": 2,
+    "failed": 1,
     "tested": 3,
-    "held_rate": 0.167
+    "held_rate": 0.667
    },
    "size_gap": {
     "untested": 1,
@@ -1773,6 +1781,12 @@
     "failed": 2,
     "tested": 2,
     "held_rate": 0.0
+   },
+   "pace": {
+    "mixed": 1,
+    "held": 1,
+    "tested": 2,
+    "held_rate": 0.75
    },
    "clinch": {
     "failed": 1,
@@ -1802,6 +1816,11 @@
     "tested": 2,
     "held_rate": 0.5
    },
+   "volume": {
+    "held": 2,
+    "tested": 2,
+    "held_rate": 1.0
+   },
    "td_defence": {
     "mixed": 1,
     "failed": 1,
@@ -1822,11 +1841,6 @@
     "held": 1,
     "tested": 1,
     "held_rate": 1.0
-   },
-   "pace": {
-    "mixed": 1,
-    "tested": 1,
-    "held_rate": 0.5
    },
    "consensus": {
     "mixed": 1,
@@ -1849,11 +1863,6 @@
     "held_rate": 0.5
    },
    "explosiveness": {
-    "held": 1,
-    "tested": 1,
-    "held_rate": 1.0
-   },
-   "volume": {
     "held": 1,
     "tested": 1,
     "held_rate": 1.0

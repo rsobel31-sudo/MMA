@@ -3634,6 +3634,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Brandon Moreno",
+    "method": "DEC",
+    "round": 3,
+    "date": "2026-12-12",
+    "graded": "2026-12-13",
+    "correct": true,
+    "log_loss": 0.3925982424013408
    }
   },
   "2026-10-17|javad mahjoub|joel faglier": {
@@ -3882,6 +3891,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Diego Lopes",
+    "method": "KO/TKO",
+    "round": 1,
+    "date": "2026-12-12",
+    "graded": "2026-12-13",
+    "correct": true,
+    "log_loss": 0.5198663684181397
    }
   },
   "2026-12-12|alex pereira|sergei pavlovich": {
@@ -3911,6 +3929,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Alex Pereira",
+    "method": "KO/TKO",
+    "round": 2,
+    "date": "2026-12-12",
+    "graded": "2026-12-13",
+    "correct": false,
+    "log_loss": 1.2704687956143004
    }
   },
   "2026-12-12|bo nickal|joe pyfer": {
@@ -4331,6 +4358,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Abdul Hussein",
+    "method": "DEC",
+    "round": 3,
+    "date": "2026-12-05",
+    "graded": "2026-12-13",
+    "correct": true,
+    "log_loss": 0.6548884684428551
    }
   },
   "2026-12-05|matthieu letho duclos|modestino rodrigues": {
@@ -4360,6 +4396,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Matthieu Letho Duclos",
+    "method": "DEC",
+    "round": 3,
+    "date": "2026-12-05",
+    "graded": "2026-12-13",
+    "correct": true,
+    "log_loss": 0.5762534290884459
    }
   },
   "2026-12-12|carli judice|maycee barber": {
@@ -4418,6 +4463,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": null,
+    "method": "NC",
+    "round": 2,
+    "date": "2026-12-12",
+    "graded": "2026-12-13",
+    "correct": null,
+    "log_loss": null
    }
   },
   "2026-10-31|jacobe smith|randy brown": {
@@ -4514,6 +4568,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Uran Satybaldiev",
+    "method": "KO/TKO",
+    "round": 2,
+    "date": "2026-12-05",
+    "graded": "2026-12-13",
+    "correct": true,
+    "log_loss": 0.22928738607469923
    }
   },
   "2026-12-12|nikolay veretennikov|ronald humphrey": {
@@ -4572,6 +4635,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Roque Conceicao Moreira Junior",
+    "method": "DEC",
+    "round": 3,
+    "date": "2026-12-12",
+    "graded": "2026-12-13",
+    "correct": false,
+    "log_loss": 0.7620686260263672
    }
   },
   "2026-12-12|ian garry|yaroslav amosov": {
@@ -4630,6 +4702,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Angela Hill",
+    "method": "DEC",
+    "round": 3,
+    "date": "2026-12-12",
+    "graded": "2026-12-13",
+    "correct": false,
+    "log_loss": 1.3787230956235725
    }
   },
   "2027-01-30|joshua van|manel kape": {
@@ -4650,14 +4731,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5738,
+    "p_a": 0.5771,
     "pick": "Joshua Van",
     "method": "Joshua Van by DEC",
-    "method_p": 0.4101,
-    "made": "2026-12-03",
+    "method_p": 0.4115,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -4679,14 +4760,14 @@
     }
    },
    "latest": {
-    "p_a": 0.389,
+    "p_a": 0.3931,
     "pick": "Michael Morales",
     "method": "Carlos Prates by KO/TKO",
-    "method_p": 0.3309,
-    "made": "2026-12-03",
+    "method_p": 0.3343,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -4813,14 +4894,14 @@
     }
    },
    "latest": {
-    "p_a": 0.698,
+    "p_a": 0.694,
     "pick": "Quillan Salkilld",
     "method": "Quillan Salkilld by KO/TKO",
-    "method_p": 0.3239,
-    "made": "2026-12-03",
+    "method_p": 0.3212,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -4889,6 +4970,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Magomed Tuchalov",
+    "method": "S-DEC",
+    "round": 3,
+    "date": "2026-12-05",
+    "graded": "2026-12-13",
+    "correct": true,
+    "log_loss": 0.5104923459758702
    }
   },
   "2027-01-30|daniel rodriguez|roberto soldic": {
@@ -4938,14 +5028,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4307,
+    "p_a": 0.4279,
     "pick": "Robert Whittaker",
     "method": "Robert Whittaker by KO/TKO",
-    "method_p": 0.3652,
-    "made": "2026-12-03",
+    "method_p": 0.3674,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -4967,14 +5057,14 @@
     }
    },
    "latest": {
-    "p_a": 0.7612,
+    "p_a": 0.7604,
     "pick": "Marwan Rahiki",
     "method": "Marwan Rahiki by KO/TKO",
-    "method_p": 0.6594,
-    "made": "2026-12-03",
+    "method_p": 0.6586,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5005,6 +5095,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Michelle Montague",
+    "method": "SUB",
+    "round": 2,
+    "date": "2026-12-12",
+    "graded": "2026-12-13",
+    "correct": true,
+    "log_loss": 0.6518133170669681
    }
   },
   "2027-02-07|joanderson brito|kaan ofli": {
@@ -5025,14 +5124,14 @@
     }
    },
    "latest": {
-    "p_a": 0.2186,
+    "p_a": 0.2233,
     "pick": "Joanderson Brito",
     "method": "Joanderson Brito by KO/TKO",
-    "method_p": 0.3082,
-    "made": "2026-12-03",
+    "method_p": 0.3054,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5101,6 +5200,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Jun Yong Park",
+    "method": "S-DEC",
+    "round": 3,
+    "date": "2026-12-05",
+    "graded": "2026-12-13",
+    "correct": true,
+    "log_loss": 0.6210125828007462
    }
   },
   "2026-12-05|akbar abdullaev|mairon santos": {
@@ -5130,6 +5238,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Mairon Santos",
+    "method": "KO/TKO",
+    "round": 2,
+    "date": "2026-12-05",
+    "graded": "2026-12-13",
+    "correct": false,
+    "log_loss": 0.9670578489278083
    }
   },
   "2026-12-12|steve garcia|yair rodriguez": {
@@ -5179,14 +5296,14 @@
     }
    },
    "latest": {
-    "p_a": 0.475,
-    "pick": "Vinicius Oliveira",
+    "p_a": 0.5083,
+    "pick": "Pat Sabatini",
     "method": "Vinicius Oliveira by KO/TKO",
-    "method_p": 0.3695,
-    "made": "2026-12-03",
+    "method_p": 0.3455,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5255,6 +5372,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Ian Garry",
+    "method": "KO/TKO",
+    "round": 4,
+    "date": "2026-12-05",
+    "graded": "2026-12-13",
+    "correct": false,
+    "log_loss": 0.715392789507265
    }
   },
   "2026-12-05|mario pinto|serghei spivac": {
@@ -5313,6 +5439,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Levan Chokheli",
+    "method": "S-DEC",
+    "round": 3,
+    "date": "2026-12-05",
+    "graded": "2026-12-13",
+    "correct": false,
+    "log_loss": 0.9449474411239595
    }
   },
   "2026-11-21|jake matthews|tahir abdullayev": {
@@ -5447,14 +5582,14 @@
     }
    },
    "latest": {
-    "p_a": 0.3525,
+    "p_a": 0.3587,
     "pick": "Ignacio Bahamondes",
     "method": "Chidi Njokuani by DEC",
-    "method_p": 0.2893,
-    "made": "2026-12-03",
+    "method_p": 0.2943,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5476,14 +5611,14 @@
     }
    },
    "latest": {
-    "p_a": 0.2107,
+    "p_a": 0.2178,
     "pick": "Roberto Soldic",
     "method": "Roberto Soldic by KO/TKO",
-    "method_p": 0.462,
-    "made": "2026-12-03",
+    "method_p": 0.4575,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5505,14 +5640,14 @@
     }
    },
    "latest": {
-    "p_a": 0.6342,
+    "p_a": 0.6303,
     "pick": "Serhiy Sidey",
     "method": "Serhiy Sidey by DEC",
-    "method_p": 0.3385,
-    "made": "2026-12-03",
+    "method_p": 0.3363,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5534,14 +5669,14 @@
     }
    },
    "latest": {
-    "p_a": 0.6414,
+    "p_a": 0.6391,
     "pick": "Magomed Zaynukov",
     "method": "Magomed Zaynukov by DEC",
-    "method_p": 0.4259,
-    "made": "2026-12-03",
+    "method_p": 0.4247,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5563,14 +5698,14 @@
     }
    },
    "latest": {
-    "p_a": 0.601,
+    "p_a": 0.599,
     "pick": "Geoff Neal",
     "method": "Geoff Neal by KO/TKO",
-    "method_p": 0.3102,
-    "made": "2026-12-03",
+    "method_p": 0.3082,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5592,14 +5727,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5474,
+    "p_a": 0.5562,
     "pick": "Gable Steveson",
     "method": "Terrance Chatman by KO/TKO",
-    "method_p": 0.3662,
-    "made": "2026-12-03",
+    "method_p": 0.3589,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5621,14 +5756,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5063,
+    "p_a": 0.5044,
     "pick": "Yair Rodriguez",
     "method": "Steve Garcia by KO/TKO",
-    "method_p": 0.3692,
-    "made": "2026-12-03",
+    "method_p": 0.3701,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5650,14 +5785,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5034,
+    "p_a": 0.5022,
     "pick": "Gabriel Bonfim",
     "method": "Sean Brady by DEC",
-    "method_p": 0.2809,
-    "made": "2026-12-03",
+    "method_p": 0.2819,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5679,14 +5814,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4209,
+    "p_a": 0.4359,
     "pick": "Ezra Elliott",
     "method": "Ezra Elliott by SUB",
-    "method_p": 0.2799,
-    "made": "2026-12-03",
+    "method_p": 0.2724,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5708,14 +5843,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5562,
+    "p_a": 0.5606,
     "pick": "Joe Pyfer",
     "method": "Joe Pyfer by KO/TKO",
-    "method_p": 0.4187,
-    "made": "2026-12-03",
+    "method_p": 0.4211,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5766,14 +5901,14 @@
     }
    },
    "latest": {
-    "p_a": 0.7157,
+    "p_a": 0.7075,
     "pick": "John Garza",
     "method": "John Garza by KO/TKO",
-    "method_p": 0.5745,
-    "made": "2026-12-03",
+    "method_p": 0.5678,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5795,14 +5930,14 @@
     }
    },
    "latest": {
-    "p_a": 0.6723,
+    "p_a": 0.6734,
     "pick": "Lance Gibson Jr.",
     "method": "Lance Gibson Jr. by KO/TKO",
-    "method_p": 0.4695,
-    "made": "2026-12-03",
+    "method_p": 0.4705,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5824,14 +5959,14 @@
     }
    },
    "latest": {
-    "p_a": 0.3544,
+    "p_a": 0.3451,
     "pick": "Sean Clancy Jr.",
     "method": "Sean Clancy Jr. by KO/TKO",
-    "method_p": 0.3144,
-    "made": "2026-12-03",
+    "method_p": 0.3191,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5900,6 +6035,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Elves Brener",
+    "method": "KO/TKO",
+    "round": 2,
+    "date": "2026-12-05",
+    "graded": "2026-12-13",
+    "correct": false,
+    "log_loss": 0.9387919972206686
    }
   },
   "2026-12-05|gabriel santos|luke riley": {
@@ -5929,6 +6073,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Luke Riley",
+    "method": "DEC",
+    "round": 3,
+    "date": "2026-12-05",
+    "graded": "2026-12-13",
+    "correct": true,
+    "log_loss": 0.42740401562691827
    }
   },
   "2027-01-16|louie sutherland|ryan spann": {
@@ -5949,14 +6102,14 @@
     }
    },
    "latest": {
-    "p_a": 0.6622,
+    "p_a": 0.6682,
     "pick": "Ryan Spann",
     "method": "Ryan Spann by SUB",
-    "method_p": 0.4516,
-    "made": "2026-12-03",
+    "method_p": 0.4554,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -5981,11 +6134,11 @@
     "p_a": 0.8573,
     "pick": "Kennedy Nzechukwu",
     "method": "Kennedy Nzechukwu by KO/TKO",
-    "method_p": 0.7141,
-    "made": "2026-12-03",
+    "method_p": 0.714,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -6007,14 +6160,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5559,
+    "p_a": 0.5561,
     "pick": "Gilbert Urbina",
     "method": "Gilbert Urbina by KO/TKO",
-    "method_p": 0.4075,
-    "made": "2026-12-03",
+    "method_p": 0.4077,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -6039,11 +6192,11 @@
     "p_a": 0.7315,
     "pick": "Alden Coria",
     "method": "Alden Coria by DEC",
-    "method_p": 0.3917,
-    "made": "2026-12-03",
+    "method_p": 0.3927,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -6065,14 +6218,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4683,
+    "p_a": 0.4666,
     "pick": "Gokhan Saricam",
     "method": "Steven Asplund by KO/TKO",
-    "method_p": 0.2751,
-    "made": "2026-12-03",
+    "method_p": 0.2741,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -6094,14 +6247,14 @@
     }
    },
    "latest": {
-    "p_a": 0.7858,
+    "p_a": 0.785,
     "pick": "Sam Hughes",
     "method": "Sam Hughes by DEC",
-    "method_p": 0.5257,
-    "made": "2026-12-03",
+    "method_p": 0.5239,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -6123,14 +6276,14 @@
     }
    },
    "latest": {
-    "p_a": 0.3404,
+    "p_a": 0.3421,
     "pick": "Sam Patterson",
     "method": "Sam Patterson by KO/TKO",
-    "method_p": 0.4685,
-    "made": "2026-12-03",
+    "method_p": 0.467,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -6152,14 +6305,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4794,
+    "p_a": 0.4795,
     "pick": "Tresean Gore",
     "method": "Marc-Andre Barriault by KO/TKO",
-    "method_p": 0.3457,
-    "made": "2026-12-03",
+    "method_p": 0.3452,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -6190,6 +6343,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Anvarbek Daniyalbekov",
+    "method": "DEC",
+    "round": 3,
+    "date": "2026-12-05",
+    "graded": "2026-12-13",
+    "correct": true,
+    "log_loss": 0.34150487914928757
    }
   },
   "2027-01-23|daniil donchenko|neil magny": {
@@ -6210,14 +6372,14 @@
     }
    },
    "latest": {
-    "p_a": 0.2686,
+    "p_a": 0.269,
     "pick": "Daniil Donchenko",
     "method": "Daniil Donchenko by KO/TKO",
-    "method_p": 0.4977,
-    "made": "2026-12-03",
+    "method_p": 0.4968,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -6239,14 +6401,14 @@
     }
    },
    "latest": {
-    "p_a": 0.8128,
+    "p_a": 0.812,
     "pick": "Azamat Bekoev",
     "method": "Azamat Bekoev by KO/TKO",
-    "method_p": 0.7036,
-    "made": "2026-12-03",
+    "method_p": 0.7024,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -6268,14 +6430,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5722,
+    "p_a": 0.566,
     "pick": "Trent Miller",
     "method": "Trent Miller by KO/TKO",
-    "method_p": 0.4291,
-    "made": "2026-12-03",
+    "method_p": 0.4234,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -6297,14 +6459,14 @@
     }
    },
    "latest": {
-    "p_a": 0.3749,
+    "p_a": 0.3637,
     "pick": "Roman Puga",
     "method": "Roman Puga by KO/TKO",
-    "method_p": 0.3518,
-    "made": "2026-12-03",
+    "method_p": 0.3575,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -6326,14 +6488,14 @@
     }
    },
    "latest": {
-    "p_a": 0.3978,
+    "p_a": 0.3975,
     "pick": "Ramiro Jimenez",
     "method": "Ramiro Jimenez by KO/TKO",
-    "method_p": 0.4063,
-    "made": "2026-12-03",
+    "method_p": 0.4062,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -6384,14 +6546,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4511,
+    "p_a": 0.4532,
     "pick": "Marina Spasic",
     "method": "Marina Spasic by KO/TKO",
-    "method_p": 0.2306,
-    "made": "2026-12-03",
+    "method_p": 0.2292,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -6413,14 +6575,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4049,
+    "p_a": 0.4126,
     "pick": "Jhonata Diniz",
     "method": "Tai Tuivasa by KO/TKO",
-    "method_p": 0.3509,
-    "made": "2026-12-03",
+    "method_p": 0.3571,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -6451,6 +6613,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Cody Haddon",
+    "method": "SUB",
+    "round": 2,
+    "date": "2026-12-12",
+    "graded": "2026-12-13",
+    "correct": true,
+    "log_loss": 0.623434568148645
    }
   },
   "2027-01-30|javad mahjoub|richard harris": {
@@ -6471,14 +6642,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5424,
+    "p_a": 0.5256,
     "pick": "Richard Harris",
     "method": "Richard Harris by KO/TKO",
-    "method_p": 0.3439,
-    "made": "2026-12-03",
+    "method_p": 0.3335,
+    "made": "2026-12-13",
     "model": {
-     "scale": 0.834,
-     "trained_on": 82371
+     "scale": 0.819,
+     "trained_on": 88490
     }
    }
   },
@@ -6509,6 +6680,15 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Damian Pinas",
+    "method": "KO/TKO",
+    "round": 1,
+    "date": "2026-12-12",
+    "graded": "2026-12-13",
+    "correct": true,
+    "log_loss": 0.1860886433631986
    }
   },
   "2026-12-05|israel adesanya|roman kopylov": {
@@ -6538,14 +6718,603 @@
      "scale": 0.834,
      "trained_on": 82371
     }
+   },
+   "result": {
+    "winner": "Roman Kopylov",
+    "method": "DEC",
+    "round": 5,
+    "date": "2026-12-05",
+    "graded": "2026-12-13",
+    "correct": true,
+    "log_loss": 0.41551544396166595
+   }
+  },
+  "2027-01-23|melissa mullins|smilla sundell": {
+   "event": "UFC Fight Night: Bonfim vs. Brady",
+   "date": "2027-01-23",
+   "a": "Smilla Sundell",
+   "b": "Melissa Mullins",
+   "weight_class": "Women's Bantamweight",
+   "first": {
+    "p_a": 0.5221,
+    "pick": "Smilla Sundell",
+    "method": "Melissa Mullins by DEC",
+    "method_p": 0.2572,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.5221,
+    "pick": "Smilla Sundell",
+    "method": "Melissa Mullins by DEC",
+    "method_p": 0.2572,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-01-23|damian piwowarczyk|felipe franco": {
+   "event": "UFC Fight Night: Bonfim vs. Brady",
+   "date": "2027-01-23",
+   "a": "Damian Piwowarczyk",
+   "b": "Felipe Franco",
+   "weight_class": "Light Heavyweight",
+   "first": {
+    "p_a": 0.7592,
+    "pick": "Damian Piwowarczyk",
+    "method": "Damian Piwowarczyk by SUB",
+    "method_p": 0.5128,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.7592,
+    "pick": "Damian Piwowarczyk",
+    "method": "Damian Piwowarczyk by SUB",
+    "method_p": 0.5128,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-01-30|alice ardelean|delphine benouaich": {
+   "event": "UFC 336: Van vs. Kape",
+   "date": "2027-01-30",
+   "a": "Alice Ardelean",
+   "b": "Delphine Benouaich",
+   "weight_class": "Women's Strawweight",
+   "first": {
+    "p_a": 0.3696,
+    "pick": "Delphine Benouaich",
+    "method": "Delphine Benouaich by DEC",
+    "method_p": 0.3264,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.3696,
+    "pick": "Delphine Benouaich",
+    "method": "Delphine Benouaich by DEC",
+    "method_p": 0.3264,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-07|jimmy crute|modestas bukauskas": {
+   "event": "UFC Fight Night: Salkilld vs. Saint Denis",
+   "date": "2027-02-07",
+   "a": "Jimmy Crute",
+   "b": "Modestas Bukauskas",
+   "weight_class": "Light Heavyweight",
+   "first": {
+    "p_a": 0.5631,
+    "pick": "Jimmy Crute",
+    "method": "Jimmy Crute by KO/TKO",
+    "method_p": 0.3195,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.5631,
+    "pick": "Jimmy Crute",
+    "method": "Jimmy Crute by KO/TKO",
+    "method_p": 0.3195,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-07|josiane nunes|nina nikolija milosevic": {
+   "event": "UFC Fight Night: Salkilld vs. Saint Denis",
+   "date": "2027-02-07",
+   "a": "Josiane Nunes",
+   "b": "Nina Nikolija Milosevic",
+   "weight_class": "Women's Bantamweight",
+   "first": {
+    "p_a": 0.1593,
+    "pick": "Nina Nikolija Milosevic",
+    "method": "Nina Nikolija Milosevic by KO/TKO",
+    "method_p": 0.5264,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.1593,
+    "pick": "Nina Nikolija Milosevic",
+    "method": "Nina Nikolija Milosevic by KO/TKO",
+    "method_p": 0.5264,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-07|ben johnston|preston lagrange": {
+   "event": "UFC Fight Night: Salkilld vs. Saint Denis",
+   "date": "2027-02-07",
+   "a": "Ben Johnston",
+   "b": "Preston LaGrange",
+   "weight_class": "Middleweight",
+   "first": {
+    "p_a": 0.2374,
+    "pick": "Preston LaGrange",
+    "method": "Preston LaGrange by SUB",
+    "method_p": 0.5447,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.2374,
+    "pick": "Preston LaGrange",
+    "method": "Preston LaGrange by SUB",
+    "method_p": 0.5447,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-13|carlos vera|cody garbrandt": {
+   "event": "UFC Fight Night: Pyfer vs. Nickal",
+   "date": "2027-02-13",
+   "a": "Cody Garbrandt",
+   "b": "Carlos Vera",
+   "weight_class": "Bantamweight",
+   "first": {
+    "p_a": 0.4364,
+    "pick": "Carlos Vera",
+    "method": "Cody Garbrandt by DEC",
+    "method_p": 0.306,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.4364,
+    "pick": "Carlos Vera",
+    "method": "Cody Garbrandt by DEC",
+    "method_p": 0.306,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-13|jovan leka|thomas petersen": {
+   "event": "UFC Fight Night: Pyfer vs. Nickal",
+   "date": "2027-02-13",
+   "a": "Jovan Leka",
+   "b": "Thomas Petersen",
+   "weight_class": "Heavyweight",
+   "first": {
+    "p_a": 0.6772,
+    "pick": "Jovan Leka",
+    "method": "Jovan Leka by KO/TKO",
+    "method_p": 0.4666,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.6772,
+    "pick": "Jovan Leka",
+    "method": "Jovan Leka by KO/TKO",
+    "method_p": 0.4666,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-13|manolo zecchini|taner trembley": {
+   "event": "UFC Fight Night: Pyfer vs. Nickal",
+   "date": "2027-02-13",
+   "a": "Taner Trembley",
+   "b": "Manolo Zecchini",
+   "weight_class": "Featherweight",
+   "first": {
+    "p_a": 0.7948,
+    "pick": "Taner Trembley",
+    "method": "Taner Trembley by KO/TKO",
+    "method_p": 0.5137,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.7948,
+    "pick": "Taner Trembley",
+    "method": "Taner Trembley by KO/TKO",
+    "method_p": 0.5137,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-13|alex perez|mitch raposo": {
+   "event": "UFC Fight Night: Pyfer vs. Nickal",
+   "date": "2027-02-13",
+   "a": "Mitch Raposo",
+   "b": "Alex Perez",
+   "weight_class": "Flyweight",
+   "first": {
+    "p_a": 0.5006,
+    "pick": "Mitch Raposo",
+    "method": "Mitch Raposo by DEC",
+    "method_p": 0.3044,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.5006,
+    "pick": "Mitch Raposo",
+    "method": "Mitch Raposo by DEC",
+    "method_p": 0.3044,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-13|oliver schmid|sean king iii": {
+   "event": "UFC Fight Night: Pyfer vs. Nickal",
+   "date": "2027-02-13",
+   "a": "Sean King III",
+   "b": "Oliver Schmid",
+   "weight_class": "Featherweight",
+   "first": {
+    "p_a": 0.7717,
+    "pick": "Sean King III",
+    "method": "Sean King III by KO/TKO",
+    "method_p": 0.5876,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.7717,
+    "pick": "Sean King III",
+    "method": "Sean King III by KO/TKO",
+    "method_p": 0.5876,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-13|cezary oleksiejczuk|ryan loder": {
+   "event": "UFC Fight Night: Pyfer vs. Nickal",
+   "date": "2027-02-13",
+   "a": "Cezary Oleksiejczuk",
+   "b": "Ryan Loder",
+   "weight_class": "Middleweight",
+   "first": {
+    "p_a": 0.9035,
+    "pick": "Cezary Oleksiejczuk",
+    "method": "Cezary Oleksiejczuk by KO/TKO",
+    "method_p": 0.7318,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.9035,
+    "pick": "Cezary Oleksiejczuk",
+    "method": "Cezary Oleksiejczuk by KO/TKO",
+    "method_p": 0.7318,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-20|nassourdine imavov|sean strickland": {
+   "event": "UFC 337",
+   "date": "2027-02-20",
+   "a": "Sean Strickland",
+   "b": "Nassourdine Imavov",
+   "weight_class": "UFC Middleweight Championship",
+   "first": {
+    "p_a": 0.3679,
+    "pick": "Nassourdine Imavov",
+    "method": "Nassourdine Imavov by DEC",
+    "method_p": 0.4574,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.3679,
+    "pick": "Nassourdine Imavov",
+    "method": "Nassourdine Imavov by DEC",
+    "method_p": 0.4574,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-20|jorge masvidal|mike perry": {
+   "event": "UFC 337",
+   "date": "2027-02-20",
+   "a": "Jorge Masvidal",
+   "b": "Mike Perry",
+   "weight_class": "Welterweight",
+   "first": {
+    "p_a": 0.5286,
+    "pick": "Jorge Masvidal",
+    "method": "Jorge Masvidal by KO/TKO",
+    "method_p": 0.3087,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.5286,
+    "pick": "Jorge Masvidal",
+    "method": "Jorge Masvidal by KO/TKO",
+    "method_p": 0.3087,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-20|caio borralho|gregory rodrigues": {
+   "event": "UFC 337",
+   "date": "2027-02-20",
+   "a": "Caio Borralho",
+   "b": "Gregory Rodrigues",
+   "weight_class": "Middleweight",
+   "first": {
+    "p_a": 0.6178,
+    "pick": "Caio Borralho",
+    "method": "Caio Borralho by DEC",
+    "method_p": 0.3385,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.6178,
+    "pick": "Caio Borralho",
+    "method": "Caio Borralho by DEC",
+    "method_p": 0.3385,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-20|adam livingston|billy quarantillo": {
+   "event": "UFC 337",
+   "date": "2027-02-20",
+   "a": "Billy Quarantillo",
+   "b": "Adam Livingston",
+   "weight_class": "Lightweight",
+   "first": {
+    "p_a": 0.3357,
+    "pick": "Adam Livingston",
+    "method": "Adam Livingston by KO/TKO",
+    "method_p": 0.4058,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.3357,
+    "pick": "Adam Livingston",
+    "method": "Adam Livingston by KO/TKO",
+    "method_p": 0.4058,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-20|brunno ferreira|ryan gandra": {
+   "event": "UFC 337",
+   "date": "2027-02-20",
+   "a": "Brunno Ferreira",
+   "b": "Ryan Gandra",
+   "weight_class": "Middleweight",
+   "first": {
+    "p_a": 0.2176,
+    "pick": "Ryan Gandra",
+    "method": "Ryan Gandra by KO/TKO",
+    "method_p": 0.6112,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.2176,
+    "pick": "Ryan Gandra",
+    "method": "Ryan Gandra by KO/TKO",
+    "method_p": 0.6112,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-20|jessica andrade|valesca machado": {
+   "event": "UFC 337",
+   "date": "2027-02-20",
+   "a": "Jessica Andrade",
+   "b": "Valesca Machado",
+   "weight_class": "Women's Strawweight",
+   "first": {
+    "p_a": 0.2942,
+    "pick": "Valesca Machado",
+    "method": "Valesca Machado by DEC",
+    "method_p": 0.3744,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.2942,
+    "pick": "Valesca Machado",
+    "method": "Valesca Machado by DEC",
+    "method_p": 0.3744,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-27|esteban ribovics|rafael fiziev": {
+   "event": "UFC Fight Night 300",
+   "date": "2027-02-27",
+   "a": "Rafael Fiziev",
+   "b": "Esteban Ribovics",
+   "weight_class": "Lightweight",
+   "first": {
+    "p_a": 0.422,
+    "pick": "Esteban Ribovics",
+    "method": "Esteban Ribovics by KO/TKO",
+    "method_p": 0.4081,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.422,
+    "pick": "Esteban Ribovics",
+    "method": "Esteban Ribovics by KO/TKO",
+    "method_p": 0.4081,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   }
+  },
+  "2027-02-27|bruce whitehead|salhahuddin everett": {
+   "event": "UFC Fight Night 300",
+   "date": "2027-02-27",
+   "a": "Bruce Whitehead",
+   "b": "Salhahuddin Everett",
+   "weight_class": "Welterweight",
+   "first": {
+    "p_a": 0.4078,
+    "pick": "Salhahuddin Everett",
+    "method": "Salhahuddin Everett by KO/TKO",
+    "method_p": 0.4065,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
+   },
+   "latest": {
+    "p_a": 0.4078,
+    "pick": "Salhahuddin Everett",
+    "method": "Salhahuddin Everett by KO/TKO",
+    "method_p": 0.4065,
+    "made": "2026-12-13",
+    "model": {
+     "scale": 0.819,
+     "trained_on": 88490
+    }
    }
   }
  },
  "scorecard": {
-  "graded": 106,
-  "correct": 63,
-  "accuracy": 0.5943396226415094,
-  "log_loss": 0.6991946921972308,
-  "pending": 84
+  "graded": 126,
+  "correct": 76,
+  "accuracy": 0.6031746031746031,
+  "log_loss": 0.6923987909322952,
+  "pending": 83
  }
 }
