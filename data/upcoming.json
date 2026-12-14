@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13",
+ "fetched": "2026-12-14",
  "source": "https://en.wikipedia.org/wiki/List_of_UFC_events",
  "events": [
   {
@@ -785,23 +785,29 @@
    "bouts": [
     {
      "order": 0,
-     "segment": "Announced",
-     "weight_class": "UFC Middleweight Championship",
+     "segment": "Fight card",
+     "weight_class": "Middleweight",
      "a": "Sean Strickland",
      "b": "Nassourdine Imavov",
      "title": true,
      "result": "",
+     "decided": false,
+     "round": "",
+     "time": "",
      "rounds": 5,
      "main_event": true
     },
     {
      "order": 1,
-     "segment": "Announced",
+     "segment": "Fight card",
      "weight_class": "Welterweight",
      "a": "Jorge Masvidal",
      "b": "Mike Perry",
      "title": false,
      "result": "",
+     "decided": false,
+     "round": "",
+     "time": "",
      "rounds": 3,
      "main_event": false
     },
@@ -896,7 +902,7 @@
      "segment": "Announced",
      "weight_class": "Women's Strawweight",
      "a": "Alexia Thainara",
-     "b": "Loopy Godinez",
+     "b": "Loopy God\u00ednez",
      "title": false,
      "result": "",
      "rounds": 3,
@@ -914,7 +920,7 @@
   },
   {
    "name": "UFC Fight Night 302",
-   "date": "2027-03-27",
+   "date": "2027-03-28",
    "venue": "IG Arena",
    "location": "Nagoya, Japan",
    "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night_302",
