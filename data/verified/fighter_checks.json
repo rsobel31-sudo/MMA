@@ -264,6 +264,8 @@
 "stats_official": "2"
 },
 "Ahmad Sohail Hassanzada": {
+"dob": "Sherdog + UFCStats agree",
+"height": "Sherdog + UFCStats agree",
 "reach": "UFCStats only (190 cm), not used until a second source confirms it",
 "stats_official": "2"
 },
@@ -857,8 +859,10 @@
 "stats_official": "4"
 },
 "Alton Cunningham": {
+"dob": "Sherdog + UFCStats agree",
+"height": "Sherdog + UFCStats agree",
 "reach": "UFCStats only (196 cm), not used until a second source confirms it",
-"stats_official": "1"
+"stats_official": "2"
 },
 "Alton Meeks": {
 "reach": "UFCStats only (190 cm), not used until a second source confirms it",
@@ -6026,7 +6030,7 @@
 "dob": "disputed: Sherdog 1998-02-16, UFCStats 1996-02-19",
 "height": "disputed: Sherdog 173 cm, UFCStats 168 cm",
 "reach": "UFCStats + StatsFight agree",
-"stats_official": "1",
+"stats_official": "2",
 "stats_verified": "1"
 },
 "Eugene Jackson": {
@@ -11300,7 +11304,7 @@
 "dob": "Sherdog + UFCStats agree",
 "height": "Sherdog + UFCStats agree",
 "reach": "UFCStats + StatsFight agree",
-"stats_official": "9",
+"stats_official": "10",
 "stats_verified": "2"
 },
 "Kyoji Horiguchi": {
@@ -18581,6 +18585,10 @@
 "stats_verified": "1"
 },
 "Tony Halme": {
+"stats_official": "1"
+},
+"Tony Johnson": {
+"height": "Sherdog + UFCStats agree",
 "stats_official": "1"
 },
 "Tony Juarez": {
