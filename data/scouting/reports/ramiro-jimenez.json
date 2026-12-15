@@ -1,0 +1,48 @@
+{
+ "name": "Ramiro Jimenez",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "An unbeaten Mexican featherweight (11-0, age 28) and Combate Global tournament winner who knocked out Tommy Cuozzi in R1 on the Contender Series in August 2025. His UFC debut comes about 17 months after that win.",
+ "how_they_fight": {
+  "Striking": "Knockout puncher: six knockouts, all in R1; won a tournament semifinal and final on the same night in 2023.",
+  "Grappling": "Three R1 submission wins.",
+  "Defense": "Never finished.",
+  "Pace & cardio": "Has gone the distance once; most of his wins are over in R1.",
+  "Fight IQ": "Fast starter."
+ },
+ "patterns": [
+  "R1 finishes"
+ ],
+ "concerns": [
+  "About 17 months out",
+  "Untested past R1 against good opposition"
+ ],
+ "keys_to_beat": [
+  "Survive the first round and make him work",
+  "Take him down"
+ ],
+ "news": [
+  {
+   "date": "2026-11-29",
+   "text": "Makes his UFC debut against Jamall Emmers at UFC Vegas 125.",
+   "source": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Sherdog",
+   "author": "Sourav Chakraborty",
+   "title": "UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut",
+   "url": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782",
+   "date": "2026-11-29"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-15"
+  }
+ ],
+ "depth": "thin"
+}

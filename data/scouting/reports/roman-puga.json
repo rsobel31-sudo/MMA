@@ -1,0 +1,46 @@
+{
+ "name": "Roman Puga",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "A featherweight (6-1, age 30) who won a UFC contract on the Contender Series in August with a decision over Taner Trembley, after four straight knockouts on the regional scene (three in R1, two of them in LFA). UFC debut.",
+ "how_they_fight": {
+  "Striking": "Knockout puncher: five knockouts, three in R1.",
+  "Grappling": "One R1 submission win.",
+  "Defense": "Knocked out once, in R2 at Bellator in 2019.",
+  "Pace & cardio": "Went 15 minutes for the first time on the Contender Series.",
+  "Fight IQ": "Aggressive early."
+ },
+ "patterns": [
+  "R1 knockouts"
+ ],
+ "concerns": [
+  "Thin record against top opposition"
+ ],
+ "keys_to_beat": [
+  "Take him into the later rounds"
+ ],
+ "news": [
+  {
+   "date": "2026-11-29",
+   "text": "Makes his UFC debut against Ramon Taveras at UFC Vegas 125.",
+   "source": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Sherdog",
+   "author": "Sourav Chakraborty",
+   "title": "UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut",
+   "url": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782",
+   "date": "2026-11-29"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-15"
+  }
+ ],
+ "depth": "thin"
+}

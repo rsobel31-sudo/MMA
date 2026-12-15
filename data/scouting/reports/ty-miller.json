@@ -1,0 +1,60 @@
+{
+ "name": "Ty Miller",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "An unbeaten Albuquerque welterweight (8-0, 1 NC, age 26; FIT NHB), 2-0 in the UFC: a R1 TKO of Adam Fugitt with a second left in the round at UFC 324 (Performance of the Night) and a R3 TKO of Billy Goff in August.",
+ "how_they_fight": {
+  "Striking": "Busy striker: about 5.6 significant strikes a minute and 0.6 knockdowns per 15 minutes; four knockouts.",
+  "Grappling": "Rarely wrestles (0.6 takedowns per 15).",
+  "Defense": "Takes a lot back (4.2 a minute) but has never been finished.",
+  "Pace & cardio": "Can finish late (Goff in R3); three decision wins.",
+  "Fight IQ": "Composed; keeps working until the finish comes."
+ },
+ "patterns": [
+  "Knockouts late in rounds",
+  "Wins on volume"
+ ],
+ "concerns": [
+  "Absorbs a lot"
+ ],
+ "keys_to_beat": [
+  "Wrestle him",
+  "Counter as he comes forward"
+ ],
+ "news": [
+  {
+   "date": "2026-01-20",
+   "text": "Targeted a statement win in his UFC debut at UFC 324.",
+   "source": "https://www.abqjournal.com/sports/for-abq-fighter-miller-the-goal-remains-the-same/2965738"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "Faces Christopher Alvidrez at UFC Vegas 125.",
+   "source": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Albuquerque Journal",
+   "author": "",
+   "title": "Albuquerque's Ty Miller targets statement win in UFC debut at UFC 324",
+   "url": "https://www.abqjournal.com/sports/for-abq-fighter-miller-the-goal-remains-the-same/2965738",
+   "date": "2026-01-20"
+  },
+  {
+   "outlet": "Sherdog",
+   "author": "Sourav Chakraborty",
+   "title": "UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut",
+   "url": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782",
+   "date": "2026-11-29"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-15"
+  }
+ ],
+ "depth": "moderate"
+}

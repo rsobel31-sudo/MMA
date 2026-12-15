@@ -1,0 +1,56 @@
+{
+ "name": "Daniil Donchenko",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "A 25-year-old Ukrainian welterweight striker (15-2; Tiger Muay Thai), 4-0 in the UFC: knockouts of Sezinando (R1) and Berggren (R2), decisions over Morono and Soriano. Magny is the biggest name he has faced.",
+ "how_they_fight": {
+  "Striking": "Sharp, high-output kickboxer: about 6.1 significant strikes and 1.4 knockdowns per 15 minutes; nine knockouts, six in R2.",
+  "Grappling": "Rarely wrestles; has a R4 and a R1 submission from his regional run.",
+  "Defense": "Hard to hit (71% defense, 2.1 absorbed a minute); never finished.",
+  "Pace & cardio": "Has gone five rounds twice; his finishes come in R1-R2.",
+  "Fight IQ": "Composed; picks shots and builds to the finish."
+ },
+ "patterns": [
+  "R2 knockouts",
+  "Wins decisions on volume against durable opponents"
+ ],
+ "concerns": [
+  "Untested against an elite grappler",
+  "Thin takedown record (defends 72%)"
+ ],
+ "keys_to_beat": [
+  "Clinch and wrestle",
+  "Make it a long, ugly fight"
+ ],
+ "news": [
+  {
+   "date": "2026-11-24",
+   "text": "Booked against Neil Magny at UFC Vegas 125.",
+   "source": "https://sports.yahoo.com/articles/neil-magny-books-ufc-fight-050103401.html"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "MMA Junkie (via Yahoo)",
+   "author": "",
+   "title": "Neil Magny books UFC fight No. 39 vs. Daniil Donchenko",
+   "url": "https://sports.yahoo.com/articles/neil-magny-books-ufc-fight-050103401.html",
+   "date": "2026-11-24"
+  },
+  {
+   "outlet": "Sherdog",
+   "author": "Sourav Chakraborty",
+   "title": "UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut",
+   "url": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782",
+   "date": "2026-11-29"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-15"
+  }
+ ],
+ "depth": "moderate"
+}

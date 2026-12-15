@@ -1,0 +1,48 @@
+{
+ "name": "Ramon Taveras",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "A featherweight striker (11-4, age 33; Bulldog Boxing), 1-2 in the UFC: a split decision over Serhiy Sidey in 2024, then decision losses to Davey Grant and Jack Jenkins.",
+ "how_they_fight": {
+  "Striking": "Boxing-based; six knockouts, three in R1.",
+  "Grappling": "Three submission wins on the regional scene; rarely shoots in the UFC.",
+  "Defense": "Knocked out twice in R1 (once by Sidey on the Contender Series); went the distance in both UFC losses.",
+  "Pace & cardio": "Has gone the distance in all three UFC fights.",
+  "Fight IQ": "Measured; has lost close decisions to busier fighters."
+ },
+ "patterns": [
+  "Goes the distance in the UFC"
+ ],
+ "concerns": [
+  "Two straight losses",
+  "Outworked over three rounds"
+ ],
+ "keys_to_beat": [
+  "Outwork him",
+  "Pressure and volume"
+ ],
+ "news": [
+  {
+   "date": "2026-11-29",
+   "text": "Faces Roman Puga at UFC Vegas 125.",
+   "source": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Sherdog",
+   "author": "Sourav Chakraborty",
+   "title": "UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut",
+   "url": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782",
+   "date": "2026-11-29"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-15"
+  }
+ ],
+ "depth": "thin"
+}

@@ -1,0 +1,46 @@
+{
+ "name": "Martin Kozak",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "An unbeaten Czech middleweight (7-0, age 24; Mattix MMA) from Real Fight Arena who won his UFC contract with a R2 knockout of Christian Echols on the Contender Series in September. UFC debut.",
+ "how_they_fight": {
+  "Striking": "Five knockouts across R1-R3.",
+  "Grappling": "Two submission wins (R1, R2).",
+  "Defense": "Never finished.",
+  "Pace & cardio": "Finishes in all three rounds.",
+  "Fight IQ": "Finisher."
+ },
+ "patterns": [
+  "Knockouts in any round"
+ ],
+ "concerns": [
+  "Untested at UFC level"
+ ],
+ "keys_to_beat": [
+  "Pressure him early"
+ ],
+ "news": [
+  {
+   "date": "2026-11-29",
+   "text": "Makes his UFC debut against Tre'ston Vines at UFC Vegas 125.",
+   "source": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Sherdog",
+   "author": "Sourav Chakraborty",
+   "title": "UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut",
+   "url": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782",
+   "date": "2026-11-29"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-15"
+  }
+ ],
+ "depth": "thin"
+}

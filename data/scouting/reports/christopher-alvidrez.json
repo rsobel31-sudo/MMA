@@ -1,0 +1,54 @@
+{
+ "name": "Christopher Alvidrez",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "A welterweight (7-1, age 30; The Goat Shed Academy) who won his UFC contract with a R1 TKO of Eliezer Kubanza on the Contender Series in September 2025, his fifth straight R1 knockout. UFC debut, after an earlier booking fell through.",
+ "how_they_fight": {
+  "Striking": "Five R1 knockouts in a row.",
+  "Grappling": "One R1 submission win.",
+  "Defense": "His only loss was a 2022 decision.",
+  "Pace & cardio": "Has gone the distance twice (one win, one loss).",
+  "Fight IQ": "Fast starter."
+ },
+ "patterns": [
+  "R1 knockouts"
+ ],
+ "concerns": [
+  "Untested past R1 against good opposition",
+  "Over a year between fights"
+ ],
+ "keys_to_beat": [
+  "Survive R1 and take him late"
+ ],
+ "news": [
+  {
+   "date": "2026-11-29",
+   "text": "Makes his UFC debut against Ty Miller at welterweight.",
+   "source": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "UFC.com",
+   "author": "",
+   "title": "Christopher Alvidrez athlete profile",
+   "url": "https://www.ufc.com/athlete/christopher-alvidrez",
+   "date": "2026-12-15"
+  },
+  {
+   "outlet": "Sherdog",
+   "author": "Sourav Chakraborty",
+   "title": "UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut",
+   "url": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782",
+   "date": "2026-11-29"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-15"
+  }
+ ],
+ "depth": "thin"
+}

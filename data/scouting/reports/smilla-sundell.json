@@ -1,0 +1,67 @@
+{
+ "name": "Smilla Sundell",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "A 22-year-old Swedish former ONE Championship Muay Thai champion (3-0 in MMA; Fairtex) who won her UFC contract in October with a decision over Alex Pereira's sister Aline on the Contender Series. Makes her UFC debut against Melissa Mullins.",
+ "how_they_fight": {
+  "Striking": "Elite Muay Thai: knees, kicks and clinch work; two knockouts (R1, R2).",
+  "Grappling": "The question mark: three pro MMA fights.",
+  "Defense": "Never finished.",
+  "Pace & cardio": "Went 15 minutes on the Contender Series.",
+  "Fight IQ": "Composed; Sherdog noted doubts about her readiness despite the win."
+ },
+ "patterns": [
+  "Clinch knees and kicks",
+  "Finishes strikers"
+ ],
+ "concerns": [
+  "Three MMA fights; grappling untested"
+ ],
+ "keys_to_beat": [
+  "Take her down",
+  "Avoid the clinch on the feet"
+ ],
+ "news": [
+  {
+   "date": "2026-10-14",
+   "text": "Won her UFC contract with a decision over Aline Pereira on the Contender Series.",
+   "source": "https://www.sherdog.com/news/news/Smilla-Sundell-beats-Alex-Pereiras-sister-wins-UFC-deal-despite-doubts-203211"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "Makes her UFC debut against Melissa Mullins at women's bantamweight.",
+   "source": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Sherdog",
+   "author": "",
+   "title": "Smilla Sundell beats Alex Pereira's sister, wins UFC deal despite doubts",
+   "url": "https://www.sherdog.com/news/news/Smilla-Sundell-beats-Alex-Pereiras-sister-wins-UFC-deal-despite-doubts-203211",
+   "date": "2026-10-14"
+  },
+  {
+   "outlet": "LowKick MMA",
+   "author": "",
+   "title": "Smilla Sundell Dominates Aline Pereira to Earn UFC Contract in DWCS Season 10 Finale",
+   "url": "https://www.lowkickmma.com/smilla-sundell-dominates-aline-pereira-to-earn-ufc-contract-in-dwcs-season-10-finale/",
+   "date": "2026-10-14"
+  },
+  {
+   "outlet": "Sherdog",
+   "author": "Sourav Chakraborty",
+   "title": "UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut",
+   "url": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782",
+   "date": "2026-11-29"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-15"
+  }
+ ],
+ "depth": "thin"
+}

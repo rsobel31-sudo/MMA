@@ -1,0 +1,61 @@
+{
+ "name": "Neil Magny",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "The UFC's welterweight gatekeeper (32-14, age 39; Elevation Fight Team), booked for his 39th UFC fight. Alternates wins and losses since 2024: knocked out by Morales and Prates in R1, beat Zaleski and Matthews, submitted by Amosov in R1, then stopped Ramiz Brahimaj in R2 in August.",
+ "how_they_fight": {
+  "Striking": "Long, busy jab-and-knee striker (3.2 a minute); five of his wins are R2-R3 knockouts.",
+  "Grappling": "Clinch and top pressure late in fights; submissions in R2-R3.",
+  "Defense": "Hittable (absorbs 2.6 a minute, 48% defense); stopped in R1 eight times, including his last three losses.",
+  "Pace & cardio": "His best rounds are late; 13 of his wins are three-round decisions.",
+  "Fight IQ": "Experienced and patient; outlasts rather than outclasses."
+ },
+ "patterns": [
+  "Wins late: decisions, or R2-R3 stoppages",
+  "Grinds tiring opponents in the clinch"
+ ],
+ "concerns": [
+  "Finished in R1 by power and by grapplers",
+  "Age 39"
+ ],
+ "keys_to_beat": [
+  "Hit him early",
+  "Take the back in R1"
+ ],
+ "news": [
+  {
+   "date": "2026-11-10",
+   "text": "Called out by Seokhyeon Ko as the welterweight gatekeeper.",
+   "source": "https://sports.yahoo.com/articles/seokhyeon-ko-calls-ufc-welterweight-221024199.html"
+  },
+  {
+   "date": "2026-11-24",
+   "text": "Books UFC fight No. 39 against Daniil Donchenko.",
+   "source": "https://sports.yahoo.com/articles/neil-magny-books-ufc-fight-050103401.html"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "MMA Junkie (via Yahoo)",
+   "author": "",
+   "title": "Neil Magny books UFC fight No. 39 vs. Daniil Donchenko",
+   "url": "https://sports.yahoo.com/articles/neil-magny-books-ufc-fight-050103401.html",
+   "date": "2026-11-24"
+  },
+  {
+   "outlet": "MMA Junkie (via Yahoo)",
+   "author": "",
+   "title": "Seokhyeon Ko calls out UFC welterweight gatekeeper Neil Magny after grinding win",
+   "url": "https://sports.yahoo.com/articles/seokhyeon-ko-calls-ufc-welterweight-221024199.html",
+   "date": "2026-11-10"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-15"
+  }
+ ],
+ "depth": "moderate"
+}

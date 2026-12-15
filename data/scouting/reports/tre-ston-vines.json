@@ -1,0 +1,58 @@
+{
+ "name": "Tre'ston Vines",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "An Alabama middleweight ('TV Time', 10-4-1; Kage Fit Academy) who took his UFC debut on less than a week's notice and was knocked out by Ateba Gautier in R1 at UFC 320 in October 2025, then fought to a split draw in the Road to UFC semifinals in August. Our dataset does not hold his record yet; this report leans on his profiles.",
+ "how_they_fight": {
+  "Striking": "Six knockout wins.",
+  "Grappling": "One submission win (a rear-naked choke).",
+  "Defense": "Knocked out in R1 by Gautier on short notice.",
+  "Pace & cardio": "Went 15 minutes in the Road to UFC draw.",
+  "Fight IQ": "Unknown."
+ },
+ "patterns": [
+  "Knockouts"
+ ],
+ "concerns": [
+  "Knocked out in R1 in his debut"
+ ],
+ "keys_to_beat": [
+  "Pressure him early"
+ ],
+ "news": [
+  {
+   "date": "2025-10-01",
+   "text": "Took a UFC 320 debut on less than a week's notice against Ateba Gautier.",
+   "source": "https://www.si.com/fannation/mma/news/newcomer-fight-knockout-artist-ateba-gautier-ufc-320"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "Faces Martin Kozak at UFC Vegas 125.",
+   "source": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "SI (FanNation MMA)",
+   "author": "",
+   "title": "UFC newcomer called in during fight week to face feared knockout artist at UFC 320",
+   "url": "https://www.si.com/fannation/mma/news/newcomer-fight-knockout-artist-ateba-gautier-ufc-320",
+   "date": "2025-10-01"
+  },
+  {
+   "outlet": "UFC.com",
+   "author": "",
+   "title": "Tre'ston Vines athlete profile",
+   "url": "https://www.ufc.com/athlete/treston-vines",
+   "date": "2026-12-15"
+  },
+  {
+   "outlet": "Sherdog",
+   "author": "Sourav Chakraborty",
+   "title": "UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut",
+   "url": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782",
+   "date": "2026-11-29"
+  }
+ ],
+ "depth": "thin"
+}

@@ -188,7 +188,15 @@
    "p_model": 0.65,
    "p_market": 0.701,
    "created": "2026-12-08T18:00:00+00:00",
-   "pundits": []
+   "pundits": [],
+   "y": 1,
+   "signed_logit": 0.0,
+   "winner": "Ethyn Ewing",
+   "result": {
+    "method": "DEC",
+    "round": 3,
+    "seconds": 300
+   }
   },
   {
    "a": "Chase Hooper",

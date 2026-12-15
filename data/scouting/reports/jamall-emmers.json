@@ -1,0 +1,49 @@
+{
+ "name": "Jamall Emmers",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "A veteran featherweight (23-8, age 37; Pinnacle MMA) on three straight wins: R1 knockouts of Gabriel Miranda and Lerryan Douglas and a decision over Hyder Amil. 6-4 in the UFC.",
+ "how_they_fight": {
+  "Striking": "Busy, powerful striker: about 4.5 a minute and 0.9 knockdowns per 15 minutes; six R1 knockouts.",
+  "Grappling": "Mixes in takedowns (2.6 per 15 minutes) and control (30%).",
+  "Defense": "Knocked out in R1 by Nate Landwehr in 2024; three of his losses are split decisions.",
+  "Pace & cardio": "Comfortable over three rounds (nine decision wins).",
+  "Fight IQ": "Experienced; mixes striking and wrestling."
+ },
+ "patterns": [
+  "R1 knockouts or decisions",
+  "Close fights on the cards"
+ ],
+ "concerns": [
+  "Age 37",
+  "Knocked out by Landwehr"
+ ],
+ "keys_to_beat": [
+  "Pressure him early",
+  "Win the close rounds with volume"
+ ],
+ "news": [
+  {
+   "date": "2026-11-29",
+   "text": "Faces unbeaten newcomer Ramiro Jimenez at UFC Vegas 125.",
+   "source": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Sherdog",
+   "author": "Sourav Chakraborty",
+   "title": "UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut",
+   "url": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782",
+   "date": "2026-11-29"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-15"
+  }
+ ],
+ "depth": "moderate"
+}

@@ -1,0 +1,56 @@
+{
+ "name": "Yadier Del Valle",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "A Tampa featherweight grappler (11-1, age 30; Gracie Barra Westchase), 3-1 in the UFC: R1 submissions of Connor Matthews and Isaac Dulgarian, a decision loss to Jordan Leavitt in February, and a R1 knockout of Darren Elkins in August.",
+ "how_they_fight": {
+  "Striking": "Limited; lands about 2.1 a minute and uses strikes to close distance.",
+  "Grappling": "Takes people down often (about 6.7 per 15 minutes) and hunts submissions (1.7 per 15); four R1 submission wins.",
+  "Defense": "Never finished; his one loss was to another grappler on the cards.",
+  "Pace & cardio": "Front-loads his offence; his wins are R1 finishes or decisions.",
+  "Fight IQ": "Grappler first; works off the takedown."
+ },
+ "patterns": [
+  "R1 submissions off takedowns",
+  "Wears opponents down on top"
+ ],
+ "concerns": [
+  "Out-grappled by Leavitt",
+  "Little damage on the feet"
+ ],
+ "keys_to_beat": [
+  "Defend the first takedown and strike",
+  "Stay off the mat early"
+ ],
+ "news": [
+  {
+   "date": "2026-11-14",
+   "text": "Booked against Ezra Elliott at UFC Vegas 125.",
+   "source": "https://sports.yahoo.com/articles/ufc-books-yadier-del-valle-031524738.html"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "MMA Junkie (via Yahoo)",
+   "author": "",
+   "title": "UFC books Yadier del Valle vs. Ezra Elliott",
+   "url": "https://sports.yahoo.com/articles/ufc-books-yadier-del-valle-031524738.html",
+   "date": "2026-11-14"
+  },
+  {
+   "outlet": "Sherdog",
+   "author": "Sourav Chakraborty",
+   "title": "UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut",
+   "url": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782",
+   "date": "2026-11-29"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-15"
+  }
+ ],
+ "depth": "moderate"
+}

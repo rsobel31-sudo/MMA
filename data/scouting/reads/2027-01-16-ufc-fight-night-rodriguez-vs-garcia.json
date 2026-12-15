@@ -1,0 +1,248 @@
+{
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "date": "2027-01-16",
+ "results_url": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodr%C3%ADguez_vs._Garcia",
+ "bouts": [
+  {
+   "a": "Yair Rodriguez",
+   "b": "Steve Garcia",
+   "favours": "Yair Rodriguez",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "The model has it even. Rodriguez returns from about 21 months out; Garcia was knocked out by Lopes in June. No lean.",
+   "factors": [
+    "Rodriguez's 21-month layoff (against)",
+    "Garcia knocked out in his last fight (against)",
+    "Garcia's early power"
+   ],
+   "p_model": 0.5,
+   "p_market": null,
+   "event": "UFC Fight Night: Rodríguez vs. Garcia",
+   "date": "2027-01-16",
+   "created": "2026-12-15T21:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Daniel Rodriguez",
+   "b": "Roberto Soldic",
+   "favours": "Roberto Soldic",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "The model favours Soldic at 78%. Rodriguez is 39 and was knocked out in R1 by Medic in August.",
+   "factors": [
+    "Soldic's power",
+    "Rodriguez's age and recent knockout (against)",
+    "Soldic looked hittable at UFC 332 (owner's note)"
+   ],
+   "p_model": 0.22,
+   "p_market": null,
+   "event": "UFC Fight Night: Rodríguez vs. Garcia",
+   "date": "2027-01-16",
+   "created": "2026-12-15T21:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Geoff Neal",
+   "b": "Chris Curtis",
+   "favours": "Geoff Neal",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Two veterans in decline: Neal knocked out in his last two, Curtis 39 with two losses in three. No lean.",
+   "factors": [
+    "Neal knocked out twice in a row (against)",
+    "Curtis's age (against)"
+   ],
+   "p_model": 0.6,
+   "p_market": null,
+   "event": "UFC Fight Night: Rodríguez vs. Garcia",
+   "date": "2027-01-16",
+   "created": "2026-12-15T21:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Chidi Njokuani",
+   "b": "Ignacio Bahamondes",
+   "favours": "Ignacio Bahamondes",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "The model favours the younger, taller Bahamondes.",
+   "factors": [
+    "Bahamondes's R1 finishing",
+    "Njokuani's age (against)"
+   ],
+   "p_model": 0.36,
+   "p_market": null,
+   "event": "UFC Fight Night: Rodríguez vs. Garcia",
+   "date": "2027-01-16",
+   "created": "2026-12-15T21:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Ryan Spann",
+   "b": "Louie Sutherland",
+   "favours": "Ryan Spann",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Spann's submissions against a fighter submitted twice in R1 in the UFC; Spann has been knocked out in R2 three times since 2024.",
+   "factors": [
+    "Spann's submissions",
+    "Sutherland submitted twice in R1 (against)",
+    "Spann's durability (against)"
+   ],
+   "p_model": 0.67,
+   "p_market": null,
+   "event": "UFC Fight Night: Rodríguez vs. Garcia",
+   "date": "2027-01-16",
+   "created": "2026-12-15T21:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Kennedy Nzechukwu",
+   "b": "Elisha Ellison",
+   "favours": "Kennedy Nzechukwu",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "The model has Nzechukwu at 86%; Ellison is 0-2 in the UFC, both R1 knockouts.",
+   "factors": [
+    "Ellison knocked out in R1 twice in the UFC (against)",
+    "Nzechukwu winless in three (against)"
+   ],
+   "p_model": 0.86,
+   "p_market": null,
+   "event": "UFC Fight Night: Rodríguez vs. Garcia",
+   "date": "2027-01-16",
+   "created": "2026-12-15T21:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Gilbert Urbina",
+   "b": "Robert Valentin",
+   "favours": "Gilbert Urbina",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Close on the model. Urbina has been knocked out twice in R1; Valentin is on two straight R1 submissions.",
+   "factors": [
+    "Urbina's power",
+    "Valentin's submissions",
+    "Urbina knocked out twice in R1 (against)"
+   ],
+   "p_model": 0.56,
+   "p_market": null,
+   "event": "UFC Fight Night: Rodríguez vs. Garcia",
+   "date": "2027-01-16",
+   "created": "2026-12-15T21:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Alden Coria",
+   "b": "Michael Aljarouj",
+   "favours": "Alden Coria",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Coria's counter-striking against a fighter out-pointed in his debut; Coria's first UFC loss was a R1 knockout in October.",
+   "factors": [
+    "Coria's accuracy",
+    "Coria knocked out last time (against)"
+   ],
+   "p_model": 0.73,
+   "p_market": null,
+   "event": "UFC Fight Night: Rodríguez vs. Garcia",
+   "date": "2027-01-16",
+   "created": "2026-12-15T21:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Diego Ferreira",
+   "b": "MarQuel Mederos",
+   "favours": "MarQuel Mederos",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Ferreira is 41 and has been knocked out in R2 three times; Mederos is unbeaten in the UFC.",
+   "factors": [
+    "Ferreira's age (against)",
+    "Ferreira's submissions",
+    "Mederos unbeaten in five UFC fights"
+   ],
+   "p_model": 0.25,
+   "p_market": null,
+   "event": "UFC Fight Night: Rodríguez vs. Garcia",
+   "date": "2027-01-16",
+   "created": "2026-12-15T21:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Magomed Zaynukov",
+   "b": "Piero Guaylupo",
+   "favours": "Magomed Zaynukov",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Two unbeaten fighters: Zaynukov's wrestling against Guaylupo, a 22-year-old knockout puncher on our prospect list making his UFC debut.",
+   "factors": [
+    "Zaynukov's wrestling",
+    "Guaylupo's power",
+    "Guaylupo's debut against a wrestler (against)"
+   ],
+   "p_model": 0.64,
+   "p_market": null,
+   "event": "UFC Fight Night: Rodríguez vs. Garcia",
+   "date": "2027-01-16",
+   "created": "2026-12-15T21:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "John Garza",
+   "b": "Toshiomi Kazama",
+   "favours": "John Garza",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Kazama has been knocked out in R1 three times and is out since August 2025; Garza fights at home in Dallas.",
+   "factors": [
+    "Kazama's chin (against)",
+    "Kazama's layoff (against)",
+    "Garza absorbs a lot (against)"
+   ],
+   "p_model": 0.71,
+   "p_market": null,
+   "event": "UFC Fight Night: Rodríguez vs. Garcia",
+   "date": "2027-01-16",
+   "created": "2026-12-15T21:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Steven Asplund",
+   "b": "Gokhan Saricam",
+   "favours": "Gokhan Saricam",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Close on the model; Saricam knocked out Boser in his debut, Asplund was out-wrestled by Petrino.",
+   "factors": [
+    "Saricam's power",
+    "Saricam's age (against)"
+   ],
+   "p_model": 0.47,
+   "p_market": null,
+   "event": "UFC Fight Night: Rodríguez vs. Garcia",
+   "date": "2027-01-16",
+   "created": "2026-12-15T21:00:00+00:00",
+   "pundits": []
+  },
+  {
+   "a": "Sam Hughes",
+   "b": "Karolina Kowalkiewicz",
+   "favours": "Sam Hughes",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Kowalkiewicz is 41 on three straight losses and out since October 2025.",
+   "factors": [
+    "Kowalkiewicz's age and form (against)",
+    "Hughes absorbs a lot (against)"
+   ],
+   "p_model": 0.79,
+   "p_market": null,
+   "event": "UFC Fight Night: Rodríguez vs. Garcia",
+   "date": "2027-01-16",
+   "created": "2026-12-15T21:00:00+00:00",
+   "pundits": []
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "name": "Pat Sabatini",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "A Renzo Gracie Philly featherweight grappler (22-5, age 36), on four straight wins since his R1 knockout loss to Diego Lopes in 2023: a R1 submission of Jonathan Pearce, then decisions over Brito, Mariscal and Gomis.",
+ "how_they_fight": {
+  "Striking": "Functional at best; lands about 2.4 significant strikes a minute and uses strikes to set up shots.",
+  "Grappling": "The whole game: about four takedowns per 15 minutes and 65% control time; 12 submission wins, seven in R1.",
+  "Defense": "Hard to hit while he's on top (absorbs 1.3 a minute), but all three of his stoppage losses were R1 knockouts.",
+  "Pace & cardio": "Grinds three full rounds; his last three wins all went the distance.",
+  "Fight IQ": "Disciplined, one-dimensional; chains takedowns until one lands."
+ },
+ "patterns": [
+  "R1 submissions or 15 minutes of control",
+  "Chain wrestling to the back"
+ ],
+ "concerns": [
+  "Knocked out in R1 three times (Lopes the latest)",
+  "Age 36"
+ ],
+ "keys_to_beat": [
+  "Stuff the first takedowns and punch him on the way in",
+  "Make him strike"
+ ],
+ "news": [
+  {
+   "date": "2026-11-06",
+   "text": "Booked against Vinicius Oliveira at UFC Vegas 125.",
+   "source": "https://sports.yahoo.com/articles/ufc-books-vinicius-oliveira-vs-013044941.html"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "MMA Junkie (via Yahoo)",
+   "author": "",
+   "title": "UFC books Vinicius Oliveira vs. Pat Sabatini",
+   "url": "https://sports.yahoo.com/articles/ufc-books-vinicius-oliveira-vs-013044941.html",
+   "date": "2026-11-06"
+  },
+  {
+   "outlet": "Sherdog",
+   "author": "Sourav Chakraborty",
+   "title": "UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut",
+   "url": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782",
+   "date": "2026-11-29"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-15"
+  }
+ ],
+ "depth": "moderate"
+}

@@ -1,0 +1,49 @@
+{
+ "name": "Melissa Mullins",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "An English bantamweight (7-3, age 35; Lions Gym Coventry), 2-3 in the UFC and on two straight losses: a decision to Darya Zheleznyakova and a R1 submission by Beatriz Mesquita in June.",
+ "how_they_fight": {
+  "Striking": "Power puncher: four knockouts (three in R1).",
+  "Grappling": "Mixes in takedowns (1.9 per 15 minutes) and control (40%).",
+  "Defense": "Knocked out in R2 by Nora Cornolle; submitted in R1 by Mesquita.",
+  "Pace & cardio": "Three decision wins.",
+  "Fight IQ": "Straightforward."
+ },
+ "patterns": [
+  "R1 knockouts",
+  "Wrestles when she can"
+ ],
+ "concerns": [
+  "Two straight losses",
+  "Finished by a striker and a grappler"
+ ],
+ "keys_to_beat": [
+  "Strike with her at range",
+  "Grapple her"
+ ],
+ "news": [
+  {
+   "date": "2026-11-29",
+   "text": "Faces debuting Smilla Sundell at UFC Vegas 125.",
+   "source": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Sherdog",
+   "author": "Sourav Chakraborty",
+   "title": "UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut",
+   "url": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782",
+   "date": "2026-11-29"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-15"
+  }
+ ],
+ "depth": "thin"
+}

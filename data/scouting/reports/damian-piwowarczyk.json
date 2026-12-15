@@ -1,0 +1,33 @@
+{
+ "name": "Damian Piwowarczyk",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "A Polish light heavyweight (12-4, age 29; Czerwony Smok) from KSW who won his UFC contract with a R1 knockout of Emilio Quissua on the Contender Series in September. UFC debut.",
+ "how_they_fight": {
+  "Striking": "Seven knockouts, five in R1.",
+  "Grappling": "Four submission wins (R1-R2); submitted in R1 by Marcin Wojcik at KSW 98.",
+  "Defense": "Knocked out once and submitted once, both in R1.",
+  "Pace & cardio": "Mostly finishes inside two rounds.",
+  "Fight IQ": "Fast starter."
+ },
+ "patterns": [
+  "R1 finishes"
+ ],
+ "concerns": [
+  "Finished in R1 twice"
+ ],
+ "keys_to_beat": [
+  "Take him down; he has been submitted"
+ ],
+ "news": [],
+ "sources": [
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-15"
+  }
+ ],
+ "depth": "thin"
+}

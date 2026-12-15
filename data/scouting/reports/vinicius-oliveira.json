@@ -1,0 +1,56 @@
+{
+ "name": "Vinicius Oliveira",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "A Brazilian featherweight knockout artist (24-7, age 31; Sombra Team), 5-1 in the UFC: decisions over Ricky Simon, Said Nurmagomedov and Kyler Phillips, a R2 submission loss to Mario Bautista in February, then a R2 knockout of Andre Fili in June.",
+ "how_they_fight": {
+  "Striking": "Volume and power: about 5.4 significant strikes and 0.6 knockdowns per 15 minutes; 17 knockouts, 12 in R1.",
+  "Grappling": "Defends 73% of takedowns but was submitted by Bautista in R2.",
+  "Defense": "Absorbs 2.7 a minute; stopped four times by knockout earlier in his career.",
+  "Pace & cardio": "Goes three hard rounds; three of his UFC wins were decisions.",
+  "Fight IQ": "Aggressive; walks forward behind combinations."
+ },
+ "patterns": [
+  "Early knockouts against strikers",
+  "Wins decisions on volume against good opponents"
+ ],
+ "concerns": [
+  "Submitted by a wrestler (Bautista)",
+  "Can be taken down and held"
+ ],
+ "keys_to_beat": [
+  "Wrestle him, take the back",
+  "Make him carry weight on the fence"
+ ],
+ "news": [
+  {
+   "date": "2026-11-06",
+   "text": "Booked against Pat Sabatini at UFC Vegas 125.",
+   "source": "https://sports.yahoo.com/articles/ufc-books-vinicius-oliveira-vs-013044941.html"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "MMA Junkie (via Yahoo)",
+   "author": "",
+   "title": "UFC books Vinicius Oliveira vs. Pat Sabatini",
+   "url": "https://sports.yahoo.com/articles/ufc-books-vinicius-oliveira-vs-013044941.html",
+   "date": "2026-11-06"
+  },
+  {
+   "outlet": "Sherdog",
+   "author": "Sourav Chakraborty",
+   "title": "UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut",
+   "url": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782",
+   "date": "2026-11-29"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-15"
+  }
+ ],
+ "depth": "moderate"
+}

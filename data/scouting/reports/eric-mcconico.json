@@ -1,0 +1,49 @@
+{
+ "name": "Eric McConico",
+ "updated": "2026-12-15T20:00:00+00:00",
+ "event": "UFC Fight Night: Bonfim vs. Brady",
+ "summary": "A middleweight (11-6, age 36; MMA Lab) who alternates wins and losses in the UFC: knocked out by Ruziboev (R2), Susurkaev (R3) and Donte Johnson (R1, August), with a split decision over Cody Brundage and a decision over Rodolfo Vieira in between.",
+ "how_they_fight": {
+  "Striking": "Mid-volume (3.3 a minute); four knockouts, two of them in R3.",
+  "Grappling": "Three R1 submission wins on the regional scene; went the distance with Vieira, a black-belt grappler.",
+  "Defense": "Absorbs more than he lands (3.7 a minute); knocked out five times, three of them in the UFC.",
+  "Pace & cardio": "Goes three rounds; finishes late as well as early.",
+  "Fight IQ": "Gritty; outlasts grapplers."
+ },
+ "patterns": [
+  "Decisions over grapplers",
+  "Late knockouts"
+ ],
+ "concerns": [
+  "Knocked out in three of his five UFC fights",
+  "Age 36"
+ ],
+ "keys_to_beat": [
+  "Strike with him; he has been knocked out in every round",
+  "Pressure early"
+ ],
+ "news": [
+  {
+   "date": "2026-11-29",
+   "text": "Faces Azamat Bekoev at UFC Vegas 125.",
+   "source": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Sherdog",
+   "author": "Sourav Chakraborty",
+   "title": "UFC Vegas 125 lineup grows to 12 bouts with Smilla Sundell's debut",
+   "url": "https://sherdog.com/news/articles/UFC-Vegas-125-lineup-grows-to-12-bouts-with-Smilla-Sundells-debut-203782",
+   "date": "2026-11-29"
+  },
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-15"
+  }
+ ],
+ "depth": "thin"
+}
