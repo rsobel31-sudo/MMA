@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15",
+ "fetched": "2026-12-16",
  "source": "https://en.wikipedia.org/wiki/List_of_UFC_events",
  "events": [
   {
@@ -529,6 +529,17 @@
      "result": "",
      "rounds": 3,
      "main_event": false
+    },
+    {
+     "order": 11,
+     "segment": "Announced",
+     "weight_class": "Bantamweight",
+     "a": "Rob Font",
+     "b": "Charles Jourdain",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
     }
    ]
   },
@@ -762,15 +773,23 @@
     },
     {
      "order": 7,
-     "segment": "Fight card",
+     "segment": "Announced",
      "weight_class": "Women's Flyweight",
      "a": "Miranda Maverick",
      "b": "Eduarda Moura",
      "title": false,
      "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 8,
+     "segment": "Announced",
+     "weight_class": "Women's Flyweight",
+     "a": "Manon Fiorot",
+     "b": "Wang Cong",
+     "title": false,
+     "result": "",
      "rounds": 3,
      "main_event": false
     }

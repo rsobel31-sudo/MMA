@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-15T12:15:45+00:00",
+ "fetched": "2026-12-16T12:18:12+00:00",
  "source": "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
  "signings": [
   {
@@ -1059,20 +1059,6 @@
  ],
  "releases": [
   {
-   "name": "Stephen Thompson",
-   "date": "2026-11-14",
-   "division": "Welterweight",
-   "refs": [
-    "https://heavy.com/sports/ufc/stephen-thompson-retires-after-ufc-334/"
-   ],
-   "reason": "Retired",
-   "confirmed_by": {
-    "source": "heavy.com",
-    "url": "https://heavy.com/sports/ufc/stephen-thompson-retires-after-ufc-334/"
-   },
-   "first_seen": "2026-11-15"
-  },
-  {
    "name": "Virna Jandiroba",
    "date": "2026-11-18",
    "division": "Women's Strawweight",
@@ -1194,6 +1180,21 @@
     "url": "https://sports.yahoo.com/mma/articles/top-ranked-ufc-contender-announces-130220733.html"
    },
    "first_seen": "2026-12-09"
+  },
+  {
+   "name": "Stephen Thompson",
+   "date": "2026-11-14",
+   "division": "Welterweight",
+   "refs": [
+    "https://heavy.com/sports/ufc/stephen-thompson-retires-after-ufc-334/"
+   ],
+   "reason": "Retired",
+   "confirmed_by": {
+    "source": "heavy.com",
+    "url": "https://heavy.com/sports/ufc/stephen-thompson-retires-after-ufc-334/"
+   },
+   "first_seen": "2026-11-15",
+   "left_table": "2026-12-16"
   },
   {
    "name": "Norma Dumont",
