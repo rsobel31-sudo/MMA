@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18",
+ "fetched": "2026-12-19",
  "source": "https://en.wikipedia.org/wiki/List_of_UFC_events",
  "events": [
   {
@@ -1019,6 +1019,17 @@
      "weight_class": "Women's Strawweight",
      "a": "Alexia Thainara",
      "b": "Loopy God\u00ednez",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 4,
+     "segment": "Announced",
+     "weight_class": "Heavyweight",
+     "a": "Lucas Armand",
+     "b": "Adama Diop",
      "title": false,
      "result": "",
      "rounds": 3,

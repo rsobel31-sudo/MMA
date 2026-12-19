@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T17:03:35+00:00",
+ "fetched": "2026-12-19T12:18:21+00:00",
  "source": "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
  "signings": [
   {
@@ -404,9 +404,9 @@
    "date": "2026-09-29",
    "division": "Heavyweight",
    "refs": [
-    "https://mmajunkie.usatoday.com/story/sports/ufc/2026/09/29/dana-whites-contender-series-94-live-updates-round-by-round-coverage--live/92009773007/"
+    "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/18/ufc-news-adama-diop-vs-lucas-armand/93300619007/"
    ],
-   "info": "",
+   "info": "UFC Fight Night 300 (Las Vegas) – Lucas Armand",
    "confirmed_by": {
     "source": "Cageside Press",
     "url": "https://cagesidepress.com/2026/09/30/dwcs-adam-diop-reacts-to-criticism-from-dana-white/"
@@ -1059,48 +1059,6 @@
  ],
  "releases": [
   {
-   "name": "Virna Jandiroba",
-   "date": "2026-11-18",
-   "division": "Women's Strawweight",
-   "refs": [
-    "https://www.mmafighting.com/ufc/522228/ufc-releases-former-title-contender-virna-jandiroba-i-was-caught-off-guard-by-this-decision"
-   ],
-   "reason": "Released",
-   "confirmed_by": {
-    "source": "mmafighting.com",
-    "url": "https://www.mmafighting.com/ufc/522228/ufc-releases-former-title-contender-virna-jandiroba-i-was-caught-off-guard-by-this-decision"
-   },
-   "first_seen": "2026-11-19"
-  },
-  {
-   "name": "Ryan Hall",
-   "date": "2026-11-18",
-   "division": "Featherweight",
-   "refs": [
-    "https://www.mmafighting.com/ufc/522274/ryan-hall-parts-ways-with-ufc-5-years-after-last-fight"
-   ],
-   "reason": "Released",
-   "confirmed_by": {
-    "source": "mmafighting.com",
-    "url": "https://www.mmafighting.com/ufc/522274/ryan-hall-parts-ways-with-ufc-5-years-after-last-fight"
-   },
-   "first_seen": "2026-11-19"
-  },
-  {
-   "name": "Wellington Turman",
-   "date": "2026-11-18",
-   "division": "Middleweight",
-   "refs": [
-    "https://www.mmafighting.com/ufc/522274/ryan-hall-parts-ways-with-ufc-5-years-after-last-fight"
-   ],
-   "reason": "Released",
-   "confirmed_by": {
-    "source": "mmafighting.com",
-    "url": "https://www.mmafighting.com/ufc/522274/ryan-hall-parts-ways-with-ufc-5-years-after-last-fight"
-   },
-   "first_seen": "2026-11-19"
-  },
-  {
    "name": "Lee Jeong-yeong",
    "date": "2026-11-20",
    "division": "Featherweight",
@@ -1180,6 +1138,51 @@
     "url": "https://sports.yahoo.com/mma/articles/top-ranked-ufc-contender-announces-130220733.html"
    },
    "first_seen": "2026-12-09"
+  },
+  {
+   "name": "Virna Jandiroba",
+   "date": "2026-11-18",
+   "division": "Women's Strawweight",
+   "refs": [
+    "https://www.mmafighting.com/ufc/522228/ufc-releases-former-title-contender-virna-jandiroba-i-was-caught-off-guard-by-this-decision"
+   ],
+   "reason": "Released",
+   "confirmed_by": {
+    "source": "mmafighting.com",
+    "url": "https://www.mmafighting.com/ufc/522228/ufc-releases-former-title-contender-virna-jandiroba-i-was-caught-off-guard-by-this-decision"
+   },
+   "first_seen": "2026-11-19",
+   "left_table": "2026-12-19"
+  },
+  {
+   "name": "Ryan Hall",
+   "date": "2026-11-18",
+   "division": "Featherweight",
+   "refs": [
+    "https://www.mmafighting.com/ufc/522274/ryan-hall-parts-ways-with-ufc-5-years-after-last-fight"
+   ],
+   "reason": "Released",
+   "confirmed_by": {
+    "source": "mmafighting.com",
+    "url": "https://www.mmafighting.com/ufc/522274/ryan-hall-parts-ways-with-ufc-5-years-after-last-fight"
+   },
+   "first_seen": "2026-11-19",
+   "left_table": "2026-12-19"
+  },
+  {
+   "name": "Wellington Turman",
+   "date": "2026-11-18",
+   "division": "Middleweight",
+   "refs": [
+    "https://www.mmafighting.com/ufc/522274/ryan-hall-parts-ways-with-ufc-5-years-after-last-fight"
+   ],
+   "reason": "Released",
+   "confirmed_by": {
+    "source": "mmafighting.com",
+    "url": "https://www.mmafighting.com/ufc/522274/ryan-hall-parts-ways-with-ufc-5-years-after-last-fight"
+   },
+   "first_seen": "2026-11-19",
+   "left_table": "2026-12-19"
   },
   {
    "name": "Stephen Thompson",
