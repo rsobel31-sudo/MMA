@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-13T17:00:53+00:00",
+ "updated": "2026-12-20T17:00:23+00:00",
  "cards": 10,
- "bouts": 127,
+ "bouts": 128,
  "scoring": {
   "winner": 2,
   "method": 1,
   "round": 1
  },
  "claude": {
-  "n": 127,
-  "winners": 87,
-  "methods": 51,
-  "rounds": 32,
-  "points": 257,
-  "possible": 494,
-  "log_loss": 0.6387
+  "n": 128,
+  "winners": 88,
+  "methods": 52,
+  "rounds": 33,
+  "points": 261,
+  "possible": 498,
+  "log_loss": 0.6369
  },
  "model": {
-  "n": 125,
-  "winners": 83,
-  "methods": 45,
-  "rounds": 30,
-  "points": 241,
-  "log_loss": 0.6674
+  "n": 126,
+  "winners": 84,
+  "methods": 46,
+  "rounds": 31,
+  "points": 245,
+  "log_loss": 0.6656
  },
  "finish_rounds": {
   "n": 20,
   "right": 10
  },
  "market": {
-  "n": 114,
-  "winners": 79
+  "n": 115,
+  "winners": 80
  },
  "overrides": {
   "n": 16,
@@ -53,27 +53,27 @@
    "happened": 16
   },
   "DEC": {
-   "picked": 59,
-   "right": 24,
-   "happened": 55
+   "picked": 60,
+   "right": 25,
+   "happened": 56
   }
  },
  "method_calibration": {
-  "n": 125,
+  "n": 126,
   "KO/TKO": {
-   "expected": 45.96,
+   "expected": 46.25,
    "actual": 56,
-   "z": 1.99
+   "z": 1.92
   },
   "SUB": {
-   "expected": 19.91,
+   "expected": 20.01,
    "actual": 15,
-   "z": -1.26
+   "z": -1.28
   },
   "DEC": {
-   "expected": 59.13,
-   "actual": 54,
-   "z": -0.96
+   "expected": 59.74,
+   "actual": 55,
+   "z": -0.88
   }
  },
  "confidence": [
@@ -87,9 +87,9 @@
   {
    "from": 0.6,
    "to": 0.7,
-   "n": 48,
+   "n": 49,
    "said": 0.642,
-   "won": 0.604
+   "won": 0.612
   },
   {
    "from": 0.7,
@@ -108,9 +108,8 @@
  ],
  "lessons": [
   {
-   "kind": "change",
-   "area": "methods",
-   "text": "KO/TKO: the model expected 46 of 125, 56 happened (z +1.99). `card-picks grade` re-weights KO/TKO in data/card_picks/method_adjust.json; if the gap is in decisions, also re-run `picks calibrate`."
+   "kind": "ok",
+   "text": "Method model: within noise on all three endings over 126 bouts."
   },
   {
    "kind": "wait",

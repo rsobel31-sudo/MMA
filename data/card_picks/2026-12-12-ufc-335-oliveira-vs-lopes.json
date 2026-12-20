@@ -485,7 +485,25 @@
      ]
     }
    },
-   "market_p_a": 0.2992
+   "market_p_a": 0.2992,
+   "result": {
+    "winner": "Ethyn Ewing",
+    "side": "b",
+    "method": "DEC",
+    "round": 3
+   },
+   "claude": {
+    "winner": true,
+    "method": true,
+    "round": true,
+    "points": 4
+   },
+   "model_score": {
+    "winner": true,
+    "method": true,
+    "round": true,
+    "points": 4
+   }
   },
   {
    "bout": "Chase Hooper vs Chris Padilla",
@@ -1033,6 +1051,6 @@
    }
   }
  ],
- "graded": false,
- "graded_at": "2026-12-13T17:00:53+00:00"
+ "graded": true,
+ "graded_at": "2026-12-20T17:00:23+00:00"
 }

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-20T12:18:59+00:00",
+ "fetched": "2026-12-20T17:19:46+00:00",
  "source": "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
  "signings": [
   {
@@ -1059,59 +1059,6 @@
  ],
  "releases": [
   {
-   "name": "Lee Jeong-yeong",
-   "date": "2026-11-20",
-   "division": "Featherweight",
-   "refs": [
-    "https://bloodyelbow.com/2026/11/20/ufc-star-announces-retirement-to-make-final-octagon-appearance-a-send-off-for-both-fighters/"
-   ],
-   "reason": "Retired",
-   "confirmed_by": null,
-   "first_seen": "2026-11-20"
-  },
-  {
-   "name": "Douglas Silva de Andrade",
-   "date": "2026-11-20",
-   "division": "Featherweight",
-   "refs": [
-    "https://heavy.com/sports/ufc/giga-chikadze-among-3-roster-cuts/"
-   ],
-   "reason": "Released",
-   "confirmed_by": {
-    "source": "heavy.com",
-    "url": "https://heavy.com/sports/ufc/giga-chikadze-among-3-roster-cuts/"
-   },
-   "first_seen": "2026-11-21"
-  },
-  {
-   "name": "Giga Chikadze",
-   "date": "2026-11-20",
-   "division": "Featherweight",
-   "refs": [
-    "https://heavy.com/sports/ufc/giga-chikadze-among-3-roster-cuts/"
-   ],
-   "reason": "Released",
-   "confirmed_by": {
-    "source": "heavy.com",
-    "url": "https://heavy.com/sports/ufc/giga-chikadze-among-3-roster-cuts/"
-   },
-   "first_seen": "2026-11-21"
-  },
-  {
-   "name": "William Gomis",
-   "date": "2026-11-20",
-   "division": "Featherweight",
-   "refs": [
-    "https://heavy.com/sports/ufc/giga-chikadze-among-3-roster-cuts/"
-   ],
-   "reason": "Released",
-   "confirmed_by": {
-    "source": "heavy.com",
-    "url": "https://heavy.com/sports/ufc/giga-chikadze-among-3-roster-cuts/"
-   },
-   "first_seen": "2026-11-21"
-  },
-  {
    "name": "Brian Ortega",
    "date": "2026-11-21",
    "division": "Lightweight",
@@ -1138,6 +1085,63 @@
     "url": "https://sports.yahoo.com/mma/articles/top-ranked-ufc-contender-announces-130220733.html"
    },
    "first_seen": "2026-12-09"
+  },
+  {
+   "name": "Lee Jeong-yeong",
+   "date": "2026-11-20",
+   "division": "Featherweight",
+   "refs": [
+    "https://bloodyelbow.com/2026/11/20/ufc-star-announces-retirement-to-make-final-octagon-appearance-a-send-off-for-both-fighters/"
+   ],
+   "reason": "Retired",
+   "confirmed_by": null,
+   "first_seen": "2026-11-20",
+   "left_table": "2026-12-20"
+  },
+  {
+   "name": "Douglas Silva de Andrade",
+   "date": "2026-11-20",
+   "division": "Featherweight",
+   "refs": [
+    "https://heavy.com/sports/ufc/giga-chikadze-among-3-roster-cuts/"
+   ],
+   "reason": "Released",
+   "confirmed_by": {
+    "source": "heavy.com",
+    "url": "https://heavy.com/sports/ufc/giga-chikadze-among-3-roster-cuts/"
+   },
+   "first_seen": "2026-11-21",
+   "left_table": "2026-12-20"
+  },
+  {
+   "name": "Giga Chikadze",
+   "date": "2026-11-20",
+   "division": "Featherweight",
+   "refs": [
+    "https://heavy.com/sports/ufc/giga-chikadze-among-3-roster-cuts/"
+   ],
+   "reason": "Released",
+   "confirmed_by": {
+    "source": "heavy.com",
+    "url": "https://heavy.com/sports/ufc/giga-chikadze-among-3-roster-cuts/"
+   },
+   "first_seen": "2026-11-21",
+   "left_table": "2026-12-20"
+  },
+  {
+   "name": "William Gomis",
+   "date": "2026-11-20",
+   "division": "Featherweight",
+   "refs": [
+    "https://heavy.com/sports/ufc/giga-chikadze-among-3-roster-cuts/"
+   ],
+   "reason": "Released",
+   "confirmed_by": {
+    "source": "heavy.com",
+    "url": "https://heavy.com/sports/ufc/giga-chikadze-among-3-roster-cuts/"
+   },
+   "first_seen": "2026-11-21",
+   "left_table": "2026-12-20"
   },
   {
    "name": "Virna Jandiroba",
