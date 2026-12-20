@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-19",
+ "fetched": "2026-12-20",
  "source": "https://en.wikipedia.org/wiki/List_of_UFC_events",
  "events": [
   {
@@ -188,6 +188,17 @@
      "decided": false,
      "round": "",
      "time": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 13,
+     "segment": "Announced",
+     "weight_class": "Middleweight",
+     "a": "Jackson McVey",
+     "b": "Douglas da Lapa",
+     "title": false,
+     "result": "",
      "rounds": 3,
      "main_event": false
     }
@@ -803,6 +814,17 @@
      "weight_class": "Women's Flyweight",
      "a": "Miranda Maverick",
      "b": "Eduarda Moura",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 9,
+     "segment": "Announced",
+     "weight_class": "Middleweight",
+     "a": "Micha\u0142 Oleksiejczuk",
+     "b": "Vicente Luque",
      "title": false,
      "result": "",
      "rounds": 3,
