@@ -4731,14 +4731,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5838,
+    "p_a": 0.5847,
     "pick": "Joshua Van",
     "method": "Joshua Van by DEC",
-    "method_p": 0.4157,
-    "made": "2026-12-21",
+    "method_p": 0.4162,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -4760,14 +4760,14 @@
     }
    },
    "latest": {
-    "p_a": 0.393,
+    "p_a": 0.3927,
     "pick": "Michael Morales",
     "method": "Carlos Prates by KO/TKO",
-    "method_p": 0.3341,
-    "made": "2026-12-21",
+    "method_p": 0.3339,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -4894,14 +4894,14 @@
     }
    },
    "latest": {
-    "p_a": 0.6881,
+    "p_a": 0.6883,
     "pick": "Quillan Salkilld",
     "method": "Quillan Salkilld by KO/TKO",
     "method_p": 0.3177,
-    "made": "2026-12-21",
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5028,14 +5028,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4203,
+    "p_a": 0.4235,
     "pick": "Robert Whittaker",
     "method": "Robert Whittaker by KO/TKO",
-    "method_p": 0.3727,
-    "made": "2026-12-21",
+    "method_p": 0.3706,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5057,14 +5057,14 @@
     }
    },
    "latest": {
-    "p_a": 0.7598,
+    "p_a": 0.761,
     "pick": "Marwan Rahiki",
     "method": "Marwan Rahiki by KO/TKO",
-    "method_p": 0.658,
-    "made": "2026-12-21",
+    "method_p": 0.6589,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5124,14 +5124,14 @@
     }
    },
    "latest": {
-    "p_a": 0.2284,
+    "p_a": 0.2288,
     "pick": "Joanderson Brito",
     "method": "Joanderson Brito by KO/TKO",
-    "method_p": 0.3027,
-    "made": "2026-12-21",
+    "method_p": 0.3024,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5296,14 +5296,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5113,
+    "p_a": 0.5116,
     "pick": "Pat Sabatini",
     "method": "Vinicius Oliveira by KO/TKO",
-    "method_p": 0.3428,
-    "made": "2026-12-21",
+    "method_p": 0.3426,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5582,14 +5582,14 @@
     }
    },
    "latest": {
-    "p_a": 0.3611,
+    "p_a": 0.3601,
     "pick": "Ignacio Bahamondes",
     "method": "Chidi Njokuani by DEC",
-    "method_p": 0.2963,
-    "made": "2026-12-21",
+    "method_p": 0.2955,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5614,11 +5614,11 @@
     "p_a": 0.221,
     "pick": "Roberto Soldic",
     "method": "Roberto Soldic by KO/TKO",
-    "method_p": 0.4553,
-    "made": "2026-12-21",
+    "method_p": 0.4552,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5640,14 +5640,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4117,
+    "p_a": 0.3914,
     "pick": "Louis Lee Scott",
     "method": "Louis Lee Scott by DEC",
-    "method_p": 0.2954,
-    "made": "2026-12-21",
+    "method_p": 0.3056,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5669,14 +5669,14 @@
     }
    },
    "latest": {
-    "p_a": 0.6489,
+    "p_a": 0.6485,
     "pick": "Magomed Zaynukov",
     "method": "Magomed Zaynukov by DEC",
-    "method_p": 0.4315,
-    "made": "2026-12-21",
+    "method_p": 0.4313,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5698,14 +5698,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5962,
+    "p_a": 0.5952,
     "pick": "Geoff Neal",
     "method": "Geoff Neal by KO/TKO",
-    "method_p": 0.3059,
-    "made": "2026-12-21",
+    "method_p": 0.3053,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5727,14 +5727,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5612,
+    "p_a": 0.5604,
     "pick": "Gable Steveson",
     "method": "Terrance Chatman by KO/TKO",
-    "method_p": 0.3548,
-    "made": "2026-12-21",
+    "method_p": 0.3554,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5756,14 +5756,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5061,
+    "p_a": 0.5049,
     "pick": "Yair Rodriguez",
     "method": "Steve Garcia by KO/TKO",
-    "method_p": 0.3684,
-    "made": "2026-12-21",
+    "method_p": 0.3692,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5785,14 +5785,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5001,
-    "pick": "Sean Brady",
+    "p_a": 0.4989,
+    "pick": "Gabriel Bonfim",
     "method": "Sean Brady by DEC",
-    "method_p": 0.2835,
-    "made": "2026-12-21",
+    "method_p": 0.2828,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5814,14 +5814,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4407,
+    "p_a": 0.4412,
     "pick": "Ezra Elliott",
     "method": "Ezra Elliott by SUB",
-    "method_p": 0.2699,
-    "made": "2026-12-21",
+    "method_p": 0.2696,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5843,14 +5843,14 @@
     }
    },
    "latest": {
-    "p_a": 0.56,
+    "p_a": 0.5604,
     "pick": "Joe Pyfer",
     "method": "Joe Pyfer by KO/TKO",
-    "method_p": 0.42,
-    "made": "2026-12-21",
+    "method_p": 0.4202,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5910,14 +5910,14 @@
     }
    },
    "latest": {
-    "p_a": 0.7139,
+    "p_a": 0.7146,
     "pick": "John Garza",
     "method": "John Garza by KO/TKO",
-    "method_p": 0.5728,
-    "made": "2026-12-21",
+    "method_p": 0.5734,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5939,14 +5939,14 @@
     }
    },
    "latest": {
-    "p_a": 0.6749,
+    "p_a": 0.6746,
     "pick": "Lance Gibson Jr.",
     "method": "Lance Gibson Jr. by KO/TKO",
-    "method_p": 0.4717,
-    "made": "2026-12-21",
+    "method_p": 0.4715,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -5968,14 +5968,14 @@
     }
    },
    "latest": {
-    "p_a": 0.341,
+    "p_a": 0.3389,
     "pick": "Sean Clancy Jr.",
     "method": "Sean Clancy Jr. by KO/TKO",
-    "method_p": 0.3212,
-    "made": "2026-12-21",
+    "method_p": 0.3222,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6111,14 +6111,14 @@
     }
    },
    "latest": {
-    "p_a": 0.6794,
+    "p_a": 0.6789,
     "pick": "Ryan Spann",
     "method": "Ryan Spann by SUB",
-    "method_p": 0.4628,
-    "made": "2026-12-21",
+    "method_p": 0.4625,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6140,14 +6140,14 @@
     }
    },
    "latest": {
-    "p_a": 0.8625,
+    "p_a": 0.8618,
     "pick": "Kennedy Nzechukwu",
     "method": "Kennedy Nzechukwu by KO/TKO",
-    "method_p": 0.7183,
-    "made": "2026-12-21",
+    "method_p": 0.7177,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6169,14 +6169,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5548,
+    "p_a": 0.555,
     "pick": "Gilbert Urbina",
     "method": "Gilbert Urbina by KO/TKO",
-    "method_p": 0.4068,
-    "made": "2026-12-21",
+    "method_p": 0.407,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6198,14 +6198,14 @@
     }
    },
    "latest": {
-    "p_a": 0.7333,
+    "p_a": 0.7317,
     "pick": "Alden Coria",
     "method": "Alden Coria by DEC",
-    "method_p": 0.3943,
-    "made": "2026-12-21",
+    "method_p": 0.3935,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6227,14 +6227,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4771,
+    "p_a": 0.4774,
     "pick": "Gokhan Saricam",
     "method": "Steven Asplund by KO/TKO",
-    "method_p": 0.2804,
-    "made": "2026-12-21",
+    "method_p": 0.2806,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6256,14 +6256,14 @@
     }
    },
    "latest": {
-    "p_a": 0.7886,
+    "p_a": 0.7888,
     "pick": "Sam Hughes",
     "method": "Sam Hughes by DEC",
     "method_p": 0.5252,
-    "made": "2026-12-21",
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6285,14 +6285,14 @@
     }
    },
    "latest": {
-    "p_a": 0.346,
+    "p_a": 0.3426,
     "pick": "Sam Patterson",
     "method": "Sam Patterson by KO/TKO",
-    "method_p": 0.464,
-    "made": "2026-12-21",
+    "method_p": 0.4663,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6318,10 +6318,10 @@
     "pick": "Tresean Gore",
     "method": "Marc-Andre Barriault by KO/TKO",
     "method_p": 0.3414,
-    "made": "2026-12-21",
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6381,14 +6381,14 @@
     }
    },
    "latest": {
-    "p_a": 0.2732,
+    "p_a": 0.2727,
     "pick": "Daniil Donchenko",
     "method": "Daniil Donchenko by KO/TKO",
-    "method_p": 0.4934,
-    "made": "2026-12-21",
+    "method_p": 0.4937,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6410,14 +6410,14 @@
     }
    },
    "latest": {
-    "p_a": 0.8151,
+    "p_a": 0.8153,
     "pick": "Azamat Bekoev",
     "method": "Azamat Bekoev by KO/TKO",
-    "method_p": 0.7048,
-    "made": "2026-12-21",
+    "method_p": 0.7049,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6439,14 +6439,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5565,
+    "p_a": 0.5576,
     "pick": "Trent Miller",
     "method": "Trent Miller by KO/TKO",
-    "method_p": 0.4157,
-    "made": "2026-12-21",
+    "method_p": 0.4164,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6468,14 +6468,14 @@
     }
    },
    "latest": {
-    "p_a": 0.367,
+    "p_a": 0.3669,
     "pick": "Roman Puga",
     "method": "Roman Puga by KO/TKO",
     "method_p": 0.3549,
-    "made": "2026-12-21",
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6497,14 +6497,14 @@
     }
    },
    "latest": {
-    "p_a": 0.403,
+    "p_a": 0.404,
     "pick": "Ramiro Jimenez",
     "method": "Ramiro Jimenez by KO/TKO",
-    "method_p": 0.4023,
-    "made": "2026-12-21",
+    "method_p": 0.4017,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6559,10 +6559,10 @@
     "pick": "Marina Spasic",
     "method": "Marina Spasic by KO/TKO",
     "method_p": 0.2261,
-    "made": "2026-12-21",
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6584,14 +6584,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4158,
+    "p_a": 0.4168,
     "pick": "Jhonata Diniz",
     "method": "Tai Tuivasa by KO/TKO",
-    "method_p": 0.3596,
-    "made": "2026-12-21",
+    "method_p": 0.3604,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6651,14 +6651,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5201,
+    "p_a": 0.5189,
     "pick": "Richard Harris",
     "method": "Javad Mahjoub by KO/TKO",
-    "method_p": 0.3356,
-    "made": "2026-12-21",
+    "method_p": 0.3364,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6756,14 +6756,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5224,
+    "p_a": 0.5219,
     "pick": "Smilla Sundell",
     "method": "Melissa Mullins by DEC",
-    "method_p": 0.2571,
-    "made": "2026-12-21",
+    "method_p": 0.2574,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6785,14 +6785,14 @@
     }
    },
    "latest": {
-    "p_a": 0.7627,
+    "p_a": 0.7624,
     "pick": "Damian Piwowarczyk",
     "method": "Damian Piwowarczyk by SUB",
-    "method_p": 0.5148,
-    "made": "2026-12-21",
+    "method_p": 0.5146,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6814,14 +6814,14 @@
     }
    },
    "latest": {
-    "p_a": 0.3612,
+    "p_a": 0.3688,
     "pick": "Delphine Benouaich",
     "method": "Delphine Benouaich by DEC",
-    "method_p": 0.3298,
-    "made": "2026-12-21",
+    "method_p": 0.3257,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6843,14 +6843,14 @@
     }
    },
    "latest": {
-    "p_a": 0.437,
+    "p_a": 0.4351,
     "pick": "Jimmy Crute",
     "method": "Jimmy Crute by KO/TKO",
-    "method_p": 0.3188,
-    "made": "2026-12-21",
+    "method_p": 0.3198,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6876,10 +6876,10 @@
     "pick": "Nina Nikolija Milosevic",
     "method": "Nina Nikolija Milosevic by KO/TKO",
     "method_p": 0.5302,
-    "made": "2026-12-21",
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6901,14 +6901,14 @@
     }
    },
    "latest": {
-    "p_a": 0.24,
+    "p_a": 0.2399,
     "pick": "Preston LaGrange",
     "method": "Preston LaGrange by SUB",
-    "method_p": 0.5428,
-    "made": "2026-12-21",
+    "method_p": 0.5429,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6930,14 +6930,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4334,
+    "p_a": 0.4074,
     "pick": "Carlos Vera",
     "method": "Cody Garbrandt by DEC",
-    "method_p": 0.3039,
-    "made": "2026-12-21",
+    "method_p": 0.2857,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6959,14 +6959,14 @@
     }
    },
    "latest": {
-    "p_a": 0.6781,
+    "p_a": 0.6778,
     "pick": "Jovan Leka",
     "method": "Jovan Leka by KO/TKO",
-    "method_p": 0.4666,
-    "made": "2026-12-21",
+    "method_p": 0.4663,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -6988,14 +6988,14 @@
     }
    },
    "latest": {
-    "p_a": 0.7976,
+    "p_a": 0.7982,
     "pick": "Taner Trembley",
     "method": "Taner Trembley by KO/TKO",
-    "method_p": 0.5153,
-    "made": "2026-12-21",
+    "method_p": 0.5157,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7017,14 +7017,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4945,
+    "p_a": 0.4943,
     "pick": "Alex Perez",
     "method": "Mitch Raposo by DEC",
-    "method_p": 0.3013,
-    "made": "2026-12-21",
+    "method_p": 0.3012,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7050,10 +7050,10 @@
     "pick": "Sean King III",
     "method": "Sean King III by KO/TKO",
     "method_p": 0.5845,
-    "made": "2026-12-21",
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7075,14 +7075,14 @@
     }
    },
    "latest": {
-    "p_a": 0.9047,
+    "p_a": 0.9049,
     "pick": "Cezary Oleksiejczuk",
     "method": "Cezary Oleksiejczuk by KO/TKO",
-    "method_p": 0.7324,
-    "made": "2026-12-21",
+    "method_p": 0.7325,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7104,14 +7104,14 @@
     }
    },
    "latest": {
-    "p_a": 0.3739,
+    "p_a": 0.3733,
     "pick": "Nassourdine Imavov",
     "method": "Nassourdine Imavov by DEC",
-    "method_p": 0.453,
-    "made": "2026-12-21",
+    "method_p": 0.4534,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7133,14 +7133,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5325,
+    "p_a": 0.5308,
     "pick": "Jorge Masvidal",
     "method": "Jorge Masvidal by KO/TKO",
-    "method_p": 0.3111,
-    "made": "2026-12-21",
+    "method_p": 0.3101,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7162,14 +7162,14 @@
     }
    },
    "latest": {
-    "p_a": 0.6154,
+    "p_a": 0.6159,
     "pick": "Caio Borralho",
     "method": "Caio Borralho by DEC",
-    "method_p": 0.3381,
-    "made": "2026-12-21",
+    "method_p": 0.3385,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7191,14 +7191,14 @@
     }
    },
    "latest": {
-    "p_a": 0.3412,
+    "p_a": 0.3407,
     "pick": "Adam Livingston",
     "method": "Adam Livingston by KO/TKO",
-    "method_p": 0.4017,
-    "made": "2026-12-21",
+    "method_p": 0.4019,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7220,14 +7220,14 @@
     }
    },
    "latest": {
-    "p_a": 0.7818,
+    "p_a": 0.7825,
     "pick": "Ryan Gandra",
     "method": "Ryan Gandra by KO/TKO",
-    "method_p": 0.6108,
-    "made": "2026-12-21",
+    "method_p": 0.6114,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7249,14 +7249,14 @@
     }
    },
    "latest": {
-    "p_a": 0.2936,
+    "p_a": 0.2933,
     "pick": "Valesca Machado",
     "method": "Valesca Machado by DEC",
-    "method_p": 0.3747,
-    "made": "2026-12-21",
+    "method_p": 0.3748,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7278,14 +7278,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4249,
+    "p_a": 0.4224,
     "pick": "Esteban Ribovics",
     "method": "Esteban Ribovics by KO/TKO",
-    "method_p": 0.4061,
-    "made": "2026-12-21",
+    "method_p": 0.4079,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7307,14 +7307,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4093,
+    "p_a": 0.4098,
     "pick": "Salhahuddin Everett",
     "method": "Salhahuddin Everett by KO/TKO",
-    "method_p": 0.4062,
-    "made": "2026-12-21",
+    "method_p": 0.4059,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7336,14 +7336,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5494,
+    "p_a": 0.5496,
     "pick": "Miranda Maverick",
     "method": "Miranda Maverick by DEC",
-    "method_p": 0.3309,
-    "made": "2026-12-21",
+    "method_p": 0.331,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7365,14 +7365,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4753,
+    "p_a": 0.4754,
     "pick": "Ryan Kuse",
     "method": "Ryan Kuse by DEC",
     "method_p": 0.3412,
-    "made": "2026-12-21",
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7398,10 +7398,10 @@
     "pick": "Alexia Thainara",
     "method": "Alexia Thainara by DEC",
     "method_p": 0.3454,
-    "made": "2026-12-21",
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7423,14 +7423,14 @@
     }
    },
    "latest": {
-    "p_a": 0.2472,
+    "p_a": 0.2466,
     "pick": "MarQuel Mederos",
     "method": "MarQuel Mederos by KO/TKO",
-    "method_p": 0.5008,
-    "made": "2026-12-21",
+    "method_p": 0.5012,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7481,14 +7481,14 @@
     }
    },
    "latest": {
-    "p_a": 0.6399,
+    "p_a": 0.6395,
     "pick": "Manon Fiorot",
     "method": "Manon Fiorot by DEC",
-    "method_p": 0.4268,
-    "made": "2026-12-21",
+    "method_p": 0.4264,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7510,14 +7510,14 @@
     }
    },
    "latest": {
-    "p_a": 0.5689,
+    "p_a": 0.5693,
     "pick": "Ismail Naurdiev",
     "method": "Ismail Naurdiev by DEC",
-    "method_p": 0.2967,
-    "made": "2026-12-21",
+    "method_p": 0.2969,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7539,14 +7539,14 @@
     }
    },
    "latest": {
-    "p_a": 0.6018,
+    "p_a": 0.6041,
     "pick": "Anthony Wint",
     "method": "Anthony Wint by KO/TKO",
-    "method_p": 0.297,
-    "made": "2026-12-21",
+    "method_p": 0.2981,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7568,14 +7568,14 @@
     }
    },
    "latest": {
-    "p_a": 0.594,
+    "p_a": 0.5942,
     "pick": "Charles Jourdain",
     "method": "Charles Jourdain by DEC",
-    "method_p": 0.4392,
-    "made": "2026-12-21",
+    "method_p": 0.4393,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7597,14 +7597,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4828,
+    "p_a": 0.482,
     "pick": "Carli Judice",
     "method": "Carli Judice by KO/TKO",
-    "method_p": 0.4196,
-    "made": "2026-12-21",
+    "method_p": 0.4203,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7626,14 +7626,14 @@
     }
    },
    "latest": {
-    "p_a": 0.8659,
+    "p_a": 0.8717,
     "pick": "Luis Hernandez",
     "method": "Luis Hernandez by KO/TKO",
-    "method_p": 0.436,
-    "made": "2026-12-21",
+    "method_p": 0.4388,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7655,14 +7655,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4545,
+    "p_a": 0.4552,
     "pick": "Richie Miranda",
     "method": "Richie Miranda by DEC",
-    "method_p": 0.4015,
-    "made": "2026-12-21",
+    "method_p": 0.401,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7684,14 +7684,14 @@
     }
    },
    "latest": {
-    "p_a": 0.3399,
+    "p_a": 0.344,
     "pick": "Adama Diop",
     "method": "Adama Diop by KO/TKO",
-    "method_p": 0.5657,
-    "made": "2026-12-21",
+    "method_p": 0.5622,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   },
@@ -7713,14 +7713,14 @@
     }
    },
    "latest": {
-    "p_a": 0.4171,
+    "p_a": 0.4174,
     "pick": "Douglas Lapa",
     "method": "Douglas Lapa by KO/TKO",
-    "method_p": 0.2399,
-    "made": "2026-12-21",
+    "method_p": 0.2397,
+    "made": "2026-12-22",
     "model": {
-     "scale": 0.82,
-     "trained_on": 93910
+     "scale": 0.819,
+     "trained_on": 94466
     }
    }
   }
