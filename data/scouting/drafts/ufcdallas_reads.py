@@ -1,7 +1,7 @@
 """Draft scouting reads for UFC Fight Night: Rodriguez vs. Garcia (Dallas, 2027-01-16), Tuesday 2026-12-15.
 
 logit: how far (log-odds, 0..0.8) the read moves the model toward `favours`, for what the model can't see. The model's
-number (stats only, toward a) is from `card-picks draft` of 2026-12-15. BestFightOdds has no FanDuel lines for the card
+number (stats only, toward a) is from `card-picks draft` of 2026-12-15 (McVey-da Lapa, added later, from 2026-12-22). BestFightOdds has no FanDuel lines for the card
 yet, so there is no market number; no outlet has published picks. Every read is 0 until fight week; the factors come
 from the scouting reports of 2026-12-08.
 """
@@ -64,6 +64,10 @@ READS = [
     rd("Steven Asplund", "Gokhan Saricam", 0.47, "Gokhan Saricam",
        "Close on the model; Saricam knocked out Boser in his debut, Asplund was out-wrestled by Petrino.",
        ["Saricam's power", "Saricam's age (against)"]),
+    rd("Jackson McVey", "Douglas da Lapa", 0.42, "Douglas da Lapa",
+       "Added 2026-12-22. The model has the unbeaten debutant at 58%. McVey's fights all end inside two rounds, and he "
+       "has been submitted twice; da Lapa has six knockouts and no submission threat. No lean until fight week.",
+       ["Da Lapa's power", "McVey's porous defense (against)", "McVey's R1 finishing", "Da Lapa's UFC debut (against)"]),
     rd("Sam Hughes", "Karolina Kowalkiewicz", 0.79, "Sam Hughes",
        "Kowalkiewicz is 41 on three straight losses and out since October 2025.",
        ["Kowalkiewicz's age and form (against)", "Hughes absorbs a lot (against)"]),

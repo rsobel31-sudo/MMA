@@ -1,0 +1,50 @@
+{
+ "name": "Jackson McVey",
+ "updated": "2026-12-22T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "An MMA Lab middleweight (8-2, age 27), 2-2 in the UFC: submitted by Brunno Ferreira (R1) and Zachary Reese (R2) in his first two, then a R1 submission of Sedriques Dumas and a R1 knockout of Wesley Schultz in August. Every one of his ten fights has ended inside two rounds.",
+ "how_they_fight": {
+  "Striking": "Aggressive and busy (about 5.7 significant strikes a minute) with real power: about 1.1 knockdowns per 15 minutes, four R1 knockouts.",
+  "Grappling": "Four R1 submission wins; hunts chokes in scrambles.",
+  "Defense": "Very hittable (43% striking defense, 4.1 absorbed a minute) and stops only about a third of takedowns; both losses were submissions.",
+  "Pace & cardio": "Never past R2 in his career.",
+  "Fight IQ": "All-action; looks for the finish from the opening exchange."
+ },
+ "patterns": [
+  "Every fight ends in R1 or R2",
+  "R1 knockouts and submissions"
+ ],
+ "concerns": [
+  "Submitted in both losses",
+  "Poor takedown defense",
+  "Untested in a long fight"
+ ],
+ "keys_to_beat": [
+  "Take him down and hunt the neck",
+  "Survive the opening rush and drag him into R3"
+ ],
+ "news": [
+  {
+   "date": "2026-12-22",
+   "text": "Faces debuting Contender Series winner Douglas da Lapa at UFC Dallas.",
+   "source": "https://www.sherdog.com/fighter/Douglas-da-Lapa-374446"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "Sherdog",
+   "author": "",
+   "title": "Douglas 'Robozinho' da Lapa fighter page",
+   "url": "https://www.sherdog.com/fighter/Douglas-da-Lapa-374446",
+   "date": "2026-12-22"
+  }
+ ],
+ "depth": "moderate"
+}

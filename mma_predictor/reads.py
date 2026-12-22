@@ -130,9 +130,13 @@ class Pundits:
             self.rows = [json.loads(l) for l in self.path.read_text().splitlines() if l.strip()]
 
     def add(self, row: Dict[str, object]) -> bool:
-        key = (row["event"], pair_id(row["a"], row["b"]), row["outlet"], row.get("author", ""))
+        # Authors match accent- and case-insensitively ('Beaupré' / 'Beaupre'), so a re-parse spelled differently
+        # updates the pick instead of adding a duplicate.
+        fold = lambda n: unicodedata.normalize("NFKD", str(n or "")).encode("ascii", "ignore").decode().lower().strip()  # noqa: E731
+        key = (row["event"], pair_id(row["a"], row["b"]), row["outlet"], fold(row.get("author", "")))
         for r in self.rows:
-            if (r["event"], pair_id(r["a"], r["b"]), r["outlet"], r.get("author", "")) == key:
+            if (r["event"], pair_id(r["a"], r["b"]), r["outlet"], fold(r.get("author", ""))) == key:
+                row = dict(row, author=r.get("author", row.get("author", "")))
                 # Archive picks (scout history) are graded on import: a re-parse may correct pick and grade alike.
                 r.update({k: v for k, v in row.items() if k != "grade" or "published" in row})
                 return False

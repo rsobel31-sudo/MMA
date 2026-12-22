@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-22T11:54:38+00:00",
+ "checked": "2026-12-22T16:59:22+00:00",
  "ok": false,
  "failed": [
+  "Wikipedia UFC rankings",
   "Search: Cageside Press",
-  "Search: BJPenn.com",
-  "Search: LowKick MMA"
+  "Search: BJPenn.com"
  ],
  "sources": [
   {
@@ -12,15 +12,15 @@
    "used_by": "fight records, prospects, refresh",
    "ok": true,
    "detail": "18 bouts on a known fighter page",
-   "seconds": 2.3,
+   "seconds": 1.0,
    "last_ok": "2026-12-22"
   },
   {
    "source": "Sherdog event listings",
    "used_by": "prospect fights this week",
    "ok": true,
-   "detail": "129 upcoming events listed",
-   "seconds": 2.1,
+   "detail": "128 upcoming events listed",
+   "seconds": 2.0,
    "last_ok": "2026-12-22"
   },
   {
@@ -28,7 +28,7 @@
    "used_by": "weekly refresh",
    "ok": true,
    "detail": "5 UFC events in the last 45 days",
-   "seconds": 3.0,
+   "seconds": 1.2,
    "last_ok": "2026-12-22"
   },
   {
@@ -36,7 +36,7 @@
    "used_by": "prospects crawl",
    "ok": true,
    "detail": "25 ranked lightweights",
-   "seconds": 7.4,
+   "seconds": 1.9,
    "last_ok": "2026-12-22"
   },
   {
@@ -44,7 +44,7 @@
    "used_by": "ratings, prospects",
    "ok": true,
    "detail": "18 bouts with ratings",
-   "seconds": 7.4,
+   "seconds": 1.7,
    "last_ok": "2026-12-22"
   },
   {
@@ -52,7 +52,7 @@
    "used_by": "betting sheet (FanDuel)",
    "ok": true,
    "detail": "7 events; UFC Vegas 125: 1 bouts, 1 with FanDuel moneylines",
-   "seconds": 3.5,
+   "seconds": 3.6,
    "last_ok": "2026-12-22"
   },
   {
@@ -60,7 +60,7 @@
    "used_by": "closing lines, signings",
    "ok": true,
    "detail": "19 bouts with lines",
-   "seconds": 2.8,
+   "seconds": 2.6,
    "last_ok": "2026-12-22"
   },
   {
@@ -76,15 +76,15 @@
    "used_by": "divisions and gender",
    "ok": true,
    "detail": "654 fighters on the UFC roster",
-   "seconds": 1.5,
+   "seconds": 1.4,
    "last_ok": "2026-12-22"
   },
   {
    "source": "Wikipedia UFC rankings",
    "used_by": "rankings comparison",
-   "ok": true,
-   "detail": "330 ranked fighters",
-   "seconds": 1.2,
+   "ok": false,
+   "detail": "HTTPError: HTTP Error 429: Too many requests (f061ab2)",
+   "seconds": 0.7,
    "last_ok": "2026-12-22"
   },
   {
@@ -92,7 +92,7 @@
    "used_by": "per-fight stats",
    "ok": true,
    "detail": "HTTP 206, zip archive",
-   "seconds": 0.5,
+   "seconds": 0.4,
    "last_ok": "2026-12-22"
   },
   {
@@ -108,7 +108,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "50 items, 50 from the last 14 days",
-   "seconds": 0.2,
+   "seconds": 0.1,
    "last_ok": "2026-12-22"
   },
   {
@@ -124,7 +124,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "10 items, 10 from the last 14 days",
-   "seconds": 1.0,
+   "seconds": 0.9,
    "last_ok": "2026-12-22"
   },
   {
@@ -140,7 +140,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "25 items, 25 from the last 14 days",
-   "seconds": 1.2,
+   "seconds": 1.4,
    "last_ok": "2026-12-22"
   },
   {
@@ -148,7 +148,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "50 items, 37 from the last 14 days",
-   "seconds": 0.8,
+   "seconds": 0.9,
    "last_ok": "2026-12-22"
   },
   {
@@ -164,15 +164,15 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "21 items, 21 from the last 14 days",
-   "seconds": 0.4,
+   "seconds": 0.2,
    "last_ok": "2026-12-22"
   },
   {
    "source": "News: Yahoo Sports",
    "used_by": "scouting",
    "ok": true,
-   "detail": "30 items, 30 from the last 14 days",
-   "seconds": 3.4,
+   "detail": "29 items, 29 from the last 14 days",
+   "seconds": 1.0,
    "last_ok": "2026-12-22"
   },
   {
@@ -180,7 +180,7 @@
    "used_by": "scouting",
    "ok": false,
    "detail": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.3,
+   "seconds": 0.4,
    "last_ok": "2026-12-12"
   },
   {
@@ -194,10 +194,10 @@
   {
    "source": "Search: LowKick MMA",
    "used_by": "scouting",
-   "ok": false,
-   "detail": "HTTPError: HTTP Error 403: Forbidden",
-   "seconds": 0.2,
-   "last_ok": "2026-12-20"
+   "ok": true,
+   "detail": "20 search results",
+   "seconds": 3.3,
+   "last_ok": "2026-12-22"
   }
  ]
 }

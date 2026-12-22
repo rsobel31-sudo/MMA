@@ -1,0 +1,61 @@
+{
+ "name": "Douglas da Lapa",
+ "updated": "2026-12-22T20:00:00+00:00",
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "summary": "An unbeaten Brazilian middleweight ('Robozinho', 7-0) who won his UFC contract on the Contender Series in October by dropping Davi Cabral with a two-punch combination and finishing him with ground strikes at 0:19 of R3. UFC debut. Our dataset doesn't hold his record yet; this report leans on his profiles.",
+ "how_they_fight": {
+  "Striking": "Power puncher: six of his seven wins are knockouts.",
+  "Grappling": "No submission wins; finishes with ground strikes after knockdowns.",
+  "Defense": "Never beaten.",
+  "Pace & cardio": "Has gone into R3 and still finished.",
+  "Fight IQ": "Patient enough to build to a finish."
+ },
+ "patterns": [
+  "Knockouts, including late",
+  "Follows knockdowns with ground strikes"
+ ],
+ "concerns": [
+  "UFC debut",
+  "Untested against a submission threat"
+ ],
+ "keys_to_beat": [
+  "Take him down",
+  "Hurt him early"
+ ],
+ "news": [
+  {
+   "date": "2026-10-14",
+   "text": "Won his UFC contract on the Contender Series (TKO of Davi Cabral in R3).",
+   "source": "https://sports.yahoo.com/articles/dana-white-mistakes-douglas-lapa-055419942.html"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Makes his UFC debut against Jackson McVey at UFC Dallas.",
+   "source": "https://www.sherdog.com/fighter/Douglas-da-Lapa-374446"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Sherdog",
+   "author": "",
+   "title": "Douglas 'Robozinho' da Lapa fighter page",
+   "url": "https://www.sherdog.com/fighter/Douglas-da-Lapa-374446",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "ESPN",
+   "author": "",
+   "title": "Douglas da Lapa MMA profile",
+   "url": "https://www.espn.com/mma/fighter/_/id/5401598/douglas-da-lapa",
+   "date": "2026-12-22"
+  },
+  {
+   "outlet": "MMA Junkie (via Yahoo)",
+   "author": "",
+   "title": "Dana White mistakes Douglas Lapa for 34-year-old at DWCS contract reveal",
+   "url": "https://sports.yahoo.com/articles/dana-white-mistakes-douglas-lapa-055419942.html",
+   "date": "2026-10-14"
+  }
+ ],
+ "depth": "thin"
+}

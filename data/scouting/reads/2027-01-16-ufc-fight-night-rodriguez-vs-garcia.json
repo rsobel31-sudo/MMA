@@ -227,6 +227,26 @@
    "pundits": []
   },
   {
+   "a": "Jackson McVey",
+   "b": "Douglas da Lapa",
+   "favours": "Douglas da Lapa",
+   "logit": 0.0,
+   "confidence": "low",
+   "reasoning": "Added 2026-12-22. The model has the unbeaten debutant at 58%. McVey's fights all end inside two rounds, and he has been submitted twice; da Lapa has six knockouts and no submission threat. No lean until fight week.",
+   "factors": [
+    "Da Lapa's power",
+    "McVey's porous defense (against)",
+    "McVey's R1 finishing",
+    "Da Lapa's UFC debut (against)"
+   ],
+   "p_model": 0.42,
+   "p_market": null,
+   "event": "UFC Fight Night: Rodríguez vs. Garcia",
+   "date": "2027-01-16",
+   "created": "2026-12-15T21:00:00+00:00",
+   "pundits": []
+  },
+  {
    "a": "Sam Hughes",
    "b": "Karolina Kowalkiewicz",
    "favours": "Sam Hughes",
