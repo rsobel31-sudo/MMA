@@ -551,6 +551,12 @@
    "fightmatrix": null
   },
   {
+   "name": "Alexandre Barros",
+   "sherdog": "1976-09-19",
+   "ufcstats": "1976-11-19",
+   "fightmatrix": null
+  },
+  {
    "name": "Neil Grove",
    "sherdog": "1971-08-01",
    "ufcstats": "1971-01-18",
@@ -979,11 +985,11 @@
  ],
  "dob": {
   "agree": 2567,
-  "differ, unresolved (Sherdog kept)": 109,
+  "differ, unresolved (Sherdog kept)": 110,
   "differ, Fight Matrix sides with Sherdog": 67
  },
  "height": {
-  "agree": 2556,
+  "agree": 2557,
   "differ": 188
  },
  "reach": {
@@ -993,11 +999,11 @@
  },
  "odds": {
   "odds bouts": 16864,
-  "matched": 13466,
-  "unmatched": 1996,
+  "matched": 13468,
+  "unmatched": 1993,
   "bad lines": 0,
   "pages disagree": 7,
   "both pages": 9066,
-  "no lines": 1395
+  "no lines": 1396
  }
 }
