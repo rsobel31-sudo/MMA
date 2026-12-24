@@ -43,8 +43,13 @@ FEEDS = {
 }
 SYNDICATED = {"MMA Junkie": "MMA Junkie", "Uncrowned": "Uncrowned", "SB Nation": "SB Nation",
               "MMA Knockout On SI": "MMA Knockout (SI)", "Sherdog": "Sherdog"}
-# Outlets whose archives answer https://<host>/wp-json/wp/v2/posts?search=...
-SEARCHABLE = {
+# Outlets whose archives answer https://<host>/wp-json/wp/v2/posts?search=... (none since December 2026; see below).
+SEARCHABLE: Dict[str, str] = {}
+# Outlets whose archive search stopped answering in December 2026: HTTP 403 on the JSON search (BJPenn and LowKick
+# behind a Cloudflare challenge, which is never to be got around; Cageside's robots.txt also disallows its /?s= search
+# pages). Their own feeds (FEEDS) still answer, so `scout news` keeps collecting their new stories into the index. The
+# health check probes the JSON search weekly and says when one answers again (move it back to SEARCHABLE then).
+SEARCH_BLOCKED = {
     "Cageside Press": "https://cagesidepress.com",
     "BJPenn.com": "https://www.bjpenn.com",
     "LowKick MMA": "https://www.lowkickmma.com",

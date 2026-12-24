@@ -114,6 +114,19 @@ def checks() -> List[Tuple[str, str, Callable]]:
             return _at_least(1, len(news.parse_wp(get(f, news.wp_search_url(base, "Pereira")), outlet)), "search results")
         return run
 
+    def blocked(outlet, base):
+        # Search known to answer 403: never a failure (its feed is checked above). Probed on Mondays
+        # only, to say when its search answers again.
+        def run(f):
+            if date.today().weekday() != 0:
+                return True, "search known blocked (HTTP 403); its feed is used instead; probed on Mondays"
+            try:
+                n = len(news.parse_wp(get(f, news.wp_search_url(base, "Pereira")), outlet))
+            except Exception as exc:  # noqa: BLE001
+                return True, f"still blocked ({type(exc).__name__}: {str(exc)[:60]}); its feed is used instead"
+            return True, (f"answers again ({n} results): move it back to news.SEARCHABLE" if n else "answered with no results")
+        return run
+
     out = [
         ("Sherdog fighter pages", "fight records, prospects, refresh", sherdog_fighter),
         ("Sherdog event listings", "prospect fights this week", sherdog_events),
@@ -129,6 +142,7 @@ def checks() -> List[Tuple[str, str, Callable]]:
     ]
     out += [(f"News: {o}", "scouting", feed(o, u)) for o, u in news.FEEDS.items()]
     out += [(f"Search: {o}", "scouting", wp(o, b)) for o, b in news.SEARCHABLE.items()]
+    out += [(f"Search (blocked): {o}", "scouting, weekly probe", blocked(o, b)) for o, b in news.SEARCH_BLOCKED.items()]
     return out
 
 
