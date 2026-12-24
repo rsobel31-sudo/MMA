@@ -52,7 +52,7 @@ Scouting comes first: follow **SCOUTING.md** "Fight week" for this weekend's car
 
 1. Refresh the news.
 2. Write any missing reports and update the others with fight-week news: weigh-ins, replacements, injuries.
-3. Record every pundit pick published since Tuesday: Sherdog's main card preview, MMA Fighting staff picks, MMA Mania previews.
+3. Record every pundit pick published since Tuesday: Sherdog's main card preview, CBS Sports, ESPN and SI staff picks, Combat Press staff picks (MMA Fighting and MMA Mania opt out of our reads).
 4. Finalize a read for every bout.
 5. Sync the `scouting` collection.
 
@@ -212,10 +212,9 @@ After the refresh (so the recap includes last night's card):
 2. **Play-by-play sweep.** `python -m mma_predictor fight-recaps --show` (the refresh already collected it; this
    re-runs it and prints the reading packet). For every bout it gathers, through each outlet's RSS feed and our news
    index: Sherdog's "play-by-play, results & round scoring" (every bout, round by round, with three Sherdog writers'
-   score for each round), MMA Mania's live results (main card round by round, a paragraph per prelim), and per-bout recaps (Cageside Press,
-   MMA Fighting, Sherdog, BJPenn, LowKick MMA, and MMA Junkie and Uncrowned through Yahoo). Play-by-play sources:
-   Sherdog (sherdog.com/news, "...-playbyplay-results-round-scoring"), MMA Mania (mmamania.com/ufc-results,
-   "...-live-results-highlights-play-by-play") and MMA Junkie's live updates when Yahoo republishes them. MMA Junkie's
+   score for each round) and per-bout recaps (the outlets in `fight_recaps.RECAP_OUTLETS`: Cageside Press, Sherdog,
+   MMA Weekly, MMA News, and MMA Junkie and Uncrowned through Yahoo; MMA Fighting, MMA Mania and BJPenn opt out of our
+   reads). Play-by-play sources: Sherdog (sherdog.com/news, "...-playbyplay-results-round-scoring") and MMA Junkie's live updates when Yahoo republishes them. MMA Junkie's
    own site and feed refuse automated reads (HTTP 402), so its stories come only through Yahoo's MMA feed
    (`sports.yahoo.com/mma/rss/`, collected daily by `scout news`, each item credited to its original outlet; outlets
    we don't use are skipped). Yahoo's copy of Sherdog's play-by-play is the same article, not a second source. The outlets' text stays in `.cache/recaps/`; the committed index

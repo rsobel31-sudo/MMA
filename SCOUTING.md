@@ -24,36 +24,42 @@ Article text is cached in `.cache/` for reading and never committed.
 
 ## Sources
 
-**Feeds (`scout news`):**
+**Feeds (`scout news`, the list in `news.FEEDS`):**
 
-- MMA Fighting
 - Sherdog
 - Bloody Elbow
 - Cageside Press
-- MMA Mania
-- BJPenn.com
 - MMA Weekly
-- LowKick MMA
 - ESPN
+- MMA News
+- Middle Easy
+- MMA Intel (weekly written analysis)
+- UFC.com (official news and fight-week previews)
+- Yahoo Sports (MMA Junkie, Uncrowned and SI's MMA Knockout come through it)
 
-**Archive search (`scout search`):**
+**Archive search (`scout search`):** none answers at the moment. Cageside Press's search returns 403 and its
+robots.txt disallows its search pages; the health check probes it on Mondays and says when it answers again.
 
-- Cageside Press
-- BJPenn.com
-- LowKick MMA
+**Not read:** MMA Fighting, MMA Mania and BJPenn.com (their robots.txt disallows Claude-User, Anthropic's agent for
+fetches made on a person's behalf, so the fetcher refuses them anywhere, links included); LowKick MMA (feed and search
+behind a Cloudflare challenge, never to be got around); Tapology; MMA Junkie directly (only via Yahoo).
+
+**Finding more:** `python scripts/source_audit.py` re-checks every feed we use and every outlet in
+`data/sources/candidates.json` (robots.txt for us and Claude-User, the feed, how many items name a roster fighter).
+Add a candidate to `news.FEEDS` when robots.txt allows both, the feed is current and most items name a roster fighter;
+record rejected ones there with the reason.
 
 **Read directly each fight week (the best style analysis):**
 
 - UFC.com: *Fight By Fight Preview* and *Coach Conversation*.
 - Sherdog: the prelims and main-card previews (one page per bout, each with a pick).
-- MMA Mania: *Odds, full fight preview and prediction* for each bout.
-- MMA Fighting: staff picks (usually posted Thursday or Friday).
+- CBS Sports, ESPN and SI staff picks; Combat Press staff picks (see `data/scouting/pick_sources.json`).
 
 **Web search** fills gaps. Treat search summaries as leads, not facts, and check them against the article or our records.
 
 Two rules:
 
-- **Verify.** Records, results and methods must match our verified fight data. If a claim comes from a single outlet, say so ("per MMA Mania"). When sources disagree, write down the disagreement rather than picking one.
+- **Verify.** Records, results and methods must match our verified fight data. If a claim comes from a single outlet, say so ("per Sherdog"). When sources disagree, write down the disagreement rather than picking one.
 - **Our own words.** Summarize and cite; short quotes only.
 
 ## Fight week

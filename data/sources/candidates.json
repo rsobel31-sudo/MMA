@@ -1,0 +1,95 @@
+{
+ "_comment": "Outlets checked by scripts/source_audit.py. status: used (in news.FEEDS), candidate (re-probed each audit), rejected (why). A candidate is added to news.FEEDS when robots.txt allows us and Claude-User, the feed answers with recent items, and most items name a roster fighter.",
+ "outlets": [
+  {
+   "name": "LowKick MMA",
+   "feed": "https://www.lowkickmma.com/feed/",
+   "status": "candidate",
+   "note": "feed and search behind a Cloudflare challenge for our user-agent (Dec 2026); add back if it answers"
+  },
+  {
+   "name": "Combat Press",
+   "feed": "https://combatpress.com/feed/",
+   "status": "candidate",
+   "note": "2/10 items name a roster fighter (Dec 2026); posts staff picks"
+  },
+  {
+   "name": "CBS Sports",
+   "feed": "https://www.cbssports.com/rss/headlines/mma/",
+   "status": "rejected",
+   "note": "feed is general sports headlines; its pick articles are read via pick_sources"
+  },
+  {
+   "name": "F4W/WON",
+   "feed": "https://www.f4wonline.com/feed",
+   "status": "rejected",
+   "note": "mostly wrestling"
+  },
+  {
+   "name": "Fightful",
+   "feed": "https://www.fightful.com/rss.xml",
+   "status": "rejected",
+   "note": "mostly wrestling"
+  },
+  {
+   "name": "The Body Lock",
+   "feed": "https://thebodylockmma.com/feed/",
+   "status": "rejected",
+   "note": "betting-site listicles"
+  },
+  {
+   "name": "Essentially Sports",
+   "feed": "https://www.essentiallysports.com/category/ufc/feed/",
+   "status": "candidate",
+   "note": "answers; low signal, re-check"
+  },
+  {
+   "name": "Fight Matrix",
+   "feed": "https://www.fightmatrix.com/feed/",
+   "status": "candidate",
+   "note": "blog posts; ratings already read directly"
+  },
+  {
+   "name": "Sportskeeda MMA",
+   "feed": "https://www.sportskeeda.com/mma/feed",
+   "status": "candidate",
+   "note": "HTTP 405 (Dec 2026)"
+  },
+  {
+   "name": "MMA Knockout (SI)",
+   "feed": "https://www.si.com/mma/.rss/full/",
+   "status": "candidate",
+   "note": "feed URL 404; reached via Yahoo; find the right feed"
+  },
+  {
+   "name": "MMA Sucka",
+   "feed": "https://mmasucka.com/feed/",
+   "status": "candidate",
+   "note": "HTTP 404 (Dec 2026)"
+  },
+  {
+   "name": "talkSPORT",
+   "feed": "https://talksport.com/sport/mma/feed/",
+   "status": "rejected",
+   "note": "robots.txt refuses"
+  },
+  {
+   "name": "MMA Fighting",
+   "feed": "https://www.mmafighting.com/rss/index.xml",
+   "status": "rejected",
+   "note": "robots.txt disallows Claude-User (Dec 2026)"
+  },
+  {
+   "name": "MMA Mania",
+   "feed": "https://www.mmamania.com/rss/index.xml",
+   "status": "rejected",
+   "note": "robots.txt disallows Claude-User (Dec 2026)"
+  },
+  {
+   "name": "BJPenn.com",
+   "feed": "https://www.bjpenn.com/feed/",
+   "status": "rejected",
+   "note": "robots.txt disallows Claude-User (Dec 2026)"
+  }
+ ]
+}

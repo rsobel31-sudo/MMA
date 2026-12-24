@@ -4,8 +4,8 @@ For the newest recapped card (or --event), finds in our news index (data/scoutin
 and the outlets' archive search:
 
 - the play-by-play pages: Sherdog's 'play-by-play, results & round scoring' (every bout, round by round, with three
-  Sherdog writers' round scores) and MMA Mania's live results (main card), found through each outlet's RSS feed, and
-- per-bout recap stories (Cageside Press, MMA Fighting, Sherdog, BJPenn, LowKick MMA, MMA Mania),
+  Sherdog writers' round scores), found through the outlet's RSS feed, and
+- per-bout recap stories (RECAP_OUTLETS; MMA Fighting, MMA Mania and BJPenn opt out of our reads, LowKick blocks them),
 
 and writes a reading packet to .cache/recaps/<id>.json (the outlets' text stays out of the repository) with each bout's
 round-by-round text and the recap paragraphs about it. The Sunday card review reads the packet and, for each bout
@@ -36,7 +36,7 @@ NEWS = ROOT / "data" / "scouting" / "news.jsonl"
 PACKETS = ROOT / ".cache" / "recaps"
 STORIES = ROOT / "data" / "scouting" / "recaps"
 UA = "mma-predictor/0.1 (personal research)"
-RECAP_OUTLETS = ("Cageside Press", "MMA Fighting", "Sherdog", "BJPenn.com", "LowKick MMA", "MMA Mania", "MMA Junkie", "Uncrowned")
+RECAP_OUTLETS = ("Cageside Press", "Sherdog", "MMA Weekly", "MMA News", "MMA Junkie", "Uncrowned")  # see news.FEEDS for who is left out
 RECAP_WORDS = re.compile(r"\b(def(eats?|eated)?\.?|results?|wins?|won|victory|victorious|loss|stops?|submits?|knocks? out|finish(es|ed)?|turns back|decision|edges?|outpoints?|taps?|recap|after (UFC|the fight)|post-?fight)\b", re.I)
 
 
@@ -108,7 +108,6 @@ PLAY_BY_PLAY_FEEDS = {
     # outlet: (RSS feed, link test, parser kind). MMA Junkie's live blog refuses automated reads (HTTP 402) and Yahoo
     # republishes Sherdog's play-by-play, so neither counts as another source.
     "Sherdog": ("https://www.sherdog.com/rss/news.xml", lambda t, u, src: "playbyplay" in u.lower(), "sherdog"),
-    "MMA Mania": ("https://www.mmamania.com/rss/index.xml", lambda t, u, src: "/ufc-results/" in u and "live-results" in u, "mmamania"),
     # MMA Junkie's live blog, when Yahoo republishes it (their own site refuses automated reads), matched on the
     # title and Yahoo's credit line (Yahoo also reprints Sherdog's play-by-play, which is not a second source).
     "MMA Junkie": ("https://sports.yahoo.com/mma/rss/",

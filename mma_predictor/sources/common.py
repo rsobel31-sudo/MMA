@@ -19,6 +19,7 @@ from urllib.parse import urljoin, urlparse
 from ..data import Method, fight_csv_header, normalise_name, parse_date, parse_method
 
 USER_AGENT = "mma-predictor/0.1 (personal research; respects robots.txt)"
+OPT_OUT_AGENT = "Claude-User"
 
 
 @dataclass
@@ -98,7 +99,10 @@ class Fetcher:
                 rp = None  # type: ignore[assignment]  # unreachable; get() will fail anyway
             self._robots[base] = rp  # type: ignore[assignment]
         rp = self._robots[base]
-        return True if rp is None else rp.can_fetch(self.user_agent, url)
+        # Also honour what the site says to Claude-User, Anthropic's agent for fetches made on a person's behalf (what
+        # this project's reads are): a site that disallows it is opting out of reads like ours, whatever we call
+        # ourselves. (Its rules for the training crawlers, anthropic-ai and ClaudeBot, don't cover these reads.)
+        return True if rp is None else rp.can_fetch(self.user_agent, url) and rp.can_fetch(OPT_OUT_AGENT, url)
 
     def get(self, url: str, cache: bool = True, fresh: bool = False) -> str:
         """Fetch ``url``; ``cache=False`` skips writing big pages that are parsed once and stored compactly;

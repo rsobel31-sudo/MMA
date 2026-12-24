@@ -27,16 +27,19 @@ from typing import Dict, Iterable, List, Optional
 
 from .data import join_initials
 
+# Outlets whose robots.txt disallows Claude-User site-wide (MMA Fighting, MMA Mania, BJPenn.com, Dec 2026) are not
+# read at all (data/sources/candidates.json keeps them for scripts/source_audit.py to re-check); sources.common.Fetcher refuses them too, so links to them found elsewhere are skipped.
 FEEDS = {
-    "MMA Fighting": "https://www.mmafighting.com/rss/index.xml",
     "Sherdog": "https://www.sherdog.com/rss/news.xml",
     "Bloody Elbow": "https://bloodyelbow.com/feed/",
     "Cageside Press": "https://cagesidepress.com/feed/",
-    "MMA Mania": "https://www.mmamania.com/rss/index.xml",
-    "BJPenn.com": "https://www.bjpenn.com/feed/",
     "MMA Weekly": "https://www.mmaweekly.com/feed",
-    "LowKick MMA": "https://www.lowkickmma.com/feed/",
     "ESPN": "https://www.espn.com/espn/rss/mma/news",
+    # Added Dec 2026 (source audit: robots.txt allows us and Claude-User, most items name a roster fighter):
+    "MMA News": "https://www.mmanews.com/feed",
+    "Middle Easy": "https://middleeasy.com/feed/",
+    "MMA Intel": "https://mmaintel.blog/feed/",  # weekly written analysis
+    "UFC.com": "https://www.ufc.com/rss/news",  # the official previews (Fight By Fight, Coach Conversation) in fight week
     # Yahoo's MMA page republishes other outlets; each item is credited to its <source>. The one way to read MMA
     # Junkie, whose own site and feed refuse automated reads (HTTP 402). Only outlets we already use count.
     "Yahoo Sports": "https://sports.yahoo.com/mma/rss/",
@@ -45,14 +48,12 @@ SYNDICATED = {"MMA Junkie": "MMA Junkie", "Uncrowned": "Uncrowned", "SB Nation":
               "MMA Knockout On SI": "MMA Knockout (SI)", "Sherdog": "Sherdog"}
 # Outlets whose archives answer https://<host>/wp-json/wp/v2/posts?search=... (none since December 2026; see below).
 SEARCHABLE: Dict[str, str] = {}
-# Outlets whose archive search stopped answering in December 2026: HTTP 403 on the JSON search (BJPenn and LowKick
-# behind a Cloudflare challenge, which is never to be got around; Cageside's robots.txt also disallows its /?s= search
-# pages). Their own feeds (FEEDS) still answer, so `scout news` keeps collecting their new stories into the index. The
+# Outlets whose archive search stopped answering in December 2026: HTTP 403 on the JSON search (Cageside's
+# robots.txt also disallows its /?s= search pages). (LowKick MMA's feed and search went behind a Cloudflare challenge,
+# never to be got around: it is dropped, and re-probed by scripts/source_audit.py.) Their own feeds (FEEDS) still answer, so `scout news` keeps collecting their new stories into the index. The
 # health check probes the JSON search weekly and says when one answers again (move it back to SEARCHABLE then).
 SEARCH_BLOCKED = {
     "Cageside Press": "https://cagesidepress.com",
-    "BJPenn.com": "https://www.bjpenn.com",
-    "LowKick MMA": "https://www.lowkickmma.com",
 }
 
 
