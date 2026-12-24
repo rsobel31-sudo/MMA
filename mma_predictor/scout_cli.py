@@ -19,6 +19,7 @@ from pathlib import Path
 from typing import Dict, List
 
 from . import news as N
+from .export import load as load_app
 
 NEWS = Path("data/scouting/news.jsonl")
 REPORTS = Path("data/scouting/reports")
@@ -41,7 +42,7 @@ def _fresh(fetcher, url: str) -> str:
 
 
 def _roster(app_data: str, aliases: str) -> N.Roster:
-    d = json.loads(Path(app_data).read_text())
+    d = load_app(Path(app_data))
     al = json.loads(Path(aliases).read_text()) if Path(aliases).exists() else {}
     names = [f["name"] for f in d["fighters"]]
     for f in d["fighters"]:
@@ -155,7 +156,7 @@ def cmd_card(args) -> int:
 
 def cmd_brief(args) -> int:
     """Everything worth reading before writing (or refreshing) one fighter's report."""
-    d = json.loads(Path(args.app_data).read_text())
+    d = load_app(Path(args.app_data))
     f = next((x for x in d["fighters"] if x["name"].lower() == args.name.lower()), None)
     idx = _index(args)
     fetcher = _fetcher(args.cache)

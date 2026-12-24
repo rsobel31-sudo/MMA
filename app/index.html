@@ -3474,6 +3474,13 @@ button.namelink:hover { color: var(--red); }
       $("#view").innerHTML = `<div class="empty">Couldn't load <code>data.json</code>. Run <code>python -m mma_predictor export</code> to build it, then reload.</div>`;
       return;
     }
+    // Fighters outside the UFC (summaries only) live in fighters-<i>.json (export.write): merge them back, in Elo order.
+    const nf = (data.meta || {}).fighter_shards || 0;
+    if (nf) {
+      const extra = await Promise.all([...Array(nf).keys()].map((i) => fetch(`fighters-${i}.json`)
+        .then((r) => (r.ok ? r.json() : Promise.reject(r.status))).catch(() => [])));
+      data.fighters = data.fighters.concat(...extra).sort((x, y) => (y.elo || 0) - (x.elo || 0));
+    }
     state.data = data;
     state.engine = MMAEngine.makeEngine(data);
     const IN = data.intangibles || { keys: [], labels: {}, help: {} };

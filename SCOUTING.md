@@ -7,7 +7,7 @@ Statistics miss the feel of a fight: rhythm, habits, how a fighter builds offenc
 - **The Fight Track Record**: a pundit ledger that learns which analysts are worth listening to (Insights tab).
 
 
-**Publishing the page (every routine):** whenever you republish `app/index.html` with `data.json`, also include every `app/profiles-*.json` (fight histories and bios split out of data.json so each file stays under the page host's 16 MB limit; `meta.profile_shards` in data.json says how many), even if the routine's own file list doesn't name them, and commit them with `app/data.json`. A data.json published without its profile files leaves profiles stale or missing.
+**Publishing the page (every routine):** don't list the page files by hand. After the push, list the artifact's files (Artifact list, scope "files") into a {path: bytes} JSON, run `python -m mma_predictor publish-plan --published <that file>`, and make one Artifact publish of `app/index.html` per batch it prints, in order, with exactly that `files` map (omit capabilities; the first call may be refused as "counts as viewed": send the same call again). It covers `data.json` with its `fighters-*.json` (the summary-only fighters outside the UFC, split out so data.json stays far under the page host's 16 MB per-file limit; `meta.fighter_shards` says how many), every `profiles-*.json` (fight histories and bios; `meta.profile_shards`) and the other page files, keeps each publish under the host's 64 MB cap, and leaves out files the live page already has. Commit `app/fighters-*.json` and `app/profiles-*.json` with `app/data.json`: a data.json published without its shards leaves fighters or profiles missing.
 
 ## Where things live
 

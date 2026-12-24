@@ -225,8 +225,10 @@ SUMMARY_FIELDS = {
     "td_per15", "ctrl_share", "sub_per15", "slpm", "kd_per15", "str_def", "sapm", "td_def",  # style tags
     "ko_losses", "kd_absorbed", "sig_absorbed",  # wear index
     "layoff_days",  # the refresh's rotation order
+    "summary",  # the flag itself, so writing an already-written data.json again changes nothing
 }
 SHARD_BYTES = 7_000_000      # each profiles-<i>.json stays far below the page host's 16 MB per-file limit
+FIGHTER_SHARD_BYTES = 7_000_000  # same for each fighters-<i>.json (the summary-only fighters)
 DATA_WARN_BYTES = 15_000_000
 
 
@@ -263,10 +265,42 @@ def write(data: Dict[str, Any], path: Path) -> None:
         for i, sh in enumerate(shards):
             (path.parent / f"profiles-{i}.json").write_text(json.dumps(sh, separators=(",", ":")))
         data.setdefault("meta", {})["profile_shards"] = n
+    # The summary-only fighters (outside the UFC and off the upcoming cards) are most of data.json's bytes: they go to
+    # fighters-<i>.json, which the page fetches right after data.json and merges back (load() does the same here).
+    summaries = [f for f in data.get("fighters", []) if f.get("summary")]
+    for old in path.parent.glob("fighters-*.json"):
+        old.unlink()
+    data.setdefault("meta", {}).pop("fighter_shards", None)
+    if summaries:
+        data["fighters"] = [f for f in data["fighters"] if not f.get("summary")]
+        chunks: List[List[Dict[str, Any]]] = [[]]
+        size = 0
+        for f in summaries:
+            b = len(json.dumps(f, separators=(",", ":"))) + 1
+            if chunks[-1] and size + b > FIGHTER_SHARD_BYTES:
+                chunks.append([])
+                size = 0
+            chunks[-1].append(f)
+            size += b
+        for i, ch in enumerate(chunks):
+            (path.parent / f"fighters-{i}.json").write_text(json.dumps(ch, separators=(",", ":")))
+        data["meta"]["fighter_shards"] = len(chunks)
     text = json.dumps(data, separators=(",", ":"))
     path.write_text(text)
     if len(text) > DATA_WARN_BYTES:
         print(f"WARNING: {path} is {len(text) / 1e6:.1f} MB; the page host refuses files over 16 MB", flush=True)
+
+
+def load(path: Path) -> Dict[str, Any]:
+    """Read data.json with the summary-only fighters from its fighters-<i>.json merged back in, in Elo order."""
+    path = Path(path)
+    data = json.loads(path.read_text())
+    n = (data.get("meta") or {}).get("fighter_shards") or 0
+    if n:
+        for i in range(n):
+            data["fighters"].extend(json.loads((path.parent / f"fighters-{i}.json").read_text()))
+        data["fighters"].sort(key=lambda f: -(f.get("elo") or 0))
+    return data
 
 
 def fightmatrix_metrics(path: Path, data_dir: Path, names) -> Dict[str, Dict[str, Any]]:

@@ -139,7 +139,8 @@ def stale_batch(n: int, today: date, exclude: Iterable[str] = ()) -> List[str]:
         return []
     seen = json.loads(REFRESHED.read_text()) if REFRESHED.exists() else {}
     url_of = {r["name"]: r["url"] for r in _read_csv(SHERDOG / "fighters.csv") if r.get("url")}
-    exported = json.loads((ROOT / "app" / "data.json").read_text())["fighters"]
+    from .export import load as load_app
+    exported = load_app(ROOT / "app" / "data.json")["fighters"]
     # Recently active first among equals: their records are the ones that change.
     exported.sort(key=lambda f: f.get("layoff_days") or 9999)
     skip = set(exclude)
@@ -272,7 +273,9 @@ def refresh_review(log=print) -> Dict[str, object]:
     try:
         from . import rank_moves
 
-        mv = rank_moves.after_card(json.loads((ROOT / "app" / "data.json").read_text()))
+        from .export import load as load_app
+
+        mv = rank_moves.after_card(load_app(ROOT / "app" / "data.json"))
         res["rank_moves"] = {"month": mv.get("month"), "from": mv.get("from"), "latest": mv.get("latest")}
     except Exception as exc:  # noqa: BLE001
         res["rank_moves"] = {"error": str(exc)[:200]}

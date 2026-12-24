@@ -674,6 +674,8 @@ def build_parser() -> argparse.ArgumentParser:
     register_rank_moves(sub)
     from .watchdog import register as register_watchdog
     register_watchdog(sub)
+    from .publish_plan import register as register_publish_plan
+    register_publish_plan(sub)
     return ap
 
 

@@ -77,3 +77,22 @@ def test_ufc_stats_lag(tmp_path, monkeypatch):
     r = watchdog.Report()
     watchdog.check_ufc_stats(r, datetime(2026, 11, 8, 9, tzinfo=watchdog.ET))
     assert r.items[0]["level"] == "warn" and "at least 2 UFC card" in r.items[0]["detail"]
+
+
+def test_fighter_shards_counted_and_published(tmp_path, monkeypatch):
+    app = _app(tmp_path, monkeypatch)
+    (app / "data.json").write_text(json.dumps({"meta": {"profile_shards": 2, "fighter_shards": 2}}))
+    (app / "fighters-0.json").write_text("[]")
+    r = watchdog.Report()
+    watchdog.check_files(r)
+    assert _levels(r)["Fighter files"] == "alert"
+    (app / "fighters-1.json").write_text("[]")
+    r = watchdog.Report()
+    watchdog.check_files(r)
+    assert "Fighter files" not in _levels(r)
+    sizes = {p.name: p.stat().st_size for p in app.iterdir() if p.name != "fighters-1.json"}
+    f = tmp_path / "sizes.json"
+    f.write_text(json.dumps(sizes))
+    r = watchdog.Report()
+    watchdog.check_published(r, f)
+    assert "fighters-1.json missing" in r.items[0]["detail"]

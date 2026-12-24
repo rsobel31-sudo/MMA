@@ -37,7 +37,9 @@ def build() -> dict:
             by_name.setdefault(r["name"], []).append(r["url"])
     names.update({u: r["name"] for u, r in recs.items()})
     want: Dict[str, str] = {}  # sherdog url -> display key
-    data = json.loads(Path("app/data.json").read_text())
+    from .export import load as load_app
+
+    data = load_app(Path("app/data.json"))
     for f in data["fighters"]:
         us = by_name.get(f["name"], [])
         if len(us) == 1:

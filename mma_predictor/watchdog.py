@@ -281,6 +281,10 @@ def check_files(r: Report):
     n = meta.get("profile_shards")
     if n and len(shards) != n:
         r.alert("Profile files", f"data.json expects {n} profile files, app/ has {len(shards)}")
+    fshards = sorted(APP.glob("fighters-*.json"))
+    nf = meta.get("fighter_shards") or 0
+    if len(fshards) != nf:
+        r.alert("Fighter files", f"data.json expects {nf} fighters-<i>.json files, app/ has {len(fshards)}")
     big = []
     for p in sorted(APP.glob("*")):
         mb = p.stat().st_size / 1e6
@@ -324,7 +328,8 @@ def check_published(r: Report, pub: Path):
     """`pub` is a folder of the artifact's downloaded files (compared byte for byte) or a JSON file of
     {published path: bytes} from the artifact's file listing (compared by size; cheap, and a changed data file
     almost always changes size). The host wraps index.html in a small skeleton, so it may be up to 2 KB larger."""
-    names = list(PAGE_FILES) + [p.name for p in sorted(APP.glob("profiles-*.json"))]
+    names = list(PAGE_FILES) + [p.name for p in sorted(APP.glob("profiles-*.json"))] \
+        + [p.name for p in sorted(APP.glob("fighters-*.json"))]
     sizes = json.loads(pub.read_text()) if pub.is_file() else None
     stale, missing = [], []
     for n in names:
