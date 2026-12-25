@@ -36,7 +36,7 @@ NEWS = ROOT / "data" / "scouting" / "news.jsonl"
 PACKETS = ROOT / ".cache" / "recaps"
 STORIES = ROOT / "data" / "scouting" / "recaps"
 UA = "mma-predictor/0.1 (personal research)"
-RECAP_OUTLETS = ("Cageside Press", "Sherdog", "MMA Weekly", "MMA News", "MMA Junkie", "Uncrowned")  # see news.FEEDS for who is left out
+RECAP_OUTLETS = ("Cageside Press", "Sherdog", "MMA Weekly", "MMA Junkie", "Uncrowned")  # see news.FEEDS for who is left out
 RECAP_WORDS = re.compile(r"\b(def(eats?|eated)?\.?|results?|wins?|won|victory|victorious|loss|stops?|submits?|knocks? out|finish(es|ed)?|turns back|decision|edges?|outpoints?|taps?|recap|after (UFC|the fight)|post-?fight)\b", re.I)
 
 

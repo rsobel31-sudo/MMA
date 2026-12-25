@@ -213,7 +213,7 @@ After the refresh (so the recap includes last night's card):
    re-runs it and prints the reading packet). For every bout it gathers, through each outlet's RSS feed and our news
    index: Sherdog's "play-by-play, results & round scoring" (every bout, round by round, with three Sherdog writers'
    score for each round) and per-bout recaps (the outlets in `fight_recaps.RECAP_OUTLETS`: Cageside Press, Sherdog,
-   MMA Weekly, MMA News, and MMA Junkie and Uncrowned through Yahoo; MMA Fighting, MMA Mania and BJPenn opt out of our
+   MMA Weekly, and MMA Junkie and Uncrowned through Yahoo; MMA Fighting, MMA Mania and BJPenn opt out of our
    reads). Play-by-play sources: Sherdog (sherdog.com/news, "...-playbyplay-results-round-scoring") and MMA Junkie's live updates when Yahoo republishes them. MMA Junkie's
    own site and feed refuse automated reads (HTTP 402), so its stories come only through Yahoo's MMA feed
    (`sports.yahoo.com/mma/rss/`, collected daily by `scout news`, each item credited to its original outlet; outlets

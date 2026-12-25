@@ -90,6 +90,12 @@
    "feed": "https://www.bjpenn.com/feed/",
    "status": "rejected",
    "note": "robots.txt disallows Claude-User (Dec 2026)"
+  },
+  {
+   "name": "MMA News (article pages)",
+   "feed": "https://www.mmanews.com/feed",
+   "status": "used",
+   "note": "feed used; article pages answer 403, so not a recap outlet"
   }
  ]
 }
