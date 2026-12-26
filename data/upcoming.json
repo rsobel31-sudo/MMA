@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25",
+ "fetched": "2026-12-26",
  "source": "https://en.wikipedia.org/wiki/List_of_UFC_events",
  "events": [
   {
@@ -110,20 +110,6 @@
     {
      "order": 7,
      "segment": "Preliminary card",
-     "weight_class": "Middleweight",
-     "a": "Gilbert Urbina",
-     "b": "Robert Valentin",
-     "title": false,
-     "result": "",
-     "decided": false,
-     "round": "",
-     "time": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 8,
-     "segment": "Preliminary card",
      "weight_class": "Heavyweight",
      "a": "Ryan Spann",
      "b": "Louie Sutherland",
@@ -136,7 +122,7 @@
      "main_event": false
     },
     {
-     "order": 9,
+     "order": 8,
      "segment": "Preliminary card",
      "weight_class": "Flyweight",
      "a": "Alden Coria",
@@ -150,7 +136,7 @@
      "main_event": false
     },
     {
-     "order": 10,
+     "order": 9,
      "segment": "Preliminary card",
      "weight_class": "Heavyweight",
      "a": "Kennedy Nzechukwu",
@@ -164,7 +150,7 @@
      "main_event": false
     },
     {
-     "order": 11,
+     "order": 10,
      "segment": "Preliminary card",
      "weight_class": "Women's Strawweight",
      "a": "Sam Hughes",
@@ -178,7 +164,7 @@
      "main_event": false
     },
     {
-     "order": 12,
+     "order": 11,
      "segment": "Preliminary card",
      "weight_class": "Bantamweight",
      "a": "John Garza",
@@ -192,11 +178,22 @@
      "main_event": false
     },
     {
-     "order": 13,
+     "order": 12,
      "segment": "Announced",
      "weight_class": "Middleweight",
      "a": "Jackson McVey",
      "b": "Douglas da Lapa",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 13,
+     "segment": "Announced",
+     "weight_class": "Middleweight",
+     "a": "Robert Valentin",
+     "b": "TBD",
      "title": false,
      "result": "",
      "rounds": 3,
@@ -1064,8 +1061,42 @@
    "date": "2027-03-06",
    "venue": "Meta Apex",
    "location": "Las Vegas, Nevada, U.S.",
-   "url": "",
-   "bouts": []
+   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night_301",
+   "bouts": [
+    {
+     "order": 0,
+     "segment": "Announced",
+     "weight_class": "Featherweight",
+     "a": "Kai Kamaka III",
+     "b": "Tom Pagliarulo",
+     "title": false,
+     "result": "",
+     "rounds": 5,
+     "main_event": true
+    },
+    {
+     "order": 1,
+     "segment": "Announced",
+     "weight_class": "Women's Strawweight",
+     "a": "Amanda Ribas",
+     "b": "Jaqueline Amorim",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 2,
+     "segment": "Announced",
+     "weight_class": "Welterweight",
+     "a": "Jonny Parsons",
+     "b": "Jaden Ortega",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    }
+   ]
   },
   {
    "name": "UFC 338",

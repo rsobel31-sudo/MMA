@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T11:54:11+00:00",
+ "checked": "2026-12-26T11:54:06+00:00",
  "ok": true,
  "failed": [],
  "sources": [
@@ -8,32 +8,32 @@
    "used_by": "fight records, prospects, refresh",
    "ok": true,
    "detail": "18 bouts on a known fighter page",
-   "seconds": 0.7,
-   "last_ok": "2026-12-25"
+   "seconds": 0.8,
+   "last_ok": "2026-12-26"
   },
   {
    "source": "Sherdog event listings",
    "used_by": "prospect fights this week",
    "ok": true,
-   "detail": "153 upcoming events listed",
-   "seconds": 3.1,
-   "last_ok": "2026-12-25"
+   "detail": "145 upcoming events listed",
+   "seconds": 3.2,
+   "last_ok": "2026-12-26"
   },
   {
    "source": "Sherdog UFC events",
    "used_by": "weekly refresh",
    "ok": true,
    "detail": "4 UFC events in the last 45 days",
-   "seconds": 1.8,
-   "last_ok": "2026-12-25"
+   "seconds": 1.5,
+   "last_ok": "2026-12-26"
   },
   {
    "source": "Fight Matrix rankings",
    "used_by": "prospects crawl",
    "ok": true,
    "detail": "25 ranked lightweights",
-   "seconds": 1.0,
-   "last_ok": "2026-12-25"
+   "seconds": 1.2,
+   "last_ok": "2026-12-26"
   },
   {
    "source": "Fight Matrix profiles",
@@ -41,39 +41,39 @@
    "ok": true,
    "detail": "18 bouts with ratings",
    "seconds": 1.7,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "source": "BestFightOdds events",
    "used_by": "betting sheet (FanDuel)",
    "ok": true,
-   "detail": "8 events; UFC Vegas 125: 1 bouts, 1 with FanDuel moneylines",
-   "seconds": 3.4,
-   "last_ok": "2026-12-25"
+   "detail": "7 events; UFC: 1 bouts, 1 with FanDuel moneylines",
+   "seconds": 2.7,
+   "last_ok": "2026-12-26"
   },
   {
    "source": "BestFightOdds fighters",
    "used_by": "closing lines, signings",
    "ok": true,
    "detail": "19 bouts with lines",
-   "seconds": 2.7,
-   "last_ok": "2026-12-25"
+   "seconds": 2.6,
+   "last_ok": "2026-12-26"
   },
   {
    "source": "Wikipedia UFC events",
    "used_by": "upcoming cards, results",
    "ok": true,
    "detail": "11 scheduled UFC events",
-   "seconds": 0.6,
-   "last_ok": "2026-12-25"
+   "seconds": 0.8,
+   "last_ok": "2026-12-26"
   },
   {
    "source": "Wikipedia UFC roster",
    "used_by": "divisions and gender",
    "ok": true,
    "detail": "654 fighters on the UFC roster",
-   "seconds": 1.6,
-   "last_ok": "2026-12-25"
+   "seconds": 1.4,
+   "last_ok": "2026-12-26"
   },
   {
    "source": "Wikipedia UFC rankings",
@@ -81,23 +81,23 @@
    "ok": true,
    "detail": "330 ranked fighters",
    "seconds": 1.0,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "source": "Kaggle UFCStats dump",
    "used_by": "per-fight stats",
    "ok": true,
    "detail": "HTTP 206, zip archive",
-   "seconds": 0.4,
-   "last_ok": "2026-12-25"
+   "seconds": 0.3,
+   "last_ok": "2026-12-26"
   },
   {
    "source": "News: Sherdog",
    "used_by": "scouting",
    "ok": true,
    "detail": "50 items, 50 from the last 14 days",
-   "seconds": 0.2,
-   "last_ok": "2026-12-25"
+   "seconds": 0.1,
+   "last_ok": "2026-12-26"
   },
   {
    "source": "News: Bloody Elbow",
@@ -105,31 +105,31 @@
    "ok": true,
    "detail": "20 items, 20 from the last 14 days",
    "seconds": 0.4,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "source": "News: Cageside Press",
    "used_by": "scouting",
    "ok": true,
    "detail": "10 items, 10 from the last 14 days",
-   "seconds": 0.8,
-   "last_ok": "2026-12-25"
+   "seconds": 1.0,
+   "last_ok": "2026-12-26"
   },
   {
    "source": "News: MMA Weekly",
    "used_by": "scouting",
    "ok": true,
    "detail": "50 items, 32 from the last 14 days",
-   "seconds": 0.7,
-   "last_ok": "2026-12-25"
+   "seconds": 1.2,
+   "last_ok": "2026-12-26"
   },
   {
    "source": "News: ESPN",
    "used_by": "scouting",
    "ok": true,
-   "detail": "22 items, 17 from the last 14 days",
+   "detail": "22 items, 16 from the last 14 days",
    "seconds": 0.3,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "source": "News: MMA News",
@@ -137,23 +137,23 @@
    "ok": true,
    "detail": "50 items, 50 from the last 14 days",
    "seconds": 0.7,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "source": "News: Middle Easy",
    "used_by": "scouting",
    "ok": true,
    "detail": "16 items, 16 from the last 14 days",
-   "seconds": 0.5,
-   "last_ok": "2026-12-25"
+   "seconds": 0.7,
+   "last_ok": "2026-12-26"
   },
   {
    "source": "News: MMA Intel",
    "used_by": "scouting",
    "ok": true,
-   "detail": "10 items, 5 from the last 14 days",
-   "seconds": 0.6,
-   "last_ok": "2026-12-25"
+   "detail": "10 items, 4 from the last 14 days",
+   "seconds": 0.3,
+   "last_ok": "2026-12-26"
   },
   {
    "source": "News: UFC.com",
@@ -161,15 +161,15 @@
    "ok": true,
    "detail": "30 items, 30 from the last 14 days",
    "seconds": 0.4,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   },
   {
    "source": "News: Yahoo Sports",
    "used_by": "scouting",
    "ok": true,
-   "detail": "32 items, 32 from the last 14 days",
-   "seconds": 0.8,
-   "last_ok": "2026-12-25"
+   "detail": "34 items, 34 from the last 14 days",
+   "seconds": 0.4,
+   "last_ok": "2026-12-26"
   },
   {
    "source": "Search (blocked): Cageside Press",
@@ -177,7 +177,7 @@
    "ok": true,
    "detail": "search known blocked (HTTP 403); its feed is used instead; probed on Mondays",
    "seconds": 0.0,
-   "last_ok": "2026-12-25"
+   "last_ok": "2026-12-26"
   }
  ]
 }
