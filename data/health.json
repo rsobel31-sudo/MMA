@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T11:54:03+00:00",
+ "checked": "2026-12-27T17:00:19+00:00",
  "ok": true,
  "failed": [],
  "sources": [
@@ -8,7 +8,7 @@
    "used_by": "fight records, prospects, refresh",
    "ok": true,
    "detail": "18 bouts on a known fighter page",
-   "seconds": 1.5,
+   "seconds": 1.1,
    "last_ok": "2026-12-27"
   },
   {
@@ -16,7 +16,7 @@
    "used_by": "prospect fights this week",
    "ok": true,
    "detail": "84 upcoming events listed",
-   "seconds": 2.1,
+   "seconds": 1.9,
    "last_ok": "2026-12-27"
   },
   {
@@ -24,7 +24,7 @@
    "used_by": "weekly refresh",
    "ok": true,
    "detail": "4 UFC events in the last 45 days",
-   "seconds": 1.5,
+   "seconds": 1.2,
    "last_ok": "2026-12-27"
   },
   {
@@ -32,7 +32,7 @@
    "used_by": "prospects crawl",
    "ok": true,
    "detail": "25 ranked lightweights",
-   "seconds": 1.2,
+   "seconds": 1.1,
    "last_ok": "2026-12-27"
   },
   {
@@ -40,7 +40,7 @@
    "used_by": "ratings, prospects",
    "ok": true,
    "detail": "18 bouts with ratings",
-   "seconds": 1.8,
+   "seconds": 1.7,
    "last_ok": "2026-12-27"
   },
   {
@@ -48,7 +48,7 @@
    "used_by": "betting sheet (FanDuel)",
    "ok": true,
    "detail": "11 events; UFC: 1 bouts, 1 with FanDuel moneylines",
-   "seconds": 2.2,
+   "seconds": 2.0,
    "last_ok": "2026-12-27"
   },
   {
@@ -56,7 +56,7 @@
    "used_by": "closing lines, signings",
    "ok": true,
    "detail": "19 bouts with lines",
-   "seconds": 3.0,
+   "seconds": 2.8,
    "last_ok": "2026-12-27"
   },
   {
@@ -72,7 +72,7 @@
    "used_by": "divisions and gender",
    "ok": true,
    "detail": "654 fighters on the UFC roster",
-   "seconds": 1.7,
+   "seconds": 1.4,
    "last_ok": "2026-12-27"
   },
   {
@@ -80,7 +80,7 @@
    "used_by": "rankings comparison",
    "ok": true,
    "detail": "330 ranked fighters",
-   "seconds": 1.2,
+   "seconds": 1.1,
    "last_ok": "2026-12-27"
   },
   {
@@ -88,7 +88,7 @@
    "used_by": "per-fight stats",
    "ok": true,
    "detail": "HTTP 206, zip archive",
-   "seconds": 0.3,
+   "seconds": 0.4,
    "last_ok": "2026-12-27"
   },
   {
@@ -104,7 +104,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "20 items, 20 from the last 14 days",
-   "seconds": 0.3,
+   "seconds": 0.6,
    "last_ok": "2026-12-27"
   },
   {
@@ -112,7 +112,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "10 items, 10 from the last 14 days",
-   "seconds": 1.3,
+   "seconds": 0.9,
    "last_ok": "2026-12-27"
   },
   {
@@ -128,7 +128,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "22 items, 16 from the last 14 days",
-   "seconds": 0.2,
+   "seconds": 0.5,
    "last_ok": "2026-12-27"
   },
   {
@@ -144,7 +144,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "16 items, 16 from the last 14 days",
-   "seconds": 0.7,
+   "seconds": 0.6,
    "last_ok": "2026-12-27"
   },
   {
@@ -152,7 +152,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "10 items, 4 from the last 14 days",
-   "seconds": 0.3,
+   "seconds": 0.6,
    "last_ok": "2026-12-27"
   },
   {
@@ -168,7 +168,7 @@
    "used_by": "scouting",
    "ok": true,
    "detail": "40 items, 40 from the last 14 days",
-   "seconds": 2.5,
+   "seconds": 0.5,
    "last_ok": "2026-12-27"
   },
   {
