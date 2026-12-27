@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-26",
+ "fetched": "2026-12-27",
  "source": "https://en.wikipedia.org/wiki/List_of_UFC_events",
  "events": [
   {
@@ -379,6 +379,17 @@
      "weight_class": "Welterweight",
      "a": "Ty Miller",
      "b": "TBD",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 13,
+     "segment": "Announced",
+     "weight_class": "Heavyweight",
+     "a": "Curtis Blaydes",
+     "b": "Tyrell Fortune",
      "title": false,
      "result": "",
      "rounds": 3,
