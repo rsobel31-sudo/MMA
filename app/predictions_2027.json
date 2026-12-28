@@ -1,0 +1,728 @@
+{
+ "year": 2027,
+ "made": "2026-12-28",
+ "by": "Claude",
+ "intro": "My predictions for the 2027 UFC year, made on December 28, 2026, from our ratings, our model's head-to-head numbers, the prospect rankings and a sweep of the news. Each one is written so it can be graded true or false next December. 'Chance' is how likely I think the claim is, so a 40% pick that misses isn't a bad call on its own; the review will look at how the chances line up with the hit rate.",
+ "sources": [
+  "Fight Lab ratings and official ranks in app/data.json (Dec 28, 2026)",
+  "Model head-to-head probabilities (python -m mma_predictor predict)",
+  "Fight Lab Prospect Rankings (app/prospects.json)",
+  "News index (Sherdog, MMA Junkie via Yahoo, Bloody Elbow, MMA Weekly, ESPN, MMA News and others)",
+  "Web: MMASucka and Cageside Press on UFC 336; Fightful, DraftKings and Sherdog/BoxingNews on 2027 champion odds; Heavy and BoxingNews on Makhachev signing with RAF"
+ ],
+ "sections": [
+  {
+   "id": "champions",
+   "title": "Champions on December 31, 2027",
+   "blurb": "Who holds each undisputed UFC belt when 2027 ends. A vacant belt counts as a miss. The chance is how likely I think the named fighter is to be champion then, against the whole field.",
+   "items": [
+    {
+     "id": "champ-hw",
+     "claim": "Ciryl Gane is UFC heavyweight champion",
+     "pick": "Ciryl Gane",
+     "p": 0.42,
+     "why": "Gane is 4-0 since the no-contest with Aspinall, knocked Pereira out in June and outpointed Hokit in November. Our model makes him 82% over Pereira in a rematch, 87% over Hokit and 69% over Aspinall. The two threats are Aspinall's eye (no return date; he turned down even a grappling match) and Pereira's chin-and-power lottery at 39.",
+     "check": "Official UFC heavyweight champion on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "champ-lhw",
+     "claim": "Carlos Ulberg is UFC light heavyweight champion",
+     "pick": "Carlos Ulberg",
+     "p": 0.45,
+     "why": "Ten straight wins, the last two by first-round KO of Reyes and Prochazka, and the model has him 67% over Ankalaev, the most likely challenger. Navajo Stirling (12-0, four KOs in 2026) is a teammate and keeps refusing the fight, which shields Ulberg from his most dangerous matchup. The risk is age (36) and a long layoff (261 days).",
+     "check": "Official UFC light heavyweight champion on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "champ-mw",
+     "claim": "Khamzat Chimaev is UFC middleweight champion",
+     "pick": "Khamzat Chimaev",
+     "p": 0.28,
+     "why": "The most crowded title picture in the sport. Strickland holds the belt but says he 'can't muster' the motivation for the Imavov rematch, and the model makes Imavov 63% at UFC 337. Chimaev lost the belt to Strickland only on a split, and the model makes him 70% over Imavov and 86% over Strickland. Du Plessis returns in March and is a coin flip with Imavov. I'm backing the best fighter by our ratings to be holding it at year's end, with low confidence.",
+     "check": "Official UFC middleweight champion on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "champ-ww",
+     "claim": "Islam Makhachev is UFC welterweight champion",
+     "pick": "Islam Makhachev",
+     "p": 0.45,
+     "why": "17 straight wins and still our highest-rated fighter in the sport (proven 2379). The model makes him 81% over Morales and 90% over Prates. The risk isn't losing: it's leaving. He pulled out of UFC 336, signed a one-fight deal with RAF, won't fight until after Ramadan, and is 35. If he vacates or retires, the Prates-Morales winner inherits the belt.",
+     "check": "Official UFC welterweight champion on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "champ-lw",
+     "claim": "Arman Tsarukyan is UFC lightweight champion",
+     "pick": "Arman Tsarukyan",
+     "p": 0.4,
+     "why": "Gaethje (38) beat Topuria with a fourth-round KO, but the model makes Tsarukyan 83% over Gaethje and 63% over Topuria. Six straight wins, 30 years old, and Pimblett wants him (the model has Tsarukyan 82% there too). The doubt is booking: Gaethje may pick a farewell fight (McGregor, Volkanovski) over Tsarukyan.",
+     "check": "Official UFC lightweight champion on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "champ-fw",
+     "claim": "Diego Lopes is UFC featherweight champion",
+     "pick": "Diego Lopes",
+     "p": 0.28,
+     "why": "The most open division. Volkanovski is 38 and stopped Evloev in October, but the model now has him a coin flip with Lopes (46-54) and Vallejos (50-50). Lopes is 0-2 against Volk but has won three straight by KO, including a first-round stoppage of Charles Oliveira in December. My second choice is Kevin Vallejos at about 25%.",
+     "check": "Official UFC featherweight champion on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "champ-bw",
+     "claim": "Petr Yan is UFC bantamweight champion",
+     "pick": "Petr Yan",
+     "p": 0.5,
+     "why": "He beat Merab twice in 2026, both clear decisions, and the model makes him 77% over O'Malley, 76% over Song and 70% over Merab. Merab is being steered to Song in China, which buys Yan time. Bantamweight is deep, but nobody in the top five rates as a favorite against him.",
+     "check": "Official UFC bantamweight champion on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "champ-flw",
+     "claim": "Joshua Van is UFC flyweight champion",
+     "pick": "Joshua Van",
+     "p": 0.5,
+     "why": "25 years old, 8 straight wins, two wins over Pantoja. The model makes him 62% over Kape at UFC 336 and 82% over Taira. Young champions in light divisions tend to improve through their first defenses rather than fade.",
+     "check": "Official UFC flyweight champion on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "champ-wbw",
+     "claim": "Kayla Harrison is UFC women's bantamweight champion",
+     "pick": "Kayla Harrison",
+     "p": 0.5,
+     "why": "She submitted Nunes in November and the model makes her 84% over the best available contender (Ailin Perez). Books have her -400 to keep the belt. My discount is retirement: a teammate says 'it'll be easy to go away' after one more title, and Dana White is open to Nunes at 145. If she leaves, the division is wide open.",
+     "check": "Official UFC women's bantamweight champion on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "champ-wflw",
+     "claim": "Natalia Silva is UFC women's flyweight champion",
+     "pick": "Natalia Silva",
+     "p": 0.45,
+     "why": "15 straight wins at 29, against Shevchenko at 38 with a 408-day layoff. The model calls their fight a pure coin flip (50-50), and age moves the line Silva's way through the year. Grasso and Blanchfield are the next tier.",
+     "check": "Official UFC women's flyweight champion on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "champ-wsw",
+     "claim": "Tatiana Suarez is UFC women's strawweight champion",
+     "pick": "Tatiana Suarez",
+     "p": 0.35,
+     "why": "Dern holds it on decisions, but the model makes Suarez 77% over Dern and Weili Zhang 66% over Dern. Suarez beats Zhang 62% too. The catch is Suarez's injury record: she needs to make the walk once. Zhang (layoff 408 days) is my second choice.",
+     "check": "Official UFC women's strawweight champion on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    }
+   ]
+  },
+  {
+   "id": "titlefights",
+   "title": "Title fights already booked",
+   "blurb": "The first title fights of 2027, called now. Checked on fight night.",
+   "items": [
+    {
+     "id": "ufc336-van-kape",
+     "claim": "Joshua Van beats Manel Kape at UFC 336 (Jan 30)",
+     "pick": "Van",
+     "p": 0.62,
+     "why": "Model 62%. Kape is the most dangerous puncher Van has faced and the analysts' upset pick, but Van's volume and pace over five rounds are the better bet, and Kape has fought only once in 191 days.",
+     "check": "Result of UFC 336 main event",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "ufc336-morales-prates",
+     "claim": "Michael Morales beats Carlos Prates for the interim welterweight title at UFC 336",
+     "pick": "Morales",
+     "p": 0.64,
+     "why": "Model 67%. Morales is 19-0 with the better defense and wrestling threat; Prates is the more dangerous striker but has been finished before. Morales says this is his last welterweight run, so expect him to be sharp.",
+     "check": "Result of UFC 336 co-main event",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "ufc337-imavov-strickland",
+     "claim": "Nassourdine Imavov beats Sean Strickland at UFC 337 (Feb 20)",
+     "pick": "Imavov",
+     "p": 0.6,
+     "why": "Model 63%. Imavov won five straight and is the busier, more varied striker. Strickland's public talk about having no motivation in camp is unusual for a champion and I'm taking it at face value.",
+     "check": "Result of UFC 337 main event",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "ufc336-van-decision",
+     "claim": "Van vs. Kape goes to a decision",
+     "pick": "Decision",
+     "p": 0.5,
+     "why": "Van's last three title fights include two decisions over Pantoja; Kape is durable and cagey. A coin flip, leaning distance.",
+     "check": "Method of the UFC 336 main event",
+     "outcome": null,
+     "result_note": ""
+    }
+   ]
+  },
+  {
+   "id": "macro",
+   "title": "The big picture",
+   "blurb": "Industry-level calls about the sport in 2027.",
+   "items": [
+    {
+     "id": "macro-title-changes",
+     "claim": "Between 4 and 6 undisputed UFC titles change hands in 2027 (vacancies filled count)",
+     "pick": "4-6",
+     "p": 0.45,
+     "why": "My champion picks above imply four new champions (middleweight, lightweight, featherweight, women's strawweight). Add one or two surprises and vacancies and 4-6 is the likeliest band. Bloody Elbow's staff expect only four champions to survive the year, which is more turnover than I see.",
+     "check": "Count of divisions whose champion on 2027-12-31 differs from the champion on 2026-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "macro-mcgregor",
+     "claim": "Conor McGregor does NOT fight in the UFC in 2027",
+     "pick": "No fight",
+     "p": 0.65,
+     "why": "He's rehabbing ACL surgery, Dana White says he's 'not sold' on the comeback, and the last two planned returns fell through. The drug-testing volume (15 tests in 2026) shows intent, which is why this is only 65%.",
+     "check": "Any McGregor UFC bout in calendar 2027 makes this a miss",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "macro-jones-ngannou",
+     "claim": "Jon Jones vs. Francis Ngannou does NOT happen in 2027",
+     "pick": "Doesn't happen",
+     "p": 0.85,
+     "why": "Targeted for Christmas Eve 2027 in Dubai by a promoter, but it needs Jones out of retirement, both camps' money aligned and a sanctioning path outside the UFC. Talk is cheap; I'll believe it at the weigh-ins.",
+     "check": "The fight takes place in 2027 (any promotion) = miss",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "macro-pereira-hw",
+     "claim": "Alex Pereira does NOT win the UFC heavyweight title in 2027",
+     "pick": "No title",
+     "p": 0.7,
+     "why": "Gane already knocked him out, and the model makes Gane 82% in a rematch. Pereira is 39 and keeps winning violently, so he'll probably get another shot, but he's a clear underdog when he does.",
+     "check": "Pereira listed as UFC heavyweight champion at any point in 2027 = miss",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "macro-topuria",
+     "claim": "Ilia Topuria does NOT hold a UFC title at any point in 2027",
+     "pick": "No title",
+     "p": 0.6,
+     "why": "The Gaethje loss ended his aura, and the model makes Tsarukyan 63% over him. A rematch with Gaethje is his likeliest path, and that's roughly a coin flip.",
+     "check": "Topuria a UFC champion (undisputed or interim) at any point in 2027 = miss",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "macro-gaethje-retire",
+     "claim": "Justin Gaethje retires or vacates the lightweight title by the end of 2027",
+     "pick": "Retires/vacates",
+     "p": 0.55,
+     "why": "38 years old, fighter of the year, and legends are publicly telling him to take one last big fight and go. The model makes him an 83/17 underdog against Tsarukyan, which a champion weighing retirement can see too.",
+     "check": "Gaethje announces retirement or is no longer champion without losing in the cage",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "macro-volk-loses",
+     "claim": "Alexander Volkanovski is no longer featherweight champion at the end of 2027",
+     "pick": "Loses/leaves",
+     "p": 0.62,
+     "why": "At 38, he's a coin flip by our model against both Lopes and Vallejos, and Jean Silva is demanding an April fight. Either a loss or a retirement makes this a hit.",
+     "check": "Featherweight champion on 2027-12-31 is not Volkanovski",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "macro-raf-ban",
+     "claim": "The UFC still bars its own fighters from facing each other in RAF at the end of 2027",
+     "pick": "Ban stays",
+     "p": 0.6,
+     "why": "Chimaev, Nickal and Makhachev's camp are pushing, but a UFC-vs-UFC grappling loss would dent a title fight's sell. Expect one-off exceptions at most.",
+     "check": "A sanctioned RAF match between two UFC-contracted fighters = miss",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "macro-no-new-division",
+     "claim": "The UFC does not add a weight class (e.g. women's featherweight) in 2027",
+     "pick": "No new division",
+     "p": 0.8,
+     "why": "Harrison-Nunes at 145 is a one-off superfight idea, not a division. The roster pruning in 2026 (cutting contenders like Jandiroba) points the other way.",
+     "check": "A new UFC division with a champion crowned in 2027 = miss",
+     "outcome": null,
+     "result_note": ""
+    }
+   ]
+  },
+  {
+   "id": "awards",
+   "title": "Year-end awards",
+   "blurb": "Long shots by nature; graded against the majority of ESPN, MMA Junkie, Sherdog and MMA Fighting's 2027 awards.",
+   "items": [
+    {
+     "id": "award-foty",
+     "claim": "Arman Tsarukyan is the 2027 Fighter of the Year",
+     "pick": "Tsarukyan",
+     "p": 0.15,
+     "why": "If he takes the lightweight title and defends once, he's the obvious pick in the UFC's deepest division.",
+     "check": "Majority pick of the major outlets' 2027 awards",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "award-breakout",
+     "claim": "Quillan Salkilld is the 2027 Breakout Fighter of the Year",
+     "pick": "Salkilld",
+     "p": 0.15,
+     "why": "13-0, 27, and headlining against Benoit Saint Denis in February with the model making him 69%. Two more wins and he's in the lightweight top five.",
+     "check": "Majority pick of the major outlets' 2027 awards",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "award-wfoty",
+     "claim": "Natalia Silva is the 2027 Female Fighter of the Year",
+     "pick": "N. Silva",
+     "p": 0.25,
+     "why": "A win over Shevchenko would be the defining women's result of the year.",
+     "check": "Majority pick of the major outlets' 2027 awards",
+     "outcome": null,
+     "result_note": ""
+    }
+   ]
+  },
+  {
+   "id": "risers",
+   "title": "Who will do well",
+   "blurb": "UFC fighters our ratings like who aren't yet in the official top 10. Graded on the official rankings at the end of 2027.",
+   "items": [
+    {
+     "id": "rise-salkilld",
+     "claim": "Quillan Salkilld is ranked top 5 at lightweight",
+     "pick": "Top 5",
+     "p": 0.5,
+     "why": "13-0, proven 2105 (already ahead of half the top 10). The Saint Denis fight is the gate.",
+     "check": "Official rank 1-5 (or champion) on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "rise-mairon",
+     "claim": "Mairon Santos is ranked in the lightweight top 15",
+     "pick": "Top 15",
+     "p": 0.5,
+     "why": "18-1, six straight wins, our top-rated unranked lightweight (proven 2035).",
+     "check": "Official rank 1-15 on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "rise-riley",
+     "claim": "Luke Riley is ranked in the featherweight top 15",
+     "pick": "Top 15",
+     "p": 0.5,
+     "why": "15-0 at 27, proven 2003. He needs one ranked win and a matchmaker who'll give it to him.",
+     "check": "Official rank 1-15 on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "rise-rosas",
+     "claim": "Raul Rosas Jr. is ranked top 5 at bantamweight",
+     "pick": "Top 5",
+     "p": 0.45,
+     "why": "22 years old, six straight wins, already #8, and calling out Umar Nurmagomedov. Our model rates him lower than his hype (1996), so this is the brave call.",
+     "check": "Official rank 1-5 (or champion) on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "rise-pinto",
+     "claim": "Mario Pinto is ranked top 5 at heavyweight",
+     "pick": "Top 5",
+     "p": 0.45,
+     "why": "13-0, 28, #10 already, and heavyweight's top five is full of 34-to-39-year-olds.",
+     "check": "Official rank 1-5 (or champion) on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "rise-donchenko",
+     "claim": "Daniil Donchenko beats Neil Magny (Jan 23) and is ranked top 15 at welterweight by year's end",
+     "pick": "Top 15",
+     "p": 0.45,
+     "why": "Model 90% over Magny. Eight straight wins at 25; a ranked name in January opens the door.",
+     "check": "Beats Magny AND official rank 1-15 on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "rise-elijah",
+     "claim": "Elijah Smith is ranked in the bantamweight top 15",
+     "pick": "Top 15",
+     "p": 0.4,
+     "why": "11-1, nine straight, 24 years old (proven 1975).",
+     "check": "Official rank 1-15 on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "rise-pinas",
+     "claim": "Damian Pinas is ranked in the middleweight top 15",
+     "pick": "Top 15",
+     "p": 0.4,
+     "why": "12-1 with eight straight wins at 24, most of them finishes.",
+     "check": "Official rank 1-15 on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "rise-murtazali",
+     "claim": "Murtazali Magomedov finishes 2027 still unbeaten",
+     "pick": "Unbeaten",
+     "p": 0.5,
+     "why": "12-0 at featherweight; a grappler who makes ranked strikers fight on his terms.",
+     "check": "No losses in 2027 (no fight also counts as unbeaten)",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "rise-susurkaev",
+     "claim": "Baisangur Susurkaev is ranked in the middleweight top 15",
+     "pick": "Top 15",
+     "p": 0.35,
+     "why": "12-0 and the model already rates him near the bottom of the top 15.",
+     "check": "Official rank 1-15 on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "rise-stirling",
+     "claim": "Navajo Stirling stays unbeaten through 2027",
+     "pick": "Unbeaten",
+     "p": 0.6,
+     "why": "12-0, four KOs in 2026. He won't fight teammate Ulberg, so his schedule is the rest of the top ten, where the model favors him.",
+     "check": "No losses in 2027",
+     "outcome": null,
+     "result_note": ""
+    }
+   ]
+  },
+  {
+   "id": "fallers",
+   "title": "Who will struggle",
+   "blurb": "Fighters I expect to have a hard year. Each claim is checkable.",
+   "items": [
+    {
+     "id": "fall-adesanya",
+     "claim": "Israel Adesanya does not win a UFC fight in 2027",
+     "pick": "Winless",
+     "p": 0.75,
+     "why": "Five straight losses, two by KO, 37 years old. Retirement is likelier than a revival.",
+     "check": "No UFC win in 2027 (retiring counts as a hit)",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "fall-belal",
+     "claim": "Belal Muhammad is outside the welterweight top 10 at year's end",
+     "pick": "Out of top 10",
+     "p": 0.6,
+     "why": "Three straight losses at 38, form -0.8 in our ratings.",
+     "check": "Official rank 11+ or unranked on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "fall-edwards",
+     "claim": "Leon Edwards does not win a UFC fight in 2027",
+     "pick": "Winless",
+     "p": 0.55,
+     "why": "Three straight losses including a KO; the division got younger and harder around him.",
+     "check": "No UFC win in 2027",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "fall-oliveira",
+     "claim": "Charles Oliveira wins at most one UFC fight in 2027",
+     "pick": "≤1 win",
+     "p": 0.7,
+     "why": "37, just stopped by Diego Lopes, form flat across his last five. Still dangerous in a single fight, which is why the bar is 'at most one'.",
+     "check": "0 or 1 UFC wins in 2027",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "fall-pantoja",
+     "claim": "Alexandre Pantoja is outside the flyweight top 5 at year's end",
+     "pick": "Out of top 5",
+     "p": 0.5,
+     "why": "Two losses to the champion, 36 years old, form -0.57.",
+     "check": "Official rank 6+ or unranked on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "fall-prochazka",
+     "claim": "Jiri Prochazka does not win a UFC fight in 2027",
+     "pick": "Winless",
+     "p": 0.5,
+     "why": "Two straight KO losses (Ulberg, Stirling) and talking about middleweight. His chin is now the question.",
+     "check": "No UFC win in 2027",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "fall-merab",
+     "claim": "Merab Dvalishvili does not fight for the bantamweight title in 2027",
+     "pick": "No title shot",
+     "p": 0.6,
+     "why": "0-2 against Yan; the UFC is steering him to Song Yadong in China and Yan has fresher challengers.",
+     "check": "No UFC bantamweight title fight for Merab in 2027",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "fall-cortes",
+     "claim": "Waldo Cortes-Acosta is outside the heavyweight top 15 at year's end",
+     "pick": "Unranked",
+     "p": 0.55,
+     "why": "Three straight losses, 35, form -0.9.",
+     "check": "Official rank 16+ or unranked on 2027-12-31",
+     "outcome": null,
+     "result_note": ""
+    }
+   ]
+  },
+  {
+   "id": "prospects",
+   "title": "Prospects: who makes the UFC",
+   "blurb": "From our Prospect Rankings. 'Makes the UFC' means a UFC contract, including through the Contender Series or Road to UFC, announced in 2027.",
+   "items": [
+    {
+     "id": "pros-clancy",
+     "claim": "Sean Clancy wins his UFC debut at UFC 336",
+     "pick": "Wins debut",
+     "p": 0.7,
+     "why": "Our #5 prospect: 9-0, all finishes, Cage Warriors champion, signed off the Contender Series.",
+     "check": "Wins his first UFC fight",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "pros-kozak",
+     "claim": "Martin Kozak wins his UFC debut (Jan 23)",
+     "pick": "Wins debut",
+     "p": 0.65,
+     "why": "#6 prospect: 7-0 with every win a finish, signed off the Contender Series.",
+     "check": "Wins his first UFC fight",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "pros-dasuyev",
+     "claim": "Alvi Dasuyev is 2-0 or better in the UFC by year's end",
+     "pick": "2-0",
+     "p": 0.5,
+     "why": "#10 prospect: 10-0, signed in September. The Contender Series welterweights have had soft-landing first fights.",
+     "check": "At least two UFC wins and no losses in 2027",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "pros-vieira",
+     "claim": "Juan Pablo Vieira (LFA, 10-0) signs with the UFC",
+     "pick": "Signs",
+     "p": 0.6,
+     "why": "#4 prospect: ten wins, ten finishes, and LFA is the main UFC feeder. The likeliest path is the 2027 Contender Series.",
+     "check": "UFC contract announced in 2027",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "pros-holzer",
+     "claim": "Max Holzer (Oktagon, 12-1) signs with the UFC",
+     "pick": "Signs",
+     "p": 0.5,
+     "why": "#14 prospect, 25 years old; Oktagon's top featherweights have been signing straight to the UFC.",
+     "check": "UFC contract announced in 2027",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "pros-toychubek",
+     "claim": "Daniyar Toychubek Uulu (12-0) signs with the UFC",
+     "pick": "Signs",
+     "p": 0.5,
+     "why": "#13 prospect and the owner's own pick (ex-ACA). He's moved to Black Combat to get on the radar.",
+     "check": "UFC contract announced in 2027",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "pros-hyukminji",
+     "claim": "Hyuk Min Ji (Black Combat, 9-1) signs with the UFC",
+     "pick": "Signs",
+     "p": 0.45,
+     "why": "Our #1 prospect at 21, finishing everyone. Road to UFC is the natural route, and Korea has had good Road to UFC runs.",
+     "check": "UFC contract announced in 2027",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "pros-mangos",
+     "claim": "George Mangos wins Road to UFC season 5 (UFC contract)",
+     "pick": "Wins RTU",
+     "p": 0.5,
+     "why": "#7 prospect, 10-1, every win a finish, already through to the semifinals.",
+     "check": "Wins the Road to UFC season 5 tournament or gets a UFC contract from it",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "pros-lally",
+     "claim": "Maximus Lally (Cage Warriors, 7-0) signs with the UFC",
+     "pick": "Signs",
+     "p": 0.45,
+     "why": "#30 prospect, 23; Cage Warriors champions get the call quickly.",
+     "check": "UFC contract announced in 2027",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "pros-esembaev",
+     "claim": "Said Magomed Esembaev (LFA, 6-0) signs with the UFC",
+     "pick": "Signs",
+     "p": 0.45,
+     "why": "#22 prospect at 22, all finishes.",
+     "check": "UFC contract announced in 2027",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "pros-dalaslan",
+     "claim": "Alina Dalaslan (Oktagon, 6-0) signs with the UFC",
+     "pick": "Signs",
+     "p": 0.4,
+     "why": "#29 prospect, called on the Sherdog hype-trains thread; women's bantamweight needs young contenders.",
+     "check": "UFC contract announced in 2027",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "pros-alderete-not",
+     "claim": "Jay Alderete (19, 6-0) does NOT sign with the UFC in 2027",
+     "pick": "Not yet",
+     "p": 0.65,
+     "why": "Our #2 prospect, but he's 19: the smart path is more regional fights and a late-2027 or 2028 Contender Series slot.",
+     "check": "No UFC contract announced in 2027",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "pros-boynazarov-not",
+     "claim": "Khotam Boynazarov (14-0) does NOT sign with the UFC in 2027",
+     "pick": "Not yet",
+     "p": 0.6,
+     "why": "The owner's suggestion: a sticky wrestler who still needs his striking, as the owner wrote. Uzbek regional route plus no birth date on record make a 2027 signing less likely.",
+     "check": "No UFC contract announced in 2027",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "pros-sabeev-not",
+     "claim": "Khetag Sabeev does NOT get a Contender Series slot in 2027",
+     "pick": "Not yet",
+     "p": 0.6,
+     "why": "The owner's suggestion: 4-0 and destroying US regional heavyweights. Heavyweight Contender Series slots do go to fighters like him, but at 4-0 he may need a bigger name first.",
+     "check": "No 2027 Contender Series bout",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "pros-steveson",
+     "claim": "Gable Steveson makes his UFC debut in 2027",
+     "pick": "No (40% yes)",
+     "p": 0.4,
+     "why": "The Olympic gold medalist is training with Daniel Cormier and is everyone's top heavyweight prospect, but the timing has slipped for two years.",
+     "check": "Fights in the UFC in 2027",
+     "outcome": null,
+     "result_note": ""
+    }
+   ]
+  },
+  {
+   "id": "prospect-results",
+   "title": "Prospect predictions: how the class does",
+   "blurb": "Calls about the prospect list as a whole. Graded from our own Prospect Rankings data.",
+   "items": [
+    {
+     "id": "pr-top10-signed",
+     "claim": "At least 4 of our current top 10 prospects fight in the UFC in 2027",
+     "pick": "4+",
+     "p": 0.55,
+     "why": "Clancy, Kozak and Dasuyev are signed already; one more from Vieira, Mangos or Hyuk Min Ji gets there.",
+     "check": "Count of the 2026-12-28 top 10 with a UFC bout in 2027",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "pr-debut-record",
+     "claim": "Prospects from our list win at least 60% of their UFC debuts in 2027",
+     "pick": "60%+",
+     "p": 0.55,
+     "why": "The list rewards finishing and undefeated records against ranked regional opposition, which should translate. In 2026 the debut record was mixed (several losses on the Signed! list), so this is a test of the model as much as the fighters.",
+     "check": "Win share of UFC debuts by fighters on our list in 2027",
+     "outcome": null,
+     "result_note": ""
+    }
+   ]
+  },
+  {
+   "id": "meta",
+   "title": "About our own games",
+   "blurb": "Fight Lab's own games, graded from the page.",
+   "items": [
+    {
+     "id": "meta-claude-model",
+     "claim": "Claude beats the model in AI Picks over the 2027 season",
+     "pick": "Claude",
+     "p": 0.55,
+     "why": "Claude led 261-245 in 2026. Scouting reads and round calls add points the model can't, but the model learns from every lesson, so the gap should narrow.",
+     "check": "Season points, Claude vs. model, 2027",
+     "outcome": null,
+     "result_note": ""
+    },
+    {
+     "id": "meta-bankroll",
+     "claim": "The AI Bets bankroll ends 2027 above where it started the year ($87.34)",
+     "pick": "Above",
+     "p": 0.5,
+     "why": "6-14 in 2026 against a sharp market. Better discipline (passing more often) should help; honestly a coin flip.",
+     "check": "AI Bets bankroll on 2027-12-31 vs. $87.34",
+     "outcome": null,
+     "result_note": ""
+    }
+   ]
+  }
+ ]
+}

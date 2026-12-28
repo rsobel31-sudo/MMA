@@ -156,6 +156,7 @@ textarea { width: 100%; resize: vertical; min-height: 56px; }
 .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
 .seg button { border: 0; background: var(--surface); padding: 5px 12px; cursor: pointer; }
 .seg button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+.seg.pred-seg { flex-wrap: wrap; max-width: 100%; }
 .odds { display: inline-flex; gap: 6px; align-items: center; }
 .odds input { width: 96px; }
 
@@ -562,6 +563,7 @@ button.namelink:hover { color: var(--red); }
     <button role="tab" data-tab="prospects" aria-selected="false">Prospect Rankings</button>
     <button role="tab" data-tab="cardpicks" aria-selected="false">AI Picks</button>
     <button role="tab" data-tab="mypickem" aria-selected="false">My Picks</button>
+    <button role="tab" data-tab="pred2027" aria-selected="false">2027 Predictions</button>
   </nav>
   <div class="more" id="more">
     <button type="button" class="more-btn" id="more-btn" aria-haspopup="menu" aria-expanded="false" aria-controls="more-menu"><span id="more-label">More</span><span class="count alert" id="more-alert" hidden>!</span><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -646,6 +648,7 @@ button.namelink:hover { color: var(--red); }
     scout: { reports: {}, reads: {}, board: null, loaded: false },
     pros: { data: null, loading: false, error: "", view: "classes", gender: "", wc: "", q: "", unbeaten: false, open: null },
     minors: { data: null, loading: false, error: "", q: "", tier: "", active: true, open: null },
+    pred: { data: null, loading: false, error: "", comments: {}, filter: "", open: null },
     opp: { data: null, loading: false },
     my: { pk: { sub: "card", docs: {}, standings: {}, lb: null, status: "", cardId: null }, sub: "bet", board: null, standings: {}, lb: null, bets: [], slip: [], stake: "", uid: null, db: null, user: null, names: {}, busy: false, msg: "", player: null, readOnly: false, loaded: false },
     m: { a: null, b: null, rounds: 3, oddsA: "", oddsB: "" },
@@ -673,6 +676,7 @@ button.namelink:hover { color: var(--red); }
       async saveJournal() { persist(); }, async deleteJournal() { persist(); },
       async saveRecapNote() { ls.set(LOCAL_KEY + ":recapNotes", state.recapNotes); },
       async saveSuggestion() { ls.set(LOCAL_KEY + ":suggestions", state.sugg); },
+      async savePredComment() { ls.set(LOCAL_KEY + ":predComments", state.pred.comments); },
       async deleteSuggestion() { ls.set(LOCAL_KEY + ":suggestions", state.sugg); },
     };
   }
@@ -730,6 +734,12 @@ button.namelink:hover { color: var(--red); }
       snap.docs.forEach((d) => { m[d.id] = d.data(); });
       state.sugg = m; renderSoon();
     }, () => {});
+    db.collection("prediction_comments").onSnapshot((snap) => {
+      const m = {};
+      snap.docs.forEach((d) => { m[d.id] = keep("prediction_comments/" + d.id) ? state.pred.comments[d.id] : d.data(); });
+      for (const id of Object.keys(state.pred.comments)) if (keep("prediction_comments/" + id) && !m[id]) m[id] = state.pred.comments[id];
+      state.pred.comments = m; renderSoon();
+    }, () => {});
     db.collection("recap_reviews").onSnapshot((snap) => {
       const m = {};
       snap.docs.forEach((d) => { m[d.id] = d.data(); });
@@ -754,6 +764,7 @@ button.namelink:hover { color: var(--red); }
       saveRecapNote(id, v) { return write("recap_notes/" + id, () => db.doc("recap_notes/" + id).set(v)); },
       saveSuggestion(id, v) { return write("prospect_suggestions/" + id, () => db.doc("prospect_suggestions/" + id).set(v)); },
       deleteSuggestion(id) { return write("prospect_suggestions/" + id, () => db.doc("prospect_suggestions/" + id).delete()); },
+      savePredComment(id, v) { return write("prediction_comments/" + id, () => db.doc("prediction_comments/" + id).set(v)); },
     };
   }
   let statusTimer;
@@ -867,7 +878,7 @@ button.namelink:hover { color: var(--red); }
     const focusId = document.activeElement && document.activeElement.id;
     const selStart = document.activeElement && document.activeElement.selectionStart;
     if (state.profile && state.byName.has(state.profile)) renderProfile(view);
-    else ({ matchup: renderMatchup, card: renderCard, cardpicks: renderCardPicks, insights: renderInsights, roster: renderRoster, picks: renderPicks, mypicks: renderMyPicks, mypickem: renderMyPickem, prospects: renderProspects, minors: renderMinors, model: renderModel, adjust: renderAdjust })[state.tab](view);
+    else ({ matchup: renderMatchup, card: renderCard, cardpicks: renderCardPicks, insights: renderInsights, roster: renderRoster, picks: renderPicks, mypicks: renderMyPicks, mypickem: renderMyPickem, prospects: renderProspects, minors: renderMinors, pred2027: renderPredictions, model: renderModel, adjust: renderAdjust })[state.tab](view);
     if (focusId) {
       const el = document.getElementById(focusId);
       if (el) { el.focus(); try { if (selStart != null) el.setSelectionRange(selStart, selStart); } catch (e) { /* not a text input */ } }
@@ -2569,6 +2580,88 @@ button.namelink:hover { color: var(--red); }
       </div>
     </div></div>`;
   }
+  // 2027 predictions (app/predictions_2027.json): Claude's calls for the year, made 2026-12-28, each checkable next
+  // December. The owner marks each one (agree, agree with reservations, disagree, unsure) with a note, saved to
+  // prediction_comments/<id>; everyone else reads them. Outcomes are filled in the JSON at the year-end review.
+  const PRED_STANCES = [["agree", "Agree"], ["reservations", "Agree with reservations"], ["disagree", "Disagree"], ["unsure", "Not sure"]];
+  function loadPredictions() {
+    const P = state.pred;
+    if (P.data || P.loading) return;
+    P.loading = true;
+    fetch("predictions_2027.json").then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((d) => { P.data = d; P.loading = false; render(); })
+      .catch(() => { P.loading = false; P.error = "Couldn't load the predictions."; render(); });
+  }
+  function renderPredictions(view) {
+    const P = state.pred;
+    loadPredictions();
+    if (!P.data) { view.innerHTML = `<div class="${P.error ? "empty" : "loading"}">${P.error || "Loading predictions…"}</div>`; return; }
+    const D = P.data, canEdit = state.recapCanEdit, all = D.sections.flatMap((s) => s.items);
+    const graded = all.filter((x) => x.outcome === "hit" || x.outcome === "miss");
+    const hits = graded.filter((x) => x.outcome === "hit").length;
+    const expected = graded.reduce((t, x) => t + x.p, 0);
+    const tally = Object.fromEntries(PRED_STANCES.map(([k]) => [k, all.filter((x) => (P.comments[x.id] || {}).stance === k).length]));
+    const pct = (p) => `${Math.round(p * 100)}%`;
+    const badge = (x) => x.outcome === "hit" ? `<span class="pill" style="background:#2e7d32;color:#fff;border-color:transparent">Right</span>`
+      : x.outcome === "miss" ? `<span class="pill" style="background:#b3261e;color:#fff;border-color:transparent">Wrong</span>`
+      : x.outcome === "void" ? `<span class="pill">Void</span>` : `<span class="pill muted" title="Graded at the end of 2027">Open</span>`;
+    const head = `<section class="panel"><h2 style="margin:0">2027 Predictions</h2>
+      <p class="muted" style="margin:6px 0 0;font-size:14px;max-width:85ch">${esc(D.intro)}</p>
+      <p style="margin:10px 0 0;font-size:14px"><strong>${all.length}</strong> predictions, made ${esc(fmtDay(D.made))}. ${graded.length
+        ? `Graded so far: <strong>${hits} of ${graded.length}</strong> right (the stated chances expected ${expected.toFixed(1)}).`
+        : "Nothing graded yet: the review is at the end of 2027."}</p>
+      <p class="muted" style="margin:6px 0 0;font-size:13.5px">${canEdit ? "Mark each prediction with your view and add a note; it saves as you type." : "The owner's view on each prediction shows beside it."}
+        ${Object.values(tally).some(Boolean) ? ` Owner so far: ${PRED_STANCES.map(([k, l]) => `${l.toLowerCase()} ${tally[k]}`).join(" · ")}.` : ""}</p>
+      <div class="toolbar" style="margin-top:10px"><span class="seg pred-seg" role="group" aria-label="Show">${[["", "All"], ["open", "Not yet marked"], ...PRED_STANCES].map(([k, l]) =>
+        `<button type="button" data-pred-filter="${k}" aria-pressed="${P.filter === k}">${esc(l)}</button>`).join("")}</span></div></section>`;
+    const keep = (x) => !P.filter || (P.filter === "open" ? !(P.comments[x.id] || {}).stance : (P.comments[x.id] || {}).stance === P.filter);
+    const card = (x) => {
+      const c = P.comments[x.id] || {}, open = P.open === x.id;
+      const stance = canEdit
+        ? `<span class="seg pred-seg" role="group" aria-label="Your view">${PRED_STANCES.map(([k, l]) => `<button type="button" data-pred-stance="${k}" data-pred-id="${esc(x.id)}" aria-pressed="${c.stance === k}">${esc(l)}</button>`).join("")}</span>`
+        : c.stance ? `<span class="pill edit">Owner: ${esc((PRED_STANCES.find(([k]) => k === c.stance) || [, c.stance])[1])}</span>` : "";
+      const note = canEdit
+        ? `<textarea rows="2" data-pred-note="${esc(x.id)}" placeholder="Your take: why you agree or not, what would change your mind…" style="width:100%;margin-top:6px">${esc(c.note || "")}</textarea>`
+        : c.note ? `<p style="margin:6px 0 0;white-space:pre-wrap;font-size:14px"><span class="label">Owner's note</span> ${esc(c.note)}</p>` : "";
+      return `<div class="pred-item" style="border-top:1px solid var(--line);padding:12px 0">
+        <div style="display:flex;gap:10px;align-items:baseline;flex-wrap:wrap">
+          <strong style="font-size:15.5px;flex:1 1 320px">${esc(x.claim)}</strong>
+          <span class="pill" title="How likely I think this is">Chance ${pct(x.p)}</span>${badge(x)}</div>
+        <div class="muted" style="font-size:13.5px;margin-top:4px">${open ? esc(x.why) : esc(x.why.length > 170 ? x.why.slice(0, 167).replace(/\s+\S*$/, "") + "…" : x.why)}
+          ${x.why.length > 170 ? `<button type="button" class="linklike" data-pred-open="${esc(x.id)}">${open ? "less" : "more"}</button>` : ""}</div>
+        ${open ? `<div class="muted" style="font-size:12.5px;margin-top:4px"><span class="label">Graded on</span> ${esc(x.check)}</div>` : ""}
+        ${x.result_note ? `<div style="font-size:13.5px;margin-top:4px"><span class="label">What happened</span> ${esc(x.result_note)}</div>` : ""}
+        <div style="margin-top:8px">${stance}<span class="muted" data-pred-status="${esc(x.id)}" style="font-size:12px;margin-left:8px"></span></div>${note}</div>`;
+    };
+    const sections = D.sections.map((s) => {
+      const items = s.items.filter(keep);
+      if (!items.length) return "";
+      return `<section class="panel"><h3 style="margin:0 0 2px">${esc(s.title)}</h3><p class="muted" style="margin:0 0 6px;font-size:13px">${esc(s.blurb)}</p>${items.map(card).join("")}</section>`;
+    }).join("");
+    const src = `<section class="panel"><h3 style="margin:0 0 6px">Sources</h3><ul style="margin:0;padding-left:18px;font-size:13.5px">${(D.sources || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>`;
+    view.innerHTML = `<div class="stack">${head}${sections || `<div class="empty">Nothing matches that filter.</div>`}${src}</div>`;
+  }
+  function savePred(id, patch) {
+    const c = state.pred.comments[id] = Object.assign({ stance: "", note: "" }, state.pred.comments[id], patch, { updated: new Date().toISOString() });
+    const st = document.querySelector(`[data-pred-status="${CSS.escape(id)}"]`); if (st) st.textContent = "Saving…";
+    later("prediction_comments/" + id, () => state.store.savePredComment(id, c).then((ok) => {
+      const el = document.querySelector(`[data-pred-status="${CSS.escape(id)}"]`); if (el) el.textContent = ok === false ? "Couldn't save" : "Saved";
+    }), 400);
+  }
+  document.addEventListener("click", (e) => {
+    const t = e.target.closest && e.target.closest("[data-pred-filter],[data-pred-stance],[data-pred-open]");
+    if (!t) return;
+    if (t.dataset.predFilter !== undefined) { state.pred.filter = t.dataset.predFilter; render(); return; }
+    if (t.dataset.predOpen) { state.pred.open = state.pred.open === t.dataset.predOpen ? null : t.dataset.predOpen; render(); return; }
+    if (t.dataset.predStance && state.recapCanEdit) {
+      const id = t.dataset.predId, cur = (state.pred.comments[id] || {}).stance;
+      savePred(id, { stance: cur === t.dataset.predStance ? "" : t.dataset.predStance }); render();
+    }
+  });
+  document.addEventListener("input", (e) => {
+    const t = e.target;
+    if (t.dataset && t.dataset.predNote !== undefined && state.recapCanEdit) savePred(t.dataset.predNote, { note: t.value });
+  });
+
   function renderMinors(view) {
     const M = state.minors;
     loadMinors(); loadProspects();
@@ -3495,6 +3588,7 @@ button.namelink:hover { color: var(--red); }
     state.recapNotes = ls.get(LOCAL_KEY + ":recapNotes") || {};
     state.recapReviews = {};
     state.sugg = ls.get(LOCAL_KEY + ":suggestions") || {};
+    state.pred.comments = ls.get(LOCAL_KEY + ":predComments") || {};
     state.follows = new Set(ls.get(LOCAL_KEY + ":follows") || []);
     state.recapCanEdit = true;  // this browser only, until the page database answers
     state.store = localStore();
@@ -3504,6 +3598,7 @@ button.namelink:hover { color: var(--red); }
     if (db) {
       state.recapNotes = {};
       state.sugg = {};
+      state.pred.comments = {};
       state.recapCanEdit = false;
       state.store = dbStore(db); state.storeKind = "db";
       window.claude.use("user").then(async (u) => {

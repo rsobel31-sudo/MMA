@@ -409,3 +409,20 @@ failed, that page files stay under 16 MB with the right number of profile files,
 the pushed files (sizes from the artifact's file listing, saved as `{path: bytes}`). It runs from the owner's session at
 9:23 AM ET daily and 3:23 PM ET on Tuesdays, Fridays and Sundays. Any alert goes to the owner as a push notification
 and as a banner on the page that only the owner sees (database document `status/watchdog`).
+
+## 2027 Predictions (year-end review)
+
+The **2027 Predictions** tab shows `app/predictions_2027.json`: Claude's calls for the year, made 2026-12-28 and
+committed that day so the git history timestamps them. Each item has a `claim`, a stated chance `p`, the reasoning
+(`why`) and how it's graded (`check`). The owner marks each one on the page (agree, agree with reservations,
+disagree, not sure) with a note; those live in the page database's `prediction_comments/<item id>` (owner writes,
+everyone reads).
+
+Never edit a claim, a chance or a reason after 2026-12-31: the point is to grade what was said. At the review in
+the first days of January 2028 (and early for the booked title fights, on fight night):
+
+1. For each item set `outcome` to `"hit"`, `"miss"` or `"void"` (the event the claim depends on never happened in a
+   way the claim covers), and write one line in `result_note` saying what happened.
+2. The tab shows the running score and the number of hits the stated chances expected; in the review, also report
+   the hit rate per band of chance (under 40%, 40-60%, over 60%) and how the owner's marks did against the outcomes.
+3. Commit, push and publish `predictions_2027.json`.
