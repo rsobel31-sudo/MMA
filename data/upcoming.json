@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-27",
+ "fetched": "2026-12-28",
  "source": "https://en.wikipedia.org/wiki/List_of_UFC_events",
  "events": [
   {
@@ -1102,6 +1102,17 @@
      "weight_class": "Welterweight",
      "a": "Jonny Parsons",
      "b": "Jaden Ortega",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 3,
+     "segment": "Announced",
+     "weight_class": "Middleweight",
+     "a": "Dricus du Plessis",
+     "b": "Brendan Allen",
      "title": false,
      "result": "",
      "rounds": 3,
