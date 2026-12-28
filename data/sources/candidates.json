@@ -11,7 +11,7 @@
    "name": "Combat Press",
    "feed": "https://combatpress.com/feed/",
    "status": "candidate",
-   "note": "2/10 items name a roster fighter (Dec 2026); posts staff picks"
+   "note": "Dec 28: 4/10 name a roster fighter; regional results (FNC, Pancrase, RAF) useful for prospects, re-check"
   },
   {
    "name": "CBS Sports",
@@ -35,13 +35,13 @@
    "name": "The Body Lock",
    "feed": "https://thebodylockmma.com/feed/",
    "status": "rejected",
-   "note": "betting-site listicles"
+   "note": "Dec 28: 8/10 name a roster fighter, but still mixes in crypto-casino listicles; stays rejected"
   },
   {
    "name": "Essentially Sports",
    "feed": "https://www.essentiallysports.com/category/ufc/feed/",
-   "status": "candidate",
-   "note": "answers; low signal, re-check"
+   "status": "used",
+   "note": "added Dec 28 audit: 10/10 items name a roster fighter (7/10 Dec 24); clickbait headlines but real booking and injury news"
   },
   {
    "name": "Fight Matrix",
@@ -59,13 +59,13 @@
    "name": "MMA Knockout (SI)",
    "feed": "https://www.si.com/mma/.rss/full/",
    "status": "candidate",
-   "note": "feed URL 404; reached via Yahoo; find the right feed"
+   "note": "no feed at /mma/.rss/full/ or /fannation/mma/rss (404, Dec 28); reached via Yahoo; staff picks in pick_sources"
   },
   {
    "name": "MMA Sucka",
    "feed": "https://mmasucka.com/feed/",
    "status": "candidate",
-   "note": "HTTP 404 (Dec 2026)"
+   "note": "feed 404 at /feed and /feed/ (Dec 24, Dec 28); independent analysis site, find a working feed"
   },
   {
    "name": "talkSPORT",
@@ -96,6 +96,24 @@
    "feed": "https://www.mmanews.com/feed",
    "status": "used",
    "note": "feed used; article pages answer 403, so not a recap outlet"
+  },
+  {
+   "name": "The Scrap",
+   "feed": "https://www.thescrap.co/feed/",
+   "status": "rejected",
+   "note": "Dec 28: 0/10 name a roster fighter (business, wrestling, long reads)"
+  },
+  {
+   "name": "Cageside Press prospects",
+   "feed": "https://cagesidepress.com/category/prospects/feed/",
+   "status": "candidate",
+   "note": "Dec 28: 10/10 named, but a subset of the Cageside feed already read; worth it only if the main feed drops items before scout news reads them"
+  },
+  {
+   "name": "The Fight Site",
+   "feed": "https://thefightsite.com/feed/",
+   "status": "rejected",
+   "note": "robots.txt refuses (Dec 28)"
   }
  ]
 }

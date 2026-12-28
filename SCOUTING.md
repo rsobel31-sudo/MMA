@@ -34,6 +34,7 @@ Article text is cached in `.cache/` for reading and never committed.
 - MMA News
 - Middle Easy
 - MMA Intel (weekly written analysis)
+- Essentially Sports (booking, injury and callout news)
 - UFC.com (official news and fight-week previews)
 - Yahoo Sports (MMA Junkie, Uncrowned and SI's MMA Knockout come through it)
 

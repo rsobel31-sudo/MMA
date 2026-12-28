@@ -39,6 +39,7 @@ FEEDS = {
     "MMA News": "https://www.mmanews.com/feed",
     "Middle Easy": "https://middleeasy.com/feed/",
     "MMA Intel": "https://mmaintel.blog/feed/",  # weekly written analysis
+    "Essentially Sports": "https://www.essentiallysports.com/category/ufc/feed/",  # added by the Dec 28 audit: 10/10 name a roster fighter
     "UFC.com": "https://www.ufc.com/rss/news",  # the official previews (Fight By Fight, Coach Conversation) in fight week
     # Yahoo's MMA page republishes other outlets; each item is credited to its <source>. The one way to read MMA
     # Junkie, whose own site and feed refuse automated reads (HTTP 402). Only outlets we already use count.
