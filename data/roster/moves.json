@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28T12:14:15+00:00",
+ "fetched": "2026-12-29T12:11:51+00:00",
  "source": "https://en.wikipedia.org/wiki/List_of_current_UFC_fighters",
  "signings": [
   {
@@ -1058,6 +1058,18 @@
   }
  ],
  "releases": [
+  {
+   "name": "Saimon Oliveira",
+   "date": "2026-12-06",
+   "division": "Bantamweight",
+   "refs": [],
+   "reason": "Signed with Gordon Fight Nights",
+   "confirmed_by": {
+    "source": "MMA Fighting",
+    "url": "https://www.mmafighting.com/ufc/526695/charles-oliveira-explains-why-he-cried-during-ufc-335-weight-cut-promises-to-come-back-better"
+   },
+   "first_seen": "2026-12-29"
+  },
   {
    "name": "Macy Chiasson",
    "date": "2026-12-07",

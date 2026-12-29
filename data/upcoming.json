@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-28",
+ "fetched": "2026-12-29",
  "source": "https://en.wikipedia.org/wiki/List_of_UFC_events",
  "events": [
   {
@@ -435,9 +435,9 @@
     {
      "order": 2,
      "segment": "Fight card",
-     "weight_class": "Lightweight",
-     "a": "Lance Gibson Jr.",
-     "b": "Michael Johnson",
+     "weight_class": "Heavyweight",
+     "a": "Gable Steveson",
+     "b": "Terrance Chatman",
      "title": false,
      "result": "",
      "decided": false,
@@ -449,9 +449,9 @@
     {
      "order": 3,
      "segment": "Fight card",
-     "weight_class": "Heavyweight",
-     "a": "Tanner Boser",
-     "b": "Jos\u00e9 Montanha",
+     "weight_class": "Lightweight",
+     "a": "Lance Gibson Jr.",
+     "b": "Michael Johnson",
      "title": false,
      "result": "",
      "decided": false,
@@ -477,9 +477,9 @@
     {
      "order": 5,
      "segment": "Fight card",
-     "weight_class": "Heavyweight",
-     "a": "Gable Steveson",
-     "b": "Terrance Chatman",
+     "weight_class": "Bantamweight",
+     "a": "Serhiy Sidey",
+     "b": "Louis Lee Scott",
      "title": false,
      "result": "",
      "decided": false,
@@ -491,9 +491,9 @@
     {
      "order": 6,
      "segment": "Fight card",
-     "weight_class": "Bantamweight",
-     "a": "Serhiy Sidey",
-     "b": "Louis Lee Scott",
+     "weight_class": "Heavyweight",
+     "a": "Tanner Boser",
+     "b": "Jos\u00e9 Montanha",
      "title": false,
      "result": "",
      "decided": false,
@@ -1004,7 +1004,7 @@
    ]
   },
   {
-   "name": "UFC Fight Night 300",
+   "name": "UFC Fight Night: Fiziev vs. Ribovics",
    "date": "2027-02-27",
    "venue": "[ 18 ]",
    "location": "",
@@ -1102,17 +1102,6 @@
      "weight_class": "Welterweight",
      "a": "Jonny Parsons",
      "b": "Jaden Ortega",
-     "title": false,
-     "result": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 3,
-     "segment": "Announced",
-     "weight_class": "Middleweight",
-     "a": "Dricus du Plessis",
-     "b": "Brendan Allen",
      "title": false,
      "result": "",
      "rounds": 3,
