@@ -1,0 +1,65 @@
+{
+ "name": "Tyrell Fortune",
+ "updated": "2026-12-29T18:00:00+00:00",
+ "event": "UFC Fight Night: Brady vs. Bonfim",
+ "summary": "A decorated wrestler (two-time NJCAA and NCAA Division II national champion) turned power puncher, 18-4 with 2 no-contests and 36 years old, a Bellator and PFL veteran. 1-1 in the UFC: a short-notice decision over Marcin Tybura in March and a R3 TKO loss to Rizvan Kuniev in July.",
+ "how_they_fight": {
+  "Striking": "Low volume (about 3.0 significant strikes a minute) but heavy hands: 11 of his 18 wins by KO/TKO, six of them in R1.",
+  "Grappling": "Takes people down when he wants (about 1.6 per 15 minutes) but uses the wrestling mostly to keep the fight standing (67% takedown defense).",
+  "Defense": "Absorbs more than he lands (about 4.2 a minute, 56% striking defense); stopped by Kuniev late in R3.",
+  "Pace & cardio": "Front-loaded: six of his eleven knockouts came in R1, and his one UFC loss was a R3 stoppage.",
+  "Fight IQ": "Picks his moments rather than pressing; the low output leaves rounds close."
+ },
+ "patterns": [
+  "Early knockouts",
+  "Uses wrestling defensively",
+  "Low output"
+ ],
+ "concerns": [
+  "Age 36",
+  "Absorbs more than he lands",
+  "Stopped late by Kuniev"
+ ],
+ "keys_to_beat": [
+  "Outwork him and drag him into R3",
+  "Chain takedowns to make him carry weight"
+ ],
+ "news": [
+  {
+   "date": "2026-12-26",
+   "text": "Faces Curtis Blaydes at UFC Vegas 125 (Jan. 23), his third UFC fight.",
+   "source": "https://cagesidepress.com/2026/12/26/curtis-blaydes-tyrell-fortune-announced-ufc-vegas-125/"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-29"
+  },
+  {
+   "outlet": "Cageside Press",
+   "author": "",
+   "title": "Curtis Blaydes vs. Tyrell Fortune Announced for UFC Vegas 125",
+   "url": "https://cagesidepress.com/2026/12/26/curtis-blaydes-tyrell-fortune-announced-ufc-vegas-125/",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "UFC.com",
+   "author": "",
+   "title": "Tyrell Fortune athlete profile",
+   "url": "https://www.ufc.com/athlete/tyrell-fortune",
+   "date": "2026-12-29"
+  },
+  {
+   "outlet": "UFC.com",
+   "author": "",
+   "title": "Tyrell Fortune always aiming for better at UFC Abu Dhabi",
+   "url": "https://www.ufc.com/news/tyrell-fortune-always-aiming-better-ufc-abu-dhabi",
+   "date": "2026-07-22"
+  }
+ ],
+ "depth": "moderate"
+}

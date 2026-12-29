@@ -1,0 +1,195 @@
+{
+ "event": "UFC Fight Night: Rodr\u00edguez vs. Garcia",
+ "date": "2027-01-16",
+ "results_url": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodr\u00edguez_vs._Garcia",
+ "odds_url": "https://www.bestfightodds.com/events/ufc-4512",
+ "book": "FanDuel",
+ "fetched_at": "2026-12-29T17:03:46+00:00",
+ "event_starts": "2027-01-16T22:00:00+00:00",
+ "odds_urls": [
+  "https://www.bestfightodds.com/events/ufc-4512"
+ ],
+ "unpriced": [
+  "Daniel Rodriguez vs Roberto Soldi\u0107",
+  "Chidi Njokuani vs Ignacio Bahamondes",
+  "Geoff Neal vs Chris Curtis",
+  "Carlos Diego Ferreira vs MarQuel Mederos",
+  "Magomed Zaynukov vs Piero Guaylupo",
+  "Steven Asplund vs G\u00f6khan Saricam",
+  "Ryan Spann vs Louie Sutherland",
+  "Alden Coria vs Michael Aljarouj",
+  "Kennedy Nzechukwu vs Elisha Ellison",
+  "Sam Hughes vs Karolina Kowalkiewicz",
+  "John Garza vs Toshiomi Kazama",
+  "Jackson McVey vs Douglas da Lapa",
+  "Robert Valentin vs TBD"
+ ],
+ "blend_weights": {
+  "model": 0.19205649916578404,
+  "market": 1.003262613766745
+ },
+ "dec_cal": [
+  0.424402,
+  0.657016,
+  -0.343195
+ ],
+ "prop_shrink": 0.5,
+ "bouts": [
+  {
+   "bout": "Steve Garcia vs Yair Rodriguez",
+   "a": "Steve Garcia",
+   "b": "Yair Rodriguez",
+   "dataset": [
+    "Steve Garcia",
+    "Yair Rodriguez"
+   ],
+   "rounds": 5,
+   "title": false,
+   "p_model_a": 0.4966,
+   "p_stats_a": 0.4966,
+   "read_a": -0.0,
+   "ml": {
+    "a": -140,
+    "b": 110
+   },
+   "markets": 2
+  }
+ ],
+ "skipped": [],
+ "card": [
+  {
+   "bout": "Steve Garcia vs Yair Rodriguez",
+   "a": "Steve Garcia",
+   "b": "Yair Rodriguez",
+   "rounds": 5,
+   "title": false
+  },
+  {
+   "bout": "Daniel Rodriguez vs Roberto Soldi\u0107",
+   "a": "Daniel Rodriguez",
+   "b": "Roberto Soldi\u0107",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Chidi Njokuani vs Ignacio Bahamondes",
+   "a": "Chidi Njokuani",
+   "b": "Ignacio Bahamondes",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Geoff Neal vs Chris Curtis",
+   "a": "Geoff Neal",
+   "b": "Chris Curtis",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Carlos Diego Ferreira vs MarQuel Mederos",
+   "a": "Carlos Diego Ferreira",
+   "b": "MarQuel Mederos",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Magomed Zaynukov vs Piero Guaylupo",
+   "a": "Magomed Zaynukov",
+   "b": "Piero Guaylupo",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Steven Asplund vs G\u00f6khan Saricam",
+   "a": "Steven Asplund",
+   "b": "G\u00f6khan Saricam",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Ryan Spann vs Louie Sutherland",
+   "a": "Ryan Spann",
+   "b": "Louie Sutherland",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Alden Coria vs Michael Aljarouj",
+   "a": "Alden Coria",
+   "b": "Michael Aljarouj",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Kennedy Nzechukwu vs Elisha Ellison",
+   "a": "Kennedy Nzechukwu",
+   "b": "Elisha Ellison",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Sam Hughes vs Karolina Kowalkiewicz",
+   "a": "Sam Hughes",
+   "b": "Karolina Kowalkiewicz",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "John Garza vs Toshiomi Kazama",
+   "a": "John Garza",
+   "b": "Toshiomi Kazama",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Jackson McVey vs Douglas da Lapa",
+   "a": "Jackson McVey",
+   "b": "Douglas da Lapa",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Robert Valentin vs TBD",
+   "a": "Robert Valentin",
+   "b": "TBD",
+   "rounds": 3,
+   "title": false
+  }
+ ],
+ "markets": [
+  {
+   "id": "46284:ml:b",
+   "bout": "Steve Garcia vs Yair Rodriguez",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Yair Rodriguez to win",
+   "odds": 110,
+   "decimal": 2.1,
+   "p_model": 0.4499,
+   "p_fanduel": 0.4494,
+   "p": 0.4499,
+   "edge": 0.0005,
+   "ev": -0.0552,
+   "kelly": 0.0
+  },
+  {
+   "id": "46284:ml:a",
+   "bout": "Steve Garcia vs Yair Rodriguez",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Steve Garcia to win",
+   "odds": -140,
+   "decimal": 1.7143,
+   "p_model": 0.5501,
+   "p_fanduel": 0.5506,
+   "p": 0.5501,
+   "edge": -0.0005,
+   "ev": -0.057,
+   "kelly": 0.0
+  }
+ ]
+}

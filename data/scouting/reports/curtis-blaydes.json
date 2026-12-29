@@ -1,0 +1,65 @@
+{
+ "name": "Curtis Blaydes",
+ "updated": "2026-12-29T18:00:00+00:00",
+ "event": "UFC Fight Night: Brady vs. Bonfim",
+ "summary": "A long-time top-10 heavyweight wrestler (20-6, 1 NC; 15-7 in the UFC, age 35) and the division's best takedown artist of the last decade. 3-2 over his last five: knocked out by Pavlovich (R1) and Aspinall (R1), outpointed by Josh Hokit in April, with a R2 TKO of Jailton Almeida and decisions over Rizvan Kuniev and Waldo Cortes-Acosta in between.",
+ "how_they_fight": {
+  "Striking": "More active on the feet than his reputation (about 5.4 significant strikes a minute) behind a long jab and right hand, but the striking mostly sets up the shot.",
+  "Grappling": "Elite double-leg and chain wrestling (about 2.8 takedowns per 15 minutes) and heavy ground and pound: eight of his 13 KO/TKO wins came in R2, most from top position.",
+  "Defense": "The chin is the question: all five of his stoppage losses were KO/TKOs in R1 or R2 (Ngannou twice, Lewis, Pavlovich, Aspinall), each to a heavy hitter catching him on the way in.",
+  "Pace & cardio": "Keeps his output for three rounds; his last two wins went the full 15 minutes.",
+  "Fight IQ": "Patient; has leaned on decisions lately rather than forcing the finish."
+ },
+ "patterns": [
+  "Finishes in R2 from top position",
+  "Recent wins by decision",
+  "Stopped early by big punchers"
+ ],
+ "concerns": [
+  "Five KO/TKO losses, all in R1-R2",
+  "Age 35, three losses in his last five",
+  "Takedown defense only 57%"
+ ],
+ "keys_to_beat": [
+  "Land a power shot as he changes levels in R1-R2",
+  "Stay off the fence and make him chain shots"
+ ],
+ "news": [
+  {
+   "date": "2026-12-27",
+   "text": "Booked against former Bellator heavyweight Tyrell Fortune at UFC Vegas 125 (Jan. 23); fans criticized the pairing as a top-10 heavyweight facing an unranked opponent.",
+   "source": "https://bloodyelbow.com/2026/12/27/ufc-fans-unhappy-as-curtis-blaydes-next-fight-is-announced-against-unranked-heavyweight/"
+  }
+ ],
+ "sources": [
+  {
+   "outlet": "Fight Lab verified records",
+   "author": "",
+   "title": "data/verified/fights.csv (Sherdog, UFCStats and Wikipedia, cross-checked)",
+   "url": "https://www.sherdog.com/",
+   "date": "2026-12-29"
+  },
+  {
+   "outlet": "Cageside Press",
+   "author": "",
+   "title": "Curtis Blaydes vs. Tyrell Fortune Announced for UFC Vegas 125",
+   "url": "https://cagesidepress.com/2026/12/26/curtis-blaydes-tyrell-fortune-announced-ufc-vegas-125/",
+   "date": "2026-12-26"
+  },
+  {
+   "outlet": "Sherdog",
+   "author": "",
+   "title": "Curtis Blaydes to face Tyrell Fortune at UFC Vegas 125 on Jan. 23",
+   "url": "https://www.sherdog.com/news/news/Curtis-Blaydes-to-face-Tyrell-Fortune-at-UFC-Vegas-125-on-Jan-23-204119",
+   "date": "2026-12-27"
+  },
+  {
+   "outlet": "Bloody Elbow",
+   "author": "",
+   "title": "UFC fans unhappy as Curtis Blaydes' next fight is announced against unranked heavyweight",
+   "url": "https://bloodyelbow.com/2026/12/27/ufc-fans-unhappy-as-curtis-blaydes-next-fight-is-announced-against-unranked-heavyweight/",
+   "date": "2026-12-27"
+  }
+ ],
+ "depth": "moderate"
+}

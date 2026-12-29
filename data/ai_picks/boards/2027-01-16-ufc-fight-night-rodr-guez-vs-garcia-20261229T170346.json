@@ -1,0 +1,133 @@
+{
+ "event": "UFC Fight Night: Rodríguez vs. Garcia",
+ "date": "2027-01-16",
+ "locks_at": "2027-01-16T22:00:00+00:00",
+ "fetched_at": "2026-12-29T17:03:46+00:00",
+ "book": "FanDuel",
+ "odds_url": "https://www.bestfightodds.com/events/ufc-4512",
+ "results_url": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodríguez_vs._Garcia",
+ "bouts": [
+  {
+   "bout": "Steve Garcia vs Yair Rodriguez",
+   "a": "Steve Garcia",
+   "b": "Yair Rodriguez",
+   "rounds": 5,
+   "title": false
+  },
+  {
+   "bout": "Daniel Rodriguez vs Roberto Soldić",
+   "a": "Daniel Rodriguez",
+   "b": "Roberto Soldić",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Chidi Njokuani vs Ignacio Bahamondes",
+   "a": "Chidi Njokuani",
+   "b": "Ignacio Bahamondes",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Geoff Neal vs Chris Curtis",
+   "a": "Geoff Neal",
+   "b": "Chris Curtis",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Carlos Diego Ferreira vs MarQuel Mederos",
+   "a": "Carlos Diego Ferreira",
+   "b": "MarQuel Mederos",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Magomed Zaynukov vs Piero Guaylupo",
+   "a": "Magomed Zaynukov",
+   "b": "Piero Guaylupo",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Steven Asplund vs Gökhan Saricam",
+   "a": "Steven Asplund",
+   "b": "Gökhan Saricam",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Ryan Spann vs Louie Sutherland",
+   "a": "Ryan Spann",
+   "b": "Louie Sutherland",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Alden Coria vs Michael Aljarouj",
+   "a": "Alden Coria",
+   "b": "Michael Aljarouj",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Kennedy Nzechukwu vs Elisha Ellison",
+   "a": "Kennedy Nzechukwu",
+   "b": "Elisha Ellison",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Sam Hughes vs Karolina Kowalkiewicz",
+   "a": "Sam Hughes",
+   "b": "Karolina Kowalkiewicz",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "John Garza vs Toshiomi Kazama",
+   "a": "John Garza",
+   "b": "Toshiomi Kazama",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Jackson McVey vs Douglas da Lapa",
+   "a": "Jackson McVey",
+   "b": "Douglas da Lapa",
+   "rounds": 3,
+   "title": false
+  },
+  {
+   "bout": "Robert Valentin vs TBD",
+   "a": "Robert Valentin",
+   "b": "TBD",
+   "rounds": 3,
+   "title": false
+  }
+ ],
+ "markets": [
+  {
+   "id": "46284:ml:a",
+   "bout": "Steve Garcia vs Yair Rodriguez",
+   "market": [
+    "ml",
+    "a"
+   ],
+   "selection": "Steve Garcia to win",
+   "odds": -140,
+   "p_fanduel": 0.5506
+  },
+  {
+   "id": "46284:ml:b",
+   "bout": "Steve Garcia vs Yair Rodriguez",
+   "market": [
+    "ml",
+    "b"
+   ],
+   "selection": "Yair Rodriguez to win",
+   "odds": 110,
+   "p_fanduel": 0.4494
+  }
+ ]
+}
