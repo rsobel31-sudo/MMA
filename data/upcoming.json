@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29",
+ "fetched": "2026-12-30",
  "source": "https://en.wikipedia.org/wiki/List_of_UFC_events",
  "events": [
   {
@@ -1008,16 +1008,19 @@
    "date": "2027-02-27",
    "venue": "[ 18 ]",
    "location": "",
-   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night_300",
+   "url": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Fiziev_vs._Ribovics",
    "bouts": [
     {
      "order": 0,
-     "segment": "Announced",
+     "segment": "Fight card",
      "weight_class": "Lightweight",
      "a": "Rafael Fiziev",
      "b": "Esteban Ribovics",
      "title": false,
      "result": "",
+     "decided": false,
+     "round": "",
+     "time": "",
      "rounds": 5,
      "main_event": true
     },
