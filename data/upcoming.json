@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-30",
+ "fetched": "2026-12-31",
  "source": "https://en.wikipedia.org/wiki/List_of_UFC_events",
  "events": [
   {
@@ -193,7 +193,7 @@
      "segment": "Announced",
      "weight_class": "Middleweight",
      "a": "Robert Valentin",
-     "b": "TBD",
+     "b": "Andre Petroski",
      "title": false,
      "result": "",
      "rounds": 3,
@@ -239,6 +239,20 @@
     {
      "order": 2,
      "segment": "Fight card",
+     "weight_class": "Heavyweight",
+     "a": "Curtis Blaydes",
+     "b": "Tyrell Fortune",
+     "title": false,
+     "result": "",
+     "decided": false,
+     "round": "",
+     "time": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 3,
+     "segment": "Fight card",
      "weight_class": "Welterweight",
      "a": "Neil Magny",
      "b": "Daniil Donchenko",
@@ -251,7 +265,7 @@
      "main_event": false
     },
     {
-     "order": 3,
+     "order": 4,
      "segment": "Fight card",
      "weight_class": "Middleweight",
      "a": "Azamat Bekoev",
@@ -265,7 +279,7 @@
      "main_event": false
     },
     {
-     "order": 4,
+     "order": 5,
      "segment": "Fight card",
      "weight_class": "Featherweight",
      "a": "Yadier del Valle",
@@ -279,7 +293,7 @@
      "main_event": false
     },
     {
-     "order": 5,
+     "order": 6,
      "segment": "Fight card",
      "weight_class": "Light Heavyweight",
      "a": "Damian Piwowarczyk",
@@ -293,7 +307,7 @@
      "main_event": false
     },
     {
-     "order": 6,
+     "order": 7,
      "segment": "Fight card",
      "weight_class": "Middleweight",
      "a": "Trent Miller",
@@ -307,7 +321,7 @@
      "main_event": false
     },
     {
-     "order": 7,
+     "order": 8,
      "segment": "Fight card",
      "weight_class": "Featherweight",
      "a": "Ramon Taveras",
@@ -321,7 +335,7 @@
      "main_event": false
     },
     {
-     "order": 8,
+     "order": 9,
      "segment": "Fight card",
      "weight_class": "Featherweight",
      "a": "Jamall Emmers",
@@ -335,7 +349,7 @@
      "main_event": false
     },
     {
-     "order": 9,
+     "order": 10,
      "segment": "Fight card",
      "weight_class": "Women's Strawweight",
      "a": "Anna Melisano",
@@ -349,7 +363,7 @@
      "main_event": false
     },
     {
-     "order": 10,
+     "order": 11,
      "segment": "Fight card",
      "weight_class": "Women's Bantamweight",
      "a": "Smilla Sundell",
@@ -363,7 +377,7 @@
      "main_event": false
     },
     {
-     "order": 11,
+     "order": 12,
      "segment": "Announced",
      "weight_class": "Middleweight",
      "a": "Tre'ston Vines",
@@ -374,22 +388,11 @@
      "main_event": false
     },
     {
-     "order": 12,
+     "order": 13,
      "segment": "Announced",
      "weight_class": "Welterweight",
      "a": "Ty Miller",
      "b": "TBD",
-     "title": false,
-     "result": "",
-     "rounds": 3,
-     "main_event": false
-    },
-    {
-     "order": 13,
-     "segment": "Announced",
-     "weight_class": "Heavyweight",
-     "a": "Curtis Blaydes",
-     "b": "Tyrell Fortune",
      "title": false,
      "result": "",
      "rounds": 3,
