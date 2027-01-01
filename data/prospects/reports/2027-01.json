@@ -1,0 +1,934 @@
+{
+ "month": "2027-01",
+ "compared_with": "2026-12",
+ "from": "2026-11-30",
+ "to": "2026-12-31",
+ "counts": {
+  "then": 727,
+  "now": 769,
+  "new": 171,
+  "left": 129
+ },
+ "risers": [
+  {
+   "name": "Cruz Garcia",
+   "division": "Lightweight",
+   "promotion": "559 Fights",
+   "rank": 133,
+   "from": 621,
+   "places": 488,
+   "score": 75.7,
+   "score_change": 32.4,
+   "record": "7-1",
+   "fights": [
+    {
+     "date": "2026-12-06",
+     "result": "win",
+     "opponent": "Christian Avalos",
+     "method": "KO/TKO",
+     "event": "559 Fights 129 - 559 Fights"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Cruz-Garcia-402306"
+  },
+  {
+   "name": "Khetag Sabeev",
+   "division": "Heavyweight",
+   "promotion": "PFC 54 - Peak Fighting 54",
+   "rank": 89,
+   "from": 536,
+   "places": 447,
+   "score": 79.0,
+   "score_change": 29.0,
+   "record": "4-0",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Khetag-Sabeev-399854"
+  },
+  {
+   "name": "Beatriz Consuli Diniz",
+   "division": "Women's Flyweight",
+   "promotion": "LFA",
+   "rank": 176,
+   "from": 616,
+   "places": 440,
+   "score": 72.6,
+   "score_change": 28.8,
+   "record": "7-1",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Beatriz-Consuli-Diniz-353153"
+  },
+  {
+   "name": "Ivan Kurelaru",
+   "division": "Lightweight",
+   "promotion": "BFL Pro",
+   "rank": 185,
+   "from": 560,
+   "places": 375,
+   "score": 72.0,
+   "score_change": 24.0,
+   "record": "4-0",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Ivan-Kurelaru-324435"
+  },
+  {
+   "name": "Christian McAuley",
+   "division": "Bantamweight",
+   "promotion": "RoC",
+   "rank": 50,
+   "from": 415,
+   "places": 365,
+   "score": 84.2,
+   "score_change": 26.3,
+   "record": "7-0",
+   "fights": [
+    {
+     "date": "2026-12-04",
+     "result": "win",
+     "opponent": "Sebastian Ruiz",
+     "method": "DEC",
+     "event": "ROC 92 - Ring of Combat 92"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Christian-McAuley-385997"
+  },
+  {
+   "name": "Baktygul Kurmanbekova",
+   "division": "Women's Flyweight",
+   "promotion": "Jue Cheng King",
+   "rank": 156,
+   "from": 517,
+   "places": 361,
+   "score": 73.9,
+   "score_change": 21.9,
+   "record": "8-4",
+   "fights": [
+    {
+     "date": "2026-12-12",
+     "result": "win",
+     "opponent": "Conceicao Barros Oliveira",
+     "method": "KO/TKO",
+     "event": "Jue Cheng King - JCK Fight Night 127"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Baktygul-Kurmanbekova-410659"
+  },
+  {
+   "name": "Daniel Tarchila",
+   "division": "Featherweight",
+   "promotion": "KSW",
+   "rank": 268,
+   "from": 622,
+   "places": 354,
+   "score": 66.4,
+   "score_change": 23.2,
+   "record": "9-4",
+   "fights": [
+    {
+     "date": "2026-12-19",
+     "result": "win",
+     "opponent": "Michal Domin",
+     "method": "KO/TKO",
+     "event": "KSW 124 - Pawlak vs. Kuberski"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Daniel-Tarchila-395687"
+  },
+  {
+   "name": "Kuranosuke Sato",
+   "division": "Featherweight",
+   "promotion": "Grachan",
+   "rank": 170,
+   "from": 469,
+   "places": 299,
+   "score": 73.2,
+   "score_change": 18.5,
+   "record": "5-1",
+   "fights": [
+    {
+     "date": "2026-12-06",
+     "result": "win",
+     "opponent": "Takanori Takahashi",
+     "method": "KO/TKO",
+     "event": "Grachan - Grachan 87"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Kuranosuke-Sato-449638"
+  },
+  {
+   "name": "Matias Valdes",
+   "division": "Flyweight",
+   "promotion": "Money Moicano MMA",
+   "rank": 214,
+   "from": 510,
+   "places": 296,
+   "score": 69.7,
+   "score_change": 17.5,
+   "record": "7-0",
+   "fights": [
+    {
+     "date": "2026-12-05",
+     "result": "win",
+     "opponent": "Douglas Silva",
+     "method": "KO/TKO",
+     "event": "Money Moicano MMA - Money Moicano MMA 2"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Matias-Valdes-326165"
+  },
+  {
+   "name": "Teddy Adlington-Stringer",
+   "division": "Lightweight",
+   "promotion": "Cage Warriors",
+   "rank": 197,
+   "from": 467,
+   "places": 270,
+   "score": 71.4,
+   "score_change": 16.6,
+   "record": "7-1",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Teddy-AdlingtonStringer-302855"
+  },
+  {
+   "name": "Vivian Nepomuceno",
+   "division": "Women's Flyweight",
+   "promotion": "Demo Fight",
+   "rank": 139,
+   "from": 373,
+   "places": 234,
+   "score": 75.3,
+   "score_change": 15.6,
+   "record": "6-0",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Vivian-Nepomuceno-405286"
+  },
+  {
+   "name": "Yuri Suda",
+   "division": "Flyweight",
+   "promotion": "DEEP",
+   "rank": 294,
+   "from": 515,
+   "places": 221,
+   "score": 65.3,
+   "score_change": 13.3,
+   "record": "2-0",
+   "fights": [
+    {
+     "date": "2026-12-26",
+     "result": "win",
+     "opponent": "Shinnosuke Hatsuda",
+     "method": "SUB",
+     "event": "Deep - Osaka Impact 2026 7th Round"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Yuri-Suda-394745"
+  }
+ ],
+ "fallers": [
+  {
+   "name": "Ana Carolina Araujo",
+   "division": "Women's Flyweight",
+   "promotion": "LFA",
+   "rank": 563,
+   "from": 156,
+   "places": -407,
+   "score": 52.2,
+   "score_change": -21.2,
+   "record": "5-4",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Ana-Carolina-Araujo-426334"
+  },
+  {
+   "name": "Vitor Costa",
+   "division": "Middleweight",
+   "promotion": "Dana White's Contender Series",
+   "rank": 464,
+   "from": 167,
+   "places": -297,
+   "score": 56.4,
+   "score_change": -16.2,
+   "record": "8-2",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Vitor-Costa-355863"
+  },
+  {
+   "name": "Lucia Apdelgarim",
+   "division": "Women's Strawweight",
+   "promotion": "Inka Fighting",
+   "rank": 535,
+   "from": 257,
+   "places": -278,
+   "score": 53.1,
+   "score_change": -13.6,
+   "record": "7-5",
+   "fights": [
+    {
+     "date": "2026-12-18",
+     "result": "loss",
+     "opponent": "Eidy Macias",
+     "method": "SUB",
+     "event": "Inka 64 - Vicenio"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Lucia-Apdelgarim-408479"
+  },
+  {
+   "name": "Bohdan Danylko",
+   "division": "Featherweight",
+   "promotion": "KSW",
+   "rank": 491,
+   "from": 235,
+   "places": -256,
+   "score": 55.1,
+   "score_change": -12.6,
+   "record": "8-2",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Bohdan-Danylko-432350"
+  },
+  {
+   "name": "Ryan Martinez",
+   "division": "Bantamweight",
+   "promotion": "Global Fight League (GFL)",
+   "rank": 419,
+   "from": 168,
+   "places": -251,
+   "score": 58.5,
+   "score_change": -14.0,
+   "record": "9-2",
+   "fights": [
+    {
+     "date": "2026-12-18",
+     "result": "loss",
+     "opponent": "Kody Cook",
+     "method": "SUB",
+     "event": "GFL 1 - Buenos Aires Gauchos vs. Miami Monsters"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Ryan-Martinez-340193"
+  },
+  {
+   "name": "Vinicius Silva dos Santos",
+   "division": "Bantamweight",
+   "promotion": "Money Moicano MMA",
+   "rank": 441,
+   "from": 227,
+   "places": -214,
+   "score": 57.5,
+   "score_change": -10.9,
+   "record": "3-0",
+   "fights": [
+    {
+     "date": "2026-12-05",
+     "result": "win",
+     "opponent": "Brayham Figueiredo",
+     "method": "KO/TKO",
+     "event": "Money Moicano MMA - Money Moicano MMA 2"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Vinicius-Silva-dos-Santos-457913"
+  },
+  {
+   "name": "Kaua Campos",
+   "division": "Lightweight",
+   "promotion": "Oca Fight Combat",
+   "rank": 446,
+   "from": 237,
+   "places": -209,
+   "score": 57.1,
+   "score_change": -10.5,
+   "record": "5-0",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Kaua-Campos-474327"
+  },
+  {
+   "name": "Grigory Mishin",
+   "division": "Flyweight",
+   "promotion": "Yuzhniy Rubezh",
+   "rank": 211,
+   "from": 86,
+   "places": -125,
+   "score": 69.8,
+   "score_change": -9.0,
+   "record": "12-1",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Grigory-Mishin-392555"
+  },
+  {
+   "name": "Mason Carzino-Hartshorn",
+   "division": "Flyweight",
+   "promotion": "LFA",
+   "rank": 404,
+   "from": 285,
+   "places": -119,
+   "score": 59.0,
+   "score_change": -6.0,
+   "record": "8-3",
+   "fights": [
+    {
+     "date": "2026-12-18",
+     "result": "loss",
+     "opponent": "Davi Bittencourt",
+     "method": "KO/TKO",
+     "event": "LFA 248 - Costa vs Hartshorn"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Mason-CarzinoHartshorn-418292"
+  },
+  {
+   "name": "Camila Reynoso",
+   "division": "Women's Strawweight",
+   "promotion": "Samurai Fight House",
+   "rank": 252,
+   "from": 135,
+   "places": -117,
+   "score": 67.2,
+   "score_change": -8.2,
+   "record": "9-2-1",
+   "fights": [
+    {
+     "date": "2026-12-06",
+     "result": "draw",
+     "opponent": "Giuliana Cosnard",
+     "method": "DRAW",
+     "event": "SFH 33 - Reynoso vs. Cosnard"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Camila-Reynoso-415585"
+  },
+  {
+   "name": "Erzhan Zhanyshbek uulu",
+   "division": "Lightweight",
+   "promotion": "Octagon",
+   "rank": 382,
+   "from": 273,
+   "places": -109,
+   "score": 60.4,
+   "score_change": -5.5,
+   "record": "7-1",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Erzhan-Zhanyshbek-uulu-392842"
+  },
+  {
+   "name": "Dilshot Norkuziev",
+   "division": "Bantamweight",
+   "promotion": "Octagon",
+   "rank": 354,
+   "from": 248,
+   "places": -106,
+   "score": 61.9,
+   "score_change": -5.2,
+   "record": "6-1",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Dilshot-Norkuziev-411995"
+  }
+ ],
+ "new_top100": [
+  {
+   "name": "Takaya Suzuki",
+   "division": "Flyweight",
+   "promotion": "Road to UFC",
+   "rank": 6,
+   "from": null,
+   "places": null,
+   "score": 94.5,
+   "score_change": null,
+   "record": "9-1",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Takaya-Suzuki-392953"
+  },
+  {
+   "name": "Connor Walsh",
+   "division": "Flyweight",
+   "promotion": "Full Contact Contender",
+   "rank": 21,
+   "from": null,
+   "places": null,
+   "score": 89.2,
+   "score_change": null,
+   "record": "8-0",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Connor-Walsh-338673"
+  },
+  {
+   "name": "Christian Torres",
+   "division": "Flyweight",
+   "promotion": "Budo Sento Championship",
+   "rank": 24,
+   "from": null,
+   "places": null,
+   "score": 88.5,
+   "score_change": null,
+   "record": "10-0",
+   "fights": [
+    {
+     "date": "2026-12-04",
+     "result": "win",
+     "opponent": "Alexandro Bravo",
+     "method": "SUB",
+     "event": "BSC 38 - Budo Sento Championship 38"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Christian-Torres-399458"
+  },
+  {
+   "name": "Alberth Bahamondes",
+   "division": "Welterweight",
+   "promotion": "LFA",
+   "rank": 41,
+   "from": 112,
+   "places": 71,
+   "score": 86.4,
+   "score_change": 9.8,
+   "record": "8-1",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Alberth-Bahamondes-427316"
+  },
+  {
+   "name": "Christian McAuley",
+   "division": "Bantamweight",
+   "promotion": "RoC",
+   "rank": 50,
+   "from": 415,
+   "places": 365,
+   "score": 84.2,
+   "score_change": 26.3,
+   "record": "7-0",
+   "fights": [
+    {
+     "date": "2026-12-04",
+     "result": "win",
+     "opponent": "Sebastian Ruiz",
+     "method": "DEC",
+     "event": "ROC 92 - Ring of Combat 92"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Christian-McAuley-385997"
+  },
+  {
+   "name": "Charlie Cleveland",
+   "division": "Heavyweight",
+   "promotion": "LFA",
+   "rank": 51,
+   "from": 191,
+   "places": 140,
+   "score": 84.2,
+   "score_change": 13.7,
+   "record": "7-2",
+   "fights": [
+    {
+     "date": "2026-12-18",
+     "result": "win",
+     "opponent": "Luther Egerson",
+     "method": "KO/TKO",
+     "event": "LFA 248 - Costa vs Hartshorn"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Charlie-Cleveland-440422"
+  },
+  {
+   "name": "Yehor Oliinyk",
+   "division": "Light Heavyweight",
+   "promotion": "Fight Club Rush",
+   "rank": 58,
+   "from": null,
+   "places": null,
+   "score": 83.7,
+   "score_change": null,
+   "record": "6-0",
+   "fights": [
+    {
+     "date": "2026-12-05",
+     "result": "win",
+     "opponent": "Akseli Kaasalainen",
+     "method": "KO/TKO",
+     "event": "FCR 32 - Fight Club Rush 32"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Yehor-Oliinyk-424697"
+  },
+  {
+   "name": "Laura Vasconcelos",
+   "division": "Women's Strawweight",
+   "promotion": "LFA",
+   "rank": 63,
+   "from": 276,
+   "places": 213,
+   "score": 83.3,
+   "score_change": 17.5,
+   "record": "6-0",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Laura-Vasconcelos-413398"
+  },
+  {
+   "name": "Michal Dreczkowski",
+   "division": "Light Heavyweight",
+   "promotion": "Babilon MMA",
+   "rank": 71,
+   "from": 111,
+   "places": 40,
+   "score": 82.1,
+   "score_change": 5.3,
+   "record": "8-1",
+   "fights": [
+    {
+     "date": "2026-12-12",
+     "result": "win",
+     "opponent": "Szymon Kolecki",
+     "method": "KO/TKO",
+     "event": "Babilon MMA 62 - Kolecki vs. Dreczkowski"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Michal-Dreczkowski-408108"
+  },
+  {
+   "name": "Tamerlan Albiekov",
+   "division": "Heavyweight",
+   "promotion": "Hexagone MMA",
+   "rank": 78,
+   "from": 193,
+   "places": 115,
+   "score": 80.9,
+   "score_change": 10.5,
+   "record": "6-1",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Tamerlan-Albiekov-366417"
+  },
+  {
+   "name": "Douglas da Lapa",
+   "division": "Middleweight",
+   "promotion": "Dana Whites Contender Series",
+   "rank": 82,
+   "from": 125,
+   "places": 43,
+   "score": 79.8,
+   "score_change": 4.1,
+   "record": "7-0",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Douglas-da-Lapa-374446"
+  },
+  {
+   "name": "Magomed Kurbanov",
+   "division": "Middleweight",
+   "promotion": "Absolute Combat Federation",
+   "rank": 84,
+   "from": 134,
+   "places": 50,
+   "score": 79.7,
+   "score_change": 4.3,
+   "record": "5-0",
+   "fights": [
+    {
+     "date": "2026-12-26",
+     "result": "win",
+     "opponent": "Mihael Aleksi",
+     "method": "KO/TKO",
+     "event": "Absolute Combat Federation - ACF 10"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Magomed-Kurbanov-478682"
+  },
+  {
+   "name": "Khetag Sabeev",
+   "division": "Heavyweight",
+   "promotion": "PFC 54 - Peak Fighting 54",
+   "rank": 89,
+   "from": 536,
+   "places": 447,
+   "score": 79.0,
+   "score_change": 29.0,
+   "record": "4-0",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Khetag-Sabeev-399854"
+  },
+  {
+   "name": "Arseniy Kondrashin",
+   "division": "Light Heavyweight",
+   "promotion": "OFC",
+   "rank": 92,
+   "from": 157,
+   "places": 65,
+   "score": 78.8,
+   "score_change": 5.6,
+   "record": "12-1",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Arseniy-Kondrashin-356399"
+  },
+  {
+   "name": "Icaro Brito",
+   "division": "Featherweight",
+   "promotion": "Gringo Fight Championship",
+   "rank": 93,
+   "from": 113,
+   "places": 20,
+   "score": 78.7,
+   "score_change": 2.2,
+   "record": "10-2",
+   "fights": [
+    {
+     "date": "2026-12-05",
+     "result": "win",
+     "opponent": "Wellington Lopes",
+     "method": "KO/TKO",
+     "event": "Gringo Fight Championship - Lutando Pela Tropa"
+    }
+   ],
+   "sherdog_url": "https://www.sherdog.com/fighter/Icaro-Brito-343993"
+  },
+  {
+   "name": "Baissangour Chamsoudinov",
+   "division": "Welterweight",
+   "promotion": "Ares Fighting Championship",
+   "rank": 96,
+   "from": 141,
+   "places": 45,
+   "score": 78.5,
+   "score_change": 3.8,
+   "record": "10-1",
+   "fights": [],
+   "sherdog_url": "https://www.sherdog.com/fighter/Baissangour-Chamsoudinov-340851"
+  }
+ ],
+ "left": [
+  {
+   "name": "Si Won Park",
+   "division": "Lightweight",
+   "was": 39,
+   "why": "records disagree (Fight Matrix 11-2-0, Sherdog 9 wins in 11)"
+  },
+  {
+   "name": "Ivan Gnizditskiy",
+   "division": "Light Heavyweight",
+   "was": 68,
+   "why": "signed: UFC debut 2026-12-05"
+  },
+  {
+   "name": "Preston LaGrange",
+   "division": "Light Heavyweight",
+   "was": 88,
+   "why": "signed: UFC debut 2027-02-07"
+  },
+  {
+   "name": "Modestino Rodrigues",
+   "division": "Middleweight",
+   "was": 95,
+   "why": "signed: UFC debut 2026-12-05"
+  },
+  {
+   "name": "Gocha Shainidze",
+   "division": "Featherweight",
+   "was": 107,
+   "why": "most recent fight in a major promotion (Sherdog)"
+  },
+  {
+   "name": "Brandon Hashimoto",
+   "division": "Heavyweight",
+   "was": 108,
+   "why": "most recent fight in a major promotion (Sherdog); age 28.3"
+  },
+  {
+   "name": "Shunki Mitsui",
+   "division": "Featherweight",
+   "was": 110,
+   "why": "most recent fight in a major promotion (Sherdog)"
+  },
+  {
+   "name": "Ji Won Kang",
+   "division": "Heavyweight",
+   "was": 117,
+   "why": "age 31.2; 14 fights on Sherdog"
+  },
+  {
+   "name": "Adama Diop",
+   "division": "Heavyweight",
+   "was": 119,
+   "why": "signed: UFC debut 2026-09-29"
+  },
+  {
+   "name": "Ismail Khan",
+   "division": "Bantamweight",
+   "was": 120,
+   "why": "14 fights on Sherdog"
+  },
+  {
+   "name": "Tommy Morrisson",
+   "division": "Bantamweight",
+   "was": 137,
+   "why": "age 28.0"
+  },
+  {
+   "name": "Louis Lee Scott",
+   "division": "Bantamweight",
+   "was": 148,
+   "why": "signed: UFC debut 2027-01-30"
+  },
+  {
+   "name": "Arijan Topallaj",
+   "division": "Lightweight",
+   "was": 162,
+   "why": "age 28.0"
+  },
+  {
+   "name": "Souru Hamaguchi",
+   "division": "Flyweight",
+   "was": 177,
+   "why": "most recent fight in a major promotion (Sherdog)"
+  },
+  {
+   "name": "Joshuah Magalhaes",
+   "division": "Bantamweight",
+   "was": 178,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Young Chan Choi",
+   "division": "Bantamweight",
+   "was": 211,
+   "why": "no winning record (6-6)"
+  },
+  {
+   "name": "Ramiro Jimenez",
+   "division": "Featherweight",
+   "was": 213,
+   "why": "signed: UFC debut 2027-01-23"
+  },
+  {
+   "name": "Quentin Pasley",
+   "division": "Light Heavyweight",
+   "was": 220,
+   "why": "signed: UFC debut 2026-12-12"
+  },
+  {
+   "name": "Anderson Falcao",
+   "division": "Featherweight",
+   "was": 246,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Hyeon Jong Song",
+   "division": "Bantamweight",
+   "was": 264,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Sardor Abdusattorov",
+   "division": "Flyweight",
+   "was": 286,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Moris Boleyan",
+   "division": "Featherweight",
+   "was": 290,
+   "why": "age 28.0"
+  },
+  {
+   "name": "Ryuki Kirishima",
+   "division": "Bantamweight",
+   "was": 292,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Ridouan Errami",
+   "division": "Bantamweight",
+   "was": 293,
+   "why": "most recent fight in a major promotion (Sherdog)"
+  },
+  {
+   "name": "Justice Cochran",
+   "division": "Lightweight",
+   "was": 298,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Magomedrasul Omarov",
+   "division": "Flyweight",
+   "was": 310,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Douglas Silva",
+   "division": "Flyweight",
+   "was": 317,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Saba Sozashvili",
+   "division": "Featherweight",
+   "was": 330,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Natsuki Kumazaki",
+   "division": "Flyweight",
+   "was": 335,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Shoaib Khan",
+   "division": "Flyweight",
+   "was": 338,
+   "why": "records disagree (Fight Matrix 7-1-0, Sherdog 5 wins in 6)"
+  },
+  {
+   "name": "Danny Buteau",
+   "division": "Bantamweight",
+   "was": 346,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Leandro Gomes",
+   "division": "Bantamweight",
+   "was": 350,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Nikolay Atanasov",
+   "division": "Flyweight",
+   "was": 353,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Ibragim Kartoev",
+   "division": "Bantamweight",
+   "was": 354,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Zevan Hunt",
+   "division": "Welterweight",
+   "was": 383,
+   "why": "age 28.1"
+  },
+  {
+   "name": "Ayumu Kan",
+   "division": "Flyweight",
+   "was": 384,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Sukhbat Otgonsuren",
+   "division": "Bantamweight",
+   "was": 418,
+   "why": "14 fights on Sherdog"
+  },
+  {
+   "name": "Joao Diego Lima",
+   "division": "Featherweight",
+   "was": 422,
+   "why": "age 28.0"
+  },
+  {
+   "name": "Steffen Rossevatn",
+   "division": "Welterweight",
+   "was": 425,
+   "why": "below its division's top 100"
+  },
+  {
+   "name": "Emerson Cunha de Lima",
+   "division": "Flyweight",
+   "was": 426,
+   "why": "below its division's top 100"
+  }
+ ],
+ "summary": "December's biggest climbs came with wins. Christian McAuley (7-0) took a decision at Ring of Combat 92 and went from #415 to #50, into the top 100; Cruz Garcia's knockout of Christian Avalos at 559 Fights moved him from #621 to #133, and knockouts carried Baktygul Kurmanbekova (JCK), Daniel Tarchila (KSW 124), Kuranosuke Sato (Grachan) and Matias Valdes up 150 to 350 places. Douglas da Lapa, signed off the Contender Series and booked for UFC Dallas on Jan 16, rose from #125 to #82 once his two Sherdog entries were merged into one.\n\nThe losses cost the most at the bottom of the top 300: Ryan Martinez was submitted by Kody Cook at GFL 1 (#168 to #419) and Lucia Apdelgarim by Eidy Macias at Inka 64 (#257 to #535). Four prospects signed with the UFC (Ivan Gnizditskiy, Modestino Rodrigues, Preston LaGrange, Louis Lee Scott) and several left for the majors (Shunki Mitsui and Souru Hamaguchi at RIZIN, Gocha Shainidze at PFL).\n\nMost other moves came from the field, not the cage. This was the first full recrawl of Fight Matrix in weeks, so fresh ratings lifted fighters who didn't fight (Khetag Sabeev, the owner's pick, from #536 to #89; Beatriz Consuli Diniz and Ivan Kurelaru by about 400 places each) and dropped others (Ana Carolina Araujo #156 to #563, Grigory Mishin #86 to #211). The promotion sweeps added 110 newly eligible fighters (LFA 18, CFFC 17, Cage Warriors 12, LUX 12) and Fight Matrix's new rankings brought in names such as Road to UFC's Takaya Suzuki (#6) and Connor Walsh (#21), so the list grew from 727 to 769 and everyone else was pushed down a little.",
+ "made": "2027-01-01T21:58:50+00:00"
+}

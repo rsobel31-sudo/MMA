@@ -16,6 +16,7 @@ report says when a move has no fight behind it.
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -28,7 +29,12 @@ FIELDS = ("name", "sherdog_url", "p4p_rank", "div_rank", "division", "score", "w
 
 
 def _key(p: Dict) -> str:
-    return p.get("sherdog_url") or p["name"]
+    """A prospect's identity across snapshots: the Sherdog URL (its case changes between crawls), else the name."""
+    u = p.get("sherdog_url")
+    if not u:
+        return p["name"]
+    m = re.search(r"-(\d+)/?$", u)  # the number is the identity (the slug's spelling can change)
+    return f"sherdog:{m.group(1)}" if m else u.lower().rstrip("/")
 
 
 def snapshot_rows(data: Dict) -> List[Dict]:
@@ -102,8 +108,8 @@ def report(prev: Dict, cur: Dict, current: Dict, candidates: List[Dict], n: int 
     fallers = [row(k) for k in reversed(moves) if then[k]["p4p_rank"] < now[k]["p4p_rank"]][:n]
     new_top = [row(k) for k in now if now[k]["p4p_rank"] <= 100 and (k not in then or then[k]["p4p_rank"] > 100)]
     new_top.sort(key=lambda r: r["rank"])
-    by_url = {(c.get("sherdog") or {}).get("url") or c.get("name"): c for c in candidates}
-    signed = {s.get("sherdog_url") or s["name"]: s for s in current.get("signed", [])}
+    by_url = {_key({"sherdog_url": (c.get("sherdog") or {}).get("url"), "name": c.get("name")}): c for c in candidates}
+    signed = {_key(s): s for s in current.get("signed", [])}
     gone = []
     for k, a in then.items():
         if k in now:
@@ -147,6 +153,14 @@ def cmd_report(args) -> int:
     current = json.loads((ROOT / "app" / "prospects.json").read_text())
     cpath = ROOT / "data" / "prospects" / "candidates.jsonl"
     cands = [json.loads(l) for l in cpath.read_text().splitlines() if l.strip()] if cpath.exists() else []
+    # Re-check each candidate with today's rules, as the build does: the stored check is from crawl time.
+    from datetime import date as _date
+
+    from .prospects import verify
+
+    for c in cands:
+        if c.get("sherdog") is not None:
+            c["check"] = verify(c, c.get("fm") or {"stats": {}, "bouts": []}, c["sherdog"], _date.today())
     rep = report(prev, cur, current, cands)
     REPORTS.mkdir(parents=True, exist_ok=True)
     path = REPORTS / f"{cur['month']}.json"

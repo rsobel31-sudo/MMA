@@ -180,7 +180,9 @@ def verify(row: Dict[str, object], fm: Dict[str, object], sherdog: Optional[Dict
     upto = [b for b in sd_bouts if not fm_last or str(b.get("date") or "")[:10] <= fm_last]
     up_n = len([b for b in upto if b.get("result") in ("win", "loss", "draw", "nc")])
     up_w = len([b for b in upto if b.get("result") == "win"])
-    if all(abs(n - fm_n) > 1 or abs(w - row["wins"]) > 1 for n, w in ((sd_n, sd_w), (up_n, up_w))):
+    # 0-0-0 means Fight Matrix has no record for them (a listed prospect re-checked off the rankings, or a noted name it
+    # doesn't rank): nothing to compare, not a disagreement.
+    if fm_n and all(abs(n - fm_n) > 1 or abs(w - row["wins"]) > 1 for n, w in ((sd_n, sd_w), (up_n, up_w))):
         issues.append(f"records disagree (Fight Matrix {row['wins']}-{row['losses']}-{row['draws']}, Sherdog {sd_w} wins in {sd_n})")
     return {"eligible": not issues, "verified": not any("disagree" in i or "no " in i for i in issues), "issues": issues,
             "dob": dob, "age": round(age, 1) if age is not None else None, "fights": sd_n, "former": former if st == "left" else []}
@@ -393,6 +395,12 @@ def person_keys(noted: Dict[str, object], candidates: Iterable[Dict[str, object]
             url.setdefault(fold(a), url[fold(b)])
         elif fold(a) in url:
             url.setdefault(fold(b), url[fold(a)])
+    # One person can carry two Sherdog URLs whose slugs differ ('Douglas-Lapa-374446', 'Douglas-da-Lapa-374446'):
+    # the number is the identity, so every URL with the same number maps to the first one seen.
+    canon: Dict[str, str] = {}
+    for k, u in url.items():
+        m = re.search(r"-(\d+)/?$", u)
+        url[k] = canon.setdefault(m.group(1), u) if m else u
     return lambda name: url.get(fold(name), fold(name))
 
 
