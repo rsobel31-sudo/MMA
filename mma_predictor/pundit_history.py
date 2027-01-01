@@ -576,7 +576,10 @@ def discover(fetcher, source: str, since: str) -> List[Dict[str, str]]:
     elif source == "bleacher":
         y, m = date.today().year, date.today().month
         while f"{y}-{m:02d}" >= since[:7]:
-            xml = fetcher.get(f"https://bleacherreport.com/sitemaps/articles/{y}-{m:02d}", cache=True, fresh=(y, m) == (date.today().year, date.today().month))
+            try:  # a month's sitemap can be missing or refused (e.g. 403 on the first day of a month): skip it
+                xml = fetcher.get(f"https://bleacherreport.com/sitemaps/articles/{y}-{m:02d}", cache=True, fresh=(y, m) == (date.today().year, date.today().month))
+            except Exception:
+                xml = ""
             out += [{"outlet": "Bleacher Report", "url": u} for u in re.findall(r"<loc>([^<]+)</loc>", xml)
                     if "ufc" in u and re.search(r"staff-(?:predictions|picks)", u)]
             y, m = (y, m - 1) if m > 1 else (y - 1, 12)
