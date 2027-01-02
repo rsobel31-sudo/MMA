@@ -1,5 +1,5 @@
 {
- "fetched": "2027-01-01",
+ "fetched": "2027-01-02",
  "source": "https://en.wikipedia.org/wiki/List_of_UFC_events",
  "events": [
   {
@@ -1088,6 +1088,17 @@
      "weight_class": "Heavyweight",
      "a": "Vitor Petrino",
      "b": "Brando Peri\u010di\u0107",
+     "title": false,
+     "result": "",
+     "rounds": 3,
+     "main_event": false
+    },
+    {
+     "order": 7,
+     "segment": "Announced",
+     "weight_class": "Middleweight",
+     "a": "Mansur Abdul-Malik",
+     "b": "Luis Felipe Dias",
      "title": false,
      "result": "",
      "rounds": 3,
